@@ -15,3 +15,6 @@ _probe-*.html
 _*.bin
 _*.hdr
 _cj.txt
+
+# bukti-sumber/ SENGAJA DIIKUTKAN sebagai barang bukti (raw API + berkas unduhan).
+!bukti-sumber/
