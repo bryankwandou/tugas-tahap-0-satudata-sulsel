@@ -112,7 +112,7 @@ jalankan(async () => {
   // ---- 5. Yang BELUM ada ----
   const gagal = fs.existsSync(CONFIG.FILE_GAGAL) ? bacaCsv(CONFIG.FILE_GAGAL) : [];
   console.log('\n[5] Yang BELUM terkumpul (jujur, bukan disembunyikan):');
-  console.log(`    Dataset tanpa isi tabel     : ${indeks.length - slugRaw.size} dari ${indeks.length}`);
+  console.log(`    Dataset tanpa isi tabel     : ${indeks.length - slugIsi.size} dari ${indeks.length} (dihitung dari Sheet Isi Data, mencakup jalur API + manual)`);
   console.log(`    Dataset gagal diambil       : ${gagal.length}`);
   for (const g of gagal) console.log(`      - ${g.slug} (${g.error})`);
   console.log(`    Berkas unduhan terkumpul    : ${fs.existsSync(CONFIG.DIR_FILES) ? fs.readdirSync(CONFIG.DIR_FILES).length : 0}`);

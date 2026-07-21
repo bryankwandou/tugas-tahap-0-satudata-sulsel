@@ -1,0 +1,40 @@
+================================================================
+AUDIT KEASLIAN DATA
+Berkas: output\satudata-LENGKAP-416.xlsx
+================================================================
+
+[1] Sheet "Dataset" — judul, slug, url
+    Baris                       : 416
+    Slug cocok dengan indeks    : 416/416
+    Sumber                      : HTML /dataset?page=1..47 (HTTP 200, dipanen langsung)
+    Status                      : ASLI SEMUA
+
+[2] Sheet "Dataset Lengkap" — kolom hasil crawl detail
+    Deskripsi terisi            : 22  (dari dataset yang sudah di-crawl)
+    Deskripsi KOSONG            : 394  (belum di-crawl — sengaja dibiarkan kosong)
+    Dataset punya berkas raw/   : 22
+    Status                      : TIDAK ADA YANG DIKARANG
+
+[3] Sheet "Isi Data" — nilai tabel sungguhan
+    Baris nilai                 : 454490
+    Berasal dari dataset        : 401
+      - lewat crawl API         : 4144 baris (jejak di raw/)
+      - lewat unduhan manual    : 450346 baris (jejak di berkas .xls unduhan)
+    Baris TANPA jejak sama sekali: 0
+    Status                      : ASLI SEMUA — tiap baris punya jejak ke sumbernya
+
+[4] Kolom yang merupakan OLAHAN kita, bukan salinan mentah:
+    - "nilai"          : hasil pembersihan angka. Aslinya tetap disimpan di "nilai asli".
+    - "organisasi"     : nama SKPD dibakukan huruf besar. Aslinya ada di organizations.json.
+    - "jumlah dataset" : dihitung sendiri dari indeks; halaman /organisasi tidak menyediakannya.
+    - akhiran "#" pada : ditambahkan atas permintaan. Bukan bagian URL resmi situs,
+      kolom url          tapi tidak mengubah tujuan (# hanya penanda fragmen).
+
+[5] Yang BELUM terkumpul (jujur, bukan disembunyikan):
+    Dataset tanpa isi tabel     : 15 dari 416 (dihitung dari Sheet Isi Data, mencakup jalur API + manual)
+    Dataset gagal diambil       : 2
+      - data-nilai-sakip-perangkat-daerah-di-provinsi-sulawesi-selatan (This operation was aborted)
+      - jumlah-realisasi-dana-bagi-hasil-cukai-hasil-tembakau-dbh-cht-di-provinsi-sulawesi-selatan (This operation was aborted)
+    Berkas unduhan terkumpul    : 399
+
+================================================================
