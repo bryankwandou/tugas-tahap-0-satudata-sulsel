@@ -1,0 +1,842 @@
+[
+  {
+    "kategori": "Kamar VVIP",
+    "variabel": "IBU",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar VVIP",
+    "variabel": "ANAK",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar VVIP",
+    "variabel": "BAYI SAKIT",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar VIP",
+    "variabel": "IBU",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar VIP",
+    "variabel": "ANAK",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar VIP",
+    "variabel": "BAYI SAKIT",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar Kelas 1",
+    "variabel": "IBU",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar Kelas 1",
+    "variabel": "ANAK",
+    "nilai": 23,
+    "nilai_asli": "23",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar Kelas 1",
+    "variabel": "BAYI SAKIT",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar Kelas 2",
+    "variabel": "IBU",
+    "nilai": 28,
+    "nilai_asli": "28",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar Kelas 2",
+    "variabel": "ANAK",
+    "nilai": 47,
+    "nilai_asli": "47",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar Kelas 2",
+    "variabel": "BAYI SAKIT",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar Kelas 3",
+    "variabel": "IBU",
+    "nilai": 96,
+    "nilai_asli": "96",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar Kelas 3",
+    "variabel": "ANAK",
+    "nilai": 125,
+    "nilai_asli": "125",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar Kelas 3",
+    "variabel": "BAYI SAKIT",
+    "nilai": 21,
+    "nilai_asli": "21",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar VVIP",
+    "variabel": "IBU",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar VVIP",
+    "variabel": "ANAK",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar VVIP",
+    "variabel": "BAYI SAKIT",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar VIP",
+    "variabel": "IBU",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar VIP",
+    "variabel": "ANAK",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar VIP",
+    "variabel": "BAYI SAKIT",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar Kelas 1",
+    "variabel": "IBU",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar Kelas 1",
+    "variabel": "ANAK",
+    "nilai": 23,
+    "nilai_asli": "23",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar Kelas 1",
+    "variabel": "BAYI SAKIT",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar Kelas 2",
+    "variabel": "IBU",
+    "nilai": 28,
+    "nilai_asli": "28",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar Kelas 2",
+    "variabel": "ANAK",
+    "nilai": 47,
+    "nilai_asli": "47",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar Kelas 2",
+    "variabel": "BAYI SAKIT",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar Kelas 3",
+    "variabel": "IBU",
+    "nilai": 96,
+    "nilai_asli": "96",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar Kelas 3",
+    "variabel": "ANAK",
+    "nilai": 125,
+    "nilai_asli": "125",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar Kelas 3",
+    "variabel": "BAYI SAKIT",
+    "nilai": 21,
+    "nilai_asli": "21",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar VVIP",
+    "variabel": "IBU",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar VVIP",
+    "variabel": "ANAK",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar VVIP",
+    "variabel": "BAYI SAKIT",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar VIP",
+    "variabel": "IBU",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar VIP",
+    "variabel": "ANAK",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar VIP",
+    "variabel": "BAYI SAKIT",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar Kelas 1",
+    "variabel": "IBU",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar Kelas 1",
+    "variabel": "ANAK",
+    "nilai": 23,
+    "nilai_asli": "23",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar Kelas 1",
+    "variabel": "BAYI SAKIT",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar Kelas 2",
+    "variabel": "IBU",
+    "nilai": 28,
+    "nilai_asli": "28",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar Kelas 2",
+    "variabel": "ANAK",
+    "nilai": 47,
+    "nilai_asli": "47",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar Kelas 2",
+    "variabel": "BAYI SAKIT",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar Kelas 3",
+    "variabel": "IBU",
+    "nilai": 96,
+    "nilai_asli": "96",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar Kelas 3",
+    "variabel": "ANAK",
+    "nilai": 125,
+    "nilai_asli": "125",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar Kelas 3",
+    "variabel": "BAYI SAKIT",
+    "nilai": 21,
+    "nilai_asli": "21",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar VVIP",
+    "variabel": "IBU",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar VVIP",
+    "variabel": "ANAK",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar VVIP",
+    "variabel": "BAYI SAKIT",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar VIP",
+    "variabel": "IBU",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar VIP",
+    "variabel": "ANAK",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar VIP",
+    "variabel": "BAYI SAKIT",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar Kelas 1",
+    "variabel": "IBU",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar Kelas 1",
+    "variabel": "ANAK",
+    "nilai": 23,
+    "nilai_asli": "23",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar Kelas 1",
+    "variabel": "BAYI SAKIT",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar Kelas 2",
+    "variabel": "IBU",
+    "nilai": 28,
+    "nilai_asli": "28",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar Kelas 2",
+    "variabel": "ANAK",
+    "nilai": 47,
+    "nilai_asli": "47",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar Kelas 2",
+    "variabel": "BAYI SAKIT",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar Kelas 3",
+    "variabel": "IBU",
+    "nilai": 96,
+    "nilai_asli": "96",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar Kelas 3",
+    "variabel": "ANAK",
+    "nilai": 125,
+    "nilai_asli": "125",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar Kelas 3",
+    "variabel": "BAYI SAKIT",
+    "nilai": 21,
+    "nilai_asli": "21",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar VVIP",
+    "variabel": "IBU",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar VVIP",
+    "variabel": "ANAK",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar VVIP",
+    "variabel": "BAYI SAKIT",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar VIP",
+    "variabel": "IBU",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar VIP",
+    "variabel": "ANAK",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar VIP",
+    "variabel": "BAYI SAKIT",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar Kelas 1",
+    "variabel": "IBU",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar Kelas 1",
+    "variabel": "ANAK",
+    "nilai": 23,
+    "nilai_asli": "23",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar Kelas 1",
+    "variabel": "BAYI SAKIT",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar Kelas 2",
+    "variabel": "IBU",
+    "nilai": 28,
+    "nilai_asli": "28",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar Kelas 2",
+    "variabel": "ANAK",
+    "nilai": 47,
+    "nilai_asli": "47",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar Kelas 2",
+    "variabel": "BAYI SAKIT",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar Kelas 3",
+    "variabel": "IBU",
+    "nilai": 96,
+    "nilai_asli": "96",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar Kelas 3",
+    "variabel": "ANAK",
+    "nilai": 125,
+    "nilai_asli": "125",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar Kelas 3",
+    "variabel": "BAYI SAKIT",
+    "nilai": 21,
+    "nilai_asli": "21",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar VVIP",
+    "variabel": "IBU",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar VVIP",
+    "variabel": "ANAK",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar VVIP",
+    "variabel": "BAYI SAKIT",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar VIP",
+    "variabel": "IBU",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar VIP",
+    "variabel": "ANAK",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar VIP",
+    "variabel": "BAYI SAKIT",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar Kelas 1",
+    "variabel": "IBU",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar Kelas 1",
+    "variabel": "ANAK",
+    "nilai": 23,
+    "nilai_asli": "23",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar Kelas 1",
+    "variabel": "BAYI SAKIT",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar Kelas 2",
+    "variabel": "IBU",
+    "nilai": 28,
+    "nilai_asli": "28",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar Kelas 2",
+    "variabel": "ANAK",
+    "nilai": 47,
+    "nilai_asli": "47",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar Kelas 2",
+    "variabel": "BAYI SAKIT",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar Kelas 3",
+    "variabel": "IBU",
+    "nilai": 96,
+    "nilai_asli": "96",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar Kelas 3",
+    "variabel": "ANAK",
+    "nilai": 125,
+    "nilai_asli": "125",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar Kelas 3",
+    "variabel": "BAYI SAKIT",
+    "nilai": 21,
+    "nilai_asli": "21",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar VVIP",
+    "variabel": "IBU",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar VVIP",
+    "variabel": "ANAK",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar VVIP",
+    "variabel": "BAYI SAKIT",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar VIP",
+    "variabel": "IBU",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar VIP",
+    "variabel": "ANAK",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar VIP",
+    "variabel": "BAYI SAKIT",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar Kelas 1",
+    "variabel": "IBU",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar Kelas 1",
+    "variabel": "ANAK",
+    "nilai": 23,
+    "nilai_asli": "23",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar Kelas 1",
+    "variabel": "BAYI SAKIT",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar Kelas 2",
+    "variabel": "IBU",
+    "nilai": 28,
+    "nilai_asli": "28",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar Kelas 2",
+    "variabel": "ANAK",
+    "nilai": 47,
+    "nilai_asli": "47",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar Kelas 2",
+    "variabel": "BAYI SAKIT",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar Kelas 3",
+    "variabel": "IBU",
+    "nilai": 96,
+    "nilai_asli": "96",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar Kelas 3",
+    "variabel": "ANAK",
+    "nilai": 125,
+    "nilai_asli": "125",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kamar Kelas 3",
+    "variabel": "BAYI SAKIT",
+    "nilai": 21,
+    "nilai_asli": "21",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  }
+]

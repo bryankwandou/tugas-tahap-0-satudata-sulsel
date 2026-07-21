@@ -1,0 +1,2882 @@
+[
+  {
+    "kategori": "ooo",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 1688,
+    "nilai_asli": "1688",
+    "satuan": "buku",
+    "tahun": 2018
+  },
+  {
+    "kategori": "ooo",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 21,
+    "nilai_asli": "21",
+    "satuan": "buku",
+    "tahun": 2018
+  },
+  {
+    "kategori": "ooo",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 15790,
+    "nilai_asli": "15790",
+    "satuan": "buku",
+    "tahun": 2018
+  },
+  {
+    "kategori": "100",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 904,
+    "nilai_asli": "904",
+    "satuan": "buku",
+    "tahun": 2018
+  },
+  {
+    "kategori": "100",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 27,
+    "nilai_asli": "27",
+    "satuan": "buku",
+    "tahun": 2018
+  },
+  {
+    "kategori": "100",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 14470,
+    "nilai_asli": "14470",
+    "satuan": "buku",
+    "tahun": 2018
+  },
+  {
+    "kategori": "200",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 1085,
+    "nilai_asli": "1085",
+    "satuan": "buku",
+    "tahun": 2018
+  },
+  {
+    "kategori": "200",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 47,
+    "nilai_asli": "47",
+    "satuan": "buku",
+    "tahun": 2018
+  },
+  {
+    "kategori": "200",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 42186,
+    "nilai_asli": "42186",
+    "satuan": "buku",
+    "tahun": 2018
+  },
+  {
+    "kategori": "300",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 2085,
+    "nilai_asli": "2085",
+    "satuan": "buku",
+    "tahun": 2018
+  },
+  {
+    "kategori": "300",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 58,
+    "nilai_asli": "58",
+    "satuan": "buku",
+    "tahun": 2018
+  },
+  {
+    "kategori": "300",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 35669,
+    "nilai_asli": "35669",
+    "satuan": "buku",
+    "tahun": 2018
+  },
+  {
+    "kategori": "400",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 1161,
+    "nilai_asli": "1161",
+    "satuan": "buku",
+    "tahun": 2018
+  },
+  {
+    "kategori": "400",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "satuan": "buku",
+    "tahun": 2018
+  },
+  {
+    "kategori": "400",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 16152,
+    "nilai_asli": "16152",
+    "satuan": "buku",
+    "tahun": 2018
+  },
+  {
+    "kategori": "500",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 2348,
+    "nilai_asli": "2348",
+    "satuan": "buku",
+    "tahun": 2018
+  },
+  {
+    "kategori": "500",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 21,
+    "nilai_asli": "21",
+    "satuan": "buku",
+    "tahun": 2018
+  },
+  {
+    "kategori": "500",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 18047,
+    "nilai_asli": "18047",
+    "satuan": "buku",
+    "tahun": 2018
+  },
+  {
+    "kategori": "600",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 1316,
+    "nilai_asli": "1316",
+    "satuan": "buku",
+    "tahun": 2018
+  },
+  {
+    "kategori": "600",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "satuan": "buku",
+    "tahun": 2018
+  },
+  {
+    "kategori": "600",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 92880,
+    "nilai_asli": "92880",
+    "satuan": "buku",
+    "tahun": 2018
+  },
+  {
+    "kategori": "700",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 2431,
+    "nilai_asli": "2431",
+    "satuan": "buku",
+    "tahun": 2018
+  },
+  {
+    "kategori": "700",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "satuan": "buku",
+    "tahun": 2018
+  },
+  {
+    "kategori": "700",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 12576,
+    "nilai_asli": "12576",
+    "satuan": "buku",
+    "tahun": 2018
+  },
+  {
+    "kategori": "800",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 834,
+    "nilai_asli": "834",
+    "satuan": "buku",
+    "tahun": 2018
+  },
+  {
+    "kategori": "800",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 22,
+    "nilai_asli": "22",
+    "satuan": "buku",
+    "tahun": 2018
+  },
+  {
+    "kategori": "800",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 18741,
+    "nilai_asli": "18741",
+    "satuan": "buku",
+    "tahun": 2018
+  },
+  {
+    "kategori": "900",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 742,
+    "nilai_asli": "742",
+    "satuan": "buku",
+    "tahun": 2018
+  },
+  {
+    "kategori": "900",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "satuan": "buku",
+    "tahun": 2018
+  },
+  {
+    "kategori": "900",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 17230,
+    "nilai_asli": "17230",
+    "satuan": "buku",
+    "tahun": 2018
+  },
+  {
+    "kategori": "SMP",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2018
+  },
+  {
+    "kategori": "SMP",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2018
+  },
+  {
+    "kategori": "SMP",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2018
+  },
+  {
+    "kategori": "SMA",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2018
+  },
+  {
+    "kategori": "SMA",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2018
+  },
+  {
+    "kategori": "SMA",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Referensi",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Referensi",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 31,
+    "nilai_asli": "31",
+    "satuan": "buku",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Referensi",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 6348,
+    "nilai_asli": "6348",
+    "satuan": "buku",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Surat Kabar",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Surat Kabar",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Surat Kabar",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Majalah",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Majalah",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Majalah",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2018
+  },
+  {
+    "kategori": "ooo",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 1692,
+    "nilai_asli": "1692",
+    "satuan": "buku",
+    "tahun": 2019
+  },
+  {
+    "kategori": "ooo",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 38,
+    "nilai_asli": "38",
+    "satuan": "buku",
+    "tahun": 2019
+  },
+  {
+    "kategori": "ooo",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 15832,
+    "nilai_asli": "15832",
+    "satuan": "buku",
+    "tahun": 2019
+  },
+  {
+    "kategori": "100",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 812,
+    "nilai_asli": "812",
+    "satuan": "buku",
+    "tahun": 2019
+  },
+  {
+    "kategori": "100",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 31,
+    "nilai_asli": "31",
+    "satuan": "buku",
+    "tahun": 2019
+  },
+  {
+    "kategori": "100",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 14499,
+    "nilai_asli": "14499",
+    "satuan": "buku",
+    "tahun": 2019
+  },
+  {
+    "kategori": "200",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 985,
+    "nilai_asli": "985",
+    "satuan": "buku",
+    "tahun": 2019
+  },
+  {
+    "kategori": "200",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 52,
+    "nilai_asli": "52",
+    "satuan": "buku",
+    "tahun": 2019
+  },
+  {
+    "kategori": "200",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 42264,
+    "nilai_asli": "42264",
+    "satuan": "buku",
+    "tahun": 2019
+  },
+  {
+    "kategori": "300",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 21176,
+    "nilai_asli": "21176",
+    "satuan": "buku",
+    "tahun": 2019
+  },
+  {
+    "kategori": "300",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 69,
+    "nilai_asli": "69",
+    "satuan": "buku",
+    "tahun": 2019
+  },
+  {
+    "kategori": "300",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 35712,
+    "nilai_asli": "35712",
+    "satuan": "buku",
+    "tahun": 2019
+  },
+  {
+    "kategori": "400",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 1206,
+    "nilai_asli": "1206",
+    "satuan": "buku",
+    "tahun": 2019
+  },
+  {
+    "kategori": "400",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 24,
+    "nilai_asli": "24",
+    "satuan": "buku",
+    "tahun": 2019
+  },
+  {
+    "kategori": "400",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 17099,
+    "nilai_asli": "17099",
+    "satuan": "buku",
+    "tahun": 2019
+  },
+  {
+    "kategori": "500",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 2033,
+    "nilai_asli": "2033",
+    "satuan": "buku",
+    "tahun": 2019
+  },
+  {
+    "kategori": "500",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 35,
+    "nilai_asli": "35",
+    "satuan": "buku",
+    "tahun": 2019
+  },
+  {
+    "kategori": "500",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 18112,
+    "nilai_asli": "18112",
+    "satuan": "buku",
+    "tahun": 2019
+  },
+  {
+    "kategori": "600",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 1473,
+    "nilai_asli": "1473",
+    "satuan": "buku",
+    "tahun": 2019
+  },
+  {
+    "kategori": "600",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 22,
+    "nilai_asli": "22",
+    "satuan": "buku",
+    "tahun": 2019
+  },
+  {
+    "kategori": "600",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 92885,
+    "nilai_asli": "92885",
+    "satuan": "buku",
+    "tahun": 2019
+  },
+  {
+    "kategori": "700",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 2500,
+    "nilai_asli": "2500",
+    "satuan": "buku",
+    "tahun": 2019
+  },
+  {
+    "kategori": "700",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 36,
+    "nilai_asli": "36",
+    "satuan": "buku",
+    "tahun": 2019
+  },
+  {
+    "kategori": "700",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 12687,
+    "nilai_asli": "12687",
+    "satuan": "buku",
+    "tahun": 2019
+  },
+  {
+    "kategori": "800",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 841,
+    "nilai_asli": "841",
+    "satuan": "buku",
+    "tahun": 2019
+  },
+  {
+    "kategori": "800",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 19,
+    "nilai_asli": "19",
+    "satuan": "buku",
+    "tahun": 2019
+  },
+  {
+    "kategori": "800",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 19002,
+    "nilai_asli": "19002",
+    "satuan": "buku",
+    "tahun": 2019
+  },
+  {
+    "kategori": "900",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 684,
+    "nilai_asli": "684",
+    "satuan": "buku",
+    "tahun": 2019
+  },
+  {
+    "kategori": "900",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 21,
+    "nilai_asli": "21",
+    "satuan": "buku",
+    "tahun": 2019
+  },
+  {
+    "kategori": "900",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 17036,
+    "nilai_asli": "17036",
+    "satuan": "buku",
+    "tahun": 2019
+  },
+  {
+    "kategori": "SMP",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2019
+  },
+  {
+    "kategori": "SMP",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2019
+  },
+  {
+    "kategori": "SMP",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2019
+  },
+  {
+    "kategori": "SMA",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2019
+  },
+  {
+    "kategori": "SMA",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2019
+  },
+  {
+    "kategori": "SMA",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Referensi",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Referensi",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Referensi",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Surat Kabar",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Surat Kabar",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Surat Kabar",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Majalah",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Majalah",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Majalah",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2019
+  },
+  {
+    "kategori": "ooo",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2020
+  },
+  {
+    "kategori": "ooo",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2020
+  },
+  {
+    "kategori": "ooo",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 888,
+    "nilai_asli": "888",
+    "satuan": "buku",
+    "tahun": 2020
+  },
+  {
+    "kategori": "100",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2020
+  },
+  {
+    "kategori": "100",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2020
+  },
+  {
+    "kategori": "100",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 918,
+    "nilai_asli": "918",
+    "satuan": "buku",
+    "tahun": 2020
+  },
+  {
+    "kategori": "200",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2020
+  },
+  {
+    "kategori": "200",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2020
+  },
+  {
+    "kategori": "200",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 977,
+    "nilai_asli": "977",
+    "satuan": "buku",
+    "tahun": 2020
+  },
+  {
+    "kategori": "300",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2020
+  },
+  {
+    "kategori": "300",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2020
+  },
+  {
+    "kategori": "300",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 7373,
+    "nilai_asli": "7373",
+    "satuan": "buku",
+    "tahun": 2020
+  },
+  {
+    "kategori": "400",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2020
+  },
+  {
+    "kategori": "400",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2020
+  },
+  {
+    "kategori": "400",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 1030,
+    "nilai_asli": "1030",
+    "satuan": "buku",
+    "tahun": 2020
+  },
+  {
+    "kategori": "500",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2020
+  },
+  {
+    "kategori": "500",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2020
+  },
+  {
+    "kategori": "500",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 1175,
+    "nilai_asli": "1175",
+    "satuan": "buku",
+    "tahun": 2020
+  },
+  {
+    "kategori": "600",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2020
+  },
+  {
+    "kategori": "600",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2020
+  },
+  {
+    "kategori": "600",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 4847,
+    "nilai_asli": "4847",
+    "satuan": "buku",
+    "tahun": 2020
+  },
+  {
+    "kategori": "700",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2020
+  },
+  {
+    "kategori": "700",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2020
+  },
+  {
+    "kategori": "700",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 239,
+    "nilai_asli": "239",
+    "satuan": "buku",
+    "tahun": 2020
+  },
+  {
+    "kategori": "800",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2020
+  },
+  {
+    "kategori": "800",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2020
+  },
+  {
+    "kategori": "800",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 637,
+    "nilai_asli": "637",
+    "satuan": "buku",
+    "tahun": 2020
+  },
+  {
+    "kategori": "900",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2020
+  },
+  {
+    "kategori": "900",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2020
+  },
+  {
+    "kategori": "900",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 549,
+    "nilai_asli": "549",
+    "satuan": "buku",
+    "tahun": 2020
+  },
+  {
+    "kategori": "SMP",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2020
+  },
+  {
+    "kategori": "SMP",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2020
+  },
+  {
+    "kategori": "SMP",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 184,
+    "nilai_asli": "184",
+    "satuan": "buku",
+    "tahun": 2020
+  },
+  {
+    "kategori": "SMA",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2020
+  },
+  {
+    "kategori": "SMA",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2020
+  },
+  {
+    "kategori": "SMA",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 77,
+    "nilai_asli": "77",
+    "satuan": "buku",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Referensi",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Referensi",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Referensi",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 4871,
+    "nilai_asli": "4871",
+    "satuan": "buku",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Surat Kabar",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Surat Kabar",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Surat Kabar",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 206,
+    "nilai_asli": "206",
+    "satuan": "buku",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Majalah",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Majalah",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Majalah",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 49,
+    "nilai_asli": "49",
+    "satuan": "buku",
+    "tahun": 2020
+  },
+  {
+    "kategori": "ooo",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 94,
+    "nilai_asli": "94",
+    "satuan": "buku",
+    "tahun": 2021
+  },
+  {
+    "kategori": "ooo",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 26,
+    "nilai_asli": "26",
+    "satuan": "buku",
+    "tahun": 2021
+  },
+  {
+    "kategori": "ooo",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 957,
+    "nilai_asli": "957",
+    "satuan": "buku",
+    "tahun": 2021
+  },
+  {
+    "kategori": "100",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 122,
+    "nilai_asli": "122",
+    "satuan": "buku",
+    "tahun": 2021
+  },
+  {
+    "kategori": "100",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 26,
+    "nilai_asli": "26",
+    "satuan": "buku",
+    "tahun": 2021
+  },
+  {
+    "kategori": "100",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 884,
+    "nilai_asli": "884",
+    "satuan": "buku",
+    "tahun": 2021
+  },
+  {
+    "kategori": "200",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 215,
+    "nilai_asli": "215",
+    "satuan": "buku",
+    "tahun": 2021
+  },
+  {
+    "kategori": "200",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 34,
+    "nilai_asli": "34",
+    "satuan": "buku",
+    "tahun": 2021
+  },
+  {
+    "kategori": "200",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 3102,
+    "nilai_asli": "3102",
+    "satuan": "buku",
+    "tahun": 2021
+  },
+  {
+    "kategori": "300",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 193,
+    "nilai_asli": "193",
+    "satuan": "buku",
+    "tahun": 2021
+  },
+  {
+    "kategori": "300",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 25,
+    "nilai_asli": "25",
+    "satuan": "buku",
+    "tahun": 2021
+  },
+  {
+    "kategori": "300",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 7695,
+    "nilai_asli": "7695",
+    "satuan": "buku",
+    "tahun": 2021
+  },
+  {
+    "kategori": "400",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 166,
+    "nilai_asli": "166",
+    "satuan": "buku",
+    "tahun": 2021
+  },
+  {
+    "kategori": "400",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 31,
+    "nilai_asli": "31",
+    "satuan": "buku",
+    "tahun": 2021
+  },
+  {
+    "kategori": "400",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 1107,
+    "nilai_asli": "1107",
+    "satuan": "buku",
+    "tahun": 2021
+  },
+  {
+    "kategori": "500",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 131,
+    "nilai_asli": "131",
+    "satuan": "buku",
+    "tahun": 2021
+  },
+  {
+    "kategori": "500",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 24,
+    "nilai_asli": "24",
+    "satuan": "buku",
+    "tahun": 2021
+  },
+  {
+    "kategori": "500",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 1164,
+    "nilai_asli": "1164",
+    "satuan": "buku",
+    "tahun": 2021
+  },
+  {
+    "kategori": "600",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 166,
+    "nilai_asli": "166",
+    "satuan": "buku",
+    "tahun": 2021
+  },
+  {
+    "kategori": "600",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 28,
+    "nilai_asli": "28",
+    "satuan": "buku",
+    "tahun": 2021
+  },
+  {
+    "kategori": "600",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 4978,
+    "nilai_asli": "4978",
+    "satuan": "buku",
+    "tahun": 2021
+  },
+  {
+    "kategori": "700",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 85,
+    "nilai_asli": "85",
+    "satuan": "buku",
+    "tahun": 2021
+  },
+  {
+    "kategori": "700",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 31,
+    "nilai_asli": "31",
+    "satuan": "buku",
+    "tahun": 2021
+  },
+  {
+    "kategori": "700",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 344,
+    "nilai_asli": "344",
+    "satuan": "buku",
+    "tahun": 2021
+  },
+  {
+    "kategori": "800",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 114,
+    "nilai_asli": "114",
+    "satuan": "buku",
+    "tahun": 2021
+  },
+  {
+    "kategori": "800",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 84,
+    "nilai_asli": "84",
+    "satuan": "buku",
+    "tahun": 2021
+  },
+  {
+    "kategori": "800",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 696,
+    "nilai_asli": "696",
+    "satuan": "buku",
+    "tahun": 2021
+  },
+  {
+    "kategori": "900",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 72,
+    "nilai_asli": "72",
+    "satuan": "buku",
+    "tahun": 2021
+  },
+  {
+    "kategori": "900",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 22,
+    "nilai_asli": "22",
+    "satuan": "buku",
+    "tahun": 2021
+  },
+  {
+    "kategori": "900",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 604,
+    "nilai_asli": "604",
+    "satuan": "buku",
+    "tahun": 2021
+  },
+  {
+    "kategori": "SMP",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "buku",
+    "tahun": 2021
+  },
+  {
+    "kategori": "SMP",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "buku",
+    "tahun": 2021
+  },
+  {
+    "kategori": "SMP",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 249,
+    "nilai_asli": "249",
+    "satuan": "buku",
+    "tahun": 2021
+  },
+  {
+    "kategori": "SMA",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "buku",
+    "tahun": 2021
+  },
+  {
+    "kategori": "SMA",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "buku",
+    "tahun": 2021
+  },
+  {
+    "kategori": "SMA",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 113,
+    "nilai_asli": "113",
+    "satuan": "buku",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Referensi",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "buku",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Referensi",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "buku",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Referensi",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 4943,
+    "nilai_asli": "4943",
+    "satuan": "buku",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Surat Kabar",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "buku",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Surat Kabar",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "buku",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Surat Kabar",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 238,
+    "nilai_asli": "238",
+    "satuan": "buku",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Majalah",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "buku",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Majalah",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "buku",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Majalah",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 80,
+    "nilai_asli": "80",
+    "satuan": "buku",
+    "tahun": 2021
+  },
+  {
+    "kategori": "ooo",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 405,
+    "nilai_asli": "405",
+    "satuan": "buku",
+    "tahun": 2022
+  },
+  {
+    "kategori": "ooo",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 24,
+    "nilai_asli": "24",
+    "satuan": "buku",
+    "tahun": 2022
+  },
+  {
+    "kategori": "ooo",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 1330,
+    "nilai_asli": "1330",
+    "satuan": "buku",
+    "tahun": 2022
+  },
+  {
+    "kategori": "100",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 335,
+    "nilai_asli": "335",
+    "satuan": "buku",
+    "tahun": 2022
+  },
+  {
+    "kategori": "100",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 18,
+    "nilai_asli": "18",
+    "satuan": "buku",
+    "tahun": 2022
+  },
+  {
+    "kategori": "100",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 1072,
+    "nilai_asli": "1072",
+    "satuan": "buku",
+    "tahun": 2022
+  },
+  {
+    "kategori": "200",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 421,
+    "nilai_asli": "421",
+    "satuan": "buku",
+    "tahun": 2022
+  },
+  {
+    "kategori": "200",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 55,
+    "nilai_asli": "55",
+    "satuan": "buku",
+    "tahun": 2022
+  },
+  {
+    "kategori": "200",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 1077,
+    "nilai_asli": "1077",
+    "satuan": "buku",
+    "tahun": 2022
+  },
+  {
+    "kategori": "300",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 440,
+    "nilai_asli": "440",
+    "satuan": "buku",
+    "tahun": 2022
+  },
+  {
+    "kategori": "300",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 45,
+    "nilai_asli": "45",
+    "satuan": "buku",
+    "tahun": 2022
+  },
+  {
+    "kategori": "300",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 8682,
+    "nilai_asli": "8682",
+    "satuan": "buku",
+    "tahun": 2022
+  },
+  {
+    "kategori": "400",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 425,
+    "nilai_asli": "425",
+    "satuan": "buku",
+    "tahun": 2022
+  },
+  {
+    "kategori": "400",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "satuan": "buku",
+    "tahun": 2022
+  },
+  {
+    "kategori": "400",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 2475,
+    "nilai_asli": "2475",
+    "satuan": "buku",
+    "tahun": 2022
+  },
+  {
+    "kategori": "500",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 329,
+    "nilai_asli": "329",
+    "satuan": "buku",
+    "tahun": 2022
+  },
+  {
+    "kategori": "500",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "satuan": "buku",
+    "tahun": 2022
+  },
+  {
+    "kategori": "500",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 2343,
+    "nilai_asli": "2343",
+    "satuan": "buku",
+    "tahun": 2022
+  },
+  {
+    "kategori": "600",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 257,
+    "nilai_asli": "257",
+    "satuan": "buku",
+    "tahun": 2022
+  },
+  {
+    "kategori": "600",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 35,
+    "nilai_asli": "35",
+    "satuan": "buku",
+    "tahun": 2022
+  },
+  {
+    "kategori": "600",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 5587,
+    "nilai_asli": "5587",
+    "satuan": "buku",
+    "tahun": 2022
+  },
+  {
+    "kategori": "700",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 322,
+    "nilai_asli": "322",
+    "satuan": "buku",
+    "tahun": 2022
+  },
+  {
+    "kategori": "700",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 30,
+    "nilai_asli": "30",
+    "satuan": "buku",
+    "tahun": 2022
+  },
+  {
+    "kategori": "700",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 1345,
+    "nilai_asli": "1345",
+    "satuan": "buku",
+    "tahun": 2022
+  },
+  {
+    "kategori": "800",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 376,
+    "nilai_asli": "376",
+    "satuan": "buku",
+    "tahun": 2022
+  },
+  {
+    "kategori": "800",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 36,
+    "nilai_asli": "36",
+    "satuan": "buku",
+    "tahun": 2022
+  },
+  {
+    "kategori": "800",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 1159,
+    "nilai_asli": "1159",
+    "satuan": "buku",
+    "tahun": 2022
+  },
+  {
+    "kategori": "900",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 247,
+    "nilai_asli": "247",
+    "satuan": "buku",
+    "tahun": 2022
+  },
+  {
+    "kategori": "900",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 57,
+    "nilai_asli": "57",
+    "satuan": "buku",
+    "tahun": 2022
+  },
+  {
+    "kategori": "900",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 2072,
+    "nilai_asli": "2072",
+    "satuan": "buku",
+    "tahun": 2022
+  },
+  {
+    "kategori": "SMP",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2022
+  },
+  {
+    "kategori": "SMP",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "buku",
+    "tahun": 2022
+  },
+  {
+    "kategori": "SMP",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 607,
+    "nilai_asli": "607",
+    "satuan": "buku",
+    "tahun": 2022
+  },
+  {
+    "kategori": "SMA",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2022
+  },
+  {
+    "kategori": "SMA",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "buku",
+    "tahun": 2022
+  },
+  {
+    "kategori": "SMA",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 352,
+    "nilai_asli": "352",
+    "satuan": "buku",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Referensi",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Referensi",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 28,
+    "nilai_asli": "28",
+    "satuan": "buku",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Referensi",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 6104,
+    "nilai_asli": "6104",
+    "satuan": "buku",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Surat Kabar",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Surat Kabar",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "buku",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Surat Kabar",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 624,
+    "nilai_asli": "624",
+    "satuan": "buku",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Majalah",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Majalah",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "satuan": "buku",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Majalah",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 479,
+    "nilai_asli": "479",
+    "satuan": "buku",
+    "tahun": 2022
+  },
+  {
+    "kategori": "ooo",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 405,
+    "nilai_asli": "405",
+    "satuan": "buku",
+    "tahun": 2023
+  },
+  {
+    "kategori": "ooo",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 60,
+    "nilai_asli": "60",
+    "satuan": "buku",
+    "tahun": 2023
+  },
+  {
+    "kategori": "ooo",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 2045,
+    "nilai_asli": "2045",
+    "satuan": "buku",
+    "tahun": 2023
+  },
+  {
+    "kategori": "100",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 335,
+    "nilai_asli": "335",
+    "satuan": "buku",
+    "tahun": 2023
+  },
+  {
+    "kategori": "100",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 54,
+    "nilai_asli": "54",
+    "satuan": "buku",
+    "tahun": 2023
+  },
+  {
+    "kategori": "100",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 1425,
+    "nilai_asli": "1425",
+    "satuan": "buku",
+    "tahun": 2023
+  },
+  {
+    "kategori": "200",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 421,
+    "nilai_asli": "421",
+    "satuan": "buku",
+    "tahun": 2023
+  },
+  {
+    "kategori": "200",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 177,
+    "nilai_asli": "177",
+    "satuan": "buku",
+    "tahun": 2023
+  },
+  {
+    "kategori": "200",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 1771,
+    "nilai_asli": "1771",
+    "satuan": "buku",
+    "tahun": 2023
+  },
+  {
+    "kategori": "300",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 440,
+    "nilai_asli": "440",
+    "satuan": "buku",
+    "tahun": 2023
+  },
+  {
+    "kategori": "300",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 119,
+    "nilai_asli": "119",
+    "satuan": "buku",
+    "tahun": 2023
+  },
+  {
+    "kategori": "300",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 2238,
+    "nilai_asli": "2238",
+    "satuan": "buku",
+    "tahun": 2023
+  },
+  {
+    "kategori": "400",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 425,
+    "nilai_asli": "425",
+    "satuan": "buku",
+    "tahun": 2023
+  },
+  {
+    "kategori": "400",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 41,
+    "nilai_asli": "41",
+    "satuan": "buku",
+    "tahun": 2023
+  },
+  {
+    "kategori": "400",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 1809,
+    "nilai_asli": "1809",
+    "satuan": "buku",
+    "tahun": 2023
+  },
+  {
+    "kategori": "500",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 329,
+    "nilai_asli": "329",
+    "satuan": "buku",
+    "tahun": 2023
+  },
+  {
+    "kategori": "500",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 45,
+    "nilai_asli": "45",
+    "satuan": "buku",
+    "tahun": 2023
+  },
+  {
+    "kategori": "500",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 2991,
+    "nilai_asli": "2991",
+    "satuan": "buku",
+    "tahun": 2023
+  },
+  {
+    "kategori": "600",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 257,
+    "nilai_asli": "257",
+    "satuan": "buku",
+    "tahun": 2023
+  },
+  {
+    "kategori": "600",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 83,
+    "nilai_asli": "83",
+    "satuan": "buku",
+    "tahun": 2023
+  },
+  {
+    "kategori": "600",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 2993,
+    "nilai_asli": "2993",
+    "satuan": "buku",
+    "tahun": 2023
+  },
+  {
+    "kategori": "700",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 322,
+    "nilai_asli": "322",
+    "satuan": "buku",
+    "tahun": 2023
+  },
+  {
+    "kategori": "700",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 51,
+    "nilai_asli": "51",
+    "satuan": "buku",
+    "tahun": 2023
+  },
+  {
+    "kategori": "700",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 3246,
+    "nilai_asli": "3246",
+    "satuan": "buku",
+    "tahun": 2023
+  },
+  {
+    "kategori": "800",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 376,
+    "nilai_asli": "376",
+    "satuan": "buku",
+    "tahun": 2023
+  },
+  {
+    "kategori": "800",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 87,
+    "nilai_asli": "87",
+    "satuan": "buku",
+    "tahun": 2023
+  },
+  {
+    "kategori": "800",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 2539,
+    "nilai_asli": "2539",
+    "satuan": "buku",
+    "tahun": 2023
+  },
+  {
+    "kategori": "900",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 247,
+    "nilai_asli": "247",
+    "satuan": "buku",
+    "tahun": 2023
+  },
+  {
+    "kategori": "900",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 105,
+    "nilai_asli": "105",
+    "satuan": "buku",
+    "tahun": 2023
+  },
+  {
+    "kategori": "900",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 2784,
+    "nilai_asli": "2784",
+    "satuan": "buku",
+    "tahun": 2023
+  },
+  {
+    "kategori": "SMP",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2023
+  },
+  {
+    "kategori": "SMP",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 90,
+    "nilai_asli": "90",
+    "satuan": "buku",
+    "tahun": 2023
+  },
+  {
+    "kategori": "SMP",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 1443,
+    "nilai_asli": "1443",
+    "satuan": "buku",
+    "tahun": 2023
+  },
+  {
+    "kategori": "SMA",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2023
+  },
+  {
+    "kategori": "SMA",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 101,
+    "nilai_asli": "101",
+    "satuan": "buku",
+    "tahun": 2023
+  },
+  {
+    "kategori": "SMA",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 2473,
+    "nilai_asli": "2473",
+    "satuan": "buku",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Referensi",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Referensi",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 81,
+    "nilai_asli": "81",
+    "satuan": "buku",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Referensi",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 12538,
+    "nilai_asli": "12538",
+    "satuan": "buku",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Surat Kabar",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Surat Kabar",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "buku",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Surat Kabar",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 347,
+    "nilai_asli": "347",
+    "satuan": "buku",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Majalah",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Majalah",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 13,
+    "nilai_asli": "13",
+    "satuan": "buku",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Majalah",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 246,
+    "nilai_asli": "246",
+    "satuan": "buku",
+    "tahun": 2023
+  },
+  {
+    "kategori": "ooo",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 252,
+    "nilai_asli": "252",
+    "satuan": "buku",
+    "tahun": 2024
+  },
+  {
+    "kategori": "ooo",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 79,
+    "nilai_asli": "79",
+    "satuan": "buku",
+    "tahun": 2024
+  },
+  {
+    "kategori": "ooo",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 1283,
+    "nilai_asli": "1283",
+    "satuan": "buku",
+    "tahun": 2024
+  },
+  {
+    "kategori": "100",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 267,
+    "nilai_asli": "267",
+    "satuan": "buku",
+    "tahun": 2024
+  },
+  {
+    "kategori": "100",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 142,
+    "nilai_asli": "142",
+    "satuan": "buku",
+    "tahun": 2024
+  },
+  {
+    "kategori": "100",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 1224,
+    "nilai_asli": "1224",
+    "satuan": "buku",
+    "tahun": 2024
+  },
+  {
+    "kategori": "200",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 232,
+    "nilai_asli": "232",
+    "satuan": "buku",
+    "tahun": 2024
+  },
+  {
+    "kategori": "200",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 168,
+    "nilai_asli": "168",
+    "satuan": "buku",
+    "tahun": 2024
+  },
+  {
+    "kategori": "200",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 1450,
+    "nilai_asli": "1450",
+    "satuan": "buku",
+    "tahun": 2024
+  },
+  {
+    "kategori": "300",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 272,
+    "nilai_asli": "272",
+    "satuan": "buku",
+    "tahun": 2024
+  },
+  {
+    "kategori": "300",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 122,
+    "nilai_asli": "122",
+    "satuan": "buku",
+    "tahun": 2024
+  },
+  {
+    "kategori": "300",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 1717,
+    "nilai_asli": "1717",
+    "satuan": "buku",
+    "tahun": 2024
+  },
+  {
+    "kategori": "400",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 383,
+    "nilai_asli": "383",
+    "satuan": "buku",
+    "tahun": 2024
+  },
+  {
+    "kategori": "400",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 87,
+    "nilai_asli": "87",
+    "satuan": "buku",
+    "tahun": 2024
+  },
+  {
+    "kategori": "400",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 2734,
+    "nilai_asli": "2734",
+    "satuan": "buku",
+    "tahun": 2024
+  },
+  {
+    "kategori": "500",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 241,
+    "nilai_asli": "241",
+    "satuan": "buku",
+    "tahun": 2024
+  },
+  {
+    "kategori": "500",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 82,
+    "nilai_asli": "82",
+    "satuan": "buku",
+    "tahun": 2024
+  },
+  {
+    "kategori": "500",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 1587,
+    "nilai_asli": "1587",
+    "satuan": "buku",
+    "tahun": 2024
+  },
+  {
+    "kategori": "600",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 445,
+    "nilai_asli": "445",
+    "satuan": "buku",
+    "tahun": 2024
+  },
+  {
+    "kategori": "600",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 113,
+    "nilai_asli": "113",
+    "satuan": "buku",
+    "tahun": 2024
+  },
+  {
+    "kategori": "600",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 2051,
+    "nilai_asli": "2051",
+    "satuan": "buku",
+    "tahun": 2024
+  },
+  {
+    "kategori": "700",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 234,
+    "nilai_asli": "234",
+    "satuan": "buku",
+    "tahun": 2024
+  },
+  {
+    "kategori": "700",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 97,
+    "nilai_asli": "97",
+    "satuan": "buku",
+    "tahun": 2024
+  },
+  {
+    "kategori": "700",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 2053,
+    "nilai_asli": "2053",
+    "satuan": "buku",
+    "tahun": 2024
+  },
+  {
+    "kategori": "800",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 307,
+    "nilai_asli": "307",
+    "satuan": "buku",
+    "tahun": 2024
+  },
+  {
+    "kategori": "800",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 175,
+    "nilai_asli": "175",
+    "satuan": "buku",
+    "tahun": 2024
+  },
+  {
+    "kategori": "800",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 1947,
+    "nilai_asli": "1947",
+    "satuan": "buku",
+    "tahun": 2024
+  },
+  {
+    "kategori": "900",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 265,
+    "nilai_asli": "265",
+    "satuan": "buku",
+    "tahun": 2024
+  },
+  {
+    "kategori": "900",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 214,
+    "nilai_asli": "214",
+    "satuan": "buku",
+    "tahun": 2024
+  },
+  {
+    "kategori": "900",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 2104,
+    "nilai_asli": "2104",
+    "satuan": "buku",
+    "tahun": 2024
+  },
+  {
+    "kategori": "SMP",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2024
+  },
+  {
+    "kategori": "SMP",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 139,
+    "nilai_asli": "139",
+    "satuan": "buku",
+    "tahun": 2024
+  },
+  {
+    "kategori": "SMP",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 302,
+    "nilai_asli": "302",
+    "satuan": "buku",
+    "tahun": 2024
+  },
+  {
+    "kategori": "SMA",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2024
+  },
+  {
+    "kategori": "SMA",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 180,
+    "nilai_asli": "180",
+    "satuan": "buku",
+    "tahun": 2024
+  },
+  {
+    "kategori": "SMA",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 389,
+    "nilai_asli": "389",
+    "satuan": "buku",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Referensi",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Referensi",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 150,
+    "nilai_asli": "150",
+    "satuan": "buku",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Referensi",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 5231,
+    "nilai_asli": "5231",
+    "satuan": "buku",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Surat Kabar",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Surat Kabar",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "buku",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Surat Kabar",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 375,
+    "nilai_asli": "375",
+    "satuan": "buku",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Majalah",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Majalah",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 41,
+    "nilai_asli": "41",
+    "satuan": "buku",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Majalah",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 113,
+    "nilai_asli": "113",
+    "satuan": "buku",
+    "tahun": 2024
+  },
+  {
+    "kategori": "ooo",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 419,
+    "nilai_asli": "419",
+    "satuan": "buku",
+    "tahun": 2025
+  },
+  {
+    "kategori": "ooo",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 54,
+    "nilai_asli": "54",
+    "satuan": "buku",
+    "tahun": 2025
+  },
+  {
+    "kategori": "ooo",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 1283,
+    "nilai_asli": "1283",
+    "satuan": "buku",
+    "tahun": 2025
+  },
+  {
+    "kategori": "100",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 531,
+    "nilai_asli": "531",
+    "satuan": "buku",
+    "tahun": 2025
+  },
+  {
+    "kategori": "100",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 49,
+    "nilai_asli": "49",
+    "satuan": "buku",
+    "tahun": 2025
+  },
+  {
+    "kategori": "100",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 1224,
+    "nilai_asli": "1224",
+    "satuan": "buku",
+    "tahun": 2025
+  },
+  {
+    "kategori": "200",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 461,
+    "nilai_asli": "461",
+    "satuan": "buku",
+    "tahun": 2025
+  },
+  {
+    "kategori": "200",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 96,
+    "nilai_asli": "96",
+    "satuan": "buku",
+    "tahun": 2025
+  },
+  {
+    "kategori": "200",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 1450,
+    "nilai_asli": "1450",
+    "satuan": "buku",
+    "tahun": 2025
+  },
+  {
+    "kategori": "300",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 657,
+    "nilai_asli": "657",
+    "satuan": "buku",
+    "tahun": 2025
+  },
+  {
+    "kategori": "300",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 94,
+    "nilai_asli": "94",
+    "satuan": "buku",
+    "tahun": 2025
+  },
+  {
+    "kategori": "300",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 1717,
+    "nilai_asli": "1717",
+    "satuan": "buku",
+    "tahun": 2025
+  },
+  {
+    "kategori": "400",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 590,
+    "nilai_asli": "590",
+    "satuan": "buku",
+    "tahun": 2025
+  },
+  {
+    "kategori": "400",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 46,
+    "nilai_asli": "46",
+    "satuan": "buku",
+    "tahun": 2025
+  },
+  {
+    "kategori": "400",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 2734,
+    "nilai_asli": "2734",
+    "satuan": "buku",
+    "tahun": 2025
+  },
+  {
+    "kategori": "500",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 431,
+    "nilai_asli": "431",
+    "satuan": "buku",
+    "tahun": 2025
+  },
+  {
+    "kategori": "500",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 40,
+    "nilai_asli": "40",
+    "satuan": "buku",
+    "tahun": 2025
+  },
+  {
+    "kategori": "500",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 1587,
+    "nilai_asli": "1587",
+    "satuan": "buku",
+    "tahun": 2025
+  },
+  {
+    "kategori": "600",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 330,
+    "nilai_asli": "330",
+    "satuan": "buku",
+    "tahun": 2025
+  },
+  {
+    "kategori": "600",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 87,
+    "nilai_asli": "87",
+    "satuan": "buku",
+    "tahun": 2025
+  },
+  {
+    "kategori": "600",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 2051,
+    "nilai_asli": "2051",
+    "satuan": "buku",
+    "tahun": 2025
+  },
+  {
+    "kategori": "700",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 342,
+    "nilai_asli": "342",
+    "satuan": "buku",
+    "tahun": 2025
+  },
+  {
+    "kategori": "700",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 35,
+    "nilai_asli": "35",
+    "satuan": "buku",
+    "tahun": 2025
+  },
+  {
+    "kategori": "700",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 2053,
+    "nilai_asli": "2053",
+    "satuan": "buku",
+    "tahun": 2025
+  },
+  {
+    "kategori": "800",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 426,
+    "nilai_asli": "426",
+    "satuan": "buku",
+    "tahun": 2025
+  },
+  {
+    "kategori": "800",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 122,
+    "nilai_asli": "122",
+    "satuan": "buku",
+    "tahun": 2025
+  },
+  {
+    "kategori": "800",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 1947,
+    "nilai_asli": "1947",
+    "satuan": "buku",
+    "tahun": 2025
+  },
+  {
+    "kategori": "900",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": 424,
+    "nilai_asli": "424",
+    "satuan": "buku",
+    "tahun": 2025
+  },
+  {
+    "kategori": "900",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 83,
+    "nilai_asli": "83",
+    "satuan": "buku",
+    "tahun": 2025
+  },
+  {
+    "kategori": "900",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 2104,
+    "nilai_asli": "2104",
+    "satuan": "buku",
+    "tahun": 2025
+  },
+  {
+    "kategori": "SMP",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2025
+  },
+  {
+    "kategori": "SMP",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 60,
+    "nilai_asli": "60",
+    "satuan": "buku",
+    "tahun": 2025
+  },
+  {
+    "kategori": "SMP",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 302,
+    "nilai_asli": "302",
+    "satuan": "buku",
+    "tahun": 2025
+  },
+  {
+    "kategori": "SMA",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2025
+  },
+  {
+    "kategori": "SMA",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 77,
+    "nilai_asli": "77",
+    "satuan": "buku",
+    "tahun": 2025
+  },
+  {
+    "kategori": "SMA",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 389,
+    "nilai_asli": "389",
+    "satuan": "buku",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Referensi",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Referensi",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 160,
+    "nilai_asli": "160",
+    "satuan": "buku",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Referensi",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 5231,
+    "nilai_asli": "5231",
+    "satuan": "buku",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Surat Kabar",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Surat Kabar",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "satuan": "buku",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Surat Kabar",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 375,
+    "nilai_asli": "375",
+    "satuan": "buku",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Majalah",
+    "variabel": "Perpustakaan Ibu Dan Anak",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "buku",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Majalah",
+    "variabel": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "satuan": "buku",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Majalah",
+    "variabel": "Perpustakaan Umum Tala'salapang",
+    "nilai": 113,
+    "nilai_asli": "113",
+    "satuan": "buku",
+    "tahun": 2025
+  }
+]

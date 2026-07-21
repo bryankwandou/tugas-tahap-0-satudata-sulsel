@@ -1,0 +1,1514 @@
+[
+  {
+    "kode": "7301",
+    "variabel": "KABUPATEN KEPULAUAN SELAYAR",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7302",
+    "variabel": "KABUPATEN BULUKUMBA",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7303",
+    "variabel": "KABUPATEN BANTAENG",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7304",
+    "variabel": "KABUPATEN JENEPONTO",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7305",
+    "variabel": "KABUPATEN TAKALAR",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7306",
+    "variabel": "KABUPATEN GOWA",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7307",
+    "variabel": "KABUPATEN SINJAI",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7309",
+    "variabel": "KABUPATEN MAROS",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7310",
+    "variabel": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7311",
+    "variabel": "KABUPATEN BARRU",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7308",
+    "variabel": "KABUPATEN BONE",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7312",
+    "variabel": "KABUPATEN SOPPENG",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7313",
+    "variabel": "KABUPATEN WAJO",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7314",
+    "variabel": "KABUPATEN SIDENRENG RAPPANG",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7315",
+    "variabel": "KABUPATEN PINRANG",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7316",
+    "variabel": "KABUPATEN ENREKANG",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7317",
+    "variabel": "KABUPATEN LUWU",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7318",
+    "variabel": "KABUPATEN TANA TORAJA",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7322",
+    "variabel": "KABUPATEN LUWU UTARA",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7324",
+    "variabel": "KABUPATEN LUWU TIMUR",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7326",
+    "variabel": "KABUPATEN TORAJA UTARA",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7371",
+    "variabel": "KOTA MAKASSAR",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7372",
+    "variabel": "KOTA PAREPARE",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7373",
+    "variabel": "KOTA PALOPO",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7301",
+    "variabel": "KABUPATEN KEPULAUAN SELAYAR",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7302",
+    "variabel": "KABUPATEN BULUKUMBA",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7303",
+    "variabel": "KABUPATEN BANTAENG",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7304",
+    "variabel": "KABUPATEN JENEPONTO",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7305",
+    "variabel": "KABUPATEN TAKALAR",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7306",
+    "variabel": "KABUPATEN GOWA",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7307",
+    "variabel": "KABUPATEN SINJAI",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7309",
+    "variabel": "KABUPATEN MAROS",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7310",
+    "variabel": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7311",
+    "variabel": "KABUPATEN BARRU",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7308",
+    "variabel": "KABUPATEN BONE",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7312",
+    "variabel": "KABUPATEN SOPPENG",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7313",
+    "variabel": "KABUPATEN WAJO",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7314",
+    "variabel": "KABUPATEN SIDENRENG RAPPANG",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7315",
+    "variabel": "KABUPATEN PINRANG",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7316",
+    "variabel": "KABUPATEN ENREKANG",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7317",
+    "variabel": "KABUPATEN LUWU",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7318",
+    "variabel": "KABUPATEN TANA TORAJA",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7322",
+    "variabel": "KABUPATEN LUWU UTARA",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7324",
+    "variabel": "KABUPATEN LUWU TIMUR",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7326",
+    "variabel": "KABUPATEN TORAJA UTARA",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7371",
+    "variabel": "KOTA MAKASSAR",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7372",
+    "variabel": "KOTA PAREPARE",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7373",
+    "variabel": "KOTA PALOPO",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7301",
+    "variabel": "KABUPATEN KEPULAUAN SELAYAR",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7302",
+    "variabel": "KABUPATEN BULUKUMBA",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7303",
+    "variabel": "KABUPATEN BANTAENG",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7304",
+    "variabel": "KABUPATEN JENEPONTO",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7305",
+    "variabel": "KABUPATEN TAKALAR",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7306",
+    "variabel": "KABUPATEN GOWA",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7307",
+    "variabel": "KABUPATEN SINJAI",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7309",
+    "variabel": "KABUPATEN MAROS",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7310",
+    "variabel": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7311",
+    "variabel": "KABUPATEN BARRU",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7308",
+    "variabel": "KABUPATEN BONE",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7312",
+    "variabel": "KABUPATEN SOPPENG",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7313",
+    "variabel": "KABUPATEN WAJO",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7314",
+    "variabel": "KABUPATEN SIDENRENG RAPPANG",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7315",
+    "variabel": "KABUPATEN PINRANG",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7316",
+    "variabel": "KABUPATEN ENREKANG",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7317",
+    "variabel": "KABUPATEN LUWU",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7318",
+    "variabel": "KABUPATEN TANA TORAJA",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7322",
+    "variabel": "KABUPATEN LUWU UTARA",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7324",
+    "variabel": "KABUPATEN LUWU TIMUR",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7326",
+    "variabel": "KABUPATEN TORAJA UTARA",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7371",
+    "variabel": "KOTA MAKASSAR",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7372",
+    "variabel": "KOTA PAREPARE",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7373",
+    "variabel": "KOTA PALOPO",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7301",
+    "variabel": "KABUPATEN KEPULAUAN SELAYAR",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7302",
+    "variabel": "KABUPATEN BULUKUMBA",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7303",
+    "variabel": "KABUPATEN BANTAENG",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7304",
+    "variabel": "KABUPATEN JENEPONTO",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7305",
+    "variabel": "KABUPATEN TAKALAR",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7306",
+    "variabel": "KABUPATEN GOWA",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7307",
+    "variabel": "KABUPATEN SINJAI",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7309",
+    "variabel": "KABUPATEN MAROS",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7310",
+    "variabel": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7311",
+    "variabel": "KABUPATEN BARRU",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7308",
+    "variabel": "KABUPATEN BONE",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7312",
+    "variabel": "KABUPATEN SOPPENG",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7313",
+    "variabel": "KABUPATEN WAJO",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7314",
+    "variabel": "KABUPATEN SIDENRENG RAPPANG",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7315",
+    "variabel": "KABUPATEN PINRANG",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7316",
+    "variabel": "KABUPATEN ENREKANG",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7317",
+    "variabel": "KABUPATEN LUWU",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7318",
+    "variabel": "KABUPATEN TANA TORAJA",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7322",
+    "variabel": "KABUPATEN LUWU UTARA",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7324",
+    "variabel": "KABUPATEN LUWU TIMUR",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7326",
+    "variabel": "KABUPATEN TORAJA UTARA",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7371",
+    "variabel": "KOTA MAKASSAR",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7372",
+    "variabel": "KOTA PAREPARE",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7373",
+    "variabel": "KOTA PALOPO",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7301",
+    "variabel": "KABUPATEN KEPULAUAN SELAYAR",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7302",
+    "variabel": "KABUPATEN BULUKUMBA",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7303",
+    "variabel": "KABUPATEN BANTAENG",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7304",
+    "variabel": "KABUPATEN JENEPONTO",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7305",
+    "variabel": "KABUPATEN TAKALAR",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7306",
+    "variabel": "KABUPATEN GOWA",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7307",
+    "variabel": "KABUPATEN SINJAI",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7309",
+    "variabel": "KABUPATEN MAROS",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7310",
+    "variabel": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7311",
+    "variabel": "KABUPATEN BARRU",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7308",
+    "variabel": "KABUPATEN BONE",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7312",
+    "variabel": "KABUPATEN SOPPENG",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7313",
+    "variabel": "KABUPATEN WAJO",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7314",
+    "variabel": "KABUPATEN SIDENRENG RAPPANG",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7315",
+    "variabel": "KABUPATEN PINRANG",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7316",
+    "variabel": "KABUPATEN ENREKANG",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7317",
+    "variabel": "KABUPATEN LUWU",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7318",
+    "variabel": "KABUPATEN TANA TORAJA",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7322",
+    "variabel": "KABUPATEN LUWU UTARA",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7324",
+    "variabel": "KABUPATEN LUWU TIMUR",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7326",
+    "variabel": "KABUPATEN TORAJA UTARA",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7371",
+    "variabel": "KOTA MAKASSAR",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7372",
+    "variabel": "KOTA PAREPARE",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7373",
+    "variabel": "KOTA PALOPO",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7301",
+    "variabel": "KABUPATEN KEPULAUAN SELAYAR",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7302",
+    "variabel": "KABUPATEN BULUKUMBA",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7303",
+    "variabel": "KABUPATEN BANTAENG",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7304",
+    "variabel": "KABUPATEN JENEPONTO",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7305",
+    "variabel": "KABUPATEN TAKALAR",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7306",
+    "variabel": "KABUPATEN GOWA",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7307",
+    "variabel": "KABUPATEN SINJAI",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7309",
+    "variabel": "KABUPATEN MAROS",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7310",
+    "variabel": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7311",
+    "variabel": "KABUPATEN BARRU",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7308",
+    "variabel": "KABUPATEN BONE",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7312",
+    "variabel": "KABUPATEN SOPPENG",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7313",
+    "variabel": "KABUPATEN WAJO",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7314",
+    "variabel": "KABUPATEN SIDENRENG RAPPANG",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7315",
+    "variabel": "KABUPATEN PINRANG",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7316",
+    "variabel": "KABUPATEN ENREKANG",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7317",
+    "variabel": "KABUPATEN LUWU",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7318",
+    "variabel": "KABUPATEN TANA TORAJA",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7322",
+    "variabel": "KABUPATEN LUWU UTARA",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7324",
+    "variabel": "KABUPATEN LUWU TIMUR",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7326",
+    "variabel": "KABUPATEN TORAJA UTARA",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7371",
+    "variabel": "KOTA MAKASSAR",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7372",
+    "variabel": "KOTA PAREPARE",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7373",
+    "variabel": "KOTA PALOPO",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7301",
+    "variabel": "KABUPATEN KEPULAUAN SELAYAR",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7302",
+    "variabel": "KABUPATEN BULUKUMBA",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7303",
+    "variabel": "KABUPATEN BANTAENG",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7304",
+    "variabel": "KABUPATEN JENEPONTO",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7305",
+    "variabel": "KABUPATEN TAKALAR",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7306",
+    "variabel": "KABUPATEN GOWA",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7307",
+    "variabel": "KABUPATEN SINJAI",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7309",
+    "variabel": "KABUPATEN MAROS",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7310",
+    "variabel": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7311",
+    "variabel": "KABUPATEN BARRU",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7308",
+    "variabel": "KABUPATEN BONE",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7312",
+    "variabel": "KABUPATEN SOPPENG",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7313",
+    "variabel": "KABUPATEN WAJO",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7314",
+    "variabel": "KABUPATEN SIDENRENG RAPPANG",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7315",
+    "variabel": "KABUPATEN PINRANG",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7316",
+    "variabel": "KABUPATEN ENREKANG",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7317",
+    "variabel": "KABUPATEN LUWU",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7318",
+    "variabel": "KABUPATEN TANA TORAJA",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7322",
+    "variabel": "KABUPATEN LUWU UTARA",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7324",
+    "variabel": "KABUPATEN LUWU TIMUR",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7326",
+    "variabel": "KABUPATEN TORAJA UTARA",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7371",
+    "variabel": "KOTA MAKASSAR",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7372",
+    "variabel": "KOTA PAREPARE",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7373",
+    "variabel": "KOTA PALOPO",
+    "nilai": 100,
+    "nilai_asli": "100",
+    "satuan": "persen",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  }
+]

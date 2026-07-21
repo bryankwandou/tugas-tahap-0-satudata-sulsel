@@ -1,0 +1,4002 @@
+[
+  {
+    "kategori": "TIDAK/BELUM SEKOLAH",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TIDAK/BELUM SEKOLAH",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "BELUM TAMAT SD/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "BELUM TAMAT SD/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TAMAT SD/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TAMAT SD/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTP/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTP/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTA/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTA/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA I/II",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA I/II",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "AKADEMI/DIPLOMA III/SARJANA MUDA",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "AKADEMI/DIPLOMA III/SARJANA MUDA",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA IV/STRATA I",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA IV/STRATA I",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-II",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-II",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-III",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-III",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TIDAK/BELUM SEKOLAH",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TIDAK/BELUM SEKOLAH",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "BELUM TAMAT SD/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "BELUM TAMAT SD/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TAMAT SD/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TAMAT SD/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTP/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTP/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTA/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTA/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA I/II",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA I/II",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "AKADEMI/DIPLOMA III/SARJANA MUDA",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "AKADEMI/DIPLOMA III/SARJANA MUDA",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA IV/STRATA I",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA IV/STRATA I",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-II",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-II",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-III",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-III",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TIDAK/BELUM SEKOLAH",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TIDAK/BELUM SEKOLAH",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "BELUM TAMAT SD/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "BELUM TAMAT SD/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TAMAT SD/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TAMAT SD/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTP/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTP/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTA/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTA/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA I/II",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA I/II",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "AKADEMI/DIPLOMA III/SARJANA MUDA",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "AKADEMI/DIPLOMA III/SARJANA MUDA",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA IV/STRATA I",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA IV/STRATA I",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-II",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-II",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-III",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-III",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TIDAK/BELUM SEKOLAH",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TIDAK/BELUM SEKOLAH",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "BELUM TAMAT SD/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "BELUM TAMAT SD/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TAMAT SD/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TAMAT SD/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTP/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTP/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTA/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTA/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA I/II",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA I/II",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "AKADEMI/DIPLOMA III/SARJANA MUDA",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "AKADEMI/DIPLOMA III/SARJANA MUDA",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA IV/STRATA I",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA IV/STRATA I",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-II",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-II",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-III",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-III",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TIDAK/BELUM SEKOLAH",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TIDAK/BELUM SEKOLAH",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "BELUM TAMAT SD/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "BELUM TAMAT SD/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TAMAT SD/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TAMAT SD/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTP/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTP/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTA/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTA/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA I/II",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA I/II",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "AKADEMI/DIPLOMA III/SARJANA MUDA",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "AKADEMI/DIPLOMA III/SARJANA MUDA",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA IV/STRATA I",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA IV/STRATA I",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-II",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-II",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-III",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-III",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TIDAK/BELUM SEKOLAH",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TIDAK/BELUM SEKOLAH",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "BELUM TAMAT SD/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "BELUM TAMAT SD/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TAMAT SD/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TAMAT SD/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTP/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTP/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTA/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTA/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA I/II",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA I/II",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "AKADEMI/DIPLOMA III/SARJANA MUDA",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "AKADEMI/DIPLOMA III/SARJANA MUDA",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA IV/STRATA I",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA IV/STRATA I",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-II",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-II",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-III",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-III",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TIDAK/BELUM SEKOLAH",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TIDAK/BELUM SEKOLAH",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "BELUM TAMAT SD/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "BELUM TAMAT SD/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TAMAT SD/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TAMAT SD/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTP/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTP/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTA/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTA/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA I/II",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA I/II",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "AKADEMI/DIPLOMA III/SARJANA MUDA",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "AKADEMI/DIPLOMA III/SARJANA MUDA",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA IV/STRATA I",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA IV/STRATA I",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-II",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-II",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-III",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-III",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TIDAK/BELUM SEKOLAH",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TIDAK/BELUM SEKOLAH",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "BELUM TAMAT SD/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "BELUM TAMAT SD/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TAMAT SD/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TAMAT SD/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTP/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTP/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTA/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTA/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA I/II",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA I/II",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "AKADEMI/DIPLOMA III/SARJANA MUDA",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "AKADEMI/DIPLOMA III/SARJANA MUDA",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA IV/STRATA I",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA IV/STRATA I",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-II",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-II",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-III",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-III",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TIDAK/BELUM SEKOLAH",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TIDAK/BELUM SEKOLAH",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "BELUM TAMAT SD/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "BELUM TAMAT SD/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TAMAT SD/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TAMAT SD/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTP/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTP/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTA/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTA/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA I/II",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA I/II",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "AKADEMI/DIPLOMA III/SARJANA MUDA",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "AKADEMI/DIPLOMA III/SARJANA MUDA",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA IV/STRATA I",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA IV/STRATA I",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-II",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-II",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-III",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-III",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TIDAK/BELUM SEKOLAH",
+    "variabel": "Laki-Laki",
+    "nilai": 698207,
+    "nilai_asli": "698207",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TIDAK/BELUM SEKOLAH",
+    "variabel": "Perempuan",
+    "nilai": 704641,
+    "nilai_asli": "704641",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "BELUM TAMAT SD/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": 566326,
+    "nilai_asli": "566326",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "BELUM TAMAT SD/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": 544161,
+    "nilai_asli": "544161",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TAMAT SD/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": 1007499,
+    "nilai_asli": "1007499",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TAMAT SD/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": 1116136,
+    "nilai_asli": "1116136",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTP/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": 548830,
+    "nilai_asli": "548830",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTP/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": 590501,
+    "nilai_asli": "590501",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTA/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": 965097,
+    "nilai_asli": "965097",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTA/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": 846934,
+    "nilai_asli": "846934",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA I/II",
+    "variabel": "Laki-Laki",
+    "nilai": 11679,
+    "nilai_asli": "11679",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA I/II",
+    "variabel": "Perempuan",
+    "nilai": 22084,
+    "nilai_asli": "22084",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "AKADEMI/DIPLOMA III/SARJANA MUDA",
+    "variabel": "Laki-Laki",
+    "nilai": 35337,
+    "nilai_asli": "35337",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "AKADEMI/DIPLOMA III/SARJANA MUDA",
+    "variabel": "Perempuan",
+    "nilai": 73725,
+    "nilai_asli": "73725",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA IV/STRATA I",
+    "variabel": "Laki-Laki",
+    "nilai": 222739,
+    "nilai_asli": "222739",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA IV/STRATA I",
+    "variabel": "Perempuan",
+    "nilai": 267348,
+    "nilai_asli": "267348",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-II",
+    "variabel": "Laki-Laki",
+    "nilai": 21991,
+    "nilai_asli": "21991",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-II",
+    "variabel": "Perempuan",
+    "nilai": 16031,
+    "nilai_asli": "16031",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-III",
+    "variabel": "Laki-Laki",
+    "nilai": 2382,
+    "nilai_asli": "2382",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-III",
+    "variabel": "Perempuan",
+    "nilai": 1021,
+    "nilai_asli": "1021",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TIDAK/BELUM SEKOLAH",
+    "variabel": "Laki-Laki",
+    "nilai": 658000,
+    "nilai_asli": "658000",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TIDAK/BELUM SEKOLAH",
+    "variabel": "Perempuan",
+    "nilai": 671961,
+    "nilai_asli": "671961",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "BELUM TAMAT SD/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": 594468,
+    "nilai_asli": "594468",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "BELUM TAMAT SD/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": 574191,
+    "nilai_asli": "574191",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TAMAT SD/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": 1042163,
+    "nilai_asli": "1042163",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TAMAT SD/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": 1151199,
+    "nilai_asli": "1151199",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTP/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": 544467,
+    "nilai_asli": "544467",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTP/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": 581013,
+    "nilai_asli": "581013",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTA/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": 923387,
+    "nilai_asli": "923387",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTA/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": 807446,
+    "nilai_asli": "807446",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA I/II",
+    "variabel": "Laki-Laki",
+    "nilai": 1240723,
+    "nilai_asli": "1240723",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA I/II",
+    "variabel": "Perempuan",
+    "nilai": 23353,
+    "nilai_asli": "23353",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "AKADEMI/DIPLOMA III/SARJANA MUDA",
+    "variabel": "Laki-Laki",
+    "nilai": 35125,
+    "nilai_asli": "35125",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "AKADEMI/DIPLOMA III/SARJANA MUDA",
+    "variabel": "Perempuan",
+    "nilai": 69929,
+    "nilai_asli": "69929",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA IV/STRATA I",
+    "variabel": "Laki-Laki",
+    "nilai": 211851,
+    "nilai_asli": "211851",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA IV/STRATA I",
+    "variabel": "Perempuan",
+    "nilai": 245711,
+    "nilai_asli": "245711",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-II",
+    "variabel": "Laki-Laki",
+    "nilai": 20931,
+    "nilai_asli": "20931",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-II",
+    "variabel": "Perempuan",
+    "nilai": 14169,
+    "nilai_asli": "14169",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-III",
+    "variabel": "Laki-Laki",
+    "nilai": 2210,
+    "nilai_asli": "2210",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-III",
+    "variabel": "Perempuan",
+    "nilai": 894,
+    "nilai_asli": "894",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TIDAK/BELUM SEKOLAH",
+    "variabel": "Laki-Laki",
+    "nilai": 794292,
+    "nilai_asli": "794292",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TIDAK/BELUM SEKOLAH",
+    "variabel": "Perempuan",
+    "nilai": 792997,
+    "nilai_asli": "792997",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "BELUM TAMAT SD/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": 548896,
+    "nilai_asli": "548896",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "BELUM TAMAT SD/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": 529287,
+    "nilai_asli": "529287",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TAMAT SD/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": 989783,
+    "nilai_asli": "989783",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TAMAT SD/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": 1099310,
+    "nilai_asli": "1099310",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTP/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": 547319,
+    "nilai_asli": "547319",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTP/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": 592091,
+    "nilai_asli": "592091",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTA/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": 997602,
+    "nilai_asli": "997602",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTA/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": 877070,
+    "nilai_asli": "877070",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA I/II",
+    "variabel": "Laki-Laki",
+    "nilai": 11364,
+    "nilai_asli": "11364",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA I/II",
+    "variabel": "Perempuan",
+    "nilai": 21397,
+    "nilai_asli": "21397",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "AKADEMI/DIPLOMA III/SARJANA MUDA",
+    "variabel": "Laki-Laki",
+    "nilai": 35602,
+    "nilai_asli": "35602",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "AKADEMI/DIPLOMA III/SARJANA MUDA",
+    "variabel": "Perempuan",
+    "nilai": 75436,
+    "nilai_asli": "75436",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA IV/STRATA I",
+    "variabel": "Laki-Laki",
+    "nilai": 229412,
+    "nilai_asli": "229412",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA IV/STRATA I",
+    "variabel": "Perempuan",
+    "nilai": 280853,
+    "nilai_asli": "280853",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-II",
+    "variabel": "Laki-Laki",
+    "nilai": 22833,
+    "nilai_asli": "22833",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-II",
+    "variabel": "Perempuan",
+    "nilai": 17251,
+    "nilai_asli": "17251",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-III",
+    "variabel": "Laki-Laki",
+    "nilai": 2497,
+    "nilai_asli": "2497",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-III",
+    "variabel": "Perempuan",
+    "nilai": 1105,
+    "nilai_asli": "1105",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TIDAK/BELUM SEKOLAH",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TIDAK/BELUM SEKOLAH",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "BELUM TAMAT SD/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "BELUM TAMAT SD/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TAMAT SD/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TAMAT SD/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTP/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTP/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTA/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTA/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA I/II",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA I/II",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "AKADEMI/DIPLOMA III/SARJANA MUDA",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "AKADEMI/DIPLOMA III/SARJANA MUDA",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA IV/STRATA I",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA IV/STRATA I",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-II",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-II",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-III",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-III",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TIDAK/BELUM SEKOLAH",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TIDAK/BELUM SEKOLAH",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "BELUM TAMAT SD/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "BELUM TAMAT SD/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TAMAT SD/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TAMAT SD/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTP/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTP/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTA/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTA/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA I/II",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA I/II",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "AKADEMI/DIPLOMA III/SARJANA MUDA",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "AKADEMI/DIPLOMA III/SARJANA MUDA",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA IV/STRATA I",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA IV/STRATA I",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-II",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-II",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-III",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-III",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TIDAK/BELUM SEKOLAH",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TIDAK/BELUM SEKOLAH",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "BELUM TAMAT SD/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "BELUM TAMAT SD/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TAMAT SD/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TAMAT SD/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTP/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTP/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTA/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTA/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA I/II",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA I/II",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "AKADEMI/DIPLOMA III/SARJANA MUDA",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "AKADEMI/DIPLOMA III/SARJANA MUDA",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA IV/STRATA I",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA IV/STRATA I",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-II",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-II",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-III",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-III",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TIDAK/BELUM SEKOLAH",
+    "variabel": "Laki-Laki",
+    "nilai": 698207,
+    "nilai_asli": "698207",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TIDAK/BELUM SEKOLAH",
+    "variabel": "Perempuan",
+    "nilai": 704641,
+    "nilai_asli": "704641",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "BELUM TAMAT SD/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": 566326,
+    "nilai_asli": "566326",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "BELUM TAMAT SD/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": 544161,
+    "nilai_asli": "544161",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TAMAT SD/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": 1007499,
+    "nilai_asli": "1007499",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TAMAT SD/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": 1116136,
+    "nilai_asli": "1116136",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTP/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": 548830,
+    "nilai_asli": "548830",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTP/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": 590501,
+    "nilai_asli": "590501",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTA/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": 965097,
+    "nilai_asli": "965097",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTA/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": 846934,
+    "nilai_asli": "846934",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA I/II",
+    "variabel": "Laki-Laki",
+    "nilai": 11679,
+    "nilai_asli": "11679",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA I/II",
+    "variabel": "Perempuan",
+    "nilai": 22084,
+    "nilai_asli": "22084",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "AKADEMI/DIPLOMA III/SARJANA MUDA",
+    "variabel": "Laki-Laki",
+    "nilai": 35337,
+    "nilai_asli": "35337",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "AKADEMI/DIPLOMA III/SARJANA MUDA",
+    "variabel": "Perempuan",
+    "nilai": 73725,
+    "nilai_asli": "73725",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA IV/STRATA I",
+    "variabel": "Laki-Laki",
+    "nilai": 222739,
+    "nilai_asli": "222739",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA IV/STRATA I",
+    "variabel": "Perempuan",
+    "nilai": 267348,
+    "nilai_asli": "267348",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-II",
+    "variabel": "Laki-Laki",
+    "nilai": 21991,
+    "nilai_asli": "21991",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-II",
+    "variabel": "Perempuan",
+    "nilai": 16031,
+    "nilai_asli": "16031",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-III",
+    "variabel": "Laki-Laki",
+    "nilai": 2382,
+    "nilai_asli": "2382",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-III",
+    "variabel": "Perempuan",
+    "nilai": 1021,
+    "nilai_asli": "1021",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TIDAK/BELUM SEKOLAH",
+    "variabel": "Laki-Laki",
+    "nilai": 658000,
+    "nilai_asli": "658000",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TIDAK/BELUM SEKOLAH",
+    "variabel": "Perempuan",
+    "nilai": 671961,
+    "nilai_asli": "671961",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "BELUM TAMAT SD/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": 594468,
+    "nilai_asli": "594468",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "BELUM TAMAT SD/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": 574191,
+    "nilai_asli": "574191",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TAMAT SD/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": 1042163,
+    "nilai_asli": "1042163",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TAMAT SD/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": 1151199,
+    "nilai_asli": "1151199",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTP/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": 544467,
+    "nilai_asli": "544467",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTP/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": 581013,
+    "nilai_asli": "581013",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTA/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": 923387,
+    "nilai_asli": "923387",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTA/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": 807446,
+    "nilai_asli": "807446",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA I/II",
+    "variabel": "Laki-Laki",
+    "nilai": 1240723,
+    "nilai_asli": "1240723",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA I/II",
+    "variabel": "Perempuan",
+    "nilai": 23353,
+    "nilai_asli": "23353",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "AKADEMI/DIPLOMA III/SARJANA MUDA",
+    "variabel": "Laki-Laki",
+    "nilai": 35125,
+    "nilai_asli": "35125",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "AKADEMI/DIPLOMA III/SARJANA MUDA",
+    "variabel": "Perempuan",
+    "nilai": 69929,
+    "nilai_asli": "69929",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA IV/STRATA I",
+    "variabel": "Laki-Laki",
+    "nilai": 211851,
+    "nilai_asli": "211851",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA IV/STRATA I",
+    "variabel": "Perempuan",
+    "nilai": 245711,
+    "nilai_asli": "245711",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-II",
+    "variabel": "Laki-Laki",
+    "nilai": 20931,
+    "nilai_asli": "20931",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-II",
+    "variabel": "Perempuan",
+    "nilai": 14169,
+    "nilai_asli": "14169",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-III",
+    "variabel": "Laki-Laki",
+    "nilai": 2210,
+    "nilai_asli": "2210",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-III",
+    "variabel": "Perempuan",
+    "nilai": 894,
+    "nilai_asli": "894",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TIDAK/BELUM SEKOLAH",
+    "variabel": "Laki-Laki",
+    "nilai": 794292,
+    "nilai_asli": "794292",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TIDAK/BELUM SEKOLAH",
+    "variabel": "Perempuan",
+    "nilai": 792997,
+    "nilai_asli": "792997",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "BELUM TAMAT SD/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": 548896,
+    "nilai_asli": "548896",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "BELUM TAMAT SD/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": 529287,
+    "nilai_asli": "529287",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TAMAT SD/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": 989783,
+    "nilai_asli": "989783",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TAMAT SD/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": 1099310,
+    "nilai_asli": "1099310",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTP/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": 547319,
+    "nilai_asli": "547319",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTP/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": 592091,
+    "nilai_asli": "592091",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTA/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": 997602,
+    "nilai_asli": "997602",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTA/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": 877070,
+    "nilai_asli": "877070",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA I/II",
+    "variabel": "Laki-Laki",
+    "nilai": 11364,
+    "nilai_asli": "11364",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA I/II",
+    "variabel": "Perempuan",
+    "nilai": 21397,
+    "nilai_asli": "21397",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "AKADEMI/DIPLOMA III/SARJANA MUDA",
+    "variabel": "Laki-Laki",
+    "nilai": 35602,
+    "nilai_asli": "35602",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "AKADEMI/DIPLOMA III/SARJANA MUDA",
+    "variabel": "Perempuan",
+    "nilai": 75436,
+    "nilai_asli": "75436",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA IV/STRATA I",
+    "variabel": "Laki-Laki",
+    "nilai": 229412,
+    "nilai_asli": "229412",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA IV/STRATA I",
+    "variabel": "Perempuan",
+    "nilai": 280853,
+    "nilai_asli": "280853",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-II",
+    "variabel": "Laki-Laki",
+    "nilai": 22833,
+    "nilai_asli": "22833",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-II",
+    "variabel": "Perempuan",
+    "nilai": 17251,
+    "nilai_asli": "17251",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-III",
+    "variabel": "Laki-Laki",
+    "nilai": 2497,
+    "nilai_asli": "2497",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-III",
+    "variabel": "Perempuan",
+    "nilai": 1105,
+    "nilai_asli": "1105",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TIDAK/BELUM SEKOLAH",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TIDAK/BELUM SEKOLAH",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "BELUM TAMAT SD/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "BELUM TAMAT SD/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TAMAT SD/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TAMAT SD/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTP/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTP/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTA/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTA/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA I/II",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA I/II",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "AKADEMI/DIPLOMA III/SARJANA MUDA",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "AKADEMI/DIPLOMA III/SARJANA MUDA",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA IV/STRATA I",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA IV/STRATA I",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-II",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-II",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-III",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-III",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TIDAK/BELUM SEKOLAH",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TIDAK/BELUM SEKOLAH",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "BELUM TAMAT SD/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "BELUM TAMAT SD/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TAMAT SD/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TAMAT SD/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTP/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTP/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTA/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTA/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA I/II",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA I/II",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "AKADEMI/DIPLOMA III/SARJANA MUDA",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "AKADEMI/DIPLOMA III/SARJANA MUDA",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA IV/STRATA I",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA IV/STRATA I",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-II",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-II",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-III",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-III",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TIDAK/BELUM SEKOLAH",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TIDAK/BELUM SEKOLAH",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "BELUM TAMAT SD/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "BELUM TAMAT SD/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TAMAT SD/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TAMAT SD/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTP/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTP/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTA/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTA/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA I/II",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA I/II",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "AKADEMI/DIPLOMA III/SARJANA MUDA",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "AKADEMI/DIPLOMA III/SARJANA MUDA",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA IV/STRATA I",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA IV/STRATA I",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-II",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-II",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-III",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-III",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TIDAK/BELUM SEKOLAH",
+    "variabel": "Laki-Laki",
+    "nilai": 698207,
+    "nilai_asli": "698207",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TIDAK/BELUM SEKOLAH",
+    "variabel": "Perempuan",
+    "nilai": 704641,
+    "nilai_asli": "704641",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "BELUM TAMAT SD/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": 566326,
+    "nilai_asli": "566326",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "BELUM TAMAT SD/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": 544161,
+    "nilai_asli": "544161",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TAMAT SD/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": 1007499,
+    "nilai_asli": "1007499",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TAMAT SD/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": 1116136,
+    "nilai_asli": "1116136",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTP/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": 548830,
+    "nilai_asli": "548830",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTP/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": 590501,
+    "nilai_asli": "590501",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTA/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": 965097,
+    "nilai_asli": "965097",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTA/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": 846934,
+    "nilai_asli": "846934",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA I/II",
+    "variabel": "Laki-Laki",
+    "nilai": 11679,
+    "nilai_asli": "11679",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA I/II",
+    "variabel": "Perempuan",
+    "nilai": 22084,
+    "nilai_asli": "22084",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "AKADEMI/DIPLOMA III/SARJANA MUDA",
+    "variabel": "Laki-Laki",
+    "nilai": 35337,
+    "nilai_asli": "35337",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "AKADEMI/DIPLOMA III/SARJANA MUDA",
+    "variabel": "Perempuan",
+    "nilai": 73725,
+    "nilai_asli": "73725",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA IV/STRATA I",
+    "variabel": "Laki-Laki",
+    "nilai": 222739,
+    "nilai_asli": "222739",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA IV/STRATA I",
+    "variabel": "Perempuan",
+    "nilai": 267348,
+    "nilai_asli": "267348",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-II",
+    "variabel": "Laki-Laki",
+    "nilai": 21991,
+    "nilai_asli": "21991",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-II",
+    "variabel": "Perempuan",
+    "nilai": 16031,
+    "nilai_asli": "16031",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-III",
+    "variabel": "Laki-Laki",
+    "nilai": 2382,
+    "nilai_asli": "2382",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-III",
+    "variabel": "Perempuan",
+    "nilai": 1021,
+    "nilai_asli": "1021",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TIDAK/BELUM SEKOLAH",
+    "variabel": "Laki-Laki",
+    "nilai": 658000,
+    "nilai_asli": "658000",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TIDAK/BELUM SEKOLAH",
+    "variabel": "Perempuan",
+    "nilai": 671961,
+    "nilai_asli": "671961",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "BELUM TAMAT SD/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": 594468,
+    "nilai_asli": "594468",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "BELUM TAMAT SD/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": 574191,
+    "nilai_asli": "574191",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TAMAT SD/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": 1042163,
+    "nilai_asli": "1042163",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TAMAT SD/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": 1151199,
+    "nilai_asli": "1151199",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTP/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": 544467,
+    "nilai_asli": "544467",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTP/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": 581013,
+    "nilai_asli": "581013",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTA/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": 923387,
+    "nilai_asli": "923387",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTA/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": 807446,
+    "nilai_asli": "807446",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA I/II",
+    "variabel": "Laki-Laki",
+    "nilai": 1240723,
+    "nilai_asli": "1240723",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA I/II",
+    "variabel": "Perempuan",
+    "nilai": 23353,
+    "nilai_asli": "23353",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "AKADEMI/DIPLOMA III/SARJANA MUDA",
+    "variabel": "Laki-Laki",
+    "nilai": 35125,
+    "nilai_asli": "35125",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "AKADEMI/DIPLOMA III/SARJANA MUDA",
+    "variabel": "Perempuan",
+    "nilai": 69929,
+    "nilai_asli": "69929",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA IV/STRATA I",
+    "variabel": "Laki-Laki",
+    "nilai": 211851,
+    "nilai_asli": "211851",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA IV/STRATA I",
+    "variabel": "Perempuan",
+    "nilai": 245711,
+    "nilai_asli": "245711",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-II",
+    "variabel": "Laki-Laki",
+    "nilai": 20931,
+    "nilai_asli": "20931",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-II",
+    "variabel": "Perempuan",
+    "nilai": 14169,
+    "nilai_asli": "14169",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-III",
+    "variabel": "Laki-Laki",
+    "nilai": 2210,
+    "nilai_asli": "2210",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-III",
+    "variabel": "Perempuan",
+    "nilai": 894,
+    "nilai_asli": "894",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TIDAK/BELUM SEKOLAH",
+    "variabel": "Laki-Laki",
+    "nilai": 794292,
+    "nilai_asli": "794292",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TIDAK/BELUM SEKOLAH",
+    "variabel": "Perempuan",
+    "nilai": 792997,
+    "nilai_asli": "792997",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "BELUM TAMAT SD/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": 548896,
+    "nilai_asli": "548896",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "BELUM TAMAT SD/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": 529287,
+    "nilai_asli": "529287",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TAMAT SD/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": 989783,
+    "nilai_asli": "989783",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TAMAT SD/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": 1099310,
+    "nilai_asli": "1099310",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTP/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": 547319,
+    "nilai_asli": "547319",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTP/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": 592091,
+    "nilai_asli": "592091",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTA/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": 997602,
+    "nilai_asli": "997602",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTA/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": 877070,
+    "nilai_asli": "877070",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA I/II",
+    "variabel": "Laki-Laki",
+    "nilai": 11364,
+    "nilai_asli": "11364",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA I/II",
+    "variabel": "Perempuan",
+    "nilai": 21397,
+    "nilai_asli": "21397",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "AKADEMI/DIPLOMA III/SARJANA MUDA",
+    "variabel": "Laki-Laki",
+    "nilai": 35602,
+    "nilai_asli": "35602",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "AKADEMI/DIPLOMA III/SARJANA MUDA",
+    "variabel": "Perempuan",
+    "nilai": 75436,
+    "nilai_asli": "75436",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA IV/STRATA I",
+    "variabel": "Laki-Laki",
+    "nilai": 229412,
+    "nilai_asli": "229412",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA IV/STRATA I",
+    "variabel": "Perempuan",
+    "nilai": 280853,
+    "nilai_asli": "280853",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-II",
+    "variabel": "Laki-Laki",
+    "nilai": 22833,
+    "nilai_asli": "22833",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-II",
+    "variabel": "Perempuan",
+    "nilai": 17251,
+    "nilai_asli": "17251",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-III",
+    "variabel": "Laki-Laki",
+    "nilai": 2497,
+    "nilai_asli": "2497",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-III",
+    "variabel": "Perempuan",
+    "nilai": 1105,
+    "nilai_asli": "1105",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TIDAK/BELUM SEKOLAH",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TIDAK/BELUM SEKOLAH",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "BELUM TAMAT SD/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "BELUM TAMAT SD/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TAMAT SD/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "TAMAT SD/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTP/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTP/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTA/SEDERAJAT",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "SLTA/SEDERAJAT",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA I/II",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA I/II",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "AKADEMI/DIPLOMA III/SARJANA MUDA",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "AKADEMI/DIPLOMA III/SARJANA MUDA",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA IV/STRATA I",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "DIPLOMA IV/STRATA I",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-II",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-II",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-III",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "STRATA-III",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  }
+]

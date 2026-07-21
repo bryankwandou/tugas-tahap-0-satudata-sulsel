@@ -1,0 +1,4802 @@
+[
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 508,
+    "nilai_asli": "508",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 33,
+    "nilai_asli": "33",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 28,
+    "nilai_asli": "28",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 848,
+    "nilai_asli": "848",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 22,
+    "nilai_asli": "22",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 146,
+    "nilai_asli": "146",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 103,
+    "nilai_asli": "103",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 856,
+    "nilai_asli": "856",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 20,
+    "nilai_asli": "20",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 83,
+    "nilai_asli": "83",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 66,
+    "nilai_asli": "66",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 9,
+    "nilai_asli": "9",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 213,
+    "nilai_asli": "213",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 548,
+    "nilai_asli": "548",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 370,
+    "nilai_asli": "370",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 20,
+    "nilai_asli": "20",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 710,
+    "nilai_asli": "710",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 928,
+    "nilai_asli": "928",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 486,
+    "nilai_asli": "486",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 355,
+    "nilai_asli": "355",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 39,
+    "nilai_asli": "39",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 24,
+    "nilai_asli": "24",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 74,
+    "nilai_asli": "74",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 18,
+    "nilai_asli": "18",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 48,
+    "nilai_asli": "48",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 57,
+    "nilai_asli": "57",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 508,
+    "nilai_asli": "508",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 33,
+    "nilai_asli": "33",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 28,
+    "nilai_asli": "28",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 848,
+    "nilai_asli": "848",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 22,
+    "nilai_asli": "22",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 146,
+    "nilai_asli": "146",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 103,
+    "nilai_asli": "103",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 856,
+    "nilai_asli": "856",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 20,
+    "nilai_asli": "20",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 83,
+    "nilai_asli": "83",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 66,
+    "nilai_asli": "66",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 9,
+    "nilai_asli": "9",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 213,
+    "nilai_asli": "213",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 548,
+    "nilai_asli": "548",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 370,
+    "nilai_asli": "370",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 20,
+    "nilai_asli": "20",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 710,
+    "nilai_asli": "710",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 928,
+    "nilai_asli": "928",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 486,
+    "nilai_asli": "486",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 355,
+    "nilai_asli": "355",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 39,
+    "nilai_asli": "39",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 24,
+    "nilai_asli": "24",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 74,
+    "nilai_asli": "74",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 18,
+    "nilai_asli": "18",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 48,
+    "nilai_asli": "48",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 57,
+    "nilai_asli": "57",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 508,
+    "nilai_asli": "508",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 33,
+    "nilai_asli": "33",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 28,
+    "nilai_asli": "28",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 848,
+    "nilai_asli": "848",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 22,
+    "nilai_asli": "22",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 146,
+    "nilai_asli": "146",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 103,
+    "nilai_asli": "103",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 856,
+    "nilai_asli": "856",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 20,
+    "nilai_asli": "20",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 83,
+    "nilai_asli": "83",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 66,
+    "nilai_asli": "66",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 9,
+    "nilai_asli": "9",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 213,
+    "nilai_asli": "213",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 548,
+    "nilai_asli": "548",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 370,
+    "nilai_asli": "370",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 20,
+    "nilai_asli": "20",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 710,
+    "nilai_asli": "710",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 928,
+    "nilai_asli": "928",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 486,
+    "nilai_asli": "486",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 355,
+    "nilai_asli": "355",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 39,
+    "nilai_asli": "39",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 24,
+    "nilai_asli": "24",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 74,
+    "nilai_asli": "74",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 18,
+    "nilai_asli": "18",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 48,
+    "nilai_asli": "48",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 57,
+    "nilai_asli": "57",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 508,
+    "nilai_asli": "508",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 33,
+    "nilai_asli": "33",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 28,
+    "nilai_asli": "28",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 848,
+    "nilai_asli": "848",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 22,
+    "nilai_asli": "22",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 146,
+    "nilai_asli": "146",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 103,
+    "nilai_asli": "103",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 856,
+    "nilai_asli": "856",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 20,
+    "nilai_asli": "20",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 83,
+    "nilai_asli": "83",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 66,
+    "nilai_asli": "66",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 9,
+    "nilai_asli": "9",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 213,
+    "nilai_asli": "213",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 548,
+    "nilai_asli": "548",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 370,
+    "nilai_asli": "370",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 20,
+    "nilai_asli": "20",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 710,
+    "nilai_asli": "710",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 928,
+    "nilai_asli": "928",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 486,
+    "nilai_asli": "486",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 355,
+    "nilai_asli": "355",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 39,
+    "nilai_asli": "39",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 24,
+    "nilai_asli": "24",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 74,
+    "nilai_asli": "74",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 18,
+    "nilai_asli": "18",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 48,
+    "nilai_asli": "48",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 57,
+    "nilai_asli": "57",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 508,
+    "nilai_asli": "508",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 33,
+    "nilai_asli": "33",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 28,
+    "nilai_asli": "28",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 848,
+    "nilai_asli": "848",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 22,
+    "nilai_asli": "22",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 146,
+    "nilai_asli": "146",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 103,
+    "nilai_asli": "103",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 856,
+    "nilai_asli": "856",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 20,
+    "nilai_asli": "20",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 83,
+    "nilai_asli": "83",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 66,
+    "nilai_asli": "66",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 9,
+    "nilai_asli": "9",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 213,
+    "nilai_asli": "213",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 548,
+    "nilai_asli": "548",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 370,
+    "nilai_asli": "370",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 20,
+    "nilai_asli": "20",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 710,
+    "nilai_asli": "710",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 928,
+    "nilai_asli": "928",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 486,
+    "nilai_asli": "486",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 355,
+    "nilai_asli": "355",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 39,
+    "nilai_asli": "39",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 24,
+    "nilai_asli": "24",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 74,
+    "nilai_asli": "74",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 18,
+    "nilai_asli": "18",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 48,
+    "nilai_asli": "48",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 57,
+    "nilai_asli": "57",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 508,
+    "nilai_asli": "508",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 33,
+    "nilai_asli": "33",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 28,
+    "nilai_asli": "28",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 848,
+    "nilai_asli": "848",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 22,
+    "nilai_asli": "22",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 146,
+    "nilai_asli": "146",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 103,
+    "nilai_asli": "103",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 856,
+    "nilai_asli": "856",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 20,
+    "nilai_asli": "20",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 83,
+    "nilai_asli": "83",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 66,
+    "nilai_asli": "66",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 9,
+    "nilai_asli": "9",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 213,
+    "nilai_asli": "213",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 548,
+    "nilai_asli": "548",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 370,
+    "nilai_asli": "370",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 20,
+    "nilai_asli": "20",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 710,
+    "nilai_asli": "710",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 928,
+    "nilai_asli": "928",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 486,
+    "nilai_asli": "486",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 355,
+    "nilai_asli": "355",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 39,
+    "nilai_asli": "39",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 24,
+    "nilai_asli": "24",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 74,
+    "nilai_asli": "74",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 18,
+    "nilai_asli": "18",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 48,
+    "nilai_asli": "48",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": 57,
+    "nilai_asli": "57",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Disabilitas Terlantar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  }
+]

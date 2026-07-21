@@ -1,0 +1,1026 @@
+[
+  {
+    "kategori": "Pendapatan Pajak Daerah",
+    "variabel": "AWAL",
+    "nilai": 4164485496517,
+    "nilai_asli": "4164485496517.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Pajak Daerah",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Pajak Daerah",
+    "variabel": "REALISASI",
+    "nilai": 684536060909,
+    "nilai_asli": "684536060909.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Pajak Daerah",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 3479949435608,
+    "nilai_asli": "3479949435608.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Retribusi Daerah",
+    "variabel": "AWAL",
+    "nilai": 307051041976,
+    "nilai_asli": "307051041976.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Retribusi Daerah",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Retribusi Daerah",
+    "variabel": "REALISASI",
+    "nilai": 89051113095,
+    "nilai_asli": "89051113095.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Retribusi Daerah",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 217999928881,
+    "nilai_asli": "217999928881.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Hasil Pengelolaan Kekayaan Daerah yang Dipisahkan",
+    "variabel": "AWAL",
+    "nilai": 137925289386,
+    "nilai_asli": "137925289386.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Hasil Pengelolaan Kekayaan Daerah yang Dipisahkan",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Hasil Pengelolaan Kekayaan Daerah yang Dipisahkan",
+    "variabel": "REALISASI",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Hasil Pengelolaan Kekayaan Daerah yang Dipisahkan",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 137925289386,
+    "nilai_asli": "137925289386.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lain-Lain Pendapatan yang Sah",
+    "variabel": "AWAL",
+    "nilai": 225049574075,
+    "nilai_asli": "225049574075.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lain-Lain Pendapatan yang Sah",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lain-Lain Pendapatan yang Sah",
+    "variabel": "REALISASI",
+    "nilai": 22614139943.07,
+    "nilai_asli": "22614139943.07",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lain-Lain Pendapatan yang Sah",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 202435434131.93,
+    "nilai_asli": "202435434131.93",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Pajak Daerah",
+    "variabel": "AWAL",
+    "nilai": 4164485496517,
+    "nilai_asli": "4164485496517.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Pajak Daerah",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Pajak Daerah",
+    "variabel": "REALISASI",
+    "nilai": 684536060909,
+    "nilai_asli": "684536060909.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Pajak Daerah",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 3479949435608,
+    "nilai_asli": "3479949435608.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Retribusi Daerah",
+    "variabel": "AWAL",
+    "nilai": 307051041976,
+    "nilai_asli": "307051041976.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Retribusi Daerah",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Retribusi Daerah",
+    "variabel": "REALISASI",
+    "nilai": 89051113095,
+    "nilai_asli": "89051113095.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Retribusi Daerah",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 217999928881,
+    "nilai_asli": "217999928881.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Hasil Pengelolaan Kekayaan Daerah yang Dipisahkan",
+    "variabel": "AWAL",
+    "nilai": 137925289386,
+    "nilai_asli": "137925289386.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Hasil Pengelolaan Kekayaan Daerah yang Dipisahkan",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Hasil Pengelolaan Kekayaan Daerah yang Dipisahkan",
+    "variabel": "REALISASI",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Hasil Pengelolaan Kekayaan Daerah yang Dipisahkan",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 137925289386,
+    "nilai_asli": "137925289386.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lain-Lain Pendapatan yang Sah",
+    "variabel": "AWAL",
+    "nilai": 225049574075,
+    "nilai_asli": "225049574075.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lain-Lain Pendapatan yang Sah",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lain-Lain Pendapatan yang Sah",
+    "variabel": "REALISASI",
+    "nilai": 22614139943.07,
+    "nilai_asli": "22614139943.07",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lain-Lain Pendapatan yang Sah",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 202435434131.93,
+    "nilai_asli": "202435434131.93",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Pajak Daerah",
+    "variabel": "AWAL",
+    "nilai": 4164485496517,
+    "nilai_asli": "4164485496517.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Pajak Daerah",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Pajak Daerah",
+    "variabel": "REALISASI",
+    "nilai": 684536060909,
+    "nilai_asli": "684536060909.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Pajak Daerah",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 3479949435608,
+    "nilai_asli": "3479949435608.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Retribusi Daerah",
+    "variabel": "AWAL",
+    "nilai": 307051041976,
+    "nilai_asli": "307051041976.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Retribusi Daerah",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Retribusi Daerah",
+    "variabel": "REALISASI",
+    "nilai": 89051113095,
+    "nilai_asli": "89051113095.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Retribusi Daerah",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 217999928881,
+    "nilai_asli": "217999928881.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Hasil Pengelolaan Kekayaan Daerah yang Dipisahkan",
+    "variabel": "AWAL",
+    "nilai": 137925289386,
+    "nilai_asli": "137925289386.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Hasil Pengelolaan Kekayaan Daerah yang Dipisahkan",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Hasil Pengelolaan Kekayaan Daerah yang Dipisahkan",
+    "variabel": "REALISASI",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Hasil Pengelolaan Kekayaan Daerah yang Dipisahkan",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 137925289386,
+    "nilai_asli": "137925289386.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lain-Lain Pendapatan yang Sah",
+    "variabel": "AWAL",
+    "nilai": 225049574075,
+    "nilai_asli": "225049574075.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lain-Lain Pendapatan yang Sah",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lain-Lain Pendapatan yang Sah",
+    "variabel": "REALISASI",
+    "nilai": 22614139943.07,
+    "nilai_asli": "22614139943.07",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lain-Lain Pendapatan yang Sah",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 202435434131.93,
+    "nilai_asli": "202435434131.93",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Pajak Daerah",
+    "variabel": "AWAL",
+    "nilai": 4164485496517,
+    "nilai_asli": "4164485496517.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Pajak Daerah",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Pajak Daerah",
+    "variabel": "REALISASI",
+    "nilai": 684536060909,
+    "nilai_asli": "684536060909.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Pajak Daerah",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 3479949435608,
+    "nilai_asli": "3479949435608.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Retribusi Daerah",
+    "variabel": "AWAL",
+    "nilai": 307051041976,
+    "nilai_asli": "307051041976.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Retribusi Daerah",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Retribusi Daerah",
+    "variabel": "REALISASI",
+    "nilai": 89051113095,
+    "nilai_asli": "89051113095.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Retribusi Daerah",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 217999928881,
+    "nilai_asli": "217999928881.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Hasil Pengelolaan Kekayaan Daerah yang Dipisahkan",
+    "variabel": "AWAL",
+    "nilai": 137925289386,
+    "nilai_asli": "137925289386.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Hasil Pengelolaan Kekayaan Daerah yang Dipisahkan",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Hasil Pengelolaan Kekayaan Daerah yang Dipisahkan",
+    "variabel": "REALISASI",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Hasil Pengelolaan Kekayaan Daerah yang Dipisahkan",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 137925289386,
+    "nilai_asli": "137925289386.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lain-Lain Pendapatan yang Sah",
+    "variabel": "AWAL",
+    "nilai": 225049574075,
+    "nilai_asli": "225049574075.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lain-Lain Pendapatan yang Sah",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lain-Lain Pendapatan yang Sah",
+    "variabel": "REALISASI",
+    "nilai": 22614139943.07,
+    "nilai_asli": "22614139943.07",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lain-Lain Pendapatan yang Sah",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 202435434131.93,
+    "nilai_asli": "202435434131.93",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Pajak Daerah",
+    "variabel": "AWAL",
+    "nilai": 4164485496517,
+    "nilai_asli": "4164485496517.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Pajak Daerah",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Pajak Daerah",
+    "variabel": "REALISASI",
+    "nilai": 684536060909,
+    "nilai_asli": "684536060909.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Pajak Daerah",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 3479949435608,
+    "nilai_asli": "3479949435608.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Retribusi Daerah",
+    "variabel": "AWAL",
+    "nilai": 307051041976,
+    "nilai_asli": "307051041976.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Retribusi Daerah",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Retribusi Daerah",
+    "variabel": "REALISASI",
+    "nilai": 89051113095,
+    "nilai_asli": "89051113095.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Retribusi Daerah",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 217999928881,
+    "nilai_asli": "217999928881.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Hasil Pengelolaan Kekayaan Daerah yang Dipisahkan",
+    "variabel": "AWAL",
+    "nilai": 137925289386,
+    "nilai_asli": "137925289386.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Hasil Pengelolaan Kekayaan Daerah yang Dipisahkan",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Hasil Pengelolaan Kekayaan Daerah yang Dipisahkan",
+    "variabel": "REALISASI",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Hasil Pengelolaan Kekayaan Daerah yang Dipisahkan",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 137925289386,
+    "nilai_asli": "137925289386.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lain-Lain Pendapatan yang Sah",
+    "variabel": "AWAL",
+    "nilai": 225049574075,
+    "nilai_asli": "225049574075.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lain-Lain Pendapatan yang Sah",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lain-Lain Pendapatan yang Sah",
+    "variabel": "REALISASI",
+    "nilai": 22614139943.07,
+    "nilai_asli": "22614139943.07",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lain-Lain Pendapatan yang Sah",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 202435434131.93,
+    "nilai_asli": "202435434131.93",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Pajak Daerah",
+    "variabel": "AWAL",
+    "nilai": 4164485496517,
+    "nilai_asli": "4164485496517.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Pajak Daerah",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Pajak Daerah",
+    "variabel": "REALISASI",
+    "nilai": 684536060909,
+    "nilai_asli": "684536060909.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Pajak Daerah",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 3479949435608,
+    "nilai_asli": "3479949435608.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Retribusi Daerah",
+    "variabel": "AWAL",
+    "nilai": 307051041976,
+    "nilai_asli": "307051041976.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Retribusi Daerah",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Retribusi Daerah",
+    "variabel": "REALISASI",
+    "nilai": 89051113095,
+    "nilai_asli": "89051113095.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Retribusi Daerah",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 217999928881,
+    "nilai_asli": "217999928881.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Hasil Pengelolaan Kekayaan Daerah yang Dipisahkan",
+    "variabel": "AWAL",
+    "nilai": 137925289386,
+    "nilai_asli": "137925289386.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Hasil Pengelolaan Kekayaan Daerah yang Dipisahkan",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Hasil Pengelolaan Kekayaan Daerah yang Dipisahkan",
+    "variabel": "REALISASI",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Hasil Pengelolaan Kekayaan Daerah yang Dipisahkan",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 137925289386,
+    "nilai_asli": "137925289386.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lain-Lain Pendapatan yang Sah",
+    "variabel": "AWAL",
+    "nilai": 225049574075,
+    "nilai_asli": "225049574075.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lain-Lain Pendapatan yang Sah",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lain-Lain Pendapatan yang Sah",
+    "variabel": "REALISASI",
+    "nilai": 22614139943.07,
+    "nilai_asli": "22614139943.07",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lain-Lain Pendapatan yang Sah",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 202435434131.93,
+    "nilai_asli": "202435434131.93",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Pajak Daerah",
+    "variabel": "AWAL",
+    "nilai": 4164485496517,
+    "nilai_asli": "4164485496517.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Pajak Daerah",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Pajak Daerah",
+    "variabel": "REALISASI",
+    "nilai": 684536060909,
+    "nilai_asli": "684536060909.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Pajak Daerah",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 3479949435608,
+    "nilai_asli": "3479949435608.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Retribusi Daerah",
+    "variabel": "AWAL",
+    "nilai": 307051041976,
+    "nilai_asli": "307051041976.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Retribusi Daerah",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Retribusi Daerah",
+    "variabel": "REALISASI",
+    "nilai": 89051113095,
+    "nilai_asli": "89051113095.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Retribusi Daerah",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 217999928881,
+    "nilai_asli": "217999928881.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Hasil Pengelolaan Kekayaan Daerah yang Dipisahkan",
+    "variabel": "AWAL",
+    "nilai": 137925289386,
+    "nilai_asli": "137925289386.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Hasil Pengelolaan Kekayaan Daerah yang Dipisahkan",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Hasil Pengelolaan Kekayaan Daerah yang Dipisahkan",
+    "variabel": "REALISASI",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Hasil Pengelolaan Kekayaan Daerah yang Dipisahkan",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 137925289386,
+    "nilai_asli": "137925289386.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lain-Lain Pendapatan yang Sah",
+    "variabel": "AWAL",
+    "nilai": 225049574075,
+    "nilai_asli": "225049574075.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lain-Lain Pendapatan yang Sah",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lain-Lain Pendapatan yang Sah",
+    "variabel": "REALISASI",
+    "nilai": 22614139943.07,
+    "nilai_asli": "22614139943.07",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lain-Lain Pendapatan yang Sah",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 202435434131.93,
+    "nilai_asli": "202435434131.93",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Pajak Daerah",
+    "variabel": "AWAL",
+    "nilai": 4164485496517,
+    "nilai_asli": "4164485496517.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Pajak Daerah",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Pajak Daerah",
+    "variabel": "REALISASI",
+    "nilai": 684536060909,
+    "nilai_asli": "684536060909.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Pajak Daerah",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 3479949435608,
+    "nilai_asli": "3479949435608.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Retribusi Daerah",
+    "variabel": "AWAL",
+    "nilai": 307051041976,
+    "nilai_asli": "307051041976.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Retribusi Daerah",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Retribusi Daerah",
+    "variabel": "REALISASI",
+    "nilai": 89051113095,
+    "nilai_asli": "89051113095.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Retribusi Daerah",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 217999928881,
+    "nilai_asli": "217999928881.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Hasil Pengelolaan Kekayaan Daerah yang Dipisahkan",
+    "variabel": "AWAL",
+    "nilai": 137925289386,
+    "nilai_asli": "137925289386.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Hasil Pengelolaan Kekayaan Daerah yang Dipisahkan",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Hasil Pengelolaan Kekayaan Daerah yang Dipisahkan",
+    "variabel": "REALISASI",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Hasil Pengelolaan Kekayaan Daerah yang Dipisahkan",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 137925289386,
+    "nilai_asli": "137925289386.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lain-Lain Pendapatan yang Sah",
+    "variabel": "AWAL",
+    "nilai": 225049574075,
+    "nilai_asli": "225049574075.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lain-Lain Pendapatan yang Sah",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lain-Lain Pendapatan yang Sah",
+    "variabel": "REALISASI",
+    "nilai": 22614139943.07,
+    "nilai_asli": "22614139943.07",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lain-Lain Pendapatan yang Sah",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 202435434131.93,
+    "nilai_asli": "202435434131.93",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  }
+]

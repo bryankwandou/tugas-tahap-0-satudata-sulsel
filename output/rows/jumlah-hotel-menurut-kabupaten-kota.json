@@ -1,0 +1,2690 @@
+[
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Hotel Berbintang",
+    "nilai": 114,
+    "nilai_asli": "114",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Hotel Berbintang",
+    "nilai": 89,
+    "nilai_asli": "89",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Hotel Berbintang",
+    "nilai": 103,
+    "nilai_asli": "103",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Hotel Berbintang",
+    "nilai": 20,
+    "nilai_asli": "20",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Hotel Berbintang",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Hotel Berbintang",
+    "nilai": 108,
+    "nilai_asli": "108",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Hotel Berbintang",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Hotel Berbintang",
+    "nilai": 207,
+    "nilai_asli": "207",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Hotel Berbintang",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Hotel Berbintang",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Hotel Berbintang",
+    "nilai": 149,
+    "nilai_asli": "149",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Hotel Berbintang",
+    "nilai": 74,
+    "nilai_asli": "74",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Hotel Berbintang",
+    "nilai": 84,
+    "nilai_asli": "84",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Hotel Berbintang",
+    "nilai": 28,
+    "nilai_asli": "28",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Hotel Berbintang",
+    "nilai": 98,
+    "nilai_asli": "98",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Hotel Berbintang",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Hotel Berbintang",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Hotel Berbintang",
+    "nilai": 111,
+    "nilai_asli": "111",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Hotel Berbintang",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Hotel Berbintang",
+    "nilai": 110,
+    "nilai_asli": "110",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Hotel Berbintang",
+    "nilai": 540,
+    "nilai_asli": "540",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Hotel Berbintang",
+    "nilai": 12530,
+    "nilai_asli": "12530",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Hotel Berbintang",
+    "nilai": 24,
+    "nilai_asli": "24",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Hotel Berbintang",
+    "nilai": 151,
+    "nilai_asli": "151",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Hotel Berbintang",
+    "nilai": 114,
+    "nilai_asli": "114",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Hotel Berbintang",
+    "nilai": 89,
+    "nilai_asli": "89",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Hotel Berbintang",
+    "nilai": 103,
+    "nilai_asli": "103",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Hotel Berbintang",
+    "nilai": 20,
+    "nilai_asli": "20",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Hotel Berbintang",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Hotel Berbintang",
+    "nilai": 108,
+    "nilai_asli": "108",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Hotel Berbintang",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Hotel Berbintang",
+    "nilai": 207,
+    "nilai_asli": "207",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Hotel Berbintang",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Hotel Berbintang",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Hotel Berbintang",
+    "nilai": 149,
+    "nilai_asli": "149",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Hotel Berbintang",
+    "nilai": 74,
+    "nilai_asli": "74",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Hotel Berbintang",
+    "nilai": 84,
+    "nilai_asli": "84",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Hotel Berbintang",
+    "nilai": 28,
+    "nilai_asli": "28",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Hotel Berbintang",
+    "nilai": 98,
+    "nilai_asli": "98",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Hotel Berbintang",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Hotel Berbintang",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Hotel Berbintang",
+    "nilai": 111,
+    "nilai_asli": "111",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Hotel Berbintang",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Hotel Berbintang",
+    "nilai": 110,
+    "nilai_asli": "110",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Hotel Berbintang",
+    "nilai": 540,
+    "nilai_asli": "540",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Hotel Berbintang",
+    "nilai": 12530,
+    "nilai_asli": "12530",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Hotel Berbintang",
+    "nilai": 24,
+    "nilai_asli": "24",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Hotel Berbintang",
+    "nilai": 151,
+    "nilai_asli": "151",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Hotel Berbintang",
+    "nilai": 114,
+    "nilai_asli": "114",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Hotel Berbintang",
+    "nilai": 89,
+    "nilai_asli": "89",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Hotel Berbintang",
+    "nilai": 103,
+    "nilai_asli": "103",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Hotel Berbintang",
+    "nilai": 20,
+    "nilai_asli": "20",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Hotel Berbintang",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Hotel Berbintang",
+    "nilai": 108,
+    "nilai_asli": "108",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Hotel Berbintang",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Hotel Berbintang",
+    "nilai": 207,
+    "nilai_asli": "207",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Hotel Berbintang",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Hotel Berbintang",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Hotel Berbintang",
+    "nilai": 149,
+    "nilai_asli": "149",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Hotel Berbintang",
+    "nilai": 74,
+    "nilai_asli": "74",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Hotel Berbintang",
+    "nilai": 84,
+    "nilai_asli": "84",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Hotel Berbintang",
+    "nilai": 28,
+    "nilai_asli": "28",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Hotel Berbintang",
+    "nilai": 98,
+    "nilai_asli": "98",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Hotel Berbintang",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Hotel Berbintang",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Hotel Berbintang",
+    "nilai": 111,
+    "nilai_asli": "111",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Hotel Berbintang",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Hotel Berbintang",
+    "nilai": 110,
+    "nilai_asli": "110",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Hotel Berbintang",
+    "nilai": 540,
+    "nilai_asli": "540",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Hotel Berbintang",
+    "nilai": 12530,
+    "nilai_asli": "12530",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Hotel Berbintang",
+    "nilai": 24,
+    "nilai_asli": "24",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Hotel Berbintang",
+    "nilai": 151,
+    "nilai_asli": "151",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Hotel Berbintang",
+    "nilai": 114,
+    "nilai_asli": "114",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Hotel Berbintang",
+    "nilai": 89,
+    "nilai_asli": "89",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Hotel Berbintang",
+    "nilai": 103,
+    "nilai_asli": "103",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Hotel Berbintang",
+    "nilai": 20,
+    "nilai_asli": "20",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Hotel Berbintang",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Hotel Berbintang",
+    "nilai": 108,
+    "nilai_asli": "108",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Hotel Berbintang",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Hotel Berbintang",
+    "nilai": 207,
+    "nilai_asli": "207",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Hotel Berbintang",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Hotel Berbintang",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Hotel Berbintang",
+    "nilai": 149,
+    "nilai_asli": "149",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Hotel Berbintang",
+    "nilai": 74,
+    "nilai_asli": "74",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Hotel Berbintang",
+    "nilai": 84,
+    "nilai_asli": "84",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Hotel Berbintang",
+    "nilai": 28,
+    "nilai_asli": "28",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Hotel Berbintang",
+    "nilai": 98,
+    "nilai_asli": "98",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Hotel Berbintang",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Hotel Berbintang",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Hotel Berbintang",
+    "nilai": 111,
+    "nilai_asli": "111",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Hotel Berbintang",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Hotel Berbintang",
+    "nilai": 110,
+    "nilai_asli": "110",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Hotel Berbintang",
+    "nilai": 540,
+    "nilai_asli": "540",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Hotel Berbintang",
+    "nilai": 12530,
+    "nilai_asli": "12530",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Hotel Berbintang",
+    "nilai": 24,
+    "nilai_asli": "24",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Hotel Berbintang",
+    "nilai": 151,
+    "nilai_asli": "151",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Hotel Berbintang",
+    "nilai": 114,
+    "nilai_asli": "114",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Hotel Berbintang",
+    "nilai": 89,
+    "nilai_asli": "89",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Hotel Berbintang",
+    "nilai": 103,
+    "nilai_asli": "103",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Hotel Berbintang",
+    "nilai": 20,
+    "nilai_asli": "20",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Hotel Berbintang",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Hotel Berbintang",
+    "nilai": 108,
+    "nilai_asli": "108",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Hotel Berbintang",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Hotel Berbintang",
+    "nilai": 207,
+    "nilai_asli": "207",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Hotel Berbintang",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Hotel Berbintang",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Hotel Berbintang",
+    "nilai": 149,
+    "nilai_asli": "149",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Hotel Berbintang",
+    "nilai": 74,
+    "nilai_asli": "74",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Hotel Berbintang",
+    "nilai": 84,
+    "nilai_asli": "84",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Hotel Berbintang",
+    "nilai": 28,
+    "nilai_asli": "28",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Hotel Berbintang",
+    "nilai": 98,
+    "nilai_asli": "98",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Hotel Berbintang",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Hotel Berbintang",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Hotel Berbintang",
+    "nilai": 111,
+    "nilai_asli": "111",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Hotel Berbintang",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Hotel Berbintang",
+    "nilai": 110,
+    "nilai_asli": "110",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Hotel Berbintang",
+    "nilai": 540,
+    "nilai_asli": "540",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Hotel Berbintang",
+    "nilai": 12530,
+    "nilai_asli": "12530",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Hotel Berbintang",
+    "nilai": 24,
+    "nilai_asli": "24",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Hotel Berbintang",
+    "nilai": 151,
+    "nilai_asli": "151",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Hotel Berbintang",
+    "nilai": 114,
+    "nilai_asli": "114",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Hotel Berbintang",
+    "nilai": 89,
+    "nilai_asli": "89",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Hotel Berbintang",
+    "nilai": 103,
+    "nilai_asli": "103",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Hotel Berbintang",
+    "nilai": 20,
+    "nilai_asli": "20",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Hotel Berbintang",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Hotel Berbintang",
+    "nilai": 108,
+    "nilai_asli": "108",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Hotel Berbintang",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Hotel Berbintang",
+    "nilai": 207,
+    "nilai_asli": "207",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Hotel Berbintang",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Hotel Berbintang",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Hotel Berbintang",
+    "nilai": 149,
+    "nilai_asli": "149",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Hotel Berbintang",
+    "nilai": 74,
+    "nilai_asli": "74",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Hotel Berbintang",
+    "nilai": 84,
+    "nilai_asli": "84",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Hotel Berbintang",
+    "nilai": 28,
+    "nilai_asli": "28",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Hotel Berbintang",
+    "nilai": 98,
+    "nilai_asli": "98",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Hotel Berbintang",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Hotel Berbintang",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Hotel Berbintang",
+    "nilai": 111,
+    "nilai_asli": "111",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Hotel Berbintang",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Hotel Berbintang",
+    "nilai": 110,
+    "nilai_asli": "110",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Hotel Berbintang",
+    "nilai": 540,
+    "nilai_asli": "540",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Hotel Berbintang",
+    "nilai": 12530,
+    "nilai_asli": "12530",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Hotel Berbintang",
+    "nilai": 24,
+    "nilai_asli": "24",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Hotel Berbintang",
+    "nilai": 151,
+    "nilai_asli": "151",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Hotel Berbintang",
+    "nilai": 114,
+    "nilai_asli": "114",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Hotel Berbintang",
+    "nilai": 89,
+    "nilai_asli": "89",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Hotel Berbintang",
+    "nilai": 103,
+    "nilai_asli": "103",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Hotel Berbintang",
+    "nilai": 20,
+    "nilai_asli": "20",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Hotel Berbintang",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Hotel Berbintang",
+    "nilai": 108,
+    "nilai_asli": "108",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Hotel Berbintang",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Hotel Berbintang",
+    "nilai": 207,
+    "nilai_asli": "207",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Hotel Berbintang",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Hotel Berbintang",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Hotel Berbintang",
+    "nilai": 149,
+    "nilai_asli": "149",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Hotel Berbintang",
+    "nilai": 74,
+    "nilai_asli": "74",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Hotel Berbintang",
+    "nilai": 84,
+    "nilai_asli": "84",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Hotel Berbintang",
+    "nilai": 28,
+    "nilai_asli": "28",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Hotel Berbintang",
+    "nilai": 98,
+    "nilai_asli": "98",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Hotel Berbintang",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Hotel Berbintang",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Hotel Berbintang",
+    "nilai": 111,
+    "nilai_asli": "111",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Hotel Berbintang",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Hotel Berbintang",
+    "nilai": 110,
+    "nilai_asli": "110",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Hotel Berbintang",
+    "nilai": 540,
+    "nilai_asli": "540",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Hotel Berbintang",
+    "nilai": 12530,
+    "nilai_asli": "12530",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Hotel Berbintang",
+    "nilai": 24,
+    "nilai_asli": "24",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Hotel Berbintang",
+    "nilai": 151,
+    "nilai_asli": "151",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Hotel Non Bintang",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  }
+]

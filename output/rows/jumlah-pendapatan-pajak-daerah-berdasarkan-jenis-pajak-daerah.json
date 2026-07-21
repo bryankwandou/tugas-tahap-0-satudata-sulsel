@@ -1,0 +1,322 @@
+[
+  {
+    "kategori": "Pajak Kendaraan Bermotor",
+    "variabel": "Berdasarkan Realisasi",
+    "nilai": 270418469919,
+    "nilai_asli": "270418469919",
+    "satuan": "Objek Pajak",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Bea Balik Nama Kendaraan Bermotor",
+    "variabel": "Berdasarkan Realisasi",
+    "nilai": 183879884063,
+    "nilai_asli": "183879884063",
+    "satuan": "Objek Pajak",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Pajak Bahan Bakar Kendaraan Bermotor",
+    "variabel": "Berdasarkan Realisasi",
+    "nilai": 146930817329,
+    "nilai_asli": "146930817329",
+    "satuan": "Objek Pajak",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Pajak Air Permukaan",
+    "variabel": "Berdasarkan Realisasi",
+    "nilai": 23380555930,
+    "nilai_asli": "23380555930",
+    "satuan": "Objek Pajak",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Pajak Rokok",
+    "variabel": "Berdasarkan Realisasi",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Objek Pajak",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Pajak Kendaraan Bermotor",
+    "variabel": "Berdasarkan Realisasi",
+    "nilai": 409592943495,
+    "nilai_asli": "409592943495",
+    "satuan": "Objek Pajak",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Bea Balik Nama Kendaraan Bermotor",
+    "variabel": "Berdasarkan Realisasi",
+    "nilai": 291399549058,
+    "nilai_asli": "291399549058",
+    "satuan": "Objek Pajak",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Pajak Bahan Bakar Kendaraan Bermotor",
+    "variabel": "Berdasarkan Realisasi",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Objek Pajak",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Pajak Air Permukaan",
+    "variabel": "Berdasarkan Realisasi",
+    "nilai": 23918740492.8,
+    "nilai_asli": "23918740492.8",
+    "satuan": "Objek Pajak",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Pajak Rokok",
+    "variabel": "Berdasarkan Realisasi",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Objek Pajak",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Pajak Kendaraan Bermotor",
+    "variabel": "Berdasarkan Realisasi",
+    "nilai": 387693421112,
+    "nilai_asli": "387693421112",
+    "satuan": "Objek Pajak",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Bea Balik Nama Kendaraan Bermotor",
+    "variabel": "Berdasarkan Realisasi",
+    "nilai": 201341633540,
+    "nilai_asli": "201341633540",
+    "satuan": "Objek Pajak",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Pajak Bahan Bakar Kendaraan Bermotor",
+    "variabel": "Berdasarkan Realisasi",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Objek Pajak",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Pajak Air Permukaan",
+    "variabel": "Berdasarkan Realisasi",
+    "nilai": 25925558711,
+    "nilai_asli": "25925558711",
+    "satuan": "Objek Pajak",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Pajak Rokok",
+    "variabel": "Berdasarkan Realisasi",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Objek Pajak",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Pajak Kendaraan Bermotor",
+    "variabel": "Berdasarkan Realisasi",
+    "nilai": 427351906578,
+    "nilai_asli": "427351906578",
+    "satuan": "Objek Pajak",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Bea Balik Nama Kendaraan Bermotor",
+    "variabel": "Berdasarkan Realisasi",
+    "nilai": 279814365328,
+    "nilai_asli": "279814365328",
+    "satuan": "Objek Pajak",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Pajak Bahan Bakar Kendaraan Bermotor",
+    "variabel": "Berdasarkan Realisasi",
+    "nilai": 266721142797,
+    "nilai_asli": "266721142797",
+    "satuan": "Objek Pajak",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Pajak Air Permukaan",
+    "variabel": "Berdasarkan Realisasi",
+    "nilai": 35237125618,
+    "nilai_asli": "35237125618",
+    "satuan": "Objek Pajak",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Pajak Rokok",
+    "variabel": "Berdasarkan Realisasi",
+    "nilai": 386678300926,
+    "nilai_asli": "386678300926",
+    "satuan": "Objek Pajak",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Pajak Kendaraan Bermotor",
+    "variabel": "Berdasarkan Realisasi",
+    "nilai": 446705244889,
+    "nilai_asli": "446705244889",
+    "satuan": "Objek Pajak",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Bea Balik Nama Kendaraan Bermotor",
+    "variabel": "Berdasarkan Realisasi",
+    "nilai": 287303217047,
+    "nilai_asli": "287303217047",
+    "satuan": "Objek Pajak",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Pajak Bahan Bakar Kendaraan Bermotor",
+    "variabel": "Berdasarkan Realisasi",
+    "nilai": 73351383577,
+    "nilai_asli": "73351383577",
+    "satuan": "Objek Pajak",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Pajak Air Permukaan",
+    "variabel": "Berdasarkan Realisasi",
+    "nilai": 46894848004.16,
+    "nilai_asli": "46894848004.16",
+    "satuan": "Objek Pajak",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Pajak Rokok",
+    "variabel": "Berdasarkan Realisasi",
+    "nilai": 107045187157,
+    "nilai_asli": "107045187157",
+    "satuan": "Objek Pajak",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Pajak Kendaraan Bermotor",
+    "variabel": "Berdasarkan Realisasi",
+    "nilai": 545152195205,
+    "nilai_asli": "545152195205",
+    "satuan": "Objek Pajak",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Bea Balik Nama Kendaraan Bermotor",
+    "variabel": "Berdasarkan Realisasi",
+    "nilai": 287293704329,
+    "nilai_asli": "287293704329",
+    "satuan": "Objek Pajak",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Pajak Bahan Bakar Kendaraan Bermotor",
+    "variabel": "Berdasarkan Realisasi",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Objek Pajak",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Pajak Air Permukaan",
+    "variabel": "Berdasarkan Realisasi",
+    "nilai": 50665621260,
+    "nilai_asli": "50665621260",
+    "satuan": "Objek Pajak",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Pajak Rokok",
+    "variabel": "Berdasarkan Realisasi",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Objek Pajak",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Pajak Kendaraan Bermotor",
+    "variabel": "Berdasarkan Realisasi",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Objek Pajak",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Bea Balik Nama Kendaraan Bermotor",
+    "variabel": "Berdasarkan Realisasi",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Objek Pajak",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Pajak Bahan Bakar Kendaraan Bermotor",
+    "variabel": "Berdasarkan Realisasi",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Objek Pajak",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Pajak Air Permukaan",
+    "variabel": "Berdasarkan Realisasi",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Objek Pajak",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Pajak Rokok",
+    "variabel": "Berdasarkan Realisasi",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Objek Pajak",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Pajak Kendaraan Bermotor",
+    "variabel": "Berdasarkan Realisasi",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Objek Pajak",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Bea Balik Nama Kendaraan Bermotor",
+    "variabel": "Berdasarkan Realisasi",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Objek Pajak",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Pajak Bahan Bakar Kendaraan Bermotor",
+    "variabel": "Berdasarkan Realisasi",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Objek Pajak",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Pajak Air Permukaan",
+    "variabel": "Berdasarkan Realisasi",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Objek Pajak",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Pajak Rokok",
+    "variabel": "Berdasarkan Realisasi",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Objek Pajak",
+    "tahun": 2025
+  }
+]

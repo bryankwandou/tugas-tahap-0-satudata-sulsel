@@ -1,0 +1,1730 @@
+[
+  {
+    "kode": "7301",
+    "variabel": "KABUPATEN KEPULAUAN SELAYAR",
+    "nilai": 12311096089,
+    "nilai_asli": "12311096089",
+    "satuan": "3672117341",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7302",
+    "variabel": "KABUPATEN BULUKUMBA",
+    "nilai": 89289923449,
+    "nilai_asli": "89289923449",
+    "satuan": "230478821439",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7303",
+    "variabel": "KABUPATEN BANTAENG",
+    "nilai": 8671334933,
+    "nilai_asli": "8671334933",
+    "satuan": "18385749986",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7304",
+    "variabel": "KABUPATEN JENEPONTO",
+    "nilai": 16826972458,
+    "nilai_asli": "16826972458",
+    "satuan": "170280360770",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7305",
+    "variabel": "KABUPATEN TAKALAR",
+    "nilai": 37435082089,
+    "nilai_asli": "37435082089",
+    "satuan": "56993597451",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7306",
+    "variabel": "KABUPATEN GOWA",
+    "nilai": 409930316179,
+    "nilai_asli": "409930316179",
+    "satuan": "167467356734",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7307",
+    "variabel": "KABUPATEN SINJAI",
+    "nilai": 8845230047,
+    "nilai_asli": "8845230047",
+    "satuan": "15202323463",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7309",
+    "variabel": "KABUPATEN MAROS",
+    "nilai": 254366572336,
+    "nilai_asli": "254366572336",
+    "satuan": "294127466737",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7310",
+    "variabel": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "nilai": 48507853930,
+    "nilai_asli": "48507853930",
+    "satuan": "54597503199",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7311",
+    "variabel": "KABUPATEN BARRU",
+    "nilai": 75364888519,
+    "nilai_asli": "75364888519",
+    "satuan": "47750897322",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7308",
+    "variabel": "KABUPATEN BONE",
+    "nilai": 245709218940,
+    "nilai_asli": "245709218940",
+    "satuan": "131868232507",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7312",
+    "variabel": "KABUPATEN SOPPENG",
+    "nilai": 19020792646,
+    "nilai_asli": "19020792646",
+    "satuan": "16616590827",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7313",
+    "variabel": "KABUPATEN WAJO",
+    "nilai": 16294567091,
+    "nilai_asli": "16294567091",
+    "satuan": "61552951630",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7314",
+    "variabel": "KABUPATEN SIDENRENG RAPPANG",
+    "nilai": 3161833700,
+    "nilai_asli": "3161833700",
+    "satuan": "9090840916",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7315",
+    "variabel": "KABUPATEN PINRANG",
+    "nilai": 6172771904,
+    "nilai_asli": "6172771904",
+    "satuan": "72522990994",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7316",
+    "variabel": "KABUPATEN ENREKANG",
+    "nilai": 7217883586,
+    "nilai_asli": "7217883586",
+    "satuan": "7020255548",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7317",
+    "variabel": "KABUPATEN LUWU",
+    "nilai": 85126884929,
+    "nilai_asli": "85126884929",
+    "satuan": "114739454916",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7318",
+    "variabel": "KABUPATEN TANA TORAJA",
+    "nilai": 19452433524,
+    "nilai_asli": "19452433524",
+    "satuan": "28244820549",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7322",
+    "variabel": "KABUPATEN LUWU UTARA",
+    "nilai": 22267870867,
+    "nilai_asli": "22267870867",
+    "satuan": "24968276003",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7324",
+    "variabel": "KABUPATEN LUWU TIMUR",
+    "nilai": 112998448658,
+    "nilai_asli": "112998448658",
+    "satuan": "127299505079",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7326",
+    "variabel": "KABUPATEN TORAJA UTARA",
+    "nilai": 5262656581,
+    "nilai_asli": "5262656581",
+    "satuan": "31540210043",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7371",
+    "variabel": "KOTA MAKASSAR",
+    "nilai": 789824858581,
+    "nilai_asli": "789824858581",
+    "satuan": "1898890468549",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7372",
+    "variabel": "KOTA PAREPARE",
+    "nilai": 47177646809,
+    "nilai_asli": "47177646809",
+    "satuan": "77003618793",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7373",
+    "variabel": "KOTA PALOPO",
+    "nilai": 79552565400,
+    "nilai_asli": "79552565400",
+    "satuan": "90111219541",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7301",
+    "variabel": "KABUPATEN KEPULAUAN SELAYAR",
+    "nilai": 12311096089,
+    "nilai_asli": "12311096089",
+    "satuan": "3672117341",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7302",
+    "variabel": "KABUPATEN BULUKUMBA",
+    "nilai": 89289923449,
+    "nilai_asli": "89289923449",
+    "satuan": "230478821439",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7303",
+    "variabel": "KABUPATEN BANTAENG",
+    "nilai": 8671334933,
+    "nilai_asli": "8671334933",
+    "satuan": "18385749986",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7304",
+    "variabel": "KABUPATEN JENEPONTO",
+    "nilai": 16826972458,
+    "nilai_asli": "16826972458",
+    "satuan": "170280360770",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7305",
+    "variabel": "KABUPATEN TAKALAR",
+    "nilai": 37435082089,
+    "nilai_asli": "37435082089",
+    "satuan": "56993597451",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7306",
+    "variabel": "KABUPATEN GOWA",
+    "nilai": 409930316179,
+    "nilai_asli": "409930316179",
+    "satuan": "167467356734",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7307",
+    "variabel": "KABUPATEN SINJAI",
+    "nilai": 8845230047,
+    "nilai_asli": "8845230047",
+    "satuan": "15202323463",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7309",
+    "variabel": "KABUPATEN MAROS",
+    "nilai": 254366572336,
+    "nilai_asli": "254366572336",
+    "satuan": "294127466737",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7310",
+    "variabel": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "nilai": 48507853930,
+    "nilai_asli": "48507853930",
+    "satuan": "54597503199",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7311",
+    "variabel": "KABUPATEN BARRU",
+    "nilai": 75364888519,
+    "nilai_asli": "75364888519",
+    "satuan": "47750897322",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7308",
+    "variabel": "KABUPATEN BONE",
+    "nilai": 245709218940,
+    "nilai_asli": "245709218940",
+    "satuan": "131868232507",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7312",
+    "variabel": "KABUPATEN SOPPENG",
+    "nilai": 19020792646,
+    "nilai_asli": "19020792646",
+    "satuan": "16616590827",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7313",
+    "variabel": "KABUPATEN WAJO",
+    "nilai": 16294567091,
+    "nilai_asli": "16294567091",
+    "satuan": "61552951630",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7314",
+    "variabel": "KABUPATEN SIDENRENG RAPPANG",
+    "nilai": 3161833700,
+    "nilai_asli": "3161833700",
+    "satuan": "9090840916",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7315",
+    "variabel": "KABUPATEN PINRANG",
+    "nilai": 6172771904,
+    "nilai_asli": "6172771904",
+    "satuan": "72522990994",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7316",
+    "variabel": "KABUPATEN ENREKANG",
+    "nilai": 7217883586,
+    "nilai_asli": "7217883586",
+    "satuan": "7020255548",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7317",
+    "variabel": "KABUPATEN LUWU",
+    "nilai": 85126884929,
+    "nilai_asli": "85126884929",
+    "satuan": "114739454916",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7318",
+    "variabel": "KABUPATEN TANA TORAJA",
+    "nilai": 19452433524,
+    "nilai_asli": "19452433524",
+    "satuan": "28244820549",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7322",
+    "variabel": "KABUPATEN LUWU UTARA",
+    "nilai": 22267870867,
+    "nilai_asli": "22267870867",
+    "satuan": "24968276003",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7324",
+    "variabel": "KABUPATEN LUWU TIMUR",
+    "nilai": 112998448658,
+    "nilai_asli": "112998448658",
+    "satuan": "127299505079",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7326",
+    "variabel": "KABUPATEN TORAJA UTARA",
+    "nilai": 5262656581,
+    "nilai_asli": "5262656581",
+    "satuan": "31540210043",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7371",
+    "variabel": "KOTA MAKASSAR",
+    "nilai": 789824858581,
+    "nilai_asli": "789824858581",
+    "satuan": "1898890468549",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7372",
+    "variabel": "KOTA PAREPARE",
+    "nilai": 47177646809,
+    "nilai_asli": "47177646809",
+    "satuan": "77003618793",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7373",
+    "variabel": "KOTA PALOPO",
+    "nilai": 79552565400,
+    "nilai_asli": "79552565400",
+    "satuan": "90111219541",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7301",
+    "variabel": "KABUPATEN KEPULAUAN SELAYAR",
+    "nilai": 12311096089,
+    "nilai_asli": "12311096089",
+    "satuan": "3672117341",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7302",
+    "variabel": "KABUPATEN BULUKUMBA",
+    "nilai": 89289923449,
+    "nilai_asli": "89289923449",
+    "satuan": "230478821439",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7303",
+    "variabel": "KABUPATEN BANTAENG",
+    "nilai": 8671334933,
+    "nilai_asli": "8671334933",
+    "satuan": "18385749986",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7304",
+    "variabel": "KABUPATEN JENEPONTO",
+    "nilai": 16826972458,
+    "nilai_asli": "16826972458",
+    "satuan": "170280360770",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7305",
+    "variabel": "KABUPATEN TAKALAR",
+    "nilai": 37435082089,
+    "nilai_asli": "37435082089",
+    "satuan": "56993597451",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7306",
+    "variabel": "KABUPATEN GOWA",
+    "nilai": 409930316179,
+    "nilai_asli": "409930316179",
+    "satuan": "167467356734",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7307",
+    "variabel": "KABUPATEN SINJAI",
+    "nilai": 8845230047,
+    "nilai_asli": "8845230047",
+    "satuan": "15202323463",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7309",
+    "variabel": "KABUPATEN MAROS",
+    "nilai": 254366572336,
+    "nilai_asli": "254366572336",
+    "satuan": "294127466737",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7310",
+    "variabel": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "nilai": 48507853930,
+    "nilai_asli": "48507853930",
+    "satuan": "54597503199",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7311",
+    "variabel": "KABUPATEN BARRU",
+    "nilai": 75364888519,
+    "nilai_asli": "75364888519",
+    "satuan": "47750897322",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7308",
+    "variabel": "KABUPATEN BONE",
+    "nilai": 245709218940,
+    "nilai_asli": "245709218940",
+    "satuan": "131868232507",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7312",
+    "variabel": "KABUPATEN SOPPENG",
+    "nilai": 19020792646,
+    "nilai_asli": "19020792646",
+    "satuan": "16616590827",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7313",
+    "variabel": "KABUPATEN WAJO",
+    "nilai": 16294567091,
+    "nilai_asli": "16294567091",
+    "satuan": "61552951630",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7314",
+    "variabel": "KABUPATEN SIDENRENG RAPPANG",
+    "nilai": 3161833700,
+    "nilai_asli": "3161833700",
+    "satuan": "9090840916",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7315",
+    "variabel": "KABUPATEN PINRANG",
+    "nilai": 6172771904,
+    "nilai_asli": "6172771904",
+    "satuan": "72522990994",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7316",
+    "variabel": "KABUPATEN ENREKANG",
+    "nilai": 7217883586,
+    "nilai_asli": "7217883586",
+    "satuan": "7020255548",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7317",
+    "variabel": "KABUPATEN LUWU",
+    "nilai": 85126884929,
+    "nilai_asli": "85126884929",
+    "satuan": "114739454916",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7318",
+    "variabel": "KABUPATEN TANA TORAJA",
+    "nilai": 19452433524,
+    "nilai_asli": "19452433524",
+    "satuan": "28244820549",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7322",
+    "variabel": "KABUPATEN LUWU UTARA",
+    "nilai": 22267870867,
+    "nilai_asli": "22267870867",
+    "satuan": "24968276003",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7324",
+    "variabel": "KABUPATEN LUWU TIMUR",
+    "nilai": 112998448658,
+    "nilai_asli": "112998448658",
+    "satuan": "127299505079",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7326",
+    "variabel": "KABUPATEN TORAJA UTARA",
+    "nilai": 5262656581,
+    "nilai_asli": "5262656581",
+    "satuan": "31540210043",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7371",
+    "variabel": "KOTA MAKASSAR",
+    "nilai": 789824858581,
+    "nilai_asli": "789824858581",
+    "satuan": "1898890468549",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7372",
+    "variabel": "KOTA PAREPARE",
+    "nilai": 47177646809,
+    "nilai_asli": "47177646809",
+    "satuan": "77003618793",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7373",
+    "variabel": "KOTA PALOPO",
+    "nilai": 79552565400,
+    "nilai_asli": "79552565400",
+    "satuan": "90111219541",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7301",
+    "variabel": "KABUPATEN KEPULAUAN SELAYAR",
+    "nilai": 12311096089,
+    "nilai_asli": "12311096089",
+    "satuan": "3672117341",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7302",
+    "variabel": "KABUPATEN BULUKUMBA",
+    "nilai": 89289923449,
+    "nilai_asli": "89289923449",
+    "satuan": "230478821439",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7303",
+    "variabel": "KABUPATEN BANTAENG",
+    "nilai": 8671334933,
+    "nilai_asli": "8671334933",
+    "satuan": "18385749986",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7304",
+    "variabel": "KABUPATEN JENEPONTO",
+    "nilai": 16826972458,
+    "nilai_asli": "16826972458",
+    "satuan": "170280360770",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7305",
+    "variabel": "KABUPATEN TAKALAR",
+    "nilai": 37435082089,
+    "nilai_asli": "37435082089",
+    "satuan": "56993597451",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7306",
+    "variabel": "KABUPATEN GOWA",
+    "nilai": 409930316179,
+    "nilai_asli": "409930316179",
+    "satuan": "167467356734",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7307",
+    "variabel": "KABUPATEN SINJAI",
+    "nilai": 8845230047,
+    "nilai_asli": "8845230047",
+    "satuan": "15202323463",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7309",
+    "variabel": "KABUPATEN MAROS",
+    "nilai": 254366572336,
+    "nilai_asli": "254366572336",
+    "satuan": "294127466737",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7310",
+    "variabel": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "nilai": 48507853930,
+    "nilai_asli": "48507853930",
+    "satuan": "54597503199",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7311",
+    "variabel": "KABUPATEN BARRU",
+    "nilai": 75364888519,
+    "nilai_asli": "75364888519",
+    "satuan": "47750897322",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7308",
+    "variabel": "KABUPATEN BONE",
+    "nilai": 245709218940,
+    "nilai_asli": "245709218940",
+    "satuan": "131868232507",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7312",
+    "variabel": "KABUPATEN SOPPENG",
+    "nilai": 19020792646,
+    "nilai_asli": "19020792646",
+    "satuan": "16616590827",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7313",
+    "variabel": "KABUPATEN WAJO",
+    "nilai": 16294567091,
+    "nilai_asli": "16294567091",
+    "satuan": "61552951630",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7314",
+    "variabel": "KABUPATEN SIDENRENG RAPPANG",
+    "nilai": 3161833700,
+    "nilai_asli": "3161833700",
+    "satuan": "9090840916",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7315",
+    "variabel": "KABUPATEN PINRANG",
+    "nilai": 6172771904,
+    "nilai_asli": "6172771904",
+    "satuan": "72522990994",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7316",
+    "variabel": "KABUPATEN ENREKANG",
+    "nilai": 7217883586,
+    "nilai_asli": "7217883586",
+    "satuan": "7020255548",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7317",
+    "variabel": "KABUPATEN LUWU",
+    "nilai": 85126884929,
+    "nilai_asli": "85126884929",
+    "satuan": "114739454916",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7318",
+    "variabel": "KABUPATEN TANA TORAJA",
+    "nilai": 19452433524,
+    "nilai_asli": "19452433524",
+    "satuan": "28244820549",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7322",
+    "variabel": "KABUPATEN LUWU UTARA",
+    "nilai": 22267870867,
+    "nilai_asli": "22267870867",
+    "satuan": "24968276003",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7324",
+    "variabel": "KABUPATEN LUWU TIMUR",
+    "nilai": 112998448658,
+    "nilai_asli": "112998448658",
+    "satuan": "127299505079",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7326",
+    "variabel": "KABUPATEN TORAJA UTARA",
+    "nilai": 5262656581,
+    "nilai_asli": "5262656581",
+    "satuan": "31540210043",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7371",
+    "variabel": "KOTA MAKASSAR",
+    "nilai": 789824858581,
+    "nilai_asli": "789824858581",
+    "satuan": "1898890468549",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7372",
+    "variabel": "KOTA PAREPARE",
+    "nilai": 47177646809,
+    "nilai_asli": "47177646809",
+    "satuan": "77003618793",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7373",
+    "variabel": "KOTA PALOPO",
+    "nilai": 79552565400,
+    "nilai_asli": "79552565400",
+    "satuan": "90111219541",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7301",
+    "variabel": "KABUPATEN KEPULAUAN SELAYAR",
+    "nilai": 12311096089,
+    "nilai_asli": "12311096089",
+    "satuan": "3672117341",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7302",
+    "variabel": "KABUPATEN BULUKUMBA",
+    "nilai": 89289923449,
+    "nilai_asli": "89289923449",
+    "satuan": "230478821439",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7303",
+    "variabel": "KABUPATEN BANTAENG",
+    "nilai": 8671334933,
+    "nilai_asli": "8671334933",
+    "satuan": "18385749986",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7304",
+    "variabel": "KABUPATEN JENEPONTO",
+    "nilai": 16826972458,
+    "nilai_asli": "16826972458",
+    "satuan": "170280360770",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7305",
+    "variabel": "KABUPATEN TAKALAR",
+    "nilai": 37435082089,
+    "nilai_asli": "37435082089",
+    "satuan": "56993597451",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7306",
+    "variabel": "KABUPATEN GOWA",
+    "nilai": 409930316179,
+    "nilai_asli": "409930316179",
+    "satuan": "167467356734",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7307",
+    "variabel": "KABUPATEN SINJAI",
+    "nilai": 8845230047,
+    "nilai_asli": "8845230047",
+    "satuan": "15202323463",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7309",
+    "variabel": "KABUPATEN MAROS",
+    "nilai": 254366572336,
+    "nilai_asli": "254366572336",
+    "satuan": "294127466737",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7310",
+    "variabel": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "nilai": 48507853930,
+    "nilai_asli": "48507853930",
+    "satuan": "54597503199",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7311",
+    "variabel": "KABUPATEN BARRU",
+    "nilai": 75364888519,
+    "nilai_asli": "75364888519",
+    "satuan": "47750897322",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7308",
+    "variabel": "KABUPATEN BONE",
+    "nilai": 245709218940,
+    "nilai_asli": "245709218940",
+    "satuan": "131868232507",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7312",
+    "variabel": "KABUPATEN SOPPENG",
+    "nilai": 19020792646,
+    "nilai_asli": "19020792646",
+    "satuan": "16616590827",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7313",
+    "variabel": "KABUPATEN WAJO",
+    "nilai": 16294567091,
+    "nilai_asli": "16294567091",
+    "satuan": "61552951630",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7314",
+    "variabel": "KABUPATEN SIDENRENG RAPPANG",
+    "nilai": 3161833700,
+    "nilai_asli": "3161833700",
+    "satuan": "9090840916",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7315",
+    "variabel": "KABUPATEN PINRANG",
+    "nilai": 6172771904,
+    "nilai_asli": "6172771904",
+    "satuan": "72522990994",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7316",
+    "variabel": "KABUPATEN ENREKANG",
+    "nilai": 7217883586,
+    "nilai_asli": "7217883586",
+    "satuan": "7020255548",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7317",
+    "variabel": "KABUPATEN LUWU",
+    "nilai": 85126884929,
+    "nilai_asli": "85126884929",
+    "satuan": "114739454916",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7318",
+    "variabel": "KABUPATEN TANA TORAJA",
+    "nilai": 19452433524,
+    "nilai_asli": "19452433524",
+    "satuan": "28244820549",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7322",
+    "variabel": "KABUPATEN LUWU UTARA",
+    "nilai": 22267870867,
+    "nilai_asli": "22267870867",
+    "satuan": "24968276003",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7324",
+    "variabel": "KABUPATEN LUWU TIMUR",
+    "nilai": 112998448658,
+    "nilai_asli": "112998448658",
+    "satuan": "127299505079",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7326",
+    "variabel": "KABUPATEN TORAJA UTARA",
+    "nilai": 5262656581,
+    "nilai_asli": "5262656581",
+    "satuan": "31540210043",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7371",
+    "variabel": "KOTA MAKASSAR",
+    "nilai": 789824858581,
+    "nilai_asli": "789824858581",
+    "satuan": "1898890468549",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7372",
+    "variabel": "KOTA PAREPARE",
+    "nilai": 47177646809,
+    "nilai_asli": "47177646809",
+    "satuan": "77003618793",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7373",
+    "variabel": "KOTA PALOPO",
+    "nilai": 79552565400,
+    "nilai_asli": "79552565400",
+    "satuan": "90111219541",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7301",
+    "variabel": "KABUPATEN KEPULAUAN SELAYAR",
+    "nilai": 12311096089,
+    "nilai_asli": "12311096089",
+    "satuan": "3672117341",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7302",
+    "variabel": "KABUPATEN BULUKUMBA",
+    "nilai": 89289923449,
+    "nilai_asli": "89289923449",
+    "satuan": "230478821439",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7303",
+    "variabel": "KABUPATEN BANTAENG",
+    "nilai": 8671334933,
+    "nilai_asli": "8671334933",
+    "satuan": "18385749986",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7304",
+    "variabel": "KABUPATEN JENEPONTO",
+    "nilai": 16826972458,
+    "nilai_asli": "16826972458",
+    "satuan": "170280360770",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7305",
+    "variabel": "KABUPATEN TAKALAR",
+    "nilai": 37435082089,
+    "nilai_asli": "37435082089",
+    "satuan": "56993597451",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7306",
+    "variabel": "KABUPATEN GOWA",
+    "nilai": 409930316179,
+    "nilai_asli": "409930316179",
+    "satuan": "167467356734",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7307",
+    "variabel": "KABUPATEN SINJAI",
+    "nilai": 8845230047,
+    "nilai_asli": "8845230047",
+    "satuan": "15202323463",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7309",
+    "variabel": "KABUPATEN MAROS",
+    "nilai": 254366572336,
+    "nilai_asli": "254366572336",
+    "satuan": "294127466737",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7310",
+    "variabel": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "nilai": 48507853930,
+    "nilai_asli": "48507853930",
+    "satuan": "54597503199",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7311",
+    "variabel": "KABUPATEN BARRU",
+    "nilai": 75364888519,
+    "nilai_asli": "75364888519",
+    "satuan": "47750897322",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7308",
+    "variabel": "KABUPATEN BONE",
+    "nilai": 245709218940,
+    "nilai_asli": "245709218940",
+    "satuan": "131868232507",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7312",
+    "variabel": "KABUPATEN SOPPENG",
+    "nilai": 19020792646,
+    "nilai_asli": "19020792646",
+    "satuan": "16616590827",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7313",
+    "variabel": "KABUPATEN WAJO",
+    "nilai": 16294567091,
+    "nilai_asli": "16294567091",
+    "satuan": "61552951630",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7314",
+    "variabel": "KABUPATEN SIDENRENG RAPPANG",
+    "nilai": 3161833700,
+    "nilai_asli": "3161833700",
+    "satuan": "9090840916",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7315",
+    "variabel": "KABUPATEN PINRANG",
+    "nilai": 6172771904,
+    "nilai_asli": "6172771904",
+    "satuan": "72522990994",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7316",
+    "variabel": "KABUPATEN ENREKANG",
+    "nilai": 7217883586,
+    "nilai_asli": "7217883586",
+    "satuan": "7020255548",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7317",
+    "variabel": "KABUPATEN LUWU",
+    "nilai": 85126884929,
+    "nilai_asli": "85126884929",
+    "satuan": "114739454916",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7318",
+    "variabel": "KABUPATEN TANA TORAJA",
+    "nilai": 19452433524,
+    "nilai_asli": "19452433524",
+    "satuan": "28244820549",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7322",
+    "variabel": "KABUPATEN LUWU UTARA",
+    "nilai": 22267870867,
+    "nilai_asli": "22267870867",
+    "satuan": "24968276003",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7324",
+    "variabel": "KABUPATEN LUWU TIMUR",
+    "nilai": 112998448658,
+    "nilai_asli": "112998448658",
+    "satuan": "127299505079",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7326",
+    "variabel": "KABUPATEN TORAJA UTARA",
+    "nilai": 5262656581,
+    "nilai_asli": "5262656581",
+    "satuan": "31540210043",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7371",
+    "variabel": "KOTA MAKASSAR",
+    "nilai": 789824858581,
+    "nilai_asli": "789824858581",
+    "satuan": "1898890468549",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7372",
+    "variabel": "KOTA PAREPARE",
+    "nilai": 47177646809,
+    "nilai_asli": "47177646809",
+    "satuan": "77003618793",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7373",
+    "variabel": "KOTA PALOPO",
+    "nilai": 79552565400,
+    "nilai_asli": "79552565400",
+    "satuan": "90111219541",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7301",
+    "variabel": "KABUPATEN KEPULAUAN SELAYAR",
+    "nilai": 12311096089,
+    "nilai_asli": "12311096089",
+    "satuan": "3672117341",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7302",
+    "variabel": "KABUPATEN BULUKUMBA",
+    "nilai": 89289923449,
+    "nilai_asli": "89289923449",
+    "satuan": "230478821439",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7303",
+    "variabel": "KABUPATEN BANTAENG",
+    "nilai": 8671334933,
+    "nilai_asli": "8671334933",
+    "satuan": "18385749986",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7304",
+    "variabel": "KABUPATEN JENEPONTO",
+    "nilai": 16826972458,
+    "nilai_asli": "16826972458",
+    "satuan": "170280360770",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7305",
+    "variabel": "KABUPATEN TAKALAR",
+    "nilai": 37435082089,
+    "nilai_asli": "37435082089",
+    "satuan": "56993597451",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7306",
+    "variabel": "KABUPATEN GOWA",
+    "nilai": 409930316179,
+    "nilai_asli": "409930316179",
+    "satuan": "167467356734",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7307",
+    "variabel": "KABUPATEN SINJAI",
+    "nilai": 8845230047,
+    "nilai_asli": "8845230047",
+    "satuan": "15202323463",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7309",
+    "variabel": "KABUPATEN MAROS",
+    "nilai": 254366572336,
+    "nilai_asli": "254366572336",
+    "satuan": "294127466737",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7310",
+    "variabel": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "nilai": 48507853930,
+    "nilai_asli": "48507853930",
+    "satuan": "54597503199",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7311",
+    "variabel": "KABUPATEN BARRU",
+    "nilai": 75364888519,
+    "nilai_asli": "75364888519",
+    "satuan": "47750897322",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7308",
+    "variabel": "KABUPATEN BONE",
+    "nilai": 245709218940,
+    "nilai_asli": "245709218940",
+    "satuan": "131868232507",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7312",
+    "variabel": "KABUPATEN SOPPENG",
+    "nilai": 19020792646,
+    "nilai_asli": "19020792646",
+    "satuan": "16616590827",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7313",
+    "variabel": "KABUPATEN WAJO",
+    "nilai": 16294567091,
+    "nilai_asli": "16294567091",
+    "satuan": "61552951630",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7314",
+    "variabel": "KABUPATEN SIDENRENG RAPPANG",
+    "nilai": 3161833700,
+    "nilai_asli": "3161833700",
+    "satuan": "9090840916",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7315",
+    "variabel": "KABUPATEN PINRANG",
+    "nilai": 6172771904,
+    "nilai_asli": "6172771904",
+    "satuan": "72522990994",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7316",
+    "variabel": "KABUPATEN ENREKANG",
+    "nilai": 7217883586,
+    "nilai_asli": "7217883586",
+    "satuan": "7020255548",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7317",
+    "variabel": "KABUPATEN LUWU",
+    "nilai": 85126884929,
+    "nilai_asli": "85126884929",
+    "satuan": "114739454916",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7318",
+    "variabel": "KABUPATEN TANA TORAJA",
+    "nilai": 19452433524,
+    "nilai_asli": "19452433524",
+    "satuan": "28244820549",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7322",
+    "variabel": "KABUPATEN LUWU UTARA",
+    "nilai": 22267870867,
+    "nilai_asli": "22267870867",
+    "satuan": "24968276003",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7324",
+    "variabel": "KABUPATEN LUWU TIMUR",
+    "nilai": 112998448658,
+    "nilai_asli": "112998448658",
+    "satuan": "127299505079",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7326",
+    "variabel": "KABUPATEN TORAJA UTARA",
+    "nilai": 5262656581,
+    "nilai_asli": "5262656581",
+    "satuan": "31540210043",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7371",
+    "variabel": "KOTA MAKASSAR",
+    "nilai": 789824858581,
+    "nilai_asli": "789824858581",
+    "satuan": "1898890468549",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7372",
+    "variabel": "KOTA PAREPARE",
+    "nilai": 47177646809,
+    "nilai_asli": "47177646809",
+    "satuan": "77003618793",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7373",
+    "variabel": "KOTA PALOPO",
+    "nilai": 79552565400,
+    "nilai_asli": "79552565400",
+    "satuan": "90111219541",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7301",
+    "variabel": "KABUPATEN KEPULAUAN SELAYAR",
+    "nilai": 12311096089,
+    "nilai_asli": "12311096089",
+    "satuan": "3672117341",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7302",
+    "variabel": "KABUPATEN BULUKUMBA",
+    "nilai": 89289923449,
+    "nilai_asli": "89289923449",
+    "satuan": "230478821439",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7303",
+    "variabel": "KABUPATEN BANTAENG",
+    "nilai": 8671334933,
+    "nilai_asli": "8671334933",
+    "satuan": "18385749986",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7304",
+    "variabel": "KABUPATEN JENEPONTO",
+    "nilai": 16826972458,
+    "nilai_asli": "16826972458",
+    "satuan": "170280360770",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7305",
+    "variabel": "KABUPATEN TAKALAR",
+    "nilai": 37435082089,
+    "nilai_asli": "37435082089",
+    "satuan": "56993597451",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7306",
+    "variabel": "KABUPATEN GOWA",
+    "nilai": 409930316179,
+    "nilai_asli": "409930316179",
+    "satuan": "167467356734",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7307",
+    "variabel": "KABUPATEN SINJAI",
+    "nilai": 8845230047,
+    "nilai_asli": "8845230047",
+    "satuan": "15202323463",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7309",
+    "variabel": "KABUPATEN MAROS",
+    "nilai": 254366572336,
+    "nilai_asli": "254366572336",
+    "satuan": "294127466737",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7310",
+    "variabel": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "nilai": 48507853930,
+    "nilai_asli": "48507853930",
+    "satuan": "54597503199",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7311",
+    "variabel": "KABUPATEN BARRU",
+    "nilai": 75364888519,
+    "nilai_asli": "75364888519",
+    "satuan": "47750897322",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7308",
+    "variabel": "KABUPATEN BONE",
+    "nilai": 245709218940,
+    "nilai_asli": "245709218940",
+    "satuan": "131868232507",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7312",
+    "variabel": "KABUPATEN SOPPENG",
+    "nilai": 19020792646,
+    "nilai_asli": "19020792646",
+    "satuan": "16616590827",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7313",
+    "variabel": "KABUPATEN WAJO",
+    "nilai": 16294567091,
+    "nilai_asli": "16294567091",
+    "satuan": "61552951630",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7314",
+    "variabel": "KABUPATEN SIDENRENG RAPPANG",
+    "nilai": 3161833700,
+    "nilai_asli": "3161833700",
+    "satuan": "9090840916",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7315",
+    "variabel": "KABUPATEN PINRANG",
+    "nilai": 6172771904,
+    "nilai_asli": "6172771904",
+    "satuan": "72522990994",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7316",
+    "variabel": "KABUPATEN ENREKANG",
+    "nilai": 7217883586,
+    "nilai_asli": "7217883586",
+    "satuan": "7020255548",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7317",
+    "variabel": "KABUPATEN LUWU",
+    "nilai": 85126884929,
+    "nilai_asli": "85126884929",
+    "satuan": "114739454916",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7318",
+    "variabel": "KABUPATEN TANA TORAJA",
+    "nilai": 19452433524,
+    "nilai_asli": "19452433524",
+    "satuan": "28244820549",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7322",
+    "variabel": "KABUPATEN LUWU UTARA",
+    "nilai": 22267870867,
+    "nilai_asli": "22267870867",
+    "satuan": "24968276003",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7324",
+    "variabel": "KABUPATEN LUWU TIMUR",
+    "nilai": 112998448658,
+    "nilai_asli": "112998448658",
+    "satuan": "127299505079",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7326",
+    "variabel": "KABUPATEN TORAJA UTARA",
+    "nilai": 5262656581,
+    "nilai_asli": "5262656581",
+    "satuan": "31540210043",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7371",
+    "variabel": "KOTA MAKASSAR",
+    "nilai": 789824858581,
+    "nilai_asli": "789824858581",
+    "satuan": "1898890468549",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7372",
+    "variabel": "KOTA PAREPARE",
+    "nilai": 47177646809,
+    "nilai_asli": "47177646809",
+    "satuan": "77003618793",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7373",
+    "variabel": "KOTA PALOPO",
+    "nilai": 79552565400,
+    "nilai_asli": "79552565400",
+    "satuan": "90111219541",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  }
+]

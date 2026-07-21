@@ -1,0 +1,1199 @@
+[
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Paotere Makassar",
+    "nilai": 90,
+    "nilai_asli": "90.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Bontobahari Maros",
+    "nilai": 25,
+    "nilai_asli": "25.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Maccini Baji Pangkep",
+    "nilai": 55,
+    "nilai_asli": "55.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Polejiwa Barru",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Sumpang Binangae Barru",
+    "nilai": 50,
+    "nilai_asli": "50.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Cempae Pare-pare",
+    "nilai": 70,
+    "nilai_asli": "70.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Lonrae Bone",
+    "nilai": 85,
+    "nilai_asli": "85.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Bonehalang Selayar",
+    "nilai": 55,
+    "nilai_asli": "55.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Ulo-Ulo Luwu",
+    "nilai": 30,
+    "nilai_asli": "30.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Balambang Luwu",
+    "nilai": 30,
+    "nilai_asli": "30.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Pontap Palopo",
+    "nilai": 85,
+    "nilai_asli": "85.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Lappa Sinjai",
+    "nilai": 85,
+    "nilai_asli": "85.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Kajang Bulukumba",
+    "nilai": 85,
+    "nilai_asli": "85.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Bontobahari Bulukumba",
+    "nilai": 85,
+    "nilai_asli": "85.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Birea Bantaeng",
+    "nilai": 70,
+    "nilai_asli": "70.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Tanrusampe (musiman) Jeneponto",
+    "nilai": 20,
+    "nilai_asli": "20.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Be'ba Takalar",
+    "nilai": 90,
+    "nilai_asli": "90.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Benteng Somba Opu Gowa",
+    "nilai": 15,
+    "nilai_asli": "15.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Ujung Lero Pinrang",
+    "nilai": 25,
+    "nilai_asli": "25.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Paotere Makassar",
+    "nilai": 90,
+    "nilai_asli": "90.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Bontobahari Maros",
+    "nilai": 25,
+    "nilai_asli": "25.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Maccini Baji Pangkep",
+    "nilai": 55,
+    "nilai_asli": "55.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Polejiwa Barru",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Sumpang Binangae Barru",
+    "nilai": 50,
+    "nilai_asli": "50.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Cempae Pare-pare",
+    "nilai": 70,
+    "nilai_asli": "70.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Lonrae Bone",
+    "nilai": 85,
+    "nilai_asli": "85.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Bonehalang Selayar",
+    "nilai": 55,
+    "nilai_asli": "55.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Ulo-Ulo Luwu",
+    "nilai": 30,
+    "nilai_asli": "30.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Balambang Luwu",
+    "nilai": 30,
+    "nilai_asli": "30.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Pontap Palopo",
+    "nilai": 85,
+    "nilai_asli": "85.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Lappa Sinjai",
+    "nilai": 85,
+    "nilai_asli": "85.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Kajang Bulukumba",
+    "nilai": 85,
+    "nilai_asli": "85.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Bontobahari Bulukumba",
+    "nilai": 85,
+    "nilai_asli": "85.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Birea Bantaeng",
+    "nilai": 70,
+    "nilai_asli": "70.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Tanrusampe (musiman) Jeneponto",
+    "nilai": 20,
+    "nilai_asli": "20.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Be'ba Takalar",
+    "nilai": 90,
+    "nilai_asli": "90.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Benteng Somba Opu Gowa",
+    "nilai": 15,
+    "nilai_asli": "15.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Ujung Lero Pinrang",
+    "nilai": 25,
+    "nilai_asli": "25.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Paotere Makassar",
+    "nilai": 90,
+    "nilai_asli": "90.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Bontobahari Maros",
+    "nilai": 25,
+    "nilai_asli": "25.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Maccini Baji Pangkep",
+    "nilai": 55,
+    "nilai_asli": "55.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Polejiwa Barru",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Sumpang Binangae Barru",
+    "nilai": 50,
+    "nilai_asli": "50.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Cempae Pare-pare",
+    "nilai": 70,
+    "nilai_asli": "70.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Lonrae Bone",
+    "nilai": 85,
+    "nilai_asli": "85.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Bonehalang Selayar",
+    "nilai": 55,
+    "nilai_asli": "55.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Ulo-Ulo Luwu",
+    "nilai": 30,
+    "nilai_asli": "30.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Balambang Luwu",
+    "nilai": 30,
+    "nilai_asli": "30.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Pontap Palopo",
+    "nilai": 85,
+    "nilai_asli": "85.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Lappa Sinjai",
+    "nilai": 85,
+    "nilai_asli": "85.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Kajang Bulukumba",
+    "nilai": 85,
+    "nilai_asli": "85.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Bontobahari Bulukumba",
+    "nilai": 85,
+    "nilai_asli": "85.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Birea Bantaeng",
+    "nilai": 70,
+    "nilai_asli": "70.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Tanrusampe (musiman) Jeneponto",
+    "nilai": 20,
+    "nilai_asli": "20.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Be'ba Takalar",
+    "nilai": 90,
+    "nilai_asli": "90.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Benteng Somba Opu Gowa",
+    "nilai": 15,
+    "nilai_asli": "15.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Ujung Lero Pinrang",
+    "nilai": 25,
+    "nilai_asli": "25.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Paotere Makassar",
+    "nilai": 90,
+    "nilai_asli": "90.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Bontobahari Maros",
+    "nilai": 25,
+    "nilai_asli": "25.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Maccini Baji Pangkep",
+    "nilai": 55,
+    "nilai_asli": "55.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Polejiwa Barru",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Sumpang Binangae Barru",
+    "nilai": 50,
+    "nilai_asli": "50.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Cempae Pare-pare",
+    "nilai": 70,
+    "nilai_asli": "70.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Lonrae Bone",
+    "nilai": 85,
+    "nilai_asli": "85.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Bonehalang Selayar",
+    "nilai": 55,
+    "nilai_asli": "55.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Ulo-Ulo Luwu",
+    "nilai": 30,
+    "nilai_asli": "30.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Balambang Luwu",
+    "nilai": 30,
+    "nilai_asli": "30.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Pontap Palopo",
+    "nilai": 85,
+    "nilai_asli": "85.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Lappa Sinjai",
+    "nilai": 85,
+    "nilai_asli": "85.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Kajang Bulukumba",
+    "nilai": 85,
+    "nilai_asli": "85.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Bontobahari Bulukumba",
+    "nilai": 85,
+    "nilai_asli": "85.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Birea Bantaeng",
+    "nilai": 70,
+    "nilai_asli": "70.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Tanrusampe (musiman) Jeneponto",
+    "nilai": 20,
+    "nilai_asli": "20.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Be'ba Takalar",
+    "nilai": 90,
+    "nilai_asli": "90.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Benteng Somba Opu Gowa",
+    "nilai": 15,
+    "nilai_asli": "15.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Ujung Lero Pinrang",
+    "nilai": 25,
+    "nilai_asli": "25.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Paotere Makassar",
+    "nilai": 90,
+    "nilai_asli": "90.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Bontobahari Maros",
+    "nilai": 25,
+    "nilai_asli": "25.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Maccini Baji Pangkep",
+    "nilai": 55,
+    "nilai_asli": "55.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Polejiwa Barru",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Sumpang Binangae Barru",
+    "nilai": 50,
+    "nilai_asli": "50.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Cempae Pare-pare",
+    "nilai": 70,
+    "nilai_asli": "70.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Lonrae Bone",
+    "nilai": 85,
+    "nilai_asli": "85.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Bonehalang Selayar",
+    "nilai": 55,
+    "nilai_asli": "55.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Ulo-Ulo Luwu",
+    "nilai": 30,
+    "nilai_asli": "30.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Balambang Luwu",
+    "nilai": 30,
+    "nilai_asli": "30.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Pontap Palopo",
+    "nilai": 85,
+    "nilai_asli": "85.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Lappa Sinjai",
+    "nilai": 85,
+    "nilai_asli": "85.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Kajang Bulukumba",
+    "nilai": 85,
+    "nilai_asli": "85.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Bontobahari Bulukumba",
+    "nilai": 85,
+    "nilai_asli": "85.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Birea Bantaeng",
+    "nilai": 70,
+    "nilai_asli": "70.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Tanrusampe (musiman) Jeneponto",
+    "nilai": 20,
+    "nilai_asli": "20.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Be'ba Takalar",
+    "nilai": 90,
+    "nilai_asli": "90.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Benteng Somba Opu Gowa",
+    "nilai": 15,
+    "nilai_asli": "15.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Ujung Lero Pinrang",
+    "nilai": 25,
+    "nilai_asli": "25.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Paotere Makassar",
+    "nilai": 90,
+    "nilai_asli": "90.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Bontobahari Maros",
+    "nilai": 25,
+    "nilai_asli": "25.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Maccini Baji Pangkep",
+    "nilai": 55,
+    "nilai_asli": "55.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Polejiwa Barru",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Sumpang Binangae Barru",
+    "nilai": 50,
+    "nilai_asli": "50.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Cempae Pare-pare",
+    "nilai": 70,
+    "nilai_asli": "70.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Lonrae Bone",
+    "nilai": 85,
+    "nilai_asli": "85.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Bonehalang Selayar",
+    "nilai": 55,
+    "nilai_asli": "55.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Ulo-Ulo Luwu",
+    "nilai": 30,
+    "nilai_asli": "30.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Balambang Luwu",
+    "nilai": 30,
+    "nilai_asli": "30.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Pontap Palopo",
+    "nilai": 85,
+    "nilai_asli": "85.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Lappa Sinjai",
+    "nilai": 85,
+    "nilai_asli": "85.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Kajang Bulukumba",
+    "nilai": 85,
+    "nilai_asli": "85.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Bontobahari Bulukumba",
+    "nilai": 85,
+    "nilai_asli": "85.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Birea Bantaeng",
+    "nilai": 70,
+    "nilai_asli": "70.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Tanrusampe (musiman) Jeneponto",
+    "nilai": 20,
+    "nilai_asli": "20.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Be'ba Takalar",
+    "nilai": 90,
+    "nilai_asli": "90.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Benteng Somba Opu Gowa",
+    "nilai": 15,
+    "nilai_asli": "15.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Ujung Lero Pinrang",
+    "nilai": 25,
+    "nilai_asli": "25.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Paotere Makassar",
+    "nilai": 90,
+    "nilai_asli": "90.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Bontobahari Maros",
+    "nilai": 25,
+    "nilai_asli": "25.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Maccini Baji Pangkep",
+    "nilai": 55,
+    "nilai_asli": "55.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Polejiwa Barru",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Sumpang Binangae Barru",
+    "nilai": 50,
+    "nilai_asli": "50.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Cempae Pare-pare",
+    "nilai": 70,
+    "nilai_asli": "70.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Lonrae Bone",
+    "nilai": 85,
+    "nilai_asli": "85.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Bonehalang Selayar",
+    "nilai": 55,
+    "nilai_asli": "55.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Ulo-Ulo Luwu",
+    "nilai": 30,
+    "nilai_asli": "30.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Balambang Luwu",
+    "nilai": 30,
+    "nilai_asli": "30.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Pontap Palopo",
+    "nilai": 85,
+    "nilai_asli": "85.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Lappa Sinjai",
+    "nilai": 85,
+    "nilai_asli": "85.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Kajang Bulukumba",
+    "nilai": 85,
+    "nilai_asli": "85.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Bontobahari Bulukumba",
+    "nilai": 85,
+    "nilai_asli": "85.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Birea Bantaeng",
+    "nilai": 70,
+    "nilai_asli": "70.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Tanrusampe (musiman) Jeneponto",
+    "nilai": 20,
+    "nilai_asli": "20.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Be'ba Takalar",
+    "nilai": 90,
+    "nilai_asli": "90.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Benteng Somba Opu Gowa",
+    "nilai": 15,
+    "nilai_asli": "15.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pelabuhan Perikanan Ujung Lero Pinrang",
+    "nilai": 25,
+    "nilai_asli": "25.0",
+    "satuan": "%",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  }
+]

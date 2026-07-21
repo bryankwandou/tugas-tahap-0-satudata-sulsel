@@ -1,0 +1,8066 @@
+[
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Budi Daya Laut",
+    "nilai": 158,
+    "nilai_asli": "158.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Tambak",
+    "nilai": 408.7,
+    "nilai_asli": "408.7",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Kolam",
+    "nilai": 0.15,
+    "nilai_asli": "0.15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0.5,
+    "nilai_asli": "0.5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Sawah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Budi Daya Laut",
+    "nilai": 7085,
+    "nilai_asli": "7085.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Tambak",
+    "nilai": 3799.6,
+    "nilai_asli": "3799.6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Kolam",
+    "nilai": 128.3,
+    "nilai_asli": "128.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Sawah",
+    "nilai": 127.5,
+    "nilai_asli": "127.5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Budi Daya Laut",
+    "nilai": 3824,
+    "nilai_asli": "3824.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Tambak",
+    "nilai": 23.3,
+    "nilai_asli": "23.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Kolam",
+    "nilai": 109.8,
+    "nilai_asli": "109.8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Sawah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Budi Daya Laut",
+    "nilai": 3352.3,
+    "nilai_asli": "3352.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Tambak",
+    "nilai": 2303.2,
+    "nilai_asli": "2303.2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Kolam",
+    "nilai": 0.6,
+    "nilai_asli": "0.6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 10,
+    "nilai_asli": "0.010",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Sawah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Budi Daya Laut",
+    "nilai": 3265.8,
+    "nilai_asli": "3265.8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Tambak",
+    "nilai": 4139.1,
+    "nilai_asli": "4139.1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Kolam",
+    "nilai": 35,
+    "nilai_asli": "35.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0.45,
+    "nilai_asli": "0.45",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Sawah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Budi Daya Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Tambak",
+    "nilai": 121,
+    "nilai_asli": "121.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Kolam",
+    "nilai": 211.3,
+    "nilai_asli": "211.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0.3,
+    "nilai_asli": "0.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Sawah",
+    "nilai": 349.8,
+    "nilai_asli": "349.8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Budi Daya Laut",
+    "nilai": 425.3,
+    "nilai_asli": "425.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Tambak",
+    "nilai": 560.2,
+    "nilai_asli": "560.2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Kolam",
+    "nilai": 97.6,
+    "nilai_asli": "97.6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Sawah",
+    "nilai": 307.9,
+    "nilai_asli": "307.9",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Budi Daya Laut",
+    "nilai": 1.9,
+    "nilai_asli": "1.9",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Tambak",
+    "nilai": 9570.5,
+    "nilai_asli": "9570.5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Kolam",
+    "nilai": 50.6,
+    "nilai_asli": "50.6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0.01,
+    "nilai_asli": "0.01",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Sawah",
+    "nilai": 30.7,
+    "nilai_asli": "30.7",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Budi Daya Laut",
+    "nilai": 3431,
+    "nilai_asli": "3431.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Tambak",
+    "nilai": 11015.5,
+    "nilai_asli": "11015.5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Kolam",
+    "nilai": 45.1,
+    "nilai_asli": "45.1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 65,
+    "nilai_asli": "0.065",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Sawah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Budi Daya Laut",
+    "nilai": 175,
+    "nilai_asli": "175.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Tambak",
+    "nilai": 2534.7,
+    "nilai_asli": "2534.7",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Kolam",
+    "nilai": 89,
+    "nilai_asli": "89.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Sawah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Budi Daya Laut",
+    "nilai": 2060.8,
+    "nilai_asli": "2060.8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Tambak",
+    "nilai": 12218.8,
+    "nilai_asli": "12218.8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Kolam",
+    "nilai": 363.1,
+    "nilai_asli": "363.1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 9,
+    "nilai_asli": "0.009",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Sawah",
+    "nilai": 701.4,
+    "nilai_asli": "701.4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Budi Daya Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Tambak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Kolam",
+    "nilai": 146.1,
+    "nilai_asli": "146.1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Sawah",
+    "nilai": 131,
+    "nilai_asli": "131.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Budi Daya Laut",
+    "nilai": 5577,
+    "nilai_asli": "5577.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Tambak",
+    "nilai": 13924,
+    "nilai_asli": "13924.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Kolam",
+    "nilai": 810,
+    "nilai_asli": "810.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Sawah",
+    "nilai": 15.3,
+    "nilai_asli": "15.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Budi Daya Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Tambak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Kolam",
+    "nilai": 526,
+    "nilai_asli": "526.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Sawah",
+    "nilai": 352.3,
+    "nilai_asli": "352.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Budi Daya Laut",
+    "nilai": 3020,
+    "nilai_asli": "3020.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Tambak",
+    "nilai": 10494.3,
+    "nilai_asli": "10494.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Kolam",
+    "nilai": 1974.4,
+    "nilai_asli": "1974.4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 2.5,
+    "nilai_asli": "2.5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Sawah",
+    "nilai": 144.2,
+    "nilai_asli": "144.2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Budi Daya Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Tambak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Kolam",
+    "nilai": 750.6,
+    "nilai_asli": "750.6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Sawah",
+    "nilai": 838.4,
+    "nilai_asli": "838.4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Budi Daya Laut",
+    "nilai": 5666.4,
+    "nilai_asli": "5666.4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Tambak",
+    "nilai": 12236.6,
+    "nilai_asli": "12236.6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Kolam",
+    "nilai": 79.5,
+    "nilai_asli": "79.5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Sawah",
+    "nilai": 2463.6,
+    "nilai_asli": "2463.6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Budi Daya Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Tambak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Kolam",
+    "nilai": 38,
+    "nilai_asli": "38.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Sawah",
+    "nilai": 1702,
+    "nilai_asli": "1702.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Budi Daya Laut",
+    "nilai": 836.9,
+    "nilai_asli": "836.9",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Tambak",
+    "nilai": 8345,
+    "nilai_asli": "8345.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Kolam",
+    "nilai": 1334,
+    "nilai_asli": "1334.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Sawah",
+    "nilai": 1302,
+    "nilai_asli": "1302.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Budi Daya Laut",
+    "nilai": 2057.9,
+    "nilai_asli": "2057.9",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Tambak",
+    "nilai": 13350.9,
+    "nilai_asli": "13350.9",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Kolam",
+    "nilai": 704,
+    "nilai_asli": "704.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Sawah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Budi Daya Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Tambak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Kolam",
+    "nilai": 57,
+    "nilai_asli": "57.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Sawah",
+    "nilai": 2403,
+    "nilai_asli": "2403.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Budi Daya Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Tambak",
+    "nilai": 776.4,
+    "nilai_asli": "776.4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Kolam",
+    "nilai": 17,
+    "nilai_asli": "17.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 4.2,
+    "nilai_asli": "4.2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Sawah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Budi Daya Laut",
+    "nilai": 1,
+    "nilai_asli": "1.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Tambak",
+    "nilai": 64,
+    "nilai_asli": "64.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Kolam",
+    "nilai": 0.5,
+    "nilai_asli": "0.5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Sawah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Budi Daya Laut",
+    "nilai": 503,
+    "nilai_asli": "503.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Tambak",
+    "nilai": 1564,
+    "nilai_asli": "1564.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Kolam",
+    "nilai": 48.4,
+    "nilai_asli": "48.4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Sawah",
+    "nilai": 374.3,
+    "nilai_asli": "374.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Budi Daya Laut",
+    "nilai": 158,
+    "nilai_asli": "158.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Tambak",
+    "nilai": 408.7,
+    "nilai_asli": "408.7",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Kolam",
+    "nilai": 0.15,
+    "nilai_asli": "0.15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0.5,
+    "nilai_asli": "0.5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Sawah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Budi Daya Laut",
+    "nilai": 7085,
+    "nilai_asli": "7085.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Tambak",
+    "nilai": 3799.6,
+    "nilai_asli": "3799.6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Kolam",
+    "nilai": 128.3,
+    "nilai_asli": "128.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Sawah",
+    "nilai": 127.5,
+    "nilai_asli": "127.5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Budi Daya Laut",
+    "nilai": 3824,
+    "nilai_asli": "3824.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Tambak",
+    "nilai": 23.3,
+    "nilai_asli": "23.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Kolam",
+    "nilai": 109.8,
+    "nilai_asli": "109.8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Sawah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Budi Daya Laut",
+    "nilai": 3352.3,
+    "nilai_asli": "3352.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Tambak",
+    "nilai": 2303.2,
+    "nilai_asli": "2303.2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Kolam",
+    "nilai": 0.6,
+    "nilai_asli": "0.6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 10,
+    "nilai_asli": "0.010",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Sawah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Budi Daya Laut",
+    "nilai": 3265.8,
+    "nilai_asli": "3265.8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Tambak",
+    "nilai": 4139.1,
+    "nilai_asli": "4139.1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Kolam",
+    "nilai": 35,
+    "nilai_asli": "35.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0.45,
+    "nilai_asli": "0.45",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Sawah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Budi Daya Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Tambak",
+    "nilai": 121,
+    "nilai_asli": "121.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Kolam",
+    "nilai": 211.3,
+    "nilai_asli": "211.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0.3,
+    "nilai_asli": "0.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Sawah",
+    "nilai": 349.8,
+    "nilai_asli": "349.8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Budi Daya Laut",
+    "nilai": 425.3,
+    "nilai_asli": "425.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Tambak",
+    "nilai": 560.2,
+    "nilai_asli": "560.2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Kolam",
+    "nilai": 97.6,
+    "nilai_asli": "97.6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Sawah",
+    "nilai": 307.9,
+    "nilai_asli": "307.9",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Budi Daya Laut",
+    "nilai": 1.9,
+    "nilai_asli": "1.9",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Tambak",
+    "nilai": 9570.5,
+    "nilai_asli": "9570.5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Kolam",
+    "nilai": 50.6,
+    "nilai_asli": "50.6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0.01,
+    "nilai_asli": "0.01",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Sawah",
+    "nilai": 30.7,
+    "nilai_asli": "30.7",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Budi Daya Laut",
+    "nilai": 3431,
+    "nilai_asli": "3431.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Tambak",
+    "nilai": 11015.5,
+    "nilai_asli": "11015.5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Kolam",
+    "nilai": 45.1,
+    "nilai_asli": "45.1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 65,
+    "nilai_asli": "0.065",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Sawah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Budi Daya Laut",
+    "nilai": 175,
+    "nilai_asli": "175.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Tambak",
+    "nilai": 2534.7,
+    "nilai_asli": "2534.7",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Kolam",
+    "nilai": 89,
+    "nilai_asli": "89.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Sawah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Budi Daya Laut",
+    "nilai": 2060.8,
+    "nilai_asli": "2060.8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Tambak",
+    "nilai": 12218.8,
+    "nilai_asli": "12218.8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Kolam",
+    "nilai": 363.1,
+    "nilai_asli": "363.1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 9,
+    "nilai_asli": "0.009",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Sawah",
+    "nilai": 701.4,
+    "nilai_asli": "701.4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Budi Daya Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Tambak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Kolam",
+    "nilai": 146.1,
+    "nilai_asli": "146.1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Sawah",
+    "nilai": 131,
+    "nilai_asli": "131.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Budi Daya Laut",
+    "nilai": 5577,
+    "nilai_asli": "5577.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Tambak",
+    "nilai": 13924,
+    "nilai_asli": "13924.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Kolam",
+    "nilai": 810,
+    "nilai_asli": "810.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Sawah",
+    "nilai": 15.3,
+    "nilai_asli": "15.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Budi Daya Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Tambak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Kolam",
+    "nilai": 526,
+    "nilai_asli": "526.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Sawah",
+    "nilai": 352.3,
+    "nilai_asli": "352.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Budi Daya Laut",
+    "nilai": 3020,
+    "nilai_asli": "3020.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Tambak",
+    "nilai": 10494.3,
+    "nilai_asli": "10494.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Kolam",
+    "nilai": 1974.4,
+    "nilai_asli": "1974.4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 2.5,
+    "nilai_asli": "2.5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Sawah",
+    "nilai": 144.2,
+    "nilai_asli": "144.2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Budi Daya Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Tambak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Kolam",
+    "nilai": 750.6,
+    "nilai_asli": "750.6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Sawah",
+    "nilai": 838.4,
+    "nilai_asli": "838.4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Budi Daya Laut",
+    "nilai": 5666.4,
+    "nilai_asli": "5666.4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Tambak",
+    "nilai": 12236.6,
+    "nilai_asli": "12236.6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Kolam",
+    "nilai": 79.5,
+    "nilai_asli": "79.5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Sawah",
+    "nilai": 2463.6,
+    "nilai_asli": "2463.6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Budi Daya Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Tambak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Kolam",
+    "nilai": 38,
+    "nilai_asli": "38.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Sawah",
+    "nilai": 1702,
+    "nilai_asli": "1702.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Budi Daya Laut",
+    "nilai": 836.9,
+    "nilai_asli": "836.9",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Tambak",
+    "nilai": 8345,
+    "nilai_asli": "8345.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Kolam",
+    "nilai": 1334,
+    "nilai_asli": "1334.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Sawah",
+    "nilai": 1302,
+    "nilai_asli": "1302.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Budi Daya Laut",
+    "nilai": 2057.9,
+    "nilai_asli": "2057.9",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Tambak",
+    "nilai": 13350.9,
+    "nilai_asli": "13350.9",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Kolam",
+    "nilai": 704,
+    "nilai_asli": "704.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Sawah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Budi Daya Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Tambak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Kolam",
+    "nilai": 57,
+    "nilai_asli": "57.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Sawah",
+    "nilai": 2403,
+    "nilai_asli": "2403.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Budi Daya Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Tambak",
+    "nilai": 776.4,
+    "nilai_asli": "776.4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Kolam",
+    "nilai": 17,
+    "nilai_asli": "17.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 4.2,
+    "nilai_asli": "4.2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Sawah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Budi Daya Laut",
+    "nilai": 1,
+    "nilai_asli": "1.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Tambak",
+    "nilai": 64,
+    "nilai_asli": "64.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Kolam",
+    "nilai": 0.5,
+    "nilai_asli": "0.5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Sawah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Budi Daya Laut",
+    "nilai": 503,
+    "nilai_asli": "503.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Tambak",
+    "nilai": 1564,
+    "nilai_asli": "1564.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Kolam",
+    "nilai": 48.4,
+    "nilai_asli": "48.4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Sawah",
+    "nilai": 374.3,
+    "nilai_asli": "374.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Budi Daya Laut",
+    "nilai": 158,
+    "nilai_asli": "158.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Tambak",
+    "nilai": 408.7,
+    "nilai_asli": "408.7",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Kolam",
+    "nilai": 0.15,
+    "nilai_asli": "0.15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0.5,
+    "nilai_asli": "0.5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Sawah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Budi Daya Laut",
+    "nilai": 7085,
+    "nilai_asli": "7085.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Tambak",
+    "nilai": 3799.6,
+    "nilai_asli": "3799.6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Kolam",
+    "nilai": 128.3,
+    "nilai_asli": "128.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Sawah",
+    "nilai": 127.5,
+    "nilai_asli": "127.5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Budi Daya Laut",
+    "nilai": 3824,
+    "nilai_asli": "3824.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Tambak",
+    "nilai": 23.3,
+    "nilai_asli": "23.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Kolam",
+    "nilai": 109.8,
+    "nilai_asli": "109.8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Sawah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Budi Daya Laut",
+    "nilai": 3352.3,
+    "nilai_asli": "3352.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Tambak",
+    "nilai": 2303.2,
+    "nilai_asli": "2303.2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Kolam",
+    "nilai": 0.6,
+    "nilai_asli": "0.6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 10,
+    "nilai_asli": "0.010",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Sawah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Budi Daya Laut",
+    "nilai": 3265.8,
+    "nilai_asli": "3265.8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Tambak",
+    "nilai": 4139.1,
+    "nilai_asli": "4139.1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Kolam",
+    "nilai": 35,
+    "nilai_asli": "35.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0.45,
+    "nilai_asli": "0.45",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Sawah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Budi Daya Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Tambak",
+    "nilai": 121,
+    "nilai_asli": "121.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Kolam",
+    "nilai": 211.3,
+    "nilai_asli": "211.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0.3,
+    "nilai_asli": "0.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Sawah",
+    "nilai": 349.8,
+    "nilai_asli": "349.8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Budi Daya Laut",
+    "nilai": 425.3,
+    "nilai_asli": "425.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Tambak",
+    "nilai": 560.2,
+    "nilai_asli": "560.2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Kolam",
+    "nilai": 97.6,
+    "nilai_asli": "97.6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Sawah",
+    "nilai": 307.9,
+    "nilai_asli": "307.9",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Budi Daya Laut",
+    "nilai": 1.9,
+    "nilai_asli": "1.9",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Tambak",
+    "nilai": 9570.5,
+    "nilai_asli": "9570.5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Kolam",
+    "nilai": 50.6,
+    "nilai_asli": "50.6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0.01,
+    "nilai_asli": "0.01",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Sawah",
+    "nilai": 30.7,
+    "nilai_asli": "30.7",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Budi Daya Laut",
+    "nilai": 3431,
+    "nilai_asli": "3431.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Tambak",
+    "nilai": 11015.5,
+    "nilai_asli": "11015.5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Kolam",
+    "nilai": 45.1,
+    "nilai_asli": "45.1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 65,
+    "nilai_asli": "0.065",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Sawah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Budi Daya Laut",
+    "nilai": 175,
+    "nilai_asli": "175.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Tambak",
+    "nilai": 2534.7,
+    "nilai_asli": "2534.7",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Kolam",
+    "nilai": 89,
+    "nilai_asli": "89.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Sawah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Budi Daya Laut",
+    "nilai": 2060.8,
+    "nilai_asli": "2060.8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Tambak",
+    "nilai": 12218.8,
+    "nilai_asli": "12218.8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Kolam",
+    "nilai": 363.1,
+    "nilai_asli": "363.1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 9,
+    "nilai_asli": "0.009",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Sawah",
+    "nilai": 701.4,
+    "nilai_asli": "701.4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Budi Daya Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Tambak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Kolam",
+    "nilai": 146.1,
+    "nilai_asli": "146.1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Sawah",
+    "nilai": 131,
+    "nilai_asli": "131.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Budi Daya Laut",
+    "nilai": 5577,
+    "nilai_asli": "5577.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Tambak",
+    "nilai": 13924,
+    "nilai_asli": "13924.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Kolam",
+    "nilai": 810,
+    "nilai_asli": "810.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Sawah",
+    "nilai": 15.3,
+    "nilai_asli": "15.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Budi Daya Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Tambak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Kolam",
+    "nilai": 526,
+    "nilai_asli": "526.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Sawah",
+    "nilai": 352.3,
+    "nilai_asli": "352.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Budi Daya Laut",
+    "nilai": 3020,
+    "nilai_asli": "3020.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Tambak",
+    "nilai": 10494.3,
+    "nilai_asli": "10494.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Kolam",
+    "nilai": 1974.4,
+    "nilai_asli": "1974.4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 2.5,
+    "nilai_asli": "2.5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Sawah",
+    "nilai": 144.2,
+    "nilai_asli": "144.2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Budi Daya Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Tambak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Kolam",
+    "nilai": 750.6,
+    "nilai_asli": "750.6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Sawah",
+    "nilai": 838.4,
+    "nilai_asli": "838.4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Budi Daya Laut",
+    "nilai": 5666.4,
+    "nilai_asli": "5666.4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Tambak",
+    "nilai": 12236.6,
+    "nilai_asli": "12236.6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Kolam",
+    "nilai": 79.5,
+    "nilai_asli": "79.5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Sawah",
+    "nilai": 2463.6,
+    "nilai_asli": "2463.6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Budi Daya Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Tambak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Kolam",
+    "nilai": 38,
+    "nilai_asli": "38.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Sawah",
+    "nilai": 1702,
+    "nilai_asli": "1702.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Budi Daya Laut",
+    "nilai": 836.9,
+    "nilai_asli": "836.9",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Tambak",
+    "nilai": 8345,
+    "nilai_asli": "8345.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Kolam",
+    "nilai": 1334,
+    "nilai_asli": "1334.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Sawah",
+    "nilai": 1302,
+    "nilai_asli": "1302.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Budi Daya Laut",
+    "nilai": 2057.9,
+    "nilai_asli": "2057.9",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Tambak",
+    "nilai": 13350.9,
+    "nilai_asli": "13350.9",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Kolam",
+    "nilai": 704,
+    "nilai_asli": "704.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Sawah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Budi Daya Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Tambak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Kolam",
+    "nilai": 57,
+    "nilai_asli": "57.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Sawah",
+    "nilai": 2403,
+    "nilai_asli": "2403.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Budi Daya Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Tambak",
+    "nilai": 776.4,
+    "nilai_asli": "776.4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Kolam",
+    "nilai": 17,
+    "nilai_asli": "17.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 4.2,
+    "nilai_asli": "4.2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Sawah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Budi Daya Laut",
+    "nilai": 1,
+    "nilai_asli": "1.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Tambak",
+    "nilai": 64,
+    "nilai_asli": "64.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Kolam",
+    "nilai": 0.5,
+    "nilai_asli": "0.5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Sawah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Budi Daya Laut",
+    "nilai": 503,
+    "nilai_asli": "503.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Tambak",
+    "nilai": 1564,
+    "nilai_asli": "1564.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Kolam",
+    "nilai": 48.4,
+    "nilai_asli": "48.4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Sawah",
+    "nilai": 374.3,
+    "nilai_asli": "374.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Budi Daya Laut",
+    "nilai": 158,
+    "nilai_asli": "158.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Tambak",
+    "nilai": 408.7,
+    "nilai_asli": "408.7",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Kolam",
+    "nilai": 0.15,
+    "nilai_asli": "0.15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0.5,
+    "nilai_asli": "0.5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Sawah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Budi Daya Laut",
+    "nilai": 7085,
+    "nilai_asli": "7085.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Tambak",
+    "nilai": 3799.6,
+    "nilai_asli": "3799.6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Kolam",
+    "nilai": 128.3,
+    "nilai_asli": "128.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Sawah",
+    "nilai": 127.5,
+    "nilai_asli": "127.5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Budi Daya Laut",
+    "nilai": 3824,
+    "nilai_asli": "3824.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Tambak",
+    "nilai": 23.3,
+    "nilai_asli": "23.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Kolam",
+    "nilai": 109.8,
+    "nilai_asli": "109.8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Sawah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Budi Daya Laut",
+    "nilai": 3352.3,
+    "nilai_asli": "3352.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Tambak",
+    "nilai": 2303.2,
+    "nilai_asli": "2303.2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Kolam",
+    "nilai": 0.6,
+    "nilai_asli": "0.6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 10,
+    "nilai_asli": "0.010",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Sawah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Budi Daya Laut",
+    "nilai": 3265.8,
+    "nilai_asli": "3265.8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Tambak",
+    "nilai": 4139.1,
+    "nilai_asli": "4139.1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Kolam",
+    "nilai": 35,
+    "nilai_asli": "35.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0.45,
+    "nilai_asli": "0.45",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Sawah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Budi Daya Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Tambak",
+    "nilai": 121,
+    "nilai_asli": "121.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Kolam",
+    "nilai": 211.3,
+    "nilai_asli": "211.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0.3,
+    "nilai_asli": "0.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Sawah",
+    "nilai": 349.8,
+    "nilai_asli": "349.8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Budi Daya Laut",
+    "nilai": 425.3,
+    "nilai_asli": "425.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Tambak",
+    "nilai": 560.2,
+    "nilai_asli": "560.2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Kolam",
+    "nilai": 97.6,
+    "nilai_asli": "97.6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Sawah",
+    "nilai": 307.9,
+    "nilai_asli": "307.9",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Budi Daya Laut",
+    "nilai": 1.9,
+    "nilai_asli": "1.9",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Tambak",
+    "nilai": 9570.5,
+    "nilai_asli": "9570.5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Kolam",
+    "nilai": 50.6,
+    "nilai_asli": "50.6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0.01,
+    "nilai_asli": "0.01",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Sawah",
+    "nilai": 30.7,
+    "nilai_asli": "30.7",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Budi Daya Laut",
+    "nilai": 3431,
+    "nilai_asli": "3431.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Tambak",
+    "nilai": 11015.5,
+    "nilai_asli": "11015.5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Kolam",
+    "nilai": 45.1,
+    "nilai_asli": "45.1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 65,
+    "nilai_asli": "0.065",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Sawah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Budi Daya Laut",
+    "nilai": 175,
+    "nilai_asli": "175.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Tambak",
+    "nilai": 2534.7,
+    "nilai_asli": "2534.7",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Kolam",
+    "nilai": 89,
+    "nilai_asli": "89.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Sawah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Budi Daya Laut",
+    "nilai": 2060.8,
+    "nilai_asli": "2060.8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Tambak",
+    "nilai": 12218.8,
+    "nilai_asli": "12218.8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Kolam",
+    "nilai": 363.1,
+    "nilai_asli": "363.1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 9,
+    "nilai_asli": "0.009",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Sawah",
+    "nilai": 701.4,
+    "nilai_asli": "701.4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Budi Daya Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Tambak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Kolam",
+    "nilai": 146.1,
+    "nilai_asli": "146.1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Sawah",
+    "nilai": 131,
+    "nilai_asli": "131.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Budi Daya Laut",
+    "nilai": 5577,
+    "nilai_asli": "5577.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Tambak",
+    "nilai": 13924,
+    "nilai_asli": "13924.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Kolam",
+    "nilai": 810,
+    "nilai_asli": "810.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Sawah",
+    "nilai": 15.3,
+    "nilai_asli": "15.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Budi Daya Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Tambak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Kolam",
+    "nilai": 526,
+    "nilai_asli": "526.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Sawah",
+    "nilai": 352.3,
+    "nilai_asli": "352.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Budi Daya Laut",
+    "nilai": 3020,
+    "nilai_asli": "3020.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Tambak",
+    "nilai": 10494.3,
+    "nilai_asli": "10494.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Kolam",
+    "nilai": 1974.4,
+    "nilai_asli": "1974.4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 2.5,
+    "nilai_asli": "2.5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Sawah",
+    "nilai": 144.2,
+    "nilai_asli": "144.2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Budi Daya Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Tambak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Kolam",
+    "nilai": 750.6,
+    "nilai_asli": "750.6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Sawah",
+    "nilai": 838.4,
+    "nilai_asli": "838.4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Budi Daya Laut",
+    "nilai": 5666.4,
+    "nilai_asli": "5666.4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Tambak",
+    "nilai": 12236.6,
+    "nilai_asli": "12236.6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Kolam",
+    "nilai": 79.5,
+    "nilai_asli": "79.5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Sawah",
+    "nilai": 2463.6,
+    "nilai_asli": "2463.6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Budi Daya Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Tambak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Kolam",
+    "nilai": 38,
+    "nilai_asli": "38.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Sawah",
+    "nilai": 1702,
+    "nilai_asli": "1702.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Budi Daya Laut",
+    "nilai": 836.9,
+    "nilai_asli": "836.9",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Tambak",
+    "nilai": 8345,
+    "nilai_asli": "8345.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Kolam",
+    "nilai": 1334,
+    "nilai_asli": "1334.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Sawah",
+    "nilai": 1302,
+    "nilai_asli": "1302.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Budi Daya Laut",
+    "nilai": 2057.9,
+    "nilai_asli": "2057.9",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Tambak",
+    "nilai": 13350.9,
+    "nilai_asli": "13350.9",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Kolam",
+    "nilai": 704,
+    "nilai_asli": "704.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Sawah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Budi Daya Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Tambak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Kolam",
+    "nilai": 57,
+    "nilai_asli": "57.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Sawah",
+    "nilai": 2403,
+    "nilai_asli": "2403.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Budi Daya Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Tambak",
+    "nilai": 776.4,
+    "nilai_asli": "776.4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Kolam",
+    "nilai": 17,
+    "nilai_asli": "17.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 4.2,
+    "nilai_asli": "4.2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Sawah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Budi Daya Laut",
+    "nilai": 1,
+    "nilai_asli": "1.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Tambak",
+    "nilai": 64,
+    "nilai_asli": "64.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Kolam",
+    "nilai": 0.5,
+    "nilai_asli": "0.5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Sawah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Budi Daya Laut",
+    "nilai": 503,
+    "nilai_asli": "503.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Tambak",
+    "nilai": 1564,
+    "nilai_asli": "1564.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Kolam",
+    "nilai": 48.4,
+    "nilai_asli": "48.4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Sawah",
+    "nilai": 374.3,
+    "nilai_asli": "374.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Budi Daya Laut",
+    "nilai": 158,
+    "nilai_asli": "158.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Tambak",
+    "nilai": 408.7,
+    "nilai_asli": "408.7",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Kolam",
+    "nilai": 0.15,
+    "nilai_asli": "0.15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0.5,
+    "nilai_asli": "0.5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Sawah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Budi Daya Laut",
+    "nilai": 7085,
+    "nilai_asli": "7085.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Tambak",
+    "nilai": 3799.6,
+    "nilai_asli": "3799.6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Kolam",
+    "nilai": 128.3,
+    "nilai_asli": "128.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Sawah",
+    "nilai": 127.5,
+    "nilai_asli": "127.5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Budi Daya Laut",
+    "nilai": 3824,
+    "nilai_asli": "3824.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Tambak",
+    "nilai": 23.3,
+    "nilai_asli": "23.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Kolam",
+    "nilai": 109.8,
+    "nilai_asli": "109.8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Sawah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Budi Daya Laut",
+    "nilai": 3352.3,
+    "nilai_asli": "3352.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Tambak",
+    "nilai": 2303.2,
+    "nilai_asli": "2303.2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Kolam",
+    "nilai": 0.6,
+    "nilai_asli": "0.6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 10,
+    "nilai_asli": "0.010",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Sawah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Budi Daya Laut",
+    "nilai": 3265.8,
+    "nilai_asli": "3265.8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Tambak",
+    "nilai": 4139.1,
+    "nilai_asli": "4139.1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Kolam",
+    "nilai": 35,
+    "nilai_asli": "35.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0.45,
+    "nilai_asli": "0.45",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Sawah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Budi Daya Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Tambak",
+    "nilai": 121,
+    "nilai_asli": "121.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Kolam",
+    "nilai": 211.3,
+    "nilai_asli": "211.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0.3,
+    "nilai_asli": "0.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Sawah",
+    "nilai": 349.8,
+    "nilai_asli": "349.8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Budi Daya Laut",
+    "nilai": 425.3,
+    "nilai_asli": "425.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Tambak",
+    "nilai": 560.2,
+    "nilai_asli": "560.2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Kolam",
+    "nilai": 97.6,
+    "nilai_asli": "97.6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Sawah",
+    "nilai": 307.9,
+    "nilai_asli": "307.9",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Budi Daya Laut",
+    "nilai": 1.9,
+    "nilai_asli": "1.9",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Tambak",
+    "nilai": 9570.5,
+    "nilai_asli": "9570.5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Kolam",
+    "nilai": 50.6,
+    "nilai_asli": "50.6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0.01,
+    "nilai_asli": "0.01",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Sawah",
+    "nilai": 30.7,
+    "nilai_asli": "30.7",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Budi Daya Laut",
+    "nilai": 3431,
+    "nilai_asli": "3431.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Tambak",
+    "nilai": 11015.5,
+    "nilai_asli": "11015.5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Kolam",
+    "nilai": 45.1,
+    "nilai_asli": "45.1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 65,
+    "nilai_asli": "0.065",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Sawah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Budi Daya Laut",
+    "nilai": 175,
+    "nilai_asli": "175.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Tambak",
+    "nilai": 2534.7,
+    "nilai_asli": "2534.7",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Kolam",
+    "nilai": 89,
+    "nilai_asli": "89.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Sawah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Budi Daya Laut",
+    "nilai": 2060.8,
+    "nilai_asli": "2060.8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Tambak",
+    "nilai": 12218.8,
+    "nilai_asli": "12218.8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Kolam",
+    "nilai": 363.1,
+    "nilai_asli": "363.1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 9,
+    "nilai_asli": "0.009",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Sawah",
+    "nilai": 701.4,
+    "nilai_asli": "701.4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Budi Daya Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Tambak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Kolam",
+    "nilai": 146.1,
+    "nilai_asli": "146.1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Sawah",
+    "nilai": 131,
+    "nilai_asli": "131.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Budi Daya Laut",
+    "nilai": 5577,
+    "nilai_asli": "5577.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Tambak",
+    "nilai": 13924,
+    "nilai_asli": "13924.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Kolam",
+    "nilai": 810,
+    "nilai_asli": "810.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Sawah",
+    "nilai": 15.3,
+    "nilai_asli": "15.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Budi Daya Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Tambak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Kolam",
+    "nilai": 526,
+    "nilai_asli": "526.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Sawah",
+    "nilai": 352.3,
+    "nilai_asli": "352.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Budi Daya Laut",
+    "nilai": 3020,
+    "nilai_asli": "3020.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Tambak",
+    "nilai": 10494.3,
+    "nilai_asli": "10494.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Kolam",
+    "nilai": 1974.4,
+    "nilai_asli": "1974.4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 2.5,
+    "nilai_asli": "2.5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Sawah",
+    "nilai": 144.2,
+    "nilai_asli": "144.2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Budi Daya Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Tambak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Kolam",
+    "nilai": 750.6,
+    "nilai_asli": "750.6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Sawah",
+    "nilai": 838.4,
+    "nilai_asli": "838.4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Budi Daya Laut",
+    "nilai": 5666.4,
+    "nilai_asli": "5666.4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Tambak",
+    "nilai": 12236.6,
+    "nilai_asli": "12236.6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Kolam",
+    "nilai": 79.5,
+    "nilai_asli": "79.5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Sawah",
+    "nilai": 2463.6,
+    "nilai_asli": "2463.6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Budi Daya Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Tambak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Kolam",
+    "nilai": 38,
+    "nilai_asli": "38.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Sawah",
+    "nilai": 1702,
+    "nilai_asli": "1702.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Budi Daya Laut",
+    "nilai": 836.9,
+    "nilai_asli": "836.9",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Tambak",
+    "nilai": 8345,
+    "nilai_asli": "8345.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Kolam",
+    "nilai": 1334,
+    "nilai_asli": "1334.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Sawah",
+    "nilai": 1302,
+    "nilai_asli": "1302.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Budi Daya Laut",
+    "nilai": 2057.9,
+    "nilai_asli": "2057.9",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Tambak",
+    "nilai": 13350.9,
+    "nilai_asli": "13350.9",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Kolam",
+    "nilai": 704,
+    "nilai_asli": "704.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Sawah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Budi Daya Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Tambak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Kolam",
+    "nilai": 57,
+    "nilai_asli": "57.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Sawah",
+    "nilai": 2403,
+    "nilai_asli": "2403.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Budi Daya Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Tambak",
+    "nilai": 776.4,
+    "nilai_asli": "776.4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Kolam",
+    "nilai": 17,
+    "nilai_asli": "17.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 4.2,
+    "nilai_asli": "4.2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Sawah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Budi Daya Laut",
+    "nilai": 1,
+    "nilai_asli": "1.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Tambak",
+    "nilai": 64,
+    "nilai_asli": "64.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Kolam",
+    "nilai": 0.5,
+    "nilai_asli": "0.5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Sawah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Budi Daya Laut",
+    "nilai": 503,
+    "nilai_asli": "503.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Tambak",
+    "nilai": 1564,
+    "nilai_asli": "1564.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Kolam",
+    "nilai": 48.4,
+    "nilai_asli": "48.4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Sawah",
+    "nilai": 374.3,
+    "nilai_asli": "374.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Budi Daya Laut",
+    "nilai": 158,
+    "nilai_asli": "158.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Tambak",
+    "nilai": 408.7,
+    "nilai_asli": "408.7",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Kolam",
+    "nilai": 0.15,
+    "nilai_asli": "0.15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0.5,
+    "nilai_asli": "0.5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Sawah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Budi Daya Laut",
+    "nilai": 7085,
+    "nilai_asli": "7085.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Tambak",
+    "nilai": 3799.6,
+    "nilai_asli": "3799.6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Kolam",
+    "nilai": 128.3,
+    "nilai_asli": "128.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Sawah",
+    "nilai": 127.5,
+    "nilai_asli": "127.5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Budi Daya Laut",
+    "nilai": 3824,
+    "nilai_asli": "3824.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Tambak",
+    "nilai": 23.3,
+    "nilai_asli": "23.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Kolam",
+    "nilai": 109.8,
+    "nilai_asli": "109.8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Sawah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Budi Daya Laut",
+    "nilai": 3352.3,
+    "nilai_asli": "3352.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Tambak",
+    "nilai": 2303.2,
+    "nilai_asli": "2303.2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Kolam",
+    "nilai": 0.6,
+    "nilai_asli": "0.6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 10,
+    "nilai_asli": "0.010",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Sawah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Budi Daya Laut",
+    "nilai": 3265.8,
+    "nilai_asli": "3265.8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Tambak",
+    "nilai": 4139.1,
+    "nilai_asli": "4139.1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Kolam",
+    "nilai": 35,
+    "nilai_asli": "35.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0.45,
+    "nilai_asli": "0.45",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Sawah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Budi Daya Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Tambak",
+    "nilai": 121,
+    "nilai_asli": "121.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Kolam",
+    "nilai": 211.3,
+    "nilai_asli": "211.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0.3,
+    "nilai_asli": "0.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Sawah",
+    "nilai": 349.8,
+    "nilai_asli": "349.8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Budi Daya Laut",
+    "nilai": 425.3,
+    "nilai_asli": "425.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Tambak",
+    "nilai": 560.2,
+    "nilai_asli": "560.2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Kolam",
+    "nilai": 97.6,
+    "nilai_asli": "97.6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Sawah",
+    "nilai": 307.9,
+    "nilai_asli": "307.9",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Budi Daya Laut",
+    "nilai": 1.9,
+    "nilai_asli": "1.9",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Tambak",
+    "nilai": 9570.5,
+    "nilai_asli": "9570.5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Kolam",
+    "nilai": 50.6,
+    "nilai_asli": "50.6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0.01,
+    "nilai_asli": "0.01",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Sawah",
+    "nilai": 30.7,
+    "nilai_asli": "30.7",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Budi Daya Laut",
+    "nilai": 3431,
+    "nilai_asli": "3431.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Tambak",
+    "nilai": 11015.5,
+    "nilai_asli": "11015.5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Kolam",
+    "nilai": 45.1,
+    "nilai_asli": "45.1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 65,
+    "nilai_asli": "0.065",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Sawah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Budi Daya Laut",
+    "nilai": 175,
+    "nilai_asli": "175.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Tambak",
+    "nilai": 2534.7,
+    "nilai_asli": "2534.7",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Kolam",
+    "nilai": 89,
+    "nilai_asli": "89.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Sawah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Budi Daya Laut",
+    "nilai": 2060.8,
+    "nilai_asli": "2060.8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Tambak",
+    "nilai": 12218.8,
+    "nilai_asli": "12218.8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Kolam",
+    "nilai": 363.1,
+    "nilai_asli": "363.1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 9,
+    "nilai_asli": "0.009",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Sawah",
+    "nilai": 701.4,
+    "nilai_asli": "701.4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Budi Daya Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Tambak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Kolam",
+    "nilai": 146.1,
+    "nilai_asli": "146.1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Sawah",
+    "nilai": 131,
+    "nilai_asli": "131.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Budi Daya Laut",
+    "nilai": 5577,
+    "nilai_asli": "5577.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Tambak",
+    "nilai": 13924,
+    "nilai_asli": "13924.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Kolam",
+    "nilai": 810,
+    "nilai_asli": "810.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Sawah",
+    "nilai": 15.3,
+    "nilai_asli": "15.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Budi Daya Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Tambak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Kolam",
+    "nilai": 526,
+    "nilai_asli": "526.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Sawah",
+    "nilai": 352.3,
+    "nilai_asli": "352.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Budi Daya Laut",
+    "nilai": 3020,
+    "nilai_asli": "3020.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Tambak",
+    "nilai": 10494.3,
+    "nilai_asli": "10494.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Kolam",
+    "nilai": 1974.4,
+    "nilai_asli": "1974.4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 2.5,
+    "nilai_asli": "2.5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Sawah",
+    "nilai": 144.2,
+    "nilai_asli": "144.2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Budi Daya Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Tambak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Kolam",
+    "nilai": 750.6,
+    "nilai_asli": "750.6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Sawah",
+    "nilai": 838.4,
+    "nilai_asli": "838.4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Budi Daya Laut",
+    "nilai": 5666.4,
+    "nilai_asli": "5666.4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Tambak",
+    "nilai": 12236.6,
+    "nilai_asli": "12236.6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Kolam",
+    "nilai": 79.5,
+    "nilai_asli": "79.5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Sawah",
+    "nilai": 2463.6,
+    "nilai_asli": "2463.6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Budi Daya Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Tambak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Kolam",
+    "nilai": 38,
+    "nilai_asli": "38.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Sawah",
+    "nilai": 1702,
+    "nilai_asli": "1702.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Budi Daya Laut",
+    "nilai": 836.9,
+    "nilai_asli": "836.9",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Tambak",
+    "nilai": 8345,
+    "nilai_asli": "8345.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Kolam",
+    "nilai": 1334,
+    "nilai_asli": "1334.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Sawah",
+    "nilai": 1302,
+    "nilai_asli": "1302.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Budi Daya Laut",
+    "nilai": 2057.9,
+    "nilai_asli": "2057.9",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Tambak",
+    "nilai": 13350.9,
+    "nilai_asli": "13350.9",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Kolam",
+    "nilai": 704,
+    "nilai_asli": "704.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Sawah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Budi Daya Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Tambak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Kolam",
+    "nilai": 57,
+    "nilai_asli": "57.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Sawah",
+    "nilai": 2403,
+    "nilai_asli": "2403.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Budi Daya Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Tambak",
+    "nilai": 776.4,
+    "nilai_asli": "776.4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Kolam",
+    "nilai": 17,
+    "nilai_asli": "17.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 4.2,
+    "nilai_asli": "4.2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Sawah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Budi Daya Laut",
+    "nilai": 1,
+    "nilai_asli": "1.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Tambak",
+    "nilai": 64,
+    "nilai_asli": "64.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Kolam",
+    "nilai": 0.5,
+    "nilai_asli": "0.5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Sawah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Budi Daya Laut",
+    "nilai": 503,
+    "nilai_asli": "503.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Tambak",
+    "nilai": 1564,
+    "nilai_asli": "1564.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Kolam",
+    "nilai": 48.4,
+    "nilai_asli": "48.4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Sawah",
+    "nilai": 374.3,
+    "nilai_asli": "374.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Budi Daya Laut",
+    "nilai": 158,
+    "nilai_asli": "158.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Tambak",
+    "nilai": 408.7,
+    "nilai_asli": "408.7",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Kolam",
+    "nilai": 0.15,
+    "nilai_asli": "0.15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0.5,
+    "nilai_asli": "0.5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Sawah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Budi Daya Laut",
+    "nilai": 7085,
+    "nilai_asli": "7085.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Tambak",
+    "nilai": 3799.6,
+    "nilai_asli": "3799.6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Kolam",
+    "nilai": 128.3,
+    "nilai_asli": "128.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Sawah",
+    "nilai": 127.5,
+    "nilai_asli": "127.5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Budi Daya Laut",
+    "nilai": 3824,
+    "nilai_asli": "3824.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Tambak",
+    "nilai": 23.3,
+    "nilai_asli": "23.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Kolam",
+    "nilai": 109.8,
+    "nilai_asli": "109.8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Sawah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Budi Daya Laut",
+    "nilai": 3352.3,
+    "nilai_asli": "3352.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Tambak",
+    "nilai": 2303.2,
+    "nilai_asli": "2303.2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Kolam",
+    "nilai": 0.6,
+    "nilai_asli": "0.6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 10,
+    "nilai_asli": "0.010",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Sawah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Budi Daya Laut",
+    "nilai": 3265.8,
+    "nilai_asli": "3265.8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Tambak",
+    "nilai": 4139.1,
+    "nilai_asli": "4139.1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Kolam",
+    "nilai": 35,
+    "nilai_asli": "35.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0.45,
+    "nilai_asli": "0.45",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Sawah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Budi Daya Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Tambak",
+    "nilai": 121,
+    "nilai_asli": "121.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Kolam",
+    "nilai": 211.3,
+    "nilai_asli": "211.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0.3,
+    "nilai_asli": "0.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Sawah",
+    "nilai": 349.8,
+    "nilai_asli": "349.8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Budi Daya Laut",
+    "nilai": 425.3,
+    "nilai_asli": "425.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Tambak",
+    "nilai": 560.2,
+    "nilai_asli": "560.2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Kolam",
+    "nilai": 97.6,
+    "nilai_asli": "97.6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Sawah",
+    "nilai": 307.9,
+    "nilai_asli": "307.9",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Budi Daya Laut",
+    "nilai": 1.9,
+    "nilai_asli": "1.9",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Tambak",
+    "nilai": 9570.5,
+    "nilai_asli": "9570.5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Kolam",
+    "nilai": 50.6,
+    "nilai_asli": "50.6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0.01,
+    "nilai_asli": "0.01",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Sawah",
+    "nilai": 30.7,
+    "nilai_asli": "30.7",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Budi Daya Laut",
+    "nilai": 3431,
+    "nilai_asli": "3431.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Tambak",
+    "nilai": 11015.5,
+    "nilai_asli": "11015.5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Kolam",
+    "nilai": 45.1,
+    "nilai_asli": "45.1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 65,
+    "nilai_asli": "0.065",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Sawah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Budi Daya Laut",
+    "nilai": 175,
+    "nilai_asli": "175.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Tambak",
+    "nilai": 2534.7,
+    "nilai_asli": "2534.7",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Kolam",
+    "nilai": 89,
+    "nilai_asli": "89.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Sawah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Budi Daya Laut",
+    "nilai": 2060.8,
+    "nilai_asli": "2060.8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Tambak",
+    "nilai": 12218.8,
+    "nilai_asli": "12218.8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Kolam",
+    "nilai": 363.1,
+    "nilai_asli": "363.1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 9,
+    "nilai_asli": "0.009",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Sawah",
+    "nilai": 701.4,
+    "nilai_asli": "701.4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Budi Daya Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Tambak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Kolam",
+    "nilai": 146.1,
+    "nilai_asli": "146.1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Sawah",
+    "nilai": 131,
+    "nilai_asli": "131.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Budi Daya Laut",
+    "nilai": 5577,
+    "nilai_asli": "5577.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Tambak",
+    "nilai": 13924,
+    "nilai_asli": "13924.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Kolam",
+    "nilai": 810,
+    "nilai_asli": "810.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Sawah",
+    "nilai": 15.3,
+    "nilai_asli": "15.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Budi Daya Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Tambak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Kolam",
+    "nilai": 526,
+    "nilai_asli": "526.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Sawah",
+    "nilai": 352.3,
+    "nilai_asli": "352.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Budi Daya Laut",
+    "nilai": 3020,
+    "nilai_asli": "3020.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Tambak",
+    "nilai": 10494.3,
+    "nilai_asli": "10494.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Kolam",
+    "nilai": 1974.4,
+    "nilai_asli": "1974.4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 2.5,
+    "nilai_asli": "2.5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Sawah",
+    "nilai": 144.2,
+    "nilai_asli": "144.2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Budi Daya Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Tambak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Kolam",
+    "nilai": 750.6,
+    "nilai_asli": "750.6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Sawah",
+    "nilai": 838.4,
+    "nilai_asli": "838.4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Budi Daya Laut",
+    "nilai": 5666.4,
+    "nilai_asli": "5666.4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Tambak",
+    "nilai": 12236.6,
+    "nilai_asli": "12236.6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Kolam",
+    "nilai": 79.5,
+    "nilai_asli": "79.5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Sawah",
+    "nilai": 2463.6,
+    "nilai_asli": "2463.6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Budi Daya Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Tambak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Kolam",
+    "nilai": 38,
+    "nilai_asli": "38.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Sawah",
+    "nilai": 1702,
+    "nilai_asli": "1702.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Budi Daya Laut",
+    "nilai": 836.9,
+    "nilai_asli": "836.9",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Tambak",
+    "nilai": 8345,
+    "nilai_asli": "8345.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Kolam",
+    "nilai": 1334,
+    "nilai_asli": "1334.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Sawah",
+    "nilai": 1302,
+    "nilai_asli": "1302.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Budi Daya Laut",
+    "nilai": 2057.9,
+    "nilai_asli": "2057.9",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Tambak",
+    "nilai": 13350.9,
+    "nilai_asli": "13350.9",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Kolam",
+    "nilai": 704,
+    "nilai_asli": "704.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Sawah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Budi Daya Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Tambak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Kolam",
+    "nilai": 57,
+    "nilai_asli": "57.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Sawah",
+    "nilai": 2403,
+    "nilai_asli": "2403.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Budi Daya Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Tambak",
+    "nilai": 776.4,
+    "nilai_asli": "776.4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Kolam",
+    "nilai": 17,
+    "nilai_asli": "17.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 4.2,
+    "nilai_asli": "4.2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Sawah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Budi Daya Laut",
+    "nilai": 1,
+    "nilai_asli": "1.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Tambak",
+    "nilai": 64,
+    "nilai_asli": "64.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Kolam",
+    "nilai": 0.5,
+    "nilai_asli": "0.5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Sawah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Budi Daya Laut",
+    "nilai": 503,
+    "nilai_asli": "503.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Tambak",
+    "nilai": 1564,
+    "nilai_asli": "1564.0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Kolam",
+    "nilai": 48.4,
+    "nilai_asli": "48.4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Keramba Jaring Apung (KJA) Tawar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Keramba Jaring Apung (KJA) Laut",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Sawah",
+    "nilai": 374.3,
+    "nilai_asli": "374.3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  }
+]

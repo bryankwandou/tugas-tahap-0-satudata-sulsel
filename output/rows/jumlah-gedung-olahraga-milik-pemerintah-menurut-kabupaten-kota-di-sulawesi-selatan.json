@@ -1,0 +1,3074 @@
+[
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Kondisi Layak",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Kondisi Layak",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Kondisi Layak",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Kondisi Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Kondisi Layak",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Kondisi Layak",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Kondisi Layak",
+    "nilai": 25,
+    "nilai_asli": "25",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Kondisi Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Kondisi Layak",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Kondisi Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Kondisi Layak",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Kondisi Layak",
+    "nilai": 17,
+    "nilai_asli": "17",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Kondisi Layak",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Kondisi Layak",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Kondisi Layak",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Kondisi Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Kondisi Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Kondisi Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Kondisi Layak",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Kondisi Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Kondisi Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Kondisi Layak",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Kondisi Layak",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Kondisi Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Kondisi Layak",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Kondisi Layak",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Kondisi Layak",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Kondisi Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Kondisi Layak",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Kondisi Layak",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Kondisi Layak",
+    "nilai": 25,
+    "nilai_asli": "25",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Kondisi Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Kondisi Layak",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Kondisi Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Kondisi Layak",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Kondisi Layak",
+    "nilai": 17,
+    "nilai_asli": "17",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Kondisi Layak",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Kondisi Layak",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Kondisi Layak",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Kondisi Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Kondisi Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Kondisi Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Kondisi Layak",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Kondisi Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Kondisi Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Kondisi Layak",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Kondisi Layak",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Kondisi Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Kondisi Layak",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Kondisi Layak",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Kondisi Layak",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Kondisi Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Kondisi Layak",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Kondisi Layak",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Kondisi Layak",
+    "nilai": 25,
+    "nilai_asli": "25",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Kondisi Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Kondisi Layak",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Kondisi Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Kondisi Layak",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Kondisi Layak",
+    "nilai": 17,
+    "nilai_asli": "17",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Kondisi Layak",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Kondisi Layak",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Kondisi Layak",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Kondisi Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Kondisi Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Kondisi Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Kondisi Layak",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Kondisi Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Kondisi Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Kondisi Layak",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Kondisi Layak",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Kondisi Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Kondisi Layak",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Kondisi Layak",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Kondisi Layak",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Kondisi Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Kondisi Layak",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Kondisi Layak",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Kondisi Layak",
+    "nilai": 25,
+    "nilai_asli": "25",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Kondisi Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Kondisi Layak",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Kondisi Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Kondisi Layak",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Kondisi Layak",
+    "nilai": 17,
+    "nilai_asli": "17",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Kondisi Layak",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Kondisi Layak",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Kondisi Layak",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Kondisi Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Kondisi Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Kondisi Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Kondisi Layak",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Kondisi Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Kondisi Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Kondisi Layak",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Kondisi Layak",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Kondisi Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Kondisi Layak",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Kondisi Layak",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Kondisi Layak",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Kondisi Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Kondisi Layak",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Kondisi Layak",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Kondisi Layak",
+    "nilai": 25,
+    "nilai_asli": "25",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Kondisi Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Kondisi Layak",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Kondisi Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Kondisi Layak",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Kondisi Layak",
+    "nilai": 17,
+    "nilai_asli": "17",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Kondisi Layak",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Kondisi Layak",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Kondisi Layak",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Kondisi Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Kondisi Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Kondisi Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Kondisi Layak",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Kondisi Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Kondisi Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Kondisi Layak",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Kondisi Layak",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Kondisi Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Kondisi Layak",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Kondisi Layak",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Kondisi Layak",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Kondisi Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Kondisi Layak",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Kondisi Layak",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Kondisi Layak",
+    "nilai": 25,
+    "nilai_asli": "25",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Kondisi Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Kondisi Layak",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Kondisi Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Kondisi Layak",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Kondisi Layak",
+    "nilai": 17,
+    "nilai_asli": "17",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Kondisi Layak",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Kondisi Layak",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Kondisi Layak",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Kondisi Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Kondisi Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Kondisi Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Kondisi Layak",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Kondisi Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Kondisi Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Kondisi Layak",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Kondisi Layak",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Kondisi Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Kondisi Layak",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Kondisi Layak",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Kondisi Layak",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Kondisi Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Kondisi Layak",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Kondisi Layak",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Kondisi Layak",
+    "nilai": 25,
+    "nilai_asli": "25",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Kondisi Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Kondisi Layak",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Kondisi Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Kondisi Layak",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Kondisi Layak",
+    "nilai": 17,
+    "nilai_asli": "17",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Kondisi Layak",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Kondisi Layak",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Kondisi Layak",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Kondisi Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Kondisi Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Kondisi Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Kondisi Layak",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Kondisi Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Kondisi Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Kondisi Layak",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Kondisi Layak",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Kondisi Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Kondisi Layak",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Kondisi Layak",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Kondisi Layak",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Kondisi Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Kondisi Layak",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Kondisi Layak",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Kondisi Layak",
+    "nilai": 25,
+    "nilai_asli": "25",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Kondisi Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Kondisi Layak",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Kondisi Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Kondisi Layak",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Kondisi Layak",
+    "nilai": 17,
+    "nilai_asli": "17",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Kondisi Layak",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Kondisi Layak",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Kondisi Layak",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Kondisi Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Kondisi Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Kondisi Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Kondisi Layak",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Kondisi Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Kondisi Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Kondisi Layak",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Kondisi Layak",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Kondisi Layak",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Kondisi Tidak Layak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  }
+]

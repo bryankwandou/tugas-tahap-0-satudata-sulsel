@@ -1,0 +1,533 @@
+[
+  {
+    "id": "100201",
+    "kunker": "100201",
+    "nama": "SEKRETARIAT DEWAN PERWAKILAN RAKYAT DAERAH",
+    "nama_asli": [
+      "SEKRETARIAT DEWAN PERWAKILAN RAKYAT DAERAH"
+    ],
+    "jumlah_dataset": 13
+  },
+  {
+    "id": "100301",
+    "kunker": "100301",
+    "nama": "INSPEKTORAT DAERAH",
+    "nama_asli": [
+      "INSPEKTORAT DAERAH"
+    ],
+    "jumlah_dataset": 2
+  },
+  {
+    "id": "100415",
+    "kunker": "100415",
+    "nama": "BIRO PEMERINTAHAN DAN OTONOMI DAERAH",
+    "nama_asli": [
+      "BIRO PEMERINTAHAN DAN OTONOMI DAERAH"
+    ],
+    "jumlah_dataset": 1
+  },
+  {
+    "id": "100416",
+    "kunker": "100416",
+    "nama": "BIRO KESEJAHTERAAN RAKYAT",
+    "nama_asli": [
+      "BIRO KESEJAHTERAAN RAKYAT"
+    ],
+    "jumlah_dataset": 4
+  },
+  {
+    "id": "100417",
+    "kunker": "100417",
+    "nama": "BIRO HUKUM",
+    "nama_asli": [
+      "BIRO HUKUM"
+    ],
+    "jumlah_dataset": 2
+  },
+  {
+    "id": "100419",
+    "kunker": "100419",
+    "nama": "BIRO PEREKONOMIAN DAN ADMINISTRASI PEMBANGUNAN",
+    "nama_asli": [
+      "BIRO PEREKONOMIAN DAN ADMINISTRASI PEMBANGUNAN"
+    ],
+    "jumlah_dataset": 2
+  },
+  {
+    "id": "100421",
+    "kunker": "100421",
+    "nama": "BIRO PENGADAAN BARANG/JASA",
+    "nama_asli": [
+      "BIRO PENGADAAN BARANG/JASA"
+    ],
+    "jumlah_dataset": 4
+  },
+  {
+    "id": "100423",
+    "kunker": "100423",
+    "nama": "BIRO ORGANISASI",
+    "nama_asli": [
+      "BIRO ORGANISASI"
+    ],
+    "jumlah_dataset": 2
+  },
+  {
+    "id": "100424",
+    "kunker": "100424",
+    "nama": "BIRO UMUM",
+    "nama_asli": [
+      "BIRO UMUM"
+    ],
+    "jumlah_dataset": 2
+  },
+  {
+    "id": "100425",
+    "kunker": "100425",
+    "nama": "BIRO ADMINISTRASI PIMPINAN",
+    "nama_asli": [
+      "BIRO ADMINISTRASI PIMPINAN"
+    ],
+    "jumlah_dataset": 2
+  },
+  {
+    "id": "102103",
+    "kunker": "102103",
+    "nama": "BADAN PENDAPATAN DAERAH",
+    "nama_asli": [
+      "BADAN PENDAPATAN DAERAH"
+    ],
+    "jumlah_dataset": 4
+  },
+  {
+    "id": "102104",
+    "kunker": "102104",
+    "nama": "BADAN KEPEGAWAIAN DAERAH",
+    "nama_asli": [
+      "BADAN KEPEGAWAIAN DAERAH"
+    ],
+    "jumlah_dataset": 16
+  },
+  {
+    "id": "102105",
+    "kunker": "102105",
+    "nama": "BADAN PENGEMBANGAN SUMBER DAYA MANUSIA",
+    "nama_asli": [
+      "BADAN PENGEMBANGAN SUMBER DAYA MANUSIA"
+    ],
+    "jumlah_dataset": 5
+  },
+  {
+    "id": "102107",
+    "kunker": "102107",
+    "nama": "BADAN KESATUAN BANGSA DAN POLITIK",
+    "nama_asli": [
+      "BADAN KESATUAN BANGSA DAN POLITIK"
+    ],
+    "jumlah_dataset": 1
+  },
+  {
+    "id": "102108",
+    "kunker": "102108",
+    "nama": "BADAN PENGHUBUNG DAERAH",
+    "nama_asli": [
+      "BADAN PENGHUBUNG DAERAH"
+    ],
+    "jumlah_dataset": 5
+  },
+  {
+    "id": "102119",
+    "kunker": "102119",
+    "nama": "BADAN PENANGGULANGAN BENCANA DAERAH",
+    "nama_asli": [
+      "BADAN PENANGGULANGAN BENCANA DAERAH"
+    ],
+    "jumlah_dataset": 4
+  },
+  {
+    "id": "102120",
+    "kunker": "102120",
+    "nama": "BADAN KEUANGAN DAN ASET DAERAH",
+    "nama_asli": [
+      "BADAN KEUANGAN DAN ASET DAERAH"
+    ],
+    "jumlah_dataset": 4
+  },
+  {
+    "id": "102121",
+    "kunker": "102121",
+    "nama": "BADAN PERENCANAAN PEMBANGUNAN,PENELITIAN DAN PENGEMBANGAN DAERAH",
+    "nama_asli": [
+      "BADAN PERENCANAAN PEMBANGUNAN, PENELITIAN DAN PENGEMBANGAN DAERAH"
+    ],
+    "jumlah_dataset": 2
+  },
+  {
+    "id": "102201",
+    "kunker": "102201",
+    "nama": "DINAS PENDIDIKAN",
+    "nama_asli": [
+      "DINAS PENDIDIKAN"
+    ],
+    "jumlah_dataset": 9
+  },
+  {
+    "id": "102202",
+    "kunker": "102202",
+    "nama": "DINAS KESEHATAN",
+    "nama_asli": [
+      "DINAS KESEHATAN"
+    ],
+    "jumlah_dataset": 17
+  },
+  {
+    "id": "102205",
+    "kunker": "102205",
+    "nama": "DINAS PERUMAHAN,KAWASAN PERMUKIMAN DAN PERTANAHAN",
+    "nama_asli": [
+      "DINAS PERUMAHAN, KAWASAN PERMUKIMAN DAN PERTANAHAN"
+    ],
+    "jumlah_dataset": 4
+  },
+  {
+    "id": "102206",
+    "kunker": "102206",
+    "nama": "SATUAN POLISI PAMONG PRAJA",
+    "nama_asli": [
+      "SATUAN POLISI PAMONG PRAJA"
+    ],
+    "jumlah_dataset": 9
+  },
+  {
+    "id": "102207",
+    "kunker": "102207",
+    "nama": "DINAS SOSIAL",
+    "nama_asli": [
+      "DINAS SOSIAL"
+    ],
+    "jumlah_dataset": 13
+  },
+  {
+    "id": "102211",
+    "kunker": "102211",
+    "nama": "DINAS PENGELOLAAN LINGKUNGAN HIDUP",
+    "nama_asli": [
+      "DINAS PENGELOLAAN LINGKUNGAN HIDUP"
+    ],
+    "jumlah_dataset": 0
+  },
+  {
+    "id": "102213",
+    "kunker": "102213",
+    "nama": "DINAS PERHUBUNGAN",
+    "nama_asli": [
+      "DINAS PERHUBUNGAN"
+    ],
+    "jumlah_dataset": 6
+  },
+  {
+    "id": "102216",
+    "kunker": "102216",
+    "nama": "DINAS PENANAMAN MODAL DAN PELAYANAN TERPADU SATU PINTU",
+    "nama_asli": [
+      "DINAS PENANAMAN MODAL DAN PELAYANAN TERPADU SATU PINTU"
+    ],
+    "jumlah_dataset": 5
+  },
+  {
+    "id": "102218",
+    "kunker": "102218",
+    "nama": "DINAS KEBUDAYAAN DAN KEPARIWISATAAN",
+    "nama_asli": [
+      "DINAS KEBUDAYAAN DAN KEPARIWISATAAN"
+    ],
+    "jumlah_dataset": 9
+  },
+  {
+    "id": "102220",
+    "kunker": "102220",
+    "nama": "DINAS KELAUTAN DAN PERIKANAN",
+    "nama_asli": [
+      "DINAS KELAUTAN DAN PERIKANAN"
+    ],
+    "jumlah_dataset": 26
+  },
+  {
+    "id": "102222",
+    "kunker": "102222",
+    "nama": "DINAS PETERNAKAN DAN KESEHATAN HEWAN",
+    "nama_asli": [
+      "DINAS PETERNAKAN DAN KESEHATAN HEWAN"
+    ],
+    "jumlah_dataset": 10
+  },
+  {
+    "id": "102223",
+    "kunker": "102223",
+    "nama": "DINAS KEHUTANAN",
+    "nama_asli": [
+      "DINAS KEHUTANAN"
+    ],
+    "jumlah_dataset": 0
+  },
+  {
+    "id": "102224",
+    "kunker": "102224",
+    "nama": "DINAS ENERGI DAN SUMBER DAYA MINERAL",
+    "nama_asli": [
+      "DINAS ENERGI DAN SUMBER DAYA MINERAL"
+    ],
+    "jumlah_dataset": 14
+  },
+  {
+    "id": "102231",
+    "kunker": "102231",
+    "nama": "DINAS PERINDUSTRIAN",
+    "nama_asli": [
+      "DINAS PERINDUSTRIAN"
+    ],
+    "jumlah_dataset": 0
+  },
+  {
+    "id": "102232",
+    "kunker": "102232",
+    "nama": "DINAS PEKERJAAN UMUM DAN TATA RUANG",
+    "nama_asli": [
+      "DINAS PEKERJAAN UMUM DAN TATA RUANG"
+    ],
+    "jumlah_dataset": 0
+  },
+  {
+    "id": "102233",
+    "kunker": "102233",
+    "nama": "DINAS PEMBERDAYAAN PEREMPUAN,PERLINDUNGAN ANAK,PENGENDALIAN PENDUDUK DAN KELUARGA BERENCANA",
+    "nama_asli": [
+      "DINAS PEMBERDAYAAN PEREMPUAN, PERLINDUNGAN ANAK, PENGENDALIAN PENDUDUK DAN KELUARGA BERENCANA"
+    ],
+    "jumlah_dataset": 8
+  },
+  {
+    "id": "102234",
+    "kunker": "102234",
+    "nama": "DINAS PERPUSTAKAAN DAN KEARSIPAN",
+    "nama_asli": [
+      "DINAS PERPUSTAKAAN DAN KEARSIPAN"
+    ],
+    "jumlah_dataset": 16
+  },
+  {
+    "id": "102235",
+    "kunker": "102235",
+    "nama": "DINAS KEPEMUDAAN DAN OLAHRAGA",
+    "nama_asli": [
+      "DINAS KEPEMUDAAN DAN OLAHRAGA"
+    ],
+    "jumlah_dataset": 9
+  },
+  {
+    "id": "102236",
+    "kunker": "102236",
+    "nama": "DINAS KOPERASI,USAHA KECIL DAN MENENGAH",
+    "nama_asli": [
+      "DINAS KOPERASI, USAHA KECIL DAN MENENGAH"
+    ],
+    "jumlah_dataset": 7
+  },
+  {
+    "id": "102237",
+    "kunker": "102237",
+    "nama": "DINAS TENAGA KERJA DAN TRANSMIGRASI",
+    "nama_asli": [
+      "DINAS TENAGA KERJA DAN TRANSMIGRASI"
+    ],
+    "jumlah_dataset": 4
+  },
+  {
+    "id": "102238",
+    "kunker": "102238",
+    "nama": "DINAS PERDAGANGAN",
+    "nama_asli": [
+      "DINAS PERDAGANGAN"
+    ],
+    "jumlah_dataset": 0
+  },
+  {
+    "id": "102239",
+    "kunker": "102239",
+    "nama": "DINAS TANAMAN PANGAN,HORTIKULTURA DAN PERKEBUNAN",
+    "nama_asli": [
+      "DINAS TANAMAN PANGAN, HORTIKULTURA DAN PERKEBUNAN"
+    ],
+    "jumlah_dataset": 14
+  },
+  {
+    "id": "102240",
+    "kunker": "102240",
+    "nama": "DINAS KEPENDUDUKAN DAN PENCATATAN SIPIL",
+    "nama_asli": [
+      "DINAS KEPENDUDUKAN DAN PENCATATAN SIPIL"
+    ],
+    "jumlah_dataset": 28
+  },
+  {
+    "id": "102241",
+    "kunker": "102241",
+    "nama": "DINAS KETAHANAN PANGAN",
+    "nama_asli": [
+      "DINAS KETAHANAN PANGAN"
+    ],
+    "jumlah_dataset": 6
+  },
+  {
+    "id": "102242",
+    "kunker": "102242",
+    "nama": "DINAS KOMUNIKASI,INFORMATIKA,STATISTIK,DAN PERSANDIAN",
+    "nama_asli": [
+      "DINAS KOMUNIKASI, INFORMATIKA, STATISTIK, DAN PERSANDIAN"
+    ],
+    "jumlah_dataset": 16
+  },
+  {
+    "id": "102243",
+    "kunker": "102243",
+    "nama": "DINAS PEMBERDAYAAN MASYARAKAT DAN DESA",
+    "nama_asli": [
+      "DINAS PEMBERDAYAAN MASYARAKAT DAN DESA"
+    ],
+    "jumlah_dataset": 5
+  },
+  {
+    "id": "102401",
+    "kunker": "102401",
+    "nama": "RUMAH SAKIT UMUM DAERAH LABUANG BAJI",
+    "nama_asli": [
+      "RUMAH SAKIT UMUM DAERAH LABUANG BAJI"
+    ],
+    "jumlah_dataset": 5
+  },
+  {
+    "id": "102405",
+    "kunker": "102405",
+    "nama": "RUMAH SAKIT UMUM DAERAH HAJI MAKASSAR",
+    "nama_asli": [
+      "RUMAH SAKIT UMUM DAERAH HAJI MAKASSAR"
+    ],
+    "jumlah_dataset": 5
+  },
+  {
+    "id": "102445",
+    "kunker": "102445",
+    "nama": "BADAN PUSAT STATISTIK",
+    "nama_asli": [
+      "BADAN PUSAT STATISTIK"
+    ],
+    "jumlah_dataset": 0
+  },
+  {
+    "id": "1022020800",
+    "kunker": "1022020800",
+    "nama": "UPT TRANSFUSI DARAH",
+    "nama_asli": [
+      "UPT TRANSFUSI DARAH"
+    ],
+    "jumlah_dataset": 4
+  },
+  {
+    "id": "1022020900",
+    "kunker": "1022020900",
+    "nama": "UPT LABORATORIUM DAN PELAYANAN KESEHATAN DAERAH",
+    "nama_asli": [
+      "UPT LABORATORIUM DAN PELAYANAN KESEHATAN DAERAH"
+    ],
+    "jumlah_dataset": 7
+  },
+  {
+    "id": "1022020700",
+    "kunker": "1022020700",
+    "nama": "UPT RS KHUSUS GIGI DAN MULUT",
+    "nama_asli": [
+      "UPT RS KHUSUS GIGI DAN MULUT"
+    ],
+    "jumlah_dataset": 4
+  },
+  {
+    "id": "1022021200",
+    "kunker": "1022021200",
+    "nama": "UPT RS KHUSUS DADI PROVINSI SULAWESI SELATAN",
+    "nama_asli": [
+      "UPT RS KHUSUS DADI PROV. SULSEL"
+    ],
+    "jumlah_dataset": 5
+  },
+  {
+    "id": "1022021300",
+    "kunker": "1022021300",
+    "nama": "UPT RSKD IBU DAN ANAK SITI FATIMAH PROVINSI SULAWESI SELATAN",
+    "nama_asli": [
+      "UPT RSKD IBU DAN ANAK SITI FATIMAH PROV. SULSEL"
+    ],
+    "jumlah_dataset": 5
+  },
+  {
+    "id": "1022021100",
+    "kunker": "1022021100",
+    "nama": "UPT RSKD IBU DAN ANAK PERTIWI PROVINSI SULAWESI SELATAN",
+    "nama_asli": [
+      "UPT RSKD IBU DAN ANAK PERTIWI PROV. SULSEL"
+    ],
+    "jumlah_dataset": 5
+  },
+  {
+    "id": "1022021000",
+    "kunker": "1022021000",
+    "nama": "UPT RSUD SAYANG RAKYAT PROVINSI SULAWESI SELATAN",
+    "nama_asli": [
+      "UPT RSUD SAYANG RAKYAT PROV. SULSEL"
+    ],
+    "jumlah_dataset": 5
+  },
+  {
+    "id": "102244",
+    "kunker": "102244",
+    "nama": "DINAS BINA MARGA DAN BINA KONSTRUKSI",
+    "nama_asli": [
+      "DINAS BINA MARGA DAN BINA KONSTRUKSI"
+    ],
+    "jumlah_dataset": 9
+  },
+  {
+    "id": "102245",
+    "kunker": "102245",
+    "nama": "DINAS SUMBER DAYA AIR,CIPTA KARYA DAN TATA RUANG",
+    "nama_asli": [
+      "DINAS SUMBER DAYA AIR, CIPTA KARYA DAN TATA RUANG"
+    ],
+    "jumlah_dataset": 17
+  },
+  {
+    "id": "102247",
+    "kunker": "102247",
+    "nama": "DINAS PERINDUSTRIAN DAN PERDAGANGAN",
+    "nama_asli": [
+      "DINAS PERINDUSTRIAN DAN PERDAGANGAN"
+    ],
+    "jumlah_dataset": 23
+  },
+  {
+    "id": "102246",
+    "kunker": "102246",
+    "nama": "DINAS LINGKUNGAN HIDUP DAN KEHUTANAN",
+    "nama_asli": [
+      "DINAS LINGKUNGAN HIDUP DAN KEHUTANAN"
+    ],
+    "jumlah_dataset": 12
+  },
+  {
+    "id": "2172187",
+    "kunker": "2172187",
+    "nama": "AVSGVASY",
+    "nama_asli": [
+      "avsgvasy"
+    ],
+    "jumlah_dataset": 0
+  }
+]

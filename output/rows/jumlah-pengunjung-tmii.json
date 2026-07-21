@@ -1,0 +1,258 @@
+[
+  {
+    "kode": null,
+    "variabel": "Pelajar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Orang",
+    "tahun": 2018
+  },
+  {
+    "kode": null,
+    "variabel": "Mahasiswa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Orang",
+    "tahun": 2018
+  },
+  {
+    "kode": null,
+    "variabel": "Tamu Lokal",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Orang",
+    "tahun": 2018
+  },
+  {
+    "kode": null,
+    "variabel": "Tamu Asing",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Orang",
+    "tahun": 2018
+  },
+  {
+    "kode": null,
+    "variabel": "Pelajar",
+    "nilai": 1727,
+    "nilai_asli": "1727",
+    "satuan": "Orang",
+    "tahun": 2019
+  },
+  {
+    "kode": null,
+    "variabel": "Mahasiswa",
+    "nilai": 280,
+    "nilai_asli": "280",
+    "satuan": "Orang",
+    "tahun": 2019
+  },
+  {
+    "kode": null,
+    "variabel": "Tamu Lokal",
+    "nilai": 2128,
+    "nilai_asli": "2128",
+    "satuan": "Orang",
+    "tahun": 2019
+  },
+  {
+    "kode": null,
+    "variabel": "Tamu Asing",
+    "nilai": 1926,
+    "nilai_asli": "1926",
+    "satuan": "Orang",
+    "tahun": 2019
+  },
+  {
+    "kode": null,
+    "variabel": "Pelajar",
+    "nilai": 554,
+    "nilai_asli": "554",
+    "satuan": "Orang",
+    "tahun": 2020
+  },
+  {
+    "kode": null,
+    "variabel": "Mahasiswa",
+    "nilai": 177,
+    "nilai_asli": "177",
+    "satuan": "Orang",
+    "tahun": 2020
+  },
+  {
+    "kode": null,
+    "variabel": "Tamu Lokal",
+    "nilai": 670,
+    "nilai_asli": "670",
+    "satuan": "Orang",
+    "tahun": 2020
+  },
+  {
+    "kode": null,
+    "variabel": "Tamu Asing",
+    "nilai": 369,
+    "nilai_asli": "369",
+    "satuan": "Orang",
+    "tahun": 2020
+  },
+  {
+    "kode": null,
+    "variabel": "Pelajar",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Orang",
+    "tahun": 2021
+  },
+  {
+    "kode": null,
+    "variabel": "Mahasiswa",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Orang",
+    "tahun": 2021
+  },
+  {
+    "kode": null,
+    "variabel": "Tamu Lokal",
+    "nilai": 656,
+    "nilai_asli": "656",
+    "satuan": "Orang",
+    "tahun": 2021
+  },
+  {
+    "kode": null,
+    "variabel": "Tamu Asing",
+    "nilai": 85,
+    "nilai_asli": "85",
+    "satuan": "Orang",
+    "tahun": 2021
+  },
+  {
+    "kode": null,
+    "variabel": "Pelajar",
+    "nilai": 235,
+    "nilai_asli": "235",
+    "satuan": "Orang",
+    "tahun": 2022
+  },
+  {
+    "kode": null,
+    "variabel": "Mahasiswa",
+    "nilai": 71,
+    "nilai_asli": "71",
+    "satuan": "Orang",
+    "tahun": 2022
+  },
+  {
+    "kode": null,
+    "variabel": "Tamu Lokal",
+    "nilai": 1643,
+    "nilai_asli": "1643",
+    "satuan": "Orang",
+    "tahun": 2022
+  },
+  {
+    "kode": null,
+    "variabel": "Tamu Asing",
+    "nilai": 1123,
+    "nilai_asli": "1123",
+    "satuan": "Orang",
+    "tahun": 2022
+  },
+  {
+    "kode": null,
+    "variabel": "Pelajar",
+    "nilai": 3251,
+    "nilai_asli": "3251",
+    "satuan": "Orang",
+    "tahun": 2023
+  },
+  {
+    "kode": null,
+    "variabel": "Mahasiswa",
+    "nilai": 261,
+    "nilai_asli": "261",
+    "satuan": "Orang",
+    "tahun": 2023
+  },
+  {
+    "kode": null,
+    "variabel": "Tamu Lokal",
+    "nilai": 1348,
+    "nilai_asli": "1348",
+    "satuan": "Orang",
+    "tahun": 2023
+  },
+  {
+    "kode": null,
+    "variabel": "Tamu Asing",
+    "nilai": 1367,
+    "nilai_asli": "1367",
+    "satuan": "Orang",
+    "tahun": 2023
+  },
+  {
+    "kode": null,
+    "variabel": "Pelajar",
+    "nilai": 4347,
+    "nilai_asli": "4347",
+    "satuan": "Orang",
+    "tahun": 2024
+  },
+  {
+    "kode": null,
+    "variabel": "Mahasiswa",
+    "nilai": 86,
+    "nilai_asli": "86",
+    "satuan": "Orang",
+    "tahun": 2024
+  },
+  {
+    "kode": null,
+    "variabel": "Tamu Lokal",
+    "nilai": 430,
+    "nilai_asli": "430",
+    "satuan": "Orang",
+    "tahun": 2024
+  },
+  {
+    "kode": null,
+    "variabel": "Tamu Asing",
+    "nilai": 1139,
+    "nilai_asli": "1139",
+    "satuan": "Orang",
+    "tahun": 2024
+  },
+  {
+    "kode": null,
+    "variabel": "Pelajar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Orang",
+    "tahun": 2025
+  },
+  {
+    "kode": null,
+    "variabel": "Mahasiswa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Orang",
+    "tahun": 2025
+  },
+  {
+    "kode": null,
+    "variabel": "Tamu Lokal",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Orang",
+    "tahun": 2025
+  },
+  {
+    "kode": null,
+    "variabel": "Tamu Asing",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Orang",
+    "tahun": 2025
+  }
+]

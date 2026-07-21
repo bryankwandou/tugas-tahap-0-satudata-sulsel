@@ -1,0 +1,2690 @@
+[
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Negeri",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Negeri",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Negeri",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Negeri",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Negeri",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Negeri",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Negeri",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Negeri",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Swasta",
+    "nilai": "-1",
+    "nilai_asli": "-1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Negeri",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Negeri",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Negeri",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Negeri",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Swasta",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Negeri",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Negeri",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Negeri",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Negeri",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Negeri",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Negeri",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Negeri",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Negeri",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Swasta",
+    "nilai": "-1",
+    "nilai_asli": "-1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Negeri",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Negeri",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Negeri",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Negeri",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Swasta",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Negeri",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Negeri",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Negeri",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Negeri",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Negeri",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Negeri",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Negeri",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Negeri",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Swasta",
+    "nilai": "-1",
+    "nilai_asli": "-1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Negeri",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Negeri",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Negeri",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Negeri",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Swasta",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Negeri",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Negeri",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Negeri",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Negeri",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Negeri",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Negeri",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Negeri",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Negeri",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Swasta",
+    "nilai": "-1",
+    "nilai_asli": "-1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Negeri",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Negeri",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Negeri",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Negeri",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Swasta",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Negeri",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Negeri",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Negeri",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Negeri",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Negeri",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Negeri",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Negeri",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Negeri",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Swasta",
+    "nilai": "-1",
+    "nilai_asli": "-1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Negeri",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Negeri",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Negeri",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Negeri",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Swasta",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Negeri",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Negeri",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Negeri",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Negeri",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Negeri",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Negeri",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Negeri",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Negeri",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Swasta",
+    "nilai": "-1",
+    "nilai_asli": "-1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Negeri",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Negeri",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Negeri",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Negeri",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Swasta",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Negeri",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Negeri",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Negeri",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Negeri",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Negeri",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Negeri",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Negeri",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Negeri",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Swasta",
+    "nilai": "-1",
+    "nilai_asli": "-1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Negeri",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Negeri",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Negeri",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Negeri",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Swasta",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Negeri",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Swasta",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  }
+]

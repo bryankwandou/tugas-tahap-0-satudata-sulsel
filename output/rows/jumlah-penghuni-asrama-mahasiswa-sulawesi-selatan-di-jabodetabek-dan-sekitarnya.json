@@ -1,0 +1,578 @@
+[
+  {
+    "kode": null,
+    "variabel": "Asrama Talang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Orang",
+    "tahun": 2018
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Bogor",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Orang",
+    "tahun": 2018
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Latimojong Bandung",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Orang",
+    "tahun": 2018
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Lontara Bandung",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Orang",
+    "tahun": 2018
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Sultan Semarang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Orang",
+    "tahun": 2018
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Sawerigading Yogyakarta",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Orang",
+    "tahun": 2018
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Latimojong Yogyakarta",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Orang",
+    "tahun": 2018
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Merapi Yogyakarta",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Orang",
+    "tahun": 2018
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Bawakaraeng Yogyakarta",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Orang",
+    "tahun": 2018
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Talang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Orang",
+    "tahun": 2019
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Bogor",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Orang",
+    "tahun": 2019
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Latimojong Bandung",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Orang",
+    "tahun": 2019
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Lontara Bandung",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Orang",
+    "tahun": 2019
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Sultan Semarang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Orang",
+    "tahun": 2019
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Sawerigading Yogyakarta",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Orang",
+    "tahun": 2019
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Latimojong Yogyakarta",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Orang",
+    "tahun": 2019
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Merapi Yogyakarta",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Orang",
+    "tahun": 2019
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Bawakaraeng Yogyakarta",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Orang",
+    "tahun": 2019
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Talang",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Orang",
+    "tahun": 2020
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Bogor",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Orang",
+    "tahun": 2020
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Latimojong Bandung",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Orang",
+    "tahun": 2020
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Lontara Bandung",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Orang",
+    "tahun": 2020
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Sultan Semarang",
+    "nilai": 13,
+    "nilai_asli": "13",
+    "satuan": "Orang",
+    "tahun": 2020
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Sawerigading Yogyakarta",
+    "nilai": 20,
+    "nilai_asli": "20",
+    "satuan": "Orang",
+    "tahun": 2020
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Latimojong Yogyakarta",
+    "nilai": 9,
+    "nilai_asli": "9",
+    "satuan": "Orang",
+    "tahun": 2020
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Merapi Yogyakarta",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "satuan": "Orang",
+    "tahun": 2020
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Bawakaraeng Yogyakarta",
+    "nilai": 25,
+    "nilai_asli": "25",
+    "satuan": "Orang",
+    "tahun": 2020
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Talang",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Orang",
+    "tahun": 2021
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Bogor",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Orang",
+    "tahun": 2021
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Latimojong Bandung",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Orang",
+    "tahun": 2021
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Lontara Bandung",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Orang",
+    "tahun": 2021
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Sultan Semarang",
+    "nilai": 13,
+    "nilai_asli": "13",
+    "satuan": "Orang",
+    "tahun": 2021
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Sawerigading Yogyakarta",
+    "nilai": 18,
+    "nilai_asli": "18",
+    "satuan": "Orang",
+    "tahun": 2021
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Latimojong Yogyakarta",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "satuan": "Orang",
+    "tahun": 2021
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Merapi Yogyakarta",
+    "nilai": 13,
+    "nilai_asli": "13",
+    "satuan": "Orang",
+    "tahun": 2021
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Bawakaraeng Yogyakarta",
+    "nilai": 24,
+    "nilai_asli": "24",
+    "satuan": "Orang",
+    "tahun": 2021
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Talang",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Orang",
+    "tahun": 2022
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Bogor",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Orang",
+    "tahun": 2022
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Latimojong Bandung",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Orang",
+    "tahun": 2022
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Lontara Bandung",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Orang",
+    "tahun": 2022
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Sultan Semarang",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "satuan": "Orang",
+    "tahun": 2022
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Sawerigading Yogyakarta",
+    "nilai": 19,
+    "nilai_asli": "19",
+    "satuan": "Orang",
+    "tahun": 2022
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Latimojong Yogyakarta",
+    "nilai": 9,
+    "nilai_asli": "9",
+    "satuan": "Orang",
+    "tahun": 2022
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Merapi Yogyakarta",
+    "nilai": 13,
+    "nilai_asli": "13",
+    "satuan": "Orang",
+    "tahun": 2022
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Bawakaraeng Yogyakarta",
+    "nilai": 34,
+    "nilai_asli": "34",
+    "satuan": "Orang",
+    "tahun": 2022
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Talang",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "satuan": "Orang",
+    "tahun": 2023
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Bogor",
+    "nilai": 24,
+    "nilai_asli": "24",
+    "satuan": "Orang",
+    "tahun": 2023
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Latimojong Bandung",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "satuan": "Orang",
+    "tahun": 2023
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Lontara Bandung",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "satuan": "Orang",
+    "tahun": 2023
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Sultan Semarang",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "satuan": "Orang",
+    "tahun": 2023
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Sawerigading Yogyakarta",
+    "nilai": 19,
+    "nilai_asli": "19",
+    "satuan": "Orang",
+    "tahun": 2023
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Latimojong Yogyakarta",
+    "nilai": 9,
+    "nilai_asli": "9",
+    "satuan": "Orang",
+    "tahun": 2023
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Merapi Yogyakarta",
+    "nilai": 9,
+    "nilai_asli": "9",
+    "satuan": "Orang",
+    "tahun": 2023
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Bawakaraeng Yogyakarta",
+    "nilai": 34,
+    "nilai_asli": "34",
+    "satuan": "Orang",
+    "tahun": 2023
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Talang",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "satuan": "Orang",
+    "tahun": 2024
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Bogor",
+    "nilai": 20,
+    "nilai_asli": "20",
+    "satuan": "Orang",
+    "tahun": 2024
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Latimojong Bandung",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "satuan": "Orang",
+    "tahun": 2024
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Lontara Bandung",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "satuan": "Orang",
+    "tahun": 2024
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Sultan Semarang",
+    "nilai": 18,
+    "nilai_asli": "18",
+    "satuan": "Orang",
+    "tahun": 2024
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Sawerigading Yogyakarta",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "satuan": "Orang",
+    "tahun": 2024
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Latimojong Yogyakarta",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "satuan": "Orang",
+    "tahun": 2024
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Merapi Yogyakarta",
+    "nilai": 17,
+    "nilai_asli": "17",
+    "satuan": "Orang",
+    "tahun": 2024
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Bawakaraeng Yogyakarta",
+    "nilai": 35,
+    "nilai_asli": "35",
+    "satuan": "Orang",
+    "tahun": 2024
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Talang",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "satuan": "Orang",
+    "tahun": 2025
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Bogor",
+    "nilai": 19,
+    "nilai_asli": "19",
+    "satuan": "Orang",
+    "tahun": 2025
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Latimojong Bandung",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "satuan": "Orang",
+    "tahun": 2025
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Lontara Bandung",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "satuan": "Orang",
+    "tahun": 2025
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Sultan Semarang",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "satuan": "Orang",
+    "tahun": 2025
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Sawerigading Yogyakarta",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "satuan": "Orang",
+    "tahun": 2025
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Latimojong Yogyakarta",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "satuan": "Orang",
+    "tahun": 2025
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Merapi Yogyakarta",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "satuan": "Orang",
+    "tahun": 2025
+  },
+  {
+    "kode": null,
+    "variabel": "Asrama Bawakaraeng Yogyakarta",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "satuan": "Orang",
+    "tahun": 2025
+  }
+]

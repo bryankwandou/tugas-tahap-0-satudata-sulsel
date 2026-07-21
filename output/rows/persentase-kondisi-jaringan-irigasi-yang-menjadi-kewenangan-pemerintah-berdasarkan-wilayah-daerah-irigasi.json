@@ -1,0 +1,2434 @@
+[
+  {
+    "kategori": "D.I Bettu",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2018
+  },
+  {
+    "kategori": "D.I Bongki-Bongki",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2018
+  },
+  {
+    "kategori": "D.I Bontonyeleng",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2018
+  },
+  {
+    "kategori": "D.I Aparang Hulu",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2018
+  },
+  {
+    "kategori": "D.I Aparang I",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2018
+  },
+  {
+    "kategori": "D.I Kalamisu",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2018
+  },
+  {
+    "kategori": "D.I Cambajawaya",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2018
+  },
+  {
+    "kategori": "D.I Laiya",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2018
+  },
+  {
+    "kategori": "D.I Leang Lonrong",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2018
+  },
+  {
+    "kategori": "D.I Padaelo",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2018
+  },
+  {
+    "kategori": "D.I Lanrae",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2018
+  },
+  {
+    "kategori": "D.I Bengo",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2018
+  },
+  {
+    "kategori": "D.I Jaling",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2018
+  },
+  {
+    "kategori": "D.I Lanca",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2018
+  },
+  {
+    "kategori": "D.I Salomekko",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2018
+  },
+  {
+    "kategori": "D.I Selli Coppobulu",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2018
+  },
+  {
+    "kategori": "D.I Unyi",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2018
+  },
+  {
+    "kategori": "D.I Waru-Waru",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2018
+  },
+  {
+    "kategori": "D.I Latenreng",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2018
+  },
+  {
+    "kategori": "D.I Leworeng",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2018
+  },
+  {
+    "kategori": "D.I Salo Bunne",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2018
+  },
+  {
+    "kategori": "D.I Cenrana",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2018
+  },
+  {
+    "kategori": "D.I Alekarajae",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2018
+  },
+  {
+    "kategori": "D.I Bilokka",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2018
+  },
+  {
+    "kategori": "D.I Torere",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2018
+  },
+  {
+    "kategori": "D.I Kalosi",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2018
+  },
+  {
+    "kategori": "D.I Taccipi",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2018
+  },
+  {
+    "kategori": "D.I Tallu Ura",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2018
+  },
+  {
+    "kategori": "D.I Lengkong Pini",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2018
+  },
+  {
+    "kategori": "D.I Makawa",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2018
+  },
+  {
+    "kategori": "D.I Bungadidi",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2018
+  },
+  {
+    "kategori": "D.I Kuri-Kuri Kasambi",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2018
+  },
+  {
+    "kategori": "D.I Angkona",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2018
+  },
+  {
+    "kategori": "D.I Balombong",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2018
+  },
+  {
+    "kategori": "D.I Bili-Bili",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2018
+  },
+  {
+    "kategori": "D.I Cilellang",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2018
+  },
+  {
+    "kategori": "D.I Matajang",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2018
+  },
+  {
+    "kategori": "D.I Tubu Ampak",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2018
+  },
+  {
+    "kategori": "D.I Bettu",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2019
+  },
+  {
+    "kategori": "D.I Bongki-Bongki",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2019
+  },
+  {
+    "kategori": "D.I Bontonyeleng",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2019
+  },
+  {
+    "kategori": "D.I Aparang Hulu",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2019
+  },
+  {
+    "kategori": "D.I Aparang I",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2019
+  },
+  {
+    "kategori": "D.I Kalamisu",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2019
+  },
+  {
+    "kategori": "D.I Cambajawaya",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2019
+  },
+  {
+    "kategori": "D.I Laiya",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2019
+  },
+  {
+    "kategori": "D.I Leang Lonrong",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2019
+  },
+  {
+    "kategori": "D.I Padaelo",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2019
+  },
+  {
+    "kategori": "D.I Lanrae",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2019
+  },
+  {
+    "kategori": "D.I Bengo",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2019
+  },
+  {
+    "kategori": "D.I Jaling",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2019
+  },
+  {
+    "kategori": "D.I Lanca",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2019
+  },
+  {
+    "kategori": "D.I Salomekko",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2019
+  },
+  {
+    "kategori": "D.I Selli Coppobulu",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2019
+  },
+  {
+    "kategori": "D.I Unyi",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2019
+  },
+  {
+    "kategori": "D.I Waru-Waru",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2019
+  },
+  {
+    "kategori": "D.I Latenreng",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2019
+  },
+  {
+    "kategori": "D.I Leworeng",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2019
+  },
+  {
+    "kategori": "D.I Salo Bunne",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2019
+  },
+  {
+    "kategori": "D.I Cenrana",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2019
+  },
+  {
+    "kategori": "D.I Alekarajae",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2019
+  },
+  {
+    "kategori": "D.I Bilokka",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2019
+  },
+  {
+    "kategori": "D.I Torere",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2019
+  },
+  {
+    "kategori": "D.I Kalosi",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2019
+  },
+  {
+    "kategori": "D.I Taccipi",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2019
+  },
+  {
+    "kategori": "D.I Tallu Ura",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2019
+  },
+  {
+    "kategori": "D.I Lengkong Pini",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2019
+  },
+  {
+    "kategori": "D.I Makawa",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2019
+  },
+  {
+    "kategori": "D.I Bungadidi",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2019
+  },
+  {
+    "kategori": "D.I Kuri-Kuri Kasambi",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2019
+  },
+  {
+    "kategori": "D.I Angkona",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2019
+  },
+  {
+    "kategori": "D.I Balombong",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2019
+  },
+  {
+    "kategori": "D.I Bili-Bili",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2019
+  },
+  {
+    "kategori": "D.I Cilellang",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2019
+  },
+  {
+    "kategori": "D.I Matajang",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2019
+  },
+  {
+    "kategori": "D.I Tubu Ampak",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2019
+  },
+  {
+    "kategori": "D.I Bettu",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2020
+  },
+  {
+    "kategori": "D.I Bongki-Bongki",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2020
+  },
+  {
+    "kategori": "D.I Bontonyeleng",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2020
+  },
+  {
+    "kategori": "D.I Aparang Hulu",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2020
+  },
+  {
+    "kategori": "D.I Aparang I",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2020
+  },
+  {
+    "kategori": "D.I Kalamisu",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2020
+  },
+  {
+    "kategori": "D.I Cambajawaya",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2020
+  },
+  {
+    "kategori": "D.I Laiya",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2020
+  },
+  {
+    "kategori": "D.I Leang Lonrong",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2020
+  },
+  {
+    "kategori": "D.I Padaelo",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2020
+  },
+  {
+    "kategori": "D.I Lanrae",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2020
+  },
+  {
+    "kategori": "D.I Bengo",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2020
+  },
+  {
+    "kategori": "D.I Jaling",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2020
+  },
+  {
+    "kategori": "D.I Lanca",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2020
+  },
+  {
+    "kategori": "D.I Salomekko",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2020
+  },
+  {
+    "kategori": "D.I Selli Coppobulu",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2020
+  },
+  {
+    "kategori": "D.I Unyi",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2020
+  },
+  {
+    "kategori": "D.I Waru-Waru",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2020
+  },
+  {
+    "kategori": "D.I Latenreng",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2020
+  },
+  {
+    "kategori": "D.I Leworeng",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2020
+  },
+  {
+    "kategori": "D.I Salo Bunne",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2020
+  },
+  {
+    "kategori": "D.I Cenrana",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2020
+  },
+  {
+    "kategori": "D.I Alekarajae",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2020
+  },
+  {
+    "kategori": "D.I Bilokka",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2020
+  },
+  {
+    "kategori": "D.I Torere",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2020
+  },
+  {
+    "kategori": "D.I Kalosi",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2020
+  },
+  {
+    "kategori": "D.I Taccipi",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2020
+  },
+  {
+    "kategori": "D.I Tallu Ura",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2020
+  },
+  {
+    "kategori": "D.I Lengkong Pini",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2020
+  },
+  {
+    "kategori": "D.I Makawa",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2020
+  },
+  {
+    "kategori": "D.I Bungadidi",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2020
+  },
+  {
+    "kategori": "D.I Kuri-Kuri Kasambi",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2020
+  },
+  {
+    "kategori": "D.I Angkona",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2020
+  },
+  {
+    "kategori": "D.I Balombong",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2020
+  },
+  {
+    "kategori": "D.I Bili-Bili",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2020
+  },
+  {
+    "kategori": "D.I Cilellang",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2020
+  },
+  {
+    "kategori": "D.I Matajang",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2020
+  },
+  {
+    "kategori": "D.I Tubu Ampak",
+    "variabel": "Persentase (%)",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "%",
+    "tahun": 2020
+  },
+  {
+    "kategori": "D.I Bettu",
+    "variabel": "Persentase (%)",
+    "nilai": 23.82,
+    "nilai_asli": "23.82",
+    "satuan": "%",
+    "tahun": 2021
+  },
+  {
+    "kategori": "D.I Bongki-Bongki",
+    "variabel": "Persentase (%)",
+    "nilai": 15.52,
+    "nilai_asli": "15.52",
+    "satuan": "%",
+    "tahun": 2021
+  },
+  {
+    "kategori": "D.I Bontonyeleng",
+    "variabel": "Persentase (%)",
+    "nilai": 25.03,
+    "nilai_asli": "25.03",
+    "satuan": "%",
+    "tahun": 2021
+  },
+  {
+    "kategori": "D.I Aparang Hulu",
+    "variabel": "Persentase (%)",
+    "nilai": 22.13,
+    "nilai_asli": "22.13",
+    "satuan": "%",
+    "tahun": 2021
+  },
+  {
+    "kategori": "D.I Aparang I",
+    "variabel": "Persentase (%)",
+    "nilai": 23.52,
+    "nilai_asli": "23.52",
+    "satuan": "%",
+    "tahun": 2021
+  },
+  {
+    "kategori": "D.I Kalamisu",
+    "variabel": "Persentase (%)",
+    "nilai": 25.5,
+    "nilai_asli": "25.50",
+    "satuan": "%",
+    "tahun": 2021
+  },
+  {
+    "kategori": "D.I Cambajawaya",
+    "variabel": "Persentase (%)",
+    "nilai": 20.54,
+    "nilai_asli": "20.54",
+    "satuan": "%",
+    "tahun": 2021
+  },
+  {
+    "kategori": "D.I Laiya",
+    "variabel": "Persentase (%)",
+    "nilai": 20.65,
+    "nilai_asli": "20.65",
+    "satuan": "%",
+    "tahun": 2021
+  },
+  {
+    "kategori": "D.I Leang Lonrong",
+    "variabel": "Persentase (%)",
+    "nilai": 68.46,
+    "nilai_asli": "68.46",
+    "satuan": "%",
+    "tahun": 2021
+  },
+  {
+    "kategori": "D.I Padaelo",
+    "variabel": "Persentase (%)",
+    "nilai": 49.1,
+    "nilai_asli": "49.10",
+    "satuan": "%",
+    "tahun": 2021
+  },
+  {
+    "kategori": "D.I Lanrae",
+    "variabel": "Persentase (%)",
+    "nilai": 23.68,
+    "nilai_asli": "23.68",
+    "satuan": "%",
+    "tahun": 2021
+  },
+  {
+    "kategori": "D.I Bengo",
+    "variabel": "Persentase (%)",
+    "nilai": 65.17,
+    "nilai_asli": "65.17",
+    "satuan": "%",
+    "tahun": 2021
+  },
+  {
+    "kategori": "D.I Jaling",
+    "variabel": "Persentase (%)",
+    "nilai": 64.07,
+    "nilai_asli": "64.07",
+    "satuan": "%",
+    "tahun": 2021
+  },
+  {
+    "kategori": "D.I Lanca",
+    "variabel": "Persentase (%)",
+    "nilai": 51.31,
+    "nilai_asli": "51.31",
+    "satuan": "%",
+    "tahun": 2021
+  },
+  {
+    "kategori": "D.I Salomekko",
+    "variabel": "Persentase (%)",
+    "nilai": 70.14,
+    "nilai_asli": "70.14",
+    "satuan": "%",
+    "tahun": 2021
+  },
+  {
+    "kategori": "D.I Selli Coppobulu",
+    "variabel": "Persentase (%)",
+    "nilai": 53.7,
+    "nilai_asli": "53.70",
+    "satuan": "%",
+    "tahun": 2021
+  },
+  {
+    "kategori": "D.I Unyi",
+    "variabel": "Persentase (%)",
+    "nilai": 57.85,
+    "nilai_asli": "57.85",
+    "satuan": "%",
+    "tahun": 2021
+  },
+  {
+    "kategori": "D.I Waru-Waru",
+    "variabel": "Persentase (%)",
+    "nilai": 43.35,
+    "nilai_asli": "43.35",
+    "satuan": "%",
+    "tahun": 2021
+  },
+  {
+    "kategori": "D.I Latenreng",
+    "variabel": "Persentase (%)",
+    "nilai": 66.03,
+    "nilai_asli": "66.03",
+    "satuan": "%",
+    "tahun": 2021
+  },
+  {
+    "kategori": "D.I Leworeng",
+    "variabel": "Persentase (%)",
+    "nilai": 63.95,
+    "nilai_asli": "63.95",
+    "satuan": "%",
+    "tahun": 2021
+  },
+  {
+    "kategori": "D.I Salo Bunne",
+    "variabel": "Persentase (%)",
+    "nilai": 65.35,
+    "nilai_asli": "65.35",
+    "satuan": "%",
+    "tahun": 2021
+  },
+  {
+    "kategori": "D.I Cenrana",
+    "variabel": "Persentase (%)",
+    "nilai": 51.49,
+    "nilai_asli": "51.49",
+    "satuan": "%",
+    "tahun": 2021
+  },
+  {
+    "kategori": "D.I Alekarajae",
+    "variabel": "Persentase (%)",
+    "nilai": 59.36,
+    "nilai_asli": "59.36",
+    "satuan": "%",
+    "tahun": 2021
+  },
+  {
+    "kategori": "D.I Bilokka",
+    "variabel": "Persentase (%)",
+    "nilai": 58.74,
+    "nilai_asli": "58.74",
+    "satuan": "%",
+    "tahun": 2021
+  },
+  {
+    "kategori": "D.I Torere",
+    "variabel": "Persentase (%)",
+    "nilai": 0,
+    "nilai_asli": "0.0",
+    "satuan": "%",
+    "tahun": 2021
+  },
+  {
+    "kategori": "D.I Kalosi",
+    "variabel": "Persentase (%)",
+    "nilai": 61.87,
+    "nilai_asli": "61.87",
+    "satuan": "%",
+    "tahun": 2021
+  },
+  {
+    "kategori": "D.I Taccipi",
+    "variabel": "Persentase (%)",
+    "nilai": 44.4,
+    "nilai_asli": "44.40",
+    "satuan": "%",
+    "tahun": 2021
+  },
+  {
+    "kategori": "D.I Tallu Ura",
+    "variabel": "Persentase (%)",
+    "nilai": 18.03,
+    "nilai_asli": "18.03",
+    "satuan": "%",
+    "tahun": 2021
+  },
+  {
+    "kategori": "D.I Lengkong Pini",
+    "variabel": "Persentase (%)",
+    "nilai": 24.41,
+    "nilai_asli": "24.41",
+    "satuan": "%",
+    "tahun": 2021
+  },
+  {
+    "kategori": "D.I Makawa",
+    "variabel": "Persentase (%)",
+    "nilai": 11.05,
+    "nilai_asli": "11.05",
+    "satuan": "%",
+    "tahun": 2021
+  },
+  {
+    "kategori": "D.I Bungadidi",
+    "variabel": "Persentase (%)",
+    "nilai": 26.61,
+    "nilai_asli": "26.61",
+    "satuan": "%",
+    "tahun": 2021
+  },
+  {
+    "kategori": "D.I Kuri-Kuri Kasambi",
+    "variabel": "Persentase (%)",
+    "nilai": 14.36,
+    "nilai_asli": "14.36",
+    "satuan": "%",
+    "tahun": 2021
+  },
+  {
+    "kategori": "D.I Angkona",
+    "variabel": "Persentase (%)",
+    "nilai": 25.52,
+    "nilai_asli": "25.52",
+    "satuan": "%",
+    "tahun": 2021
+  },
+  {
+    "kategori": "D.I Balombong",
+    "variabel": "Persentase (%)",
+    "nilai": 21.2,
+    "nilai_asli": "21.20",
+    "satuan": "%",
+    "tahun": 2021
+  },
+  {
+    "kategori": "D.I Bili-Bili",
+    "variabel": "Persentase (%)",
+    "nilai": 29.46,
+    "nilai_asli": "29.46",
+    "satuan": "%",
+    "tahun": 2021
+  },
+  {
+    "kategori": "D.I Cilellang",
+    "variabel": "Persentase (%)",
+    "nilai": 50.45,
+    "nilai_asli": "50.45",
+    "satuan": "%",
+    "tahun": 2021
+  },
+  {
+    "kategori": "D.I Matajang",
+    "variabel": "Persentase (%)",
+    "nilai": 25.24,
+    "nilai_asli": "25.24",
+    "satuan": "%",
+    "tahun": 2021
+  },
+  {
+    "kategori": "D.I Tubu Ampak",
+    "variabel": "Persentase (%)",
+    "nilai": 23.64,
+    "nilai_asli": "23.64",
+    "satuan": "%",
+    "tahun": 2021
+  },
+  {
+    "kategori": "D.I Bettu",
+    "variabel": "Persentase (%)",
+    "nilai": 23.82,
+    "nilai_asli": "23.82",
+    "satuan": "%",
+    "tahun": 2022
+  },
+  {
+    "kategori": "D.I Bongki-Bongki",
+    "variabel": "Persentase (%)",
+    "nilai": 15.52,
+    "nilai_asli": "15.52",
+    "satuan": "%",
+    "tahun": 2022
+  },
+  {
+    "kategori": "D.I Bontonyeleng",
+    "variabel": "Persentase (%)",
+    "nilai": 53.07,
+    "nilai_asli": "53.07",
+    "satuan": "%",
+    "tahun": 2022
+  },
+  {
+    "kategori": "D.I Aparang Hulu",
+    "variabel": "Persentase (%)",
+    "nilai": 22.13,
+    "nilai_asli": "22.13",
+    "satuan": "%",
+    "tahun": 2022
+  },
+  {
+    "kategori": "D.I Aparang I",
+    "variabel": "Persentase (%)",
+    "nilai": 61.85,
+    "nilai_asli": "61.85",
+    "satuan": "%",
+    "tahun": 2022
+  },
+  {
+    "kategori": "D.I Kalamisu",
+    "variabel": "Persentase (%)",
+    "nilai": 25.5,
+    "nilai_asli": "25.50",
+    "satuan": "%",
+    "tahun": 2022
+  },
+  {
+    "kategori": "D.I Cambajawaya",
+    "variabel": "Persentase (%)",
+    "nilai": 20.54,
+    "nilai_asli": "20.54",
+    "satuan": "%",
+    "tahun": 2022
+  },
+  {
+    "kategori": "D.I Laiya",
+    "variabel": "Persentase (%)",
+    "nilai": 20.65,
+    "nilai_asli": "20.65",
+    "satuan": "%",
+    "tahun": 2022
+  },
+  {
+    "kategori": "D.I Leang Lonrong",
+    "variabel": "Persentase (%)",
+    "nilai": 68.46,
+    "nilai_asli": "68.46",
+    "satuan": "%",
+    "tahun": 2022
+  },
+  {
+    "kategori": "D.I Padaelo",
+    "variabel": "Persentase (%)",
+    "nilai": 22.89,
+    "nilai_asli": "22.89",
+    "satuan": "%",
+    "tahun": 2022
+  },
+  {
+    "kategori": "D.I Lanrae",
+    "variabel": "Persentase (%)",
+    "nilai": 63.82,
+    "nilai_asli": "63.82",
+    "satuan": "%",
+    "tahun": 2022
+  },
+  {
+    "kategori": "D.I Bengo",
+    "variabel": "Persentase (%)",
+    "nilai": 65.17,
+    "nilai_asli": "65.17",
+    "satuan": "%",
+    "tahun": 2022
+  },
+  {
+    "kategori": "D.I Jaling",
+    "variabel": "Persentase (%)",
+    "nilai": 71.17,
+    "nilai_asli": "71.17",
+    "satuan": "%",
+    "tahun": 2022
+  },
+  {
+    "kategori": "D.I Lanca",
+    "variabel": "Persentase (%)",
+    "nilai": 12.85,
+    "nilai_asli": "12.85",
+    "satuan": "%",
+    "tahun": 2022
+  },
+  {
+    "kategori": "D.I Salomekko",
+    "variabel": "Persentase (%)",
+    "nilai": 69.41,
+    "nilai_asli": "69.41",
+    "satuan": "%",
+    "tahun": 2022
+  },
+  {
+    "kategori": "D.I Selli Coppobulu",
+    "variabel": "Persentase (%)",
+    "nilai": 45.62,
+    "nilai_asli": "45.62",
+    "satuan": "%",
+    "tahun": 2022
+  },
+  {
+    "kategori": "D.I Unyi",
+    "variabel": "Persentase (%)",
+    "nilai": 58.22,
+    "nilai_asli": "58.22",
+    "satuan": "%",
+    "tahun": 2022
+  },
+  {
+    "kategori": "D.I Waru-Waru",
+    "variabel": "Persentase (%)",
+    "nilai": 43.35,
+    "nilai_asli": "43.35",
+    "satuan": "%",
+    "tahun": 2022
+  },
+  {
+    "kategori": "D.I Latenreng",
+    "variabel": "Persentase (%)",
+    "nilai": 65.4,
+    "nilai_asli": "65.40",
+    "satuan": "%",
+    "tahun": 2022
+  },
+  {
+    "kategori": "D.I Leworeng",
+    "variabel": "Persentase (%)",
+    "nilai": 64.98,
+    "nilai_asli": "64.98",
+    "satuan": "%",
+    "tahun": 2022
+  },
+  {
+    "kategori": "D.I Salo Bunne",
+    "variabel": "Persentase (%)",
+    "nilai": 60.24,
+    "nilai_asli": "60.24",
+    "satuan": "%",
+    "tahun": 2022
+  },
+  {
+    "kategori": "D.I Cenrana",
+    "variabel": "Persentase (%)",
+    "nilai": 53.33,
+    "nilai_asli": "53.33",
+    "satuan": "%",
+    "tahun": 2022
+  },
+  {
+    "kategori": "D.I Alekarajae",
+    "variabel": "Persentase (%)",
+    "nilai": 64.18,
+    "nilai_asli": "64.18",
+    "satuan": "%",
+    "tahun": 2022
+  },
+  {
+    "kategori": "D.I Bilokka",
+    "variabel": "Persentase (%)",
+    "nilai": 73.66,
+    "nilai_asli": "73.66",
+    "satuan": "%",
+    "tahun": 2022
+  },
+  {
+    "kategori": "D.I Torere",
+    "variabel": "Persentase (%)",
+    "nilai": 0,
+    "nilai_asli": "0.0",
+    "satuan": "%",
+    "tahun": 2022
+  },
+  {
+    "kategori": "D.I Kalosi",
+    "variabel": "Persentase (%)",
+    "nilai": 62.95,
+    "nilai_asli": "62.95",
+    "satuan": "%",
+    "tahun": 2022
+  },
+  {
+    "kategori": "D.I Taccipi",
+    "variabel": "Persentase (%)",
+    "nilai": 60.32,
+    "nilai_asli": "60.32",
+    "satuan": "%",
+    "tahun": 2022
+  },
+  {
+    "kategori": "D.I Tallu Ura",
+    "variabel": "Persentase (%)",
+    "nilai": 18.03,
+    "nilai_asli": "18.03",
+    "satuan": "%",
+    "tahun": 2022
+  },
+  {
+    "kategori": "D.I Lengkong Pini",
+    "variabel": "Persentase (%)",
+    "nilai": 18.6,
+    "nilai_asli": "18.60",
+    "satuan": "%",
+    "tahun": 2022
+  },
+  {
+    "kategori": "D.I Makawa",
+    "variabel": "Persentase (%)",
+    "nilai": 63.83,
+    "nilai_asli": "63.83",
+    "satuan": "%",
+    "tahun": 2022
+  },
+  {
+    "kategori": "D.I Bungadidi",
+    "variabel": "Persentase (%)",
+    "nilai": 26.1,
+    "nilai_asli": "26.10",
+    "satuan": "%",
+    "tahun": 2022
+  },
+  {
+    "kategori": "D.I Kuri-Kuri Kasambi",
+    "variabel": "Persentase (%)",
+    "nilai": 58.29,
+    "nilai_asli": "58.29",
+    "satuan": "%",
+    "tahun": 2022
+  },
+  {
+    "kategori": "D.I Angkona",
+    "variabel": "Persentase (%)",
+    "nilai": 25.52,
+    "nilai_asli": "25.52",
+    "satuan": "%",
+    "tahun": 2022
+  },
+  {
+    "kategori": "D.I Balombong",
+    "variabel": "Persentase (%)",
+    "nilai": 21.2,
+    "nilai_asli": "21.20",
+    "satuan": "%",
+    "tahun": 2022
+  },
+  {
+    "kategori": "D.I Bili-Bili",
+    "variabel": "Persentase (%)",
+    "nilai": 57.47,
+    "nilai_asli": "57.47",
+    "satuan": "%",
+    "tahun": 2022
+  },
+  {
+    "kategori": "D.I Cilellang",
+    "variabel": "Persentase (%)",
+    "nilai": 58.77,
+    "nilai_asli": "58.77",
+    "satuan": "%",
+    "tahun": 2022
+  },
+  {
+    "kategori": "D.I Matajang",
+    "variabel": "Persentase (%)",
+    "nilai": 25.24,
+    "nilai_asli": "25.24",
+    "satuan": "%",
+    "tahun": 2022
+  },
+  {
+    "kategori": "D.I Tubu Ampak",
+    "variabel": "Persentase (%)",
+    "nilai": 23.64,
+    "nilai_asli": "23.64",
+    "satuan": "%",
+    "tahun": 2022
+  },
+  {
+    "kategori": "D.I Bettu",
+    "variabel": "Persentase (%)",
+    "nilai": 23.82,
+    "nilai_asli": "23.82",
+    "satuan": "%",
+    "tahun": 2023
+  },
+  {
+    "kategori": "D.I Bongki-Bongki",
+    "variabel": "Persentase (%)",
+    "nilai": 55.49,
+    "nilai_asli": "55.49",
+    "satuan": "%",
+    "tahun": 2023
+  },
+  {
+    "kategori": "D.I Bontonyeleng",
+    "variabel": "Persentase (%)",
+    "nilai": 53.07,
+    "nilai_asli": "53.07",
+    "satuan": "%",
+    "tahun": 2023
+  },
+  {
+    "kategori": "D.I Aparang Hulu",
+    "variabel": "Persentase (%)",
+    "nilai": 63.6,
+    "nilai_asli": "63.60",
+    "satuan": "%",
+    "tahun": 2023
+  },
+  {
+    "kategori": "D.I Aparang I",
+    "variabel": "Persentase (%)",
+    "nilai": 54.25,
+    "nilai_asli": "54.25",
+    "satuan": "%",
+    "tahun": 2023
+  },
+  {
+    "kategori": "D.I Kalamisu",
+    "variabel": "Persentase (%)",
+    "nilai": 25.5,
+    "nilai_asli": "25.50",
+    "satuan": "%",
+    "tahun": 2023
+  },
+  {
+    "kategori": "D.I Cambajawaya",
+    "variabel": "Persentase (%)",
+    "nilai": 20.54,
+    "nilai_asli": "20.54",
+    "satuan": "%",
+    "tahun": 2023
+  },
+  {
+    "kategori": "D.I Laiya",
+    "variabel": "Persentase (%)",
+    "nilai": 20.65,
+    "nilai_asli": "20.65",
+    "satuan": "%",
+    "tahun": 2023
+  },
+  {
+    "kategori": "D.I Leang Lonrong",
+    "variabel": "Persentase (%)",
+    "nilai": 68.46,
+    "nilai_asli": "68.46",
+    "satuan": "%",
+    "tahun": 2023
+  },
+  {
+    "kategori": "D.I Padaelo",
+    "variabel": "Persentase (%)",
+    "nilai": 22.89,
+    "nilai_asli": "22.89",
+    "satuan": "%",
+    "tahun": 2023
+  },
+  {
+    "kategori": "D.I Lanrae",
+    "variabel": "Persentase (%)",
+    "nilai": 63.82,
+    "nilai_asli": "63.82",
+    "satuan": "%",
+    "tahun": 2023
+  },
+  {
+    "kategori": "D.I Bengo",
+    "variabel": "Persentase (%)",
+    "nilai": 65.17,
+    "nilai_asli": "65.17",
+    "satuan": "%",
+    "tahun": 2023
+  },
+  {
+    "kategori": "D.I Jaling",
+    "variabel": "Persentase (%)",
+    "nilai": 71.17,
+    "nilai_asli": "71.17",
+    "satuan": "%",
+    "tahun": 2023
+  },
+  {
+    "kategori": "D.I Lanca",
+    "variabel": "Persentase (%)",
+    "nilai": 29.8,
+    "nilai_asli": "29.80",
+    "satuan": "%",
+    "tahun": 2023
+  },
+  {
+    "kategori": "D.I Salomekko",
+    "variabel": "Persentase (%)",
+    "nilai": 70.4,
+    "nilai_asli": "70.40",
+    "satuan": "%",
+    "tahun": 2023
+  },
+  {
+    "kategori": "D.I Selli Coppobulu",
+    "variabel": "Persentase (%)",
+    "nilai": 56.08,
+    "nilai_asli": "56.08",
+    "satuan": "%",
+    "tahun": 2023
+  },
+  {
+    "kategori": "D.I Unyi",
+    "variabel": "Persentase (%)",
+    "nilai": 58.22,
+    "nilai_asli": "58.22",
+    "satuan": "%",
+    "tahun": 2023
+  },
+  {
+    "kategori": "D.I Waru-Waru",
+    "variabel": "Persentase (%)",
+    "nilai": 43.35,
+    "nilai_asli": "43.35",
+    "satuan": "%",
+    "tahun": 2023
+  },
+  {
+    "kategori": "D.I Latenreng",
+    "variabel": "Persentase (%)",
+    "nilai": 65.4,
+    "nilai_asli": "65.40",
+    "satuan": "%",
+    "tahun": 2023
+  },
+  {
+    "kategori": "D.I Leworeng",
+    "variabel": "Persentase (%)",
+    "nilai": 70.8,
+    "nilai_asli": "70.80",
+    "satuan": "%",
+    "tahun": 2023
+  },
+  {
+    "kategori": "D.I Salo Bunne",
+    "variabel": "Persentase (%)",
+    "nilai": 60.24,
+    "nilai_asli": "60.24",
+    "satuan": "%",
+    "tahun": 2023
+  },
+  {
+    "kategori": "D.I Cenrana",
+    "variabel": "Persentase (%)",
+    "nilai": 53.33,
+    "nilai_asli": "53.33",
+    "satuan": "%",
+    "tahun": 2023
+  },
+  {
+    "kategori": "D.I Alekarajae",
+    "variabel": "Persentase (%)",
+    "nilai": 64.18,
+    "nilai_asli": "64.18",
+    "satuan": "%",
+    "tahun": 2023
+  },
+  {
+    "kategori": "D.I Bilokka",
+    "variabel": "Persentase (%)",
+    "nilai": 25.06,
+    "nilai_asli": "25.06",
+    "satuan": "%",
+    "tahun": 2023
+  },
+  {
+    "kategori": "D.I Torere",
+    "variabel": "Persentase (%)",
+    "nilai": 0,
+    "nilai_asli": "0.0",
+    "satuan": "%",
+    "tahun": 2023
+  },
+  {
+    "kategori": "D.I Kalosi",
+    "variabel": "Persentase (%)",
+    "nilai": 68.94,
+    "nilai_asli": "68.94",
+    "satuan": "%",
+    "tahun": 2023
+  },
+  {
+    "kategori": "D.I Taccipi",
+    "variabel": "Persentase (%)",
+    "nilai": 22.09,
+    "nilai_asli": "22.09",
+    "satuan": "%",
+    "tahun": 2023
+  },
+  {
+    "kategori": "D.I Tallu Ura",
+    "variabel": "Persentase (%)",
+    "nilai": 18.03,
+    "nilai_asli": "18.03",
+    "satuan": "%",
+    "tahun": 2023
+  },
+  {
+    "kategori": "D.I Lengkong Pini",
+    "variabel": "Persentase (%)",
+    "nilai": 18.6,
+    "nilai_asli": "18.60",
+    "satuan": "%",
+    "tahun": 2023
+  },
+  {
+    "kategori": "D.I Makawa",
+    "variabel": "Persentase (%)",
+    "nilai": 21.07,
+    "nilai_asli": "21.07",
+    "satuan": "%",
+    "tahun": 2023
+  },
+  {
+    "kategori": "D.I Bungadidi",
+    "variabel": "Persentase (%)",
+    "nilai": 26.1,
+    "nilai_asli": "26.10",
+    "satuan": "%",
+    "tahun": 2023
+  },
+  {
+    "kategori": "D.I Kuri-Kuri Kasambi",
+    "variabel": "Persentase (%)",
+    "nilai": 22.02,
+    "nilai_asli": "22.02",
+    "satuan": "%",
+    "tahun": 2023
+  },
+  {
+    "kategori": "D.I Angkona",
+    "variabel": "Persentase (%)",
+    "nilai": 25.52,
+    "nilai_asli": "25.52",
+    "satuan": "%",
+    "tahun": 2023
+  },
+  {
+    "kategori": "D.I Balombong",
+    "variabel": "Persentase (%)",
+    "nilai": 21.2,
+    "nilai_asli": "21.20",
+    "satuan": "%",
+    "tahun": 2023
+  },
+  {
+    "kategori": "D.I Bili-Bili",
+    "variabel": "Persentase (%)",
+    "nilai": 57.47,
+    "nilai_asli": "57.47",
+    "satuan": "%",
+    "tahun": 2023
+  },
+  {
+    "kategori": "D.I Cilellang",
+    "variabel": "Persentase (%)",
+    "nilai": 51.2,
+    "nilai_asli": "51.20",
+    "satuan": "%",
+    "tahun": 2023
+  },
+  {
+    "kategori": "D.I Matajang",
+    "variabel": "Persentase (%)",
+    "nilai": 25.51,
+    "nilai_asli": "25.51",
+    "satuan": "%",
+    "tahun": 2023
+  },
+  {
+    "kategori": "D.I Tubu Ampak",
+    "variabel": "Persentase (%)",
+    "nilai": 23.64,
+    "nilai_asli": "23.64",
+    "satuan": "%",
+    "tahun": 2023
+  },
+  {
+    "kategori": "D.I Bettu",
+    "variabel": "Persentase (%)",
+    "nilai": 23.82,
+    "nilai_asli": "23.82",
+    "satuan": "%",
+    "tahun": 2024
+  },
+  {
+    "kategori": "D.I Bongki-Bongki",
+    "variabel": "Persentase (%)",
+    "nilai": 55.49,
+    "nilai_asli": "55.49",
+    "satuan": "%",
+    "tahun": 2024
+  },
+  {
+    "kategori": "D.I Bontonyeleng",
+    "variabel": "Persentase (%)",
+    "nilai": 18.86,
+    "nilai_asli": "18.86",
+    "satuan": "%",
+    "tahun": 2024
+  },
+  {
+    "kategori": "D.I Aparang Hulu",
+    "variabel": "Persentase (%)",
+    "nilai": 63.6,
+    "nilai_asli": "63.60",
+    "satuan": "%",
+    "tahun": 2024
+  },
+  {
+    "kategori": "D.I Aparang I",
+    "variabel": "Persentase (%)",
+    "nilai": 54.25,
+    "nilai_asli": "54.25",
+    "satuan": "%",
+    "tahun": 2024
+  },
+  {
+    "kategori": "D.I Kalamisu",
+    "variabel": "Persentase (%)",
+    "nilai": 25.5,
+    "nilai_asli": "25.50",
+    "satuan": "%",
+    "tahun": 2024
+  },
+  {
+    "kategori": "D.I Cambajawaya",
+    "variabel": "Persentase (%)",
+    "nilai": 50.12,
+    "nilai_asli": "50.12",
+    "satuan": "%",
+    "tahun": 2024
+  },
+  {
+    "kategori": "D.I Laiya",
+    "variabel": "Persentase (%)",
+    "nilai": 20.65,
+    "nilai_asli": "20.65",
+    "satuan": "%",
+    "tahun": 2024
+  },
+  {
+    "kategori": "D.I Leang Lonrong",
+    "variabel": "Persentase (%)",
+    "nilai": 68.46,
+    "nilai_asli": "68.46",
+    "satuan": "%",
+    "tahun": 2024
+  },
+  {
+    "kategori": "D.I Padaelo",
+    "variabel": "Persentase (%)",
+    "nilai": 22.89,
+    "nilai_asli": "22.89",
+    "satuan": "%",
+    "tahun": 2024
+  },
+  {
+    "kategori": "D.I Lanrae",
+    "variabel": "Persentase (%)",
+    "nilai": 63.82,
+    "nilai_asli": "63.82",
+    "satuan": "%",
+    "tahun": 2024
+  },
+  {
+    "kategori": "D.I Bengo",
+    "variabel": "Persentase (%)",
+    "nilai": 65.17,
+    "nilai_asli": "65.17",
+    "satuan": "%",
+    "tahun": 2024
+  },
+  {
+    "kategori": "D.I Jaling",
+    "variabel": "Persentase (%)",
+    "nilai": 71.17,
+    "nilai_asli": "71.17",
+    "satuan": "%",
+    "tahun": 2024
+  },
+  {
+    "kategori": "D.I Lanca",
+    "variabel": "Persentase (%)",
+    "nilai": 29.8,
+    "nilai_asli": "29.80",
+    "satuan": "%",
+    "tahun": 2024
+  },
+  {
+    "kategori": "D.I Salomekko",
+    "variabel": "Persentase (%)",
+    "nilai": 70.4,
+    "nilai_asli": "70.40",
+    "satuan": "%",
+    "tahun": 2024
+  },
+  {
+    "kategori": "D.I Selli Coppobulu",
+    "variabel": "Persentase (%)",
+    "nilai": 56.08,
+    "nilai_asli": "56.08",
+    "satuan": "%",
+    "tahun": 2024
+  },
+  {
+    "kategori": "D.I Unyi",
+    "variabel": "Persentase (%)",
+    "nilai": 58.22,
+    "nilai_asli": "58.22",
+    "satuan": "%",
+    "tahun": 2024
+  },
+  {
+    "kategori": "D.I Waru-Waru",
+    "variabel": "Persentase (%)",
+    "nilai": 43.35,
+    "nilai_asli": "43.35",
+    "satuan": "%",
+    "tahun": 2024
+  },
+  {
+    "kategori": "D.I Latenreng",
+    "variabel": "Persentase (%)",
+    "nilai": 65.4,
+    "nilai_asli": "65.40",
+    "satuan": "%",
+    "tahun": 2024
+  },
+  {
+    "kategori": "D.I Leworeng",
+    "variabel": "Persentase (%)",
+    "nilai": 70.8,
+    "nilai_asli": "70.80",
+    "satuan": "%",
+    "tahun": 2024
+  },
+  {
+    "kategori": "D.I Salo Bunne",
+    "variabel": "Persentase (%)",
+    "nilai": 62.83,
+    "nilai_asli": "62.83",
+    "satuan": "%",
+    "tahun": 2024
+  },
+  {
+    "kategori": "D.I Cenrana",
+    "variabel": "Persentase (%)",
+    "nilai": 50.16,
+    "nilai_asli": "50.16",
+    "satuan": "%",
+    "tahun": 2024
+  },
+  {
+    "kategori": "D.I Alekarajae",
+    "variabel": "Persentase (%)",
+    "nilai": 64.18,
+    "nilai_asli": "64.18",
+    "satuan": "%",
+    "tahun": 2024
+  },
+  {
+    "kategori": "D.I Bilokka",
+    "variabel": "Persentase (%)",
+    "nilai": 25.06,
+    "nilai_asli": "25.06",
+    "satuan": "%",
+    "tahun": 2024
+  },
+  {
+    "kategori": "D.I Torere",
+    "variabel": "Persentase (%)",
+    "nilai": 0,
+    "nilai_asli": "0.0",
+    "satuan": "%",
+    "tahun": 2024
+  },
+  {
+    "kategori": "D.I Kalosi",
+    "variabel": "Persentase (%)",
+    "nilai": 75.33,
+    "nilai_asli": "75.33",
+    "satuan": "%",
+    "tahun": 2024
+  },
+  {
+    "kategori": "D.I Taccipi",
+    "variabel": "Persentase (%)",
+    "nilai": 22.09,
+    "nilai_asli": "22.09",
+    "satuan": "%",
+    "tahun": 2024
+  },
+  {
+    "kategori": "D.I Tallu Ura",
+    "variabel": "Persentase (%)",
+    "nilai": 18.03,
+    "nilai_asli": "18.03",
+    "satuan": "%",
+    "tahun": 2024
+  },
+  {
+    "kategori": "D.I Lengkong Pini",
+    "variabel": "Persentase (%)",
+    "nilai": 18.6,
+    "nilai_asli": "18.60",
+    "satuan": "%",
+    "tahun": 2024
+  },
+  {
+    "kategori": "D.I Makawa",
+    "variabel": "Persentase (%)",
+    "nilai": 21.07,
+    "nilai_asli": "21.07",
+    "satuan": "%",
+    "tahun": 2024
+  },
+  {
+    "kategori": "D.I Bungadidi",
+    "variabel": "Persentase (%)",
+    "nilai": 26.1,
+    "nilai_asli": "26.10",
+    "satuan": "%",
+    "tahun": 2024
+  },
+  {
+    "kategori": "D.I Kuri-Kuri Kasambi",
+    "variabel": "Persentase (%)",
+    "nilai": 22.02,
+    "nilai_asli": "22.02",
+    "satuan": "%",
+    "tahun": 2024
+  },
+  {
+    "kategori": "D.I Angkona",
+    "variabel": "Persentase (%)",
+    "nilai": 10.81,
+    "nilai_asli": "10.81",
+    "satuan": "%",
+    "tahun": 2024
+  },
+  {
+    "kategori": "D.I Balombong",
+    "variabel": "Persentase (%)",
+    "nilai": 21.2,
+    "nilai_asli": "21.20",
+    "satuan": "%",
+    "tahun": 2024
+  },
+  {
+    "kategori": "D.I Bili-Bili",
+    "variabel": "Persentase (%)",
+    "nilai": 57.47,
+    "nilai_asli": "57.47",
+    "satuan": "%",
+    "tahun": 2024
+  },
+  {
+    "kategori": "D.I Cilellang",
+    "variabel": "Persentase (%)",
+    "nilai": 51.2,
+    "nilai_asli": "51.20",
+    "satuan": "%",
+    "tahun": 2024
+  },
+  {
+    "kategori": "D.I Matajang",
+    "variabel": "Persentase (%)",
+    "nilai": 25.51,
+    "nilai_asli": "25.51",
+    "satuan": "%",
+    "tahun": 2024
+  },
+  {
+    "kategori": "D.I Tubu Ampak",
+    "variabel": "Persentase (%)",
+    "nilai": 23.64,
+    "nilai_asli": "23.64",
+    "satuan": "%",
+    "tahun": 2024
+  },
+  {
+    "kategori": "D.I Bettu",
+    "variabel": "Persentase (%)",
+    "nilai": 14.8,
+    "nilai_asli": "14.80",
+    "satuan": "%",
+    "tahun": 2025
+  },
+  {
+    "kategori": "D.I Bongki-Bongki",
+    "variabel": "Persentase (%)",
+    "nilai": 59.02,
+    "nilai_asli": "59.02",
+    "satuan": "%",
+    "tahun": 2025
+  },
+  {
+    "kategori": "D.I Bontonyeleng",
+    "variabel": "Persentase (%)",
+    "nilai": 22.31,
+    "nilai_asli": "22.31",
+    "satuan": "%",
+    "tahun": 2025
+  },
+  {
+    "kategori": "D.I Aparang Hulu",
+    "variabel": "Persentase (%)",
+    "nilai": 63.6,
+    "nilai_asli": "63.60",
+    "satuan": "%",
+    "tahun": 2025
+  },
+  {
+    "kategori": "D.I Aparang I",
+    "variabel": "Persentase (%)",
+    "nilai": 13.54,
+    "nilai_asli": "13.54",
+    "satuan": "%",
+    "tahun": 2025
+  },
+  {
+    "kategori": "D.I Kalamisu",
+    "variabel": "Persentase (%)",
+    "nilai": 25.97,
+    "nilai_asli": "25.97",
+    "satuan": "%",
+    "tahun": 2025
+  },
+  {
+    "kategori": "D.I Cambajawaya",
+    "variabel": "Persentase (%)",
+    "nilai": 24.94,
+    "nilai_asli": "24.94",
+    "satuan": "%",
+    "tahun": 2025
+  },
+  {
+    "kategori": "D.I Laiya",
+    "variabel": "Persentase (%)",
+    "nilai": 62.29,
+    "nilai_asli": "62.29",
+    "satuan": "%",
+    "tahun": 2025
+  },
+  {
+    "kategori": "D.I Leang Lonrong",
+    "variabel": "Persentase (%)",
+    "nilai": 26.91,
+    "nilai_asli": "26.91",
+    "satuan": "%",
+    "tahun": 2025
+  },
+  {
+    "kategori": "D.I Padaelo",
+    "variabel": "Persentase (%)",
+    "nilai": 25.69,
+    "nilai_asli": "25.69",
+    "satuan": "%",
+    "tahun": 2025
+  },
+  {
+    "kategori": "D.I Lanrae",
+    "variabel": "Persentase (%)",
+    "nilai": 8.84,
+    "nilai_asli": "8.84",
+    "satuan": "%",
+    "tahun": 2025
+  },
+  {
+    "kategori": "D.I Bengo",
+    "variabel": "Persentase (%)",
+    "nilai": 53.91,
+    "nilai_asli": "53.91",
+    "satuan": "%",
+    "tahun": 2025
+  },
+  {
+    "kategori": "D.I Jaling",
+    "variabel": "Persentase (%)",
+    "nilai": 60.83,
+    "nilai_asli": "60.83",
+    "satuan": "%",
+    "tahun": 2025
+  },
+  {
+    "kategori": "D.I Lanca",
+    "variabel": "Persentase (%)",
+    "nilai": 52.32,
+    "nilai_asli": "52.32",
+    "satuan": "%",
+    "tahun": 2025
+  },
+  {
+    "kategori": "D.I Salomekko",
+    "variabel": "Persentase (%)",
+    "nilai": 70.15,
+    "nilai_asli": "70.15",
+    "satuan": "%",
+    "tahun": 2025
+  },
+  {
+    "kategori": "D.I Selli Coppobulu",
+    "variabel": "Persentase (%)",
+    "nilai": 30.88,
+    "nilai_asli": "30.88",
+    "satuan": "%",
+    "tahun": 2025
+  },
+  {
+    "kategori": "D.I Unyi",
+    "variabel": "Persentase (%)",
+    "nilai": 59.6,
+    "nilai_asli": "59.60",
+    "satuan": "%",
+    "tahun": 2025
+  },
+  {
+    "kategori": "D.I Waru-Waru",
+    "variabel": "Persentase (%)",
+    "nilai": 57.61,
+    "nilai_asli": "57.61",
+    "satuan": "%",
+    "tahun": 2025
+  },
+  {
+    "kategori": "D.I Latenreng",
+    "variabel": "Persentase (%)",
+    "nilai": 55.63,
+    "nilai_asli": "55.63",
+    "satuan": "%",
+    "tahun": 2025
+  },
+  {
+    "kategori": "D.I Leworeng",
+    "variabel": "Persentase (%)",
+    "nilai": 67.93,
+    "nilai_asli": "67.93",
+    "satuan": "%",
+    "tahun": 2025
+  },
+  {
+    "kategori": "D.I Salo Bunne",
+    "variabel": "Persentase (%)",
+    "nilai": 20.63,
+    "nilai_asli": "20.63",
+    "satuan": "%",
+    "tahun": 2025
+  },
+  {
+    "kategori": "D.I Cenrana",
+    "variabel": "Persentase (%)",
+    "nilai": 50.16,
+    "nilai_asli": "50.16",
+    "satuan": "%",
+    "tahun": 2025
+  },
+  {
+    "kategori": "D.I Alekarajae",
+    "variabel": "Persentase (%)",
+    "nilai": 10.2,
+    "nilai_asli": "10.20",
+    "satuan": "%",
+    "tahun": 2025
+  },
+  {
+    "kategori": "D.I Bilokka",
+    "variabel": "Persentase (%)",
+    "nilai": 25.06,
+    "nilai_asli": "25.06",
+    "satuan": "%",
+    "tahun": 2025
+  },
+  {
+    "kategori": "D.I Torere",
+    "variabel": "Persentase (%)",
+    "nilai": 0,
+    "nilai_asli": "0.0",
+    "satuan": "%",
+    "tahun": 2025
+  },
+  {
+    "kategori": "D.I Kalosi",
+    "variabel": "Persentase (%)",
+    "nilai": 75.33,
+    "nilai_asli": "75.33",
+    "satuan": "%",
+    "tahun": 2025
+  },
+  {
+    "kategori": "D.I Taccipi",
+    "variabel": "Persentase (%)",
+    "nilai": 22.09,
+    "nilai_asli": "22.09",
+    "satuan": "%",
+    "tahun": 2025
+  },
+  {
+    "kategori": "D.I Tallu Ura",
+    "variabel": "Persentase (%)",
+    "nilai": 13.55,
+    "nilai_asli": "13.55",
+    "satuan": "%",
+    "tahun": 2025
+  },
+  {
+    "kategori": "D.I Lengkong Pini",
+    "variabel": "Persentase (%)",
+    "nilai": 20.32,
+    "nilai_asli": "20.32",
+    "satuan": "%",
+    "tahun": 2025
+  },
+  {
+    "kategori": "D.I Makawa",
+    "variabel": "Persentase (%)",
+    "nilai": 66.42,
+    "nilai_asli": "66.42",
+    "satuan": "%",
+    "tahun": 2025
+  },
+  {
+    "kategori": "D.I Bungadidi",
+    "variabel": "Persentase (%)",
+    "nilai": 27.33,
+    "nilai_asli": "27.33",
+    "satuan": "%",
+    "tahun": 2025
+  },
+  {
+    "kategori": "D.I Kuri-Kuri Kasambi",
+    "variabel": "Persentase (%)",
+    "nilai": 68.81,
+    "nilai_asli": "68.81",
+    "satuan": "%",
+    "tahun": 2025
+  },
+  {
+    "kategori": "D.I Angkona",
+    "variabel": "Persentase (%)",
+    "nilai": 10.81,
+    "nilai_asli": "10.81",
+    "satuan": "%",
+    "tahun": 2025
+  },
+  {
+    "kategori": "D.I Balombong",
+    "variabel": "Persentase (%)",
+    "nilai": 10.92,
+    "nilai_asli": "10.92",
+    "satuan": "%",
+    "tahun": 2025
+  },
+  {
+    "kategori": "D.I Bili-Bili",
+    "variabel": "Persentase (%)",
+    "nilai": 57.47,
+    "nilai_asli": "57.47",
+    "satuan": "%",
+    "tahun": 2025
+  },
+  {
+    "kategori": "D.I Cilellang",
+    "variabel": "Persentase (%)",
+    "nilai": 76.79,
+    "nilai_asli": "76.79",
+    "satuan": "%",
+    "tahun": 2025
+  },
+  {
+    "kategori": "D.I Matajang",
+    "variabel": "Persentase (%)",
+    "nilai": 25.51,
+    "nilai_asli": "25.51",
+    "satuan": "%",
+    "tahun": 2025
+  },
+  {
+    "kategori": "D.I Tubu Ampak",
+    "variabel": "Persentase (%)",
+    "nilai": 23.64,
+    "nilai_asli": "23.64",
+    "satuan": "%",
+    "tahun": 2025
+  }
+]

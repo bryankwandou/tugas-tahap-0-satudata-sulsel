@@ -1,0 +1,17 @@
+# Data mentah & berkas unduhan TIDAK dicommit (briefing Bagian 7).
+# Diserahkan terpisah lewat drive/flashdisk.
+raw/
+files/
+node_modules/
+
+# Berkas kunci sementara milik Microsoft Excel
+~$*
+
+# Skrip sementara/eksperimen (awalan garis bawah) — tidak ikut diserahkan
+scripts/_*
+
+# File probe sementara hasil investigasi Tahap 1
+_probe-*.html
+_*.bin
+_*.hdr
+_cj.txt

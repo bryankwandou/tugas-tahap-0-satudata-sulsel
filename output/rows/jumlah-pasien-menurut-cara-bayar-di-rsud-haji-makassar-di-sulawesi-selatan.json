@@ -1,0 +1,898 @@
+[
+  {
+    "kategori": "Membayar sendiri",
+    "variabel": "Pasien Rawat inap",
+    "nilai": 46,
+    "nilai_asli": "46",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Membayar sendiri",
+    "variabel": "Pasien Rawat Jalan",
+    "nilai": 1963,
+    "nilai_asli": "1963",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Pemerintah",
+    "variabel": "Pasien Rawat inap",
+    "nilai": 1111,
+    "nilai_asli": "1111",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Pemerintah",
+    "variabel": "Pasien Rawat Jalan",
+    "nilai": 2341,
+    "nilai_asli": "2341",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Swasta",
+    "variabel": "Pasien Rawat inap",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Swasta",
+    "variabel": "Pasien Rawat Jalan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Keringanan (Cost Sharing)",
+    "variabel": "Pasien Rawat inap",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Keringanan (Cost Sharing)",
+    "variabel": "Pasien Rawat Jalan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Kartu Sehat)",
+    "variabel": "Pasien Rawat inap",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Kartu Sehat)",
+    "variabel": "Pasien Rawat Jalan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Keterangan tidak mampu)",
+    "variabel": "Pasien Rawat inap",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Keterangan tidak mampu)",
+    "variabel": "Pasien Rawat Jalan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinsos",
+    "variabel": "Pasien Rawat inap",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinsos",
+    "variabel": "Pasien Rawat Jalan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Lain-lain)",
+    "variabel": "Pasien Rawat inap",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Lain-lain)",
+    "variabel": "Pasien Rawat Jalan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Membayar sendiri",
+    "variabel": "Pasien Rawat inap",
+    "nilai": 46,
+    "nilai_asli": "46",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Membayar sendiri",
+    "variabel": "Pasien Rawat Jalan",
+    "nilai": 1963,
+    "nilai_asli": "1963",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Pemerintah",
+    "variabel": "Pasien Rawat inap",
+    "nilai": 1111,
+    "nilai_asli": "1111",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Pemerintah",
+    "variabel": "Pasien Rawat Jalan",
+    "nilai": 2341,
+    "nilai_asli": "2341",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Swasta",
+    "variabel": "Pasien Rawat inap",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Swasta",
+    "variabel": "Pasien Rawat Jalan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Keringanan (Cost Sharing)",
+    "variabel": "Pasien Rawat inap",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Keringanan (Cost Sharing)",
+    "variabel": "Pasien Rawat Jalan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Kartu Sehat)",
+    "variabel": "Pasien Rawat inap",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Kartu Sehat)",
+    "variabel": "Pasien Rawat Jalan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Keterangan tidak mampu)",
+    "variabel": "Pasien Rawat inap",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Keterangan tidak mampu)",
+    "variabel": "Pasien Rawat Jalan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinsos",
+    "variabel": "Pasien Rawat inap",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinsos",
+    "variabel": "Pasien Rawat Jalan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Lain-lain)",
+    "variabel": "Pasien Rawat inap",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Lain-lain)",
+    "variabel": "Pasien Rawat Jalan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Membayar sendiri",
+    "variabel": "Pasien Rawat inap",
+    "nilai": 46,
+    "nilai_asli": "46",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Membayar sendiri",
+    "variabel": "Pasien Rawat Jalan",
+    "nilai": 1963,
+    "nilai_asli": "1963",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Pemerintah",
+    "variabel": "Pasien Rawat inap",
+    "nilai": 1111,
+    "nilai_asli": "1111",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Pemerintah",
+    "variabel": "Pasien Rawat Jalan",
+    "nilai": 2341,
+    "nilai_asli": "2341",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Swasta",
+    "variabel": "Pasien Rawat inap",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Swasta",
+    "variabel": "Pasien Rawat Jalan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Keringanan (Cost Sharing)",
+    "variabel": "Pasien Rawat inap",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Keringanan (Cost Sharing)",
+    "variabel": "Pasien Rawat Jalan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Kartu Sehat)",
+    "variabel": "Pasien Rawat inap",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Kartu Sehat)",
+    "variabel": "Pasien Rawat Jalan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Keterangan tidak mampu)",
+    "variabel": "Pasien Rawat inap",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Keterangan tidak mampu)",
+    "variabel": "Pasien Rawat Jalan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinsos",
+    "variabel": "Pasien Rawat inap",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinsos",
+    "variabel": "Pasien Rawat Jalan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Lain-lain)",
+    "variabel": "Pasien Rawat inap",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Lain-lain)",
+    "variabel": "Pasien Rawat Jalan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Membayar sendiri",
+    "variabel": "Pasien Rawat inap",
+    "nilai": 46,
+    "nilai_asli": "46",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Membayar sendiri",
+    "variabel": "Pasien Rawat Jalan",
+    "nilai": 1963,
+    "nilai_asli": "1963",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Pemerintah",
+    "variabel": "Pasien Rawat inap",
+    "nilai": 1111,
+    "nilai_asli": "1111",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Pemerintah",
+    "variabel": "Pasien Rawat Jalan",
+    "nilai": 2341,
+    "nilai_asli": "2341",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Swasta",
+    "variabel": "Pasien Rawat inap",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Swasta",
+    "variabel": "Pasien Rawat Jalan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Keringanan (Cost Sharing)",
+    "variabel": "Pasien Rawat inap",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Keringanan (Cost Sharing)",
+    "variabel": "Pasien Rawat Jalan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Kartu Sehat)",
+    "variabel": "Pasien Rawat inap",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Kartu Sehat)",
+    "variabel": "Pasien Rawat Jalan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Keterangan tidak mampu)",
+    "variabel": "Pasien Rawat inap",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Keterangan tidak mampu)",
+    "variabel": "Pasien Rawat Jalan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinsos",
+    "variabel": "Pasien Rawat inap",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinsos",
+    "variabel": "Pasien Rawat Jalan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Lain-lain)",
+    "variabel": "Pasien Rawat inap",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Lain-lain)",
+    "variabel": "Pasien Rawat Jalan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Membayar sendiri",
+    "variabel": "Pasien Rawat inap",
+    "nilai": 46,
+    "nilai_asli": "46",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Membayar sendiri",
+    "variabel": "Pasien Rawat Jalan",
+    "nilai": 1963,
+    "nilai_asli": "1963",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Pemerintah",
+    "variabel": "Pasien Rawat inap",
+    "nilai": 1111,
+    "nilai_asli": "1111",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Pemerintah",
+    "variabel": "Pasien Rawat Jalan",
+    "nilai": 2341,
+    "nilai_asli": "2341",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Swasta",
+    "variabel": "Pasien Rawat inap",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Swasta",
+    "variabel": "Pasien Rawat Jalan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Keringanan (Cost Sharing)",
+    "variabel": "Pasien Rawat inap",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Keringanan (Cost Sharing)",
+    "variabel": "Pasien Rawat Jalan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Kartu Sehat)",
+    "variabel": "Pasien Rawat inap",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Kartu Sehat)",
+    "variabel": "Pasien Rawat Jalan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Keterangan tidak mampu)",
+    "variabel": "Pasien Rawat inap",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Keterangan tidak mampu)",
+    "variabel": "Pasien Rawat Jalan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinsos",
+    "variabel": "Pasien Rawat inap",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinsos",
+    "variabel": "Pasien Rawat Jalan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Lain-lain)",
+    "variabel": "Pasien Rawat inap",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Lain-lain)",
+    "variabel": "Pasien Rawat Jalan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Membayar sendiri",
+    "variabel": "Pasien Rawat inap",
+    "nilai": 46,
+    "nilai_asli": "46",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Membayar sendiri",
+    "variabel": "Pasien Rawat Jalan",
+    "nilai": 1963,
+    "nilai_asli": "1963",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Pemerintah",
+    "variabel": "Pasien Rawat inap",
+    "nilai": 1111,
+    "nilai_asli": "1111",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Pemerintah",
+    "variabel": "Pasien Rawat Jalan",
+    "nilai": 2341,
+    "nilai_asli": "2341",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Swasta",
+    "variabel": "Pasien Rawat inap",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Swasta",
+    "variabel": "Pasien Rawat Jalan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Keringanan (Cost Sharing)",
+    "variabel": "Pasien Rawat inap",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Keringanan (Cost Sharing)",
+    "variabel": "Pasien Rawat Jalan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Kartu Sehat)",
+    "variabel": "Pasien Rawat inap",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Kartu Sehat)",
+    "variabel": "Pasien Rawat Jalan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Keterangan tidak mampu)",
+    "variabel": "Pasien Rawat inap",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Keterangan tidak mampu)",
+    "variabel": "Pasien Rawat Jalan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinsos",
+    "variabel": "Pasien Rawat inap",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinsos",
+    "variabel": "Pasien Rawat Jalan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Lain-lain)",
+    "variabel": "Pasien Rawat inap",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Lain-lain)",
+    "variabel": "Pasien Rawat Jalan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Membayar sendiri",
+    "variabel": "Pasien Rawat inap",
+    "nilai": 46,
+    "nilai_asli": "46",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Membayar sendiri",
+    "variabel": "Pasien Rawat Jalan",
+    "nilai": 1963,
+    "nilai_asli": "1963",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Pemerintah",
+    "variabel": "Pasien Rawat inap",
+    "nilai": 1111,
+    "nilai_asli": "1111",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Pemerintah",
+    "variabel": "Pasien Rawat Jalan",
+    "nilai": 2341,
+    "nilai_asli": "2341",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Swasta",
+    "variabel": "Pasien Rawat inap",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Swasta",
+    "variabel": "Pasien Rawat Jalan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Keringanan (Cost Sharing)",
+    "variabel": "Pasien Rawat inap",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Keringanan (Cost Sharing)",
+    "variabel": "Pasien Rawat Jalan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Kartu Sehat)",
+    "variabel": "Pasien Rawat inap",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Kartu Sehat)",
+    "variabel": "Pasien Rawat Jalan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Keterangan tidak mampu)",
+    "variabel": "Pasien Rawat inap",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Keterangan tidak mampu)",
+    "variabel": "Pasien Rawat Jalan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinsos",
+    "variabel": "Pasien Rawat inap",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinsos",
+    "variabel": "Pasien Rawat Jalan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Lain-lain)",
+    "variabel": "Pasien Rawat inap",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Lain-lain)",
+    "variabel": "Pasien Rawat Jalan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  }
+]

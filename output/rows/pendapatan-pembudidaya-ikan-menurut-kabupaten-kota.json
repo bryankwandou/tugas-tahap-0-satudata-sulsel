@@ -1,0 +1,1514 @@
+[
+  {
+    "kode": "7301",
+    "variabel": "KABUPATEN KEPULAUAN SELAYAR",
+    "nilai": 58689110,
+    "nilai_asli": "58689110",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7302",
+    "variabel": "KABUPATEN BULUKUMBA",
+    "nilai": 114175481,
+    "nilai_asli": "114175481",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7303",
+    "variabel": "KABUPATEN BANTAENG",
+    "nilai": 36156770,
+    "nilai_asli": "36156770",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7304",
+    "variabel": "KABUPATEN JENEPONTO",
+    "nilai": 91110619,
+    "nilai_asli": "91110619",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7305",
+    "variabel": "KABUPATEN TAKALAR",
+    "nilai": 108016660,
+    "nilai_asli": "108016660",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7306",
+    "variabel": "KABUPATEN GOWA",
+    "nilai": 111632857,
+    "nilai_asli": "111632857",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7307",
+    "variabel": "KABUPATEN SINJAI",
+    "nilai": 19333705,
+    "nilai_asli": "19333705",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7309",
+    "variabel": "KABUPATEN MAROS",
+    "nilai": 178587027,
+    "nilai_asli": "178587027",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7310",
+    "variabel": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "nilai": 192747829,
+    "nilai_asli": "192747829",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7311",
+    "variabel": "KABUPATEN BARRU",
+    "nilai": 59245799,
+    "nilai_asli": "59245799",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7308",
+    "variabel": "KABUPATEN BONE",
+    "nilai": 515514351,
+    "nilai_asli": "515514351",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7312",
+    "variabel": "KABUPATEN SOPPENG",
+    "nilai": 22755234,
+    "nilai_asli": "22755234",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7313",
+    "variabel": "KABUPATEN WAJO",
+    "nilai": 717497751,
+    "nilai_asli": "717497751",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7314",
+    "variabel": "KABUPATEN SIDENRENG RAPPANG",
+    "nilai": 41951059,
+    "nilai_asli": "41951059",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7315",
+    "variabel": "KABUPATEN PINRANG",
+    "nilai": 139437605,
+    "nilai_asli": "139437605",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7316",
+    "variabel": "KABUPATEN ENREKANG",
+    "nilai": 31647144,
+    "nilai_asli": "31647144",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7317",
+    "variabel": "KABUPATEN LUWU",
+    "nilai": 235376461,
+    "nilai_asli": "235376461",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7318",
+    "variabel": "KABUPATEN TANA TORAJA",
+    "nilai": 74793485,
+    "nilai_asli": "74793485",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7322",
+    "variabel": "KABUPATEN LUWU UTARA",
+    "nilai": 184787652,
+    "nilai_asli": "184787652",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7324",
+    "variabel": "KABUPATEN LUWU TIMUR",
+    "nilai": 236245765,
+    "nilai_asli": "236245765",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7326",
+    "variabel": "KABUPATEN TORAJA UTARA",
+    "nilai": 45189684,
+    "nilai_asli": "45189684",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7371",
+    "variabel": "KOTA MAKASSAR",
+    "nilai": 106487394,
+    "nilai_asli": "106487394",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7372",
+    "variabel": "KOTA PAREPARE",
+    "nilai": 24690458,
+    "nilai_asli": "24690458",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7373",
+    "variabel": "KOTA PALOPO",
+    "nilai": 80908512,
+    "nilai_asli": "80908512",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7301",
+    "variabel": "KABUPATEN KEPULAUAN SELAYAR",
+    "nilai": 58689110,
+    "nilai_asli": "58689110",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7302",
+    "variabel": "KABUPATEN BULUKUMBA",
+    "nilai": 114175481,
+    "nilai_asli": "114175481",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7303",
+    "variabel": "KABUPATEN BANTAENG",
+    "nilai": 36156770,
+    "nilai_asli": "36156770",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7304",
+    "variabel": "KABUPATEN JENEPONTO",
+    "nilai": 91110619,
+    "nilai_asli": "91110619",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7305",
+    "variabel": "KABUPATEN TAKALAR",
+    "nilai": 108016660,
+    "nilai_asli": "108016660",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7306",
+    "variabel": "KABUPATEN GOWA",
+    "nilai": 111632857,
+    "nilai_asli": "111632857",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7307",
+    "variabel": "KABUPATEN SINJAI",
+    "nilai": 19333705,
+    "nilai_asli": "19333705",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7309",
+    "variabel": "KABUPATEN MAROS",
+    "nilai": 178587027,
+    "nilai_asli": "178587027",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7310",
+    "variabel": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "nilai": 192747829,
+    "nilai_asli": "192747829",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7311",
+    "variabel": "KABUPATEN BARRU",
+    "nilai": 59245799,
+    "nilai_asli": "59245799",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7308",
+    "variabel": "KABUPATEN BONE",
+    "nilai": 515514351,
+    "nilai_asli": "515514351",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7312",
+    "variabel": "KABUPATEN SOPPENG",
+    "nilai": 22755234,
+    "nilai_asli": "22755234",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7313",
+    "variabel": "KABUPATEN WAJO",
+    "nilai": 717497751,
+    "nilai_asli": "717497751",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7314",
+    "variabel": "KABUPATEN SIDENRENG RAPPANG",
+    "nilai": 41951059,
+    "nilai_asli": "41951059",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7315",
+    "variabel": "KABUPATEN PINRANG",
+    "nilai": 139437605,
+    "nilai_asli": "139437605",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7316",
+    "variabel": "KABUPATEN ENREKANG",
+    "nilai": 31647144,
+    "nilai_asli": "31647144",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7317",
+    "variabel": "KABUPATEN LUWU",
+    "nilai": 235376461,
+    "nilai_asli": "235376461",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7318",
+    "variabel": "KABUPATEN TANA TORAJA",
+    "nilai": 74793485,
+    "nilai_asli": "74793485",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7322",
+    "variabel": "KABUPATEN LUWU UTARA",
+    "nilai": 184787652,
+    "nilai_asli": "184787652",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7324",
+    "variabel": "KABUPATEN LUWU TIMUR",
+    "nilai": 236245765,
+    "nilai_asli": "236245765",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7326",
+    "variabel": "KABUPATEN TORAJA UTARA",
+    "nilai": 45189684,
+    "nilai_asli": "45189684",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7371",
+    "variabel": "KOTA MAKASSAR",
+    "nilai": 106487394,
+    "nilai_asli": "106487394",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7372",
+    "variabel": "KOTA PAREPARE",
+    "nilai": 24690458,
+    "nilai_asli": "24690458",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7373",
+    "variabel": "KOTA PALOPO",
+    "nilai": 80908512,
+    "nilai_asli": "80908512",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7301",
+    "variabel": "KABUPATEN KEPULAUAN SELAYAR",
+    "nilai": 58689110,
+    "nilai_asli": "58689110",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7302",
+    "variabel": "KABUPATEN BULUKUMBA",
+    "nilai": 114175481,
+    "nilai_asli": "114175481",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7303",
+    "variabel": "KABUPATEN BANTAENG",
+    "nilai": 36156770,
+    "nilai_asli": "36156770",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7304",
+    "variabel": "KABUPATEN JENEPONTO",
+    "nilai": 91110619,
+    "nilai_asli": "91110619",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7305",
+    "variabel": "KABUPATEN TAKALAR",
+    "nilai": 108016660,
+    "nilai_asli": "108016660",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7306",
+    "variabel": "KABUPATEN GOWA",
+    "nilai": 111632857,
+    "nilai_asli": "111632857",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7307",
+    "variabel": "KABUPATEN SINJAI",
+    "nilai": 19333705,
+    "nilai_asli": "19333705",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7309",
+    "variabel": "KABUPATEN MAROS",
+    "nilai": 178587027,
+    "nilai_asli": "178587027",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7310",
+    "variabel": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "nilai": 192747829,
+    "nilai_asli": "192747829",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7311",
+    "variabel": "KABUPATEN BARRU",
+    "nilai": 59245799,
+    "nilai_asli": "59245799",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7308",
+    "variabel": "KABUPATEN BONE",
+    "nilai": 515514351,
+    "nilai_asli": "515514351",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7312",
+    "variabel": "KABUPATEN SOPPENG",
+    "nilai": 22755234,
+    "nilai_asli": "22755234",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7313",
+    "variabel": "KABUPATEN WAJO",
+    "nilai": 717497751,
+    "nilai_asli": "717497751",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7314",
+    "variabel": "KABUPATEN SIDENRENG RAPPANG",
+    "nilai": 41951059,
+    "nilai_asli": "41951059",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7315",
+    "variabel": "KABUPATEN PINRANG",
+    "nilai": 139437605,
+    "nilai_asli": "139437605",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7316",
+    "variabel": "KABUPATEN ENREKANG",
+    "nilai": 31647144,
+    "nilai_asli": "31647144",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7317",
+    "variabel": "KABUPATEN LUWU",
+    "nilai": 235376461,
+    "nilai_asli": "235376461",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7318",
+    "variabel": "KABUPATEN TANA TORAJA",
+    "nilai": 74793485,
+    "nilai_asli": "74793485",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7322",
+    "variabel": "KABUPATEN LUWU UTARA",
+    "nilai": 184787652,
+    "nilai_asli": "184787652",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7324",
+    "variabel": "KABUPATEN LUWU TIMUR",
+    "nilai": 236245765,
+    "nilai_asli": "236245765",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7326",
+    "variabel": "KABUPATEN TORAJA UTARA",
+    "nilai": 45189684,
+    "nilai_asli": "45189684",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7371",
+    "variabel": "KOTA MAKASSAR",
+    "nilai": 106487394,
+    "nilai_asli": "106487394",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7372",
+    "variabel": "KOTA PAREPARE",
+    "nilai": 24690458,
+    "nilai_asli": "24690458",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7373",
+    "variabel": "KOTA PALOPO",
+    "nilai": 80908512,
+    "nilai_asli": "80908512",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7301",
+    "variabel": "KABUPATEN KEPULAUAN SELAYAR",
+    "nilai": 58689110,
+    "nilai_asli": "58689110",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7302",
+    "variabel": "KABUPATEN BULUKUMBA",
+    "nilai": 114175481,
+    "nilai_asli": "114175481",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7303",
+    "variabel": "KABUPATEN BANTAENG",
+    "nilai": 36156770,
+    "nilai_asli": "36156770",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7304",
+    "variabel": "KABUPATEN JENEPONTO",
+    "nilai": 91110619,
+    "nilai_asli": "91110619",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7305",
+    "variabel": "KABUPATEN TAKALAR",
+    "nilai": 108016660,
+    "nilai_asli": "108016660",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7306",
+    "variabel": "KABUPATEN GOWA",
+    "nilai": 111632857,
+    "nilai_asli": "111632857",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7307",
+    "variabel": "KABUPATEN SINJAI",
+    "nilai": 19333705,
+    "nilai_asli": "19333705",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7309",
+    "variabel": "KABUPATEN MAROS",
+    "nilai": 178587027,
+    "nilai_asli": "178587027",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7310",
+    "variabel": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "nilai": 192747829,
+    "nilai_asli": "192747829",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7311",
+    "variabel": "KABUPATEN BARRU",
+    "nilai": 59245799,
+    "nilai_asli": "59245799",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7308",
+    "variabel": "KABUPATEN BONE",
+    "nilai": 515514351,
+    "nilai_asli": "515514351",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7312",
+    "variabel": "KABUPATEN SOPPENG",
+    "nilai": 22755234,
+    "nilai_asli": "22755234",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7313",
+    "variabel": "KABUPATEN WAJO",
+    "nilai": 717497751,
+    "nilai_asli": "717497751",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7314",
+    "variabel": "KABUPATEN SIDENRENG RAPPANG",
+    "nilai": 41951059,
+    "nilai_asli": "41951059",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7315",
+    "variabel": "KABUPATEN PINRANG",
+    "nilai": 139437605,
+    "nilai_asli": "139437605",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7316",
+    "variabel": "KABUPATEN ENREKANG",
+    "nilai": 31647144,
+    "nilai_asli": "31647144",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7317",
+    "variabel": "KABUPATEN LUWU",
+    "nilai": 235376461,
+    "nilai_asli": "235376461",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7318",
+    "variabel": "KABUPATEN TANA TORAJA",
+    "nilai": 74793485,
+    "nilai_asli": "74793485",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7322",
+    "variabel": "KABUPATEN LUWU UTARA",
+    "nilai": 184787652,
+    "nilai_asli": "184787652",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7324",
+    "variabel": "KABUPATEN LUWU TIMUR",
+    "nilai": 236245765,
+    "nilai_asli": "236245765",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7326",
+    "variabel": "KABUPATEN TORAJA UTARA",
+    "nilai": 45189684,
+    "nilai_asli": "45189684",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7371",
+    "variabel": "KOTA MAKASSAR",
+    "nilai": 106487394,
+    "nilai_asli": "106487394",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7372",
+    "variabel": "KOTA PAREPARE",
+    "nilai": 24690458,
+    "nilai_asli": "24690458",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7373",
+    "variabel": "KOTA PALOPO",
+    "nilai": 80908512,
+    "nilai_asli": "80908512",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7301",
+    "variabel": "KABUPATEN KEPULAUAN SELAYAR",
+    "nilai": 58689110,
+    "nilai_asli": "58689110",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7302",
+    "variabel": "KABUPATEN BULUKUMBA",
+    "nilai": 114175481,
+    "nilai_asli": "114175481",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7303",
+    "variabel": "KABUPATEN BANTAENG",
+    "nilai": 36156770,
+    "nilai_asli": "36156770",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7304",
+    "variabel": "KABUPATEN JENEPONTO",
+    "nilai": 91110619,
+    "nilai_asli": "91110619",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7305",
+    "variabel": "KABUPATEN TAKALAR",
+    "nilai": 108016660,
+    "nilai_asli": "108016660",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7306",
+    "variabel": "KABUPATEN GOWA",
+    "nilai": 111632857,
+    "nilai_asli": "111632857",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7307",
+    "variabel": "KABUPATEN SINJAI",
+    "nilai": 19333705,
+    "nilai_asli": "19333705",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7309",
+    "variabel": "KABUPATEN MAROS",
+    "nilai": 178587027,
+    "nilai_asli": "178587027",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7310",
+    "variabel": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "nilai": 192747829,
+    "nilai_asli": "192747829",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7311",
+    "variabel": "KABUPATEN BARRU",
+    "nilai": 59245799,
+    "nilai_asli": "59245799",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7308",
+    "variabel": "KABUPATEN BONE",
+    "nilai": 515514351,
+    "nilai_asli": "515514351",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7312",
+    "variabel": "KABUPATEN SOPPENG",
+    "nilai": 22755234,
+    "nilai_asli": "22755234",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7313",
+    "variabel": "KABUPATEN WAJO",
+    "nilai": 717497751,
+    "nilai_asli": "717497751",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7314",
+    "variabel": "KABUPATEN SIDENRENG RAPPANG",
+    "nilai": 41951059,
+    "nilai_asli": "41951059",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7315",
+    "variabel": "KABUPATEN PINRANG",
+    "nilai": 139437605,
+    "nilai_asli": "139437605",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7316",
+    "variabel": "KABUPATEN ENREKANG",
+    "nilai": 31647144,
+    "nilai_asli": "31647144",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7317",
+    "variabel": "KABUPATEN LUWU",
+    "nilai": 235376461,
+    "nilai_asli": "235376461",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7318",
+    "variabel": "KABUPATEN TANA TORAJA",
+    "nilai": 74793485,
+    "nilai_asli": "74793485",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7322",
+    "variabel": "KABUPATEN LUWU UTARA",
+    "nilai": 184787652,
+    "nilai_asli": "184787652",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7324",
+    "variabel": "KABUPATEN LUWU TIMUR",
+    "nilai": 236245765,
+    "nilai_asli": "236245765",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7326",
+    "variabel": "KABUPATEN TORAJA UTARA",
+    "nilai": 45189684,
+    "nilai_asli": "45189684",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7371",
+    "variabel": "KOTA MAKASSAR",
+    "nilai": 106487394,
+    "nilai_asli": "106487394",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7372",
+    "variabel": "KOTA PAREPARE",
+    "nilai": 24690458,
+    "nilai_asli": "24690458",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7373",
+    "variabel": "KOTA PALOPO",
+    "nilai": 80908512,
+    "nilai_asli": "80908512",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7301",
+    "variabel": "KABUPATEN KEPULAUAN SELAYAR",
+    "nilai": 58689110,
+    "nilai_asli": "58689110",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7302",
+    "variabel": "KABUPATEN BULUKUMBA",
+    "nilai": 114175481,
+    "nilai_asli": "114175481",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7303",
+    "variabel": "KABUPATEN BANTAENG",
+    "nilai": 36156770,
+    "nilai_asli": "36156770",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7304",
+    "variabel": "KABUPATEN JENEPONTO",
+    "nilai": 91110619,
+    "nilai_asli": "91110619",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7305",
+    "variabel": "KABUPATEN TAKALAR",
+    "nilai": 108016660,
+    "nilai_asli": "108016660",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7306",
+    "variabel": "KABUPATEN GOWA",
+    "nilai": 111632857,
+    "nilai_asli": "111632857",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7307",
+    "variabel": "KABUPATEN SINJAI",
+    "nilai": 19333705,
+    "nilai_asli": "19333705",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7309",
+    "variabel": "KABUPATEN MAROS",
+    "nilai": 178587027,
+    "nilai_asli": "178587027",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7310",
+    "variabel": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "nilai": 192747829,
+    "nilai_asli": "192747829",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7311",
+    "variabel": "KABUPATEN BARRU",
+    "nilai": 59245799,
+    "nilai_asli": "59245799",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7308",
+    "variabel": "KABUPATEN BONE",
+    "nilai": 515514351,
+    "nilai_asli": "515514351",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7312",
+    "variabel": "KABUPATEN SOPPENG",
+    "nilai": 22755234,
+    "nilai_asli": "22755234",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7313",
+    "variabel": "KABUPATEN WAJO",
+    "nilai": 717497751,
+    "nilai_asli": "717497751",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7314",
+    "variabel": "KABUPATEN SIDENRENG RAPPANG",
+    "nilai": 41951059,
+    "nilai_asli": "41951059",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7315",
+    "variabel": "KABUPATEN PINRANG",
+    "nilai": 139437605,
+    "nilai_asli": "139437605",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7316",
+    "variabel": "KABUPATEN ENREKANG",
+    "nilai": 31647144,
+    "nilai_asli": "31647144",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7317",
+    "variabel": "KABUPATEN LUWU",
+    "nilai": 235376461,
+    "nilai_asli": "235376461",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7318",
+    "variabel": "KABUPATEN TANA TORAJA",
+    "nilai": 74793485,
+    "nilai_asli": "74793485",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7322",
+    "variabel": "KABUPATEN LUWU UTARA",
+    "nilai": 184787652,
+    "nilai_asli": "184787652",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7324",
+    "variabel": "KABUPATEN LUWU TIMUR",
+    "nilai": 236245765,
+    "nilai_asli": "236245765",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7326",
+    "variabel": "KABUPATEN TORAJA UTARA",
+    "nilai": 45189684,
+    "nilai_asli": "45189684",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7371",
+    "variabel": "KOTA MAKASSAR",
+    "nilai": 106487394,
+    "nilai_asli": "106487394",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7372",
+    "variabel": "KOTA PAREPARE",
+    "nilai": 24690458,
+    "nilai_asli": "24690458",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7373",
+    "variabel": "KOTA PALOPO",
+    "nilai": 80908512,
+    "nilai_asli": "80908512",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7301",
+    "variabel": "KABUPATEN KEPULAUAN SELAYAR",
+    "nilai": 58689110,
+    "nilai_asli": "58689110",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7302",
+    "variabel": "KABUPATEN BULUKUMBA",
+    "nilai": 114175481,
+    "nilai_asli": "114175481",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7303",
+    "variabel": "KABUPATEN BANTAENG",
+    "nilai": 36156770,
+    "nilai_asli": "36156770",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7304",
+    "variabel": "KABUPATEN JENEPONTO",
+    "nilai": 91110619,
+    "nilai_asli": "91110619",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7305",
+    "variabel": "KABUPATEN TAKALAR",
+    "nilai": 108016660,
+    "nilai_asli": "108016660",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7306",
+    "variabel": "KABUPATEN GOWA",
+    "nilai": 111632857,
+    "nilai_asli": "111632857",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7307",
+    "variabel": "KABUPATEN SINJAI",
+    "nilai": 19333705,
+    "nilai_asli": "19333705",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7309",
+    "variabel": "KABUPATEN MAROS",
+    "nilai": 178587027,
+    "nilai_asli": "178587027",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7310",
+    "variabel": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "nilai": 192747829,
+    "nilai_asli": "192747829",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7311",
+    "variabel": "KABUPATEN BARRU",
+    "nilai": 59245799,
+    "nilai_asli": "59245799",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7308",
+    "variabel": "KABUPATEN BONE",
+    "nilai": 515514351,
+    "nilai_asli": "515514351",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7312",
+    "variabel": "KABUPATEN SOPPENG",
+    "nilai": 22755234,
+    "nilai_asli": "22755234",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7313",
+    "variabel": "KABUPATEN WAJO",
+    "nilai": 717497751,
+    "nilai_asli": "717497751",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7314",
+    "variabel": "KABUPATEN SIDENRENG RAPPANG",
+    "nilai": 41951059,
+    "nilai_asli": "41951059",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7315",
+    "variabel": "KABUPATEN PINRANG",
+    "nilai": 139437605,
+    "nilai_asli": "139437605",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7316",
+    "variabel": "KABUPATEN ENREKANG",
+    "nilai": 31647144,
+    "nilai_asli": "31647144",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7317",
+    "variabel": "KABUPATEN LUWU",
+    "nilai": 235376461,
+    "nilai_asli": "235376461",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7318",
+    "variabel": "KABUPATEN TANA TORAJA",
+    "nilai": 74793485,
+    "nilai_asli": "74793485",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7322",
+    "variabel": "KABUPATEN LUWU UTARA",
+    "nilai": 184787652,
+    "nilai_asli": "184787652",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7324",
+    "variabel": "KABUPATEN LUWU TIMUR",
+    "nilai": 236245765,
+    "nilai_asli": "236245765",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7326",
+    "variabel": "KABUPATEN TORAJA UTARA",
+    "nilai": 45189684,
+    "nilai_asli": "45189684",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7371",
+    "variabel": "KOTA MAKASSAR",
+    "nilai": 106487394,
+    "nilai_asli": "106487394",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7372",
+    "variabel": "KOTA PAREPARE",
+    "nilai": 24690458,
+    "nilai_asli": "24690458",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": "7373",
+    "variabel": "KOTA PALOPO",
+    "nilai": 80908512,
+    "nilai_asli": "80908512",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  }
+]

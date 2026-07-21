@@ -1,0 +1,2690 @@
+[
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 59,
+    "nilai_asli": "59",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 59,
+    "nilai_asli": "59",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 50,
+    "nilai_asli": "50",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 50,
+    "nilai_asli": "50",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 86,
+    "nilai_asli": "86",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 86,
+    "nilai_asli": "86",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 104,
+    "nilai_asli": "104",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 104,
+    "nilai_asli": "104",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 34,
+    "nilai_asli": "34",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 34,
+    "nilai_asli": "34",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 44,
+    "nilai_asli": "44",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 44,
+    "nilai_asli": "44",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 37,
+    "nilai_asli": "37",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 37,
+    "nilai_asli": "37",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 18,
+    "nilai_asli": "18",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 18,
+    "nilai_asli": "18",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 22,
+    "nilai_asli": "22",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 22,
+    "nilai_asli": "22",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 420,
+    "nilai_asli": "420",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 420,
+    "nilai_asli": "420",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 208,
+    "nilai_asli": "208",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 208,
+    "nilai_asli": "208",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 773,
+    "nilai_asli": "773",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 773,
+    "nilai_asli": "773",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 59,
+    "nilai_asli": "59",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 59,
+    "nilai_asli": "59",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 50,
+    "nilai_asli": "50",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 50,
+    "nilai_asli": "50",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 86,
+    "nilai_asli": "86",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 86,
+    "nilai_asli": "86",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 104,
+    "nilai_asli": "104",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 104,
+    "nilai_asli": "104",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 34,
+    "nilai_asli": "34",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 34,
+    "nilai_asli": "34",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 44,
+    "nilai_asli": "44",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 44,
+    "nilai_asli": "44",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 37,
+    "nilai_asli": "37",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 37,
+    "nilai_asli": "37",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 18,
+    "nilai_asli": "18",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 18,
+    "nilai_asli": "18",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 22,
+    "nilai_asli": "22",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 22,
+    "nilai_asli": "22",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 420,
+    "nilai_asli": "420",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 420,
+    "nilai_asli": "420",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 208,
+    "nilai_asli": "208",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 208,
+    "nilai_asli": "208",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 773,
+    "nilai_asli": "773",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 773,
+    "nilai_asli": "773",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 59,
+    "nilai_asli": "59",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 59,
+    "nilai_asli": "59",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 50,
+    "nilai_asli": "50",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 50,
+    "nilai_asli": "50",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 86,
+    "nilai_asli": "86",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 86,
+    "nilai_asli": "86",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 104,
+    "nilai_asli": "104",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 104,
+    "nilai_asli": "104",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 34,
+    "nilai_asli": "34",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 34,
+    "nilai_asli": "34",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 44,
+    "nilai_asli": "44",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 44,
+    "nilai_asli": "44",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 37,
+    "nilai_asli": "37",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 37,
+    "nilai_asli": "37",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 18,
+    "nilai_asli": "18",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 18,
+    "nilai_asli": "18",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 22,
+    "nilai_asli": "22",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 22,
+    "nilai_asli": "22",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 420,
+    "nilai_asli": "420",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 420,
+    "nilai_asli": "420",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 208,
+    "nilai_asli": "208",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 208,
+    "nilai_asli": "208",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 773,
+    "nilai_asli": "773",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 773,
+    "nilai_asli": "773",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 59,
+    "nilai_asli": "59",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 59,
+    "nilai_asli": "59",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 50,
+    "nilai_asli": "50",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 50,
+    "nilai_asli": "50",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 86,
+    "nilai_asli": "86",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 86,
+    "nilai_asli": "86",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 104,
+    "nilai_asli": "104",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 104,
+    "nilai_asli": "104",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 34,
+    "nilai_asli": "34",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 34,
+    "nilai_asli": "34",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 44,
+    "nilai_asli": "44",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 44,
+    "nilai_asli": "44",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 37,
+    "nilai_asli": "37",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 37,
+    "nilai_asli": "37",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 18,
+    "nilai_asli": "18",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 18,
+    "nilai_asli": "18",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 22,
+    "nilai_asli": "22",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 22,
+    "nilai_asli": "22",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 420,
+    "nilai_asli": "420",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 420,
+    "nilai_asli": "420",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 208,
+    "nilai_asli": "208",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 208,
+    "nilai_asli": "208",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 773,
+    "nilai_asli": "773",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 773,
+    "nilai_asli": "773",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 59,
+    "nilai_asli": "59",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 59,
+    "nilai_asli": "59",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 50,
+    "nilai_asli": "50",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 50,
+    "nilai_asli": "50",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 86,
+    "nilai_asli": "86",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 86,
+    "nilai_asli": "86",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 104,
+    "nilai_asli": "104",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 104,
+    "nilai_asli": "104",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 34,
+    "nilai_asli": "34",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 34,
+    "nilai_asli": "34",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 44,
+    "nilai_asli": "44",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 44,
+    "nilai_asli": "44",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 37,
+    "nilai_asli": "37",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 37,
+    "nilai_asli": "37",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 18,
+    "nilai_asli": "18",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 18,
+    "nilai_asli": "18",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 22,
+    "nilai_asli": "22",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 22,
+    "nilai_asli": "22",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 420,
+    "nilai_asli": "420",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 420,
+    "nilai_asli": "420",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 208,
+    "nilai_asli": "208",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 208,
+    "nilai_asli": "208",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 773,
+    "nilai_asli": "773",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 773,
+    "nilai_asli": "773",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 59,
+    "nilai_asli": "59",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 59,
+    "nilai_asli": "59",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 50,
+    "nilai_asli": "50",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 50,
+    "nilai_asli": "50",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 86,
+    "nilai_asli": "86",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 86,
+    "nilai_asli": "86",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 104,
+    "nilai_asli": "104",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 104,
+    "nilai_asli": "104",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 34,
+    "nilai_asli": "34",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 34,
+    "nilai_asli": "34",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 44,
+    "nilai_asli": "44",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 44,
+    "nilai_asli": "44",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 37,
+    "nilai_asli": "37",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 37,
+    "nilai_asli": "37",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 18,
+    "nilai_asli": "18",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 18,
+    "nilai_asli": "18",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 22,
+    "nilai_asli": "22",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 22,
+    "nilai_asli": "22",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 420,
+    "nilai_asli": "420",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 420,
+    "nilai_asli": "420",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 208,
+    "nilai_asli": "208",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 208,
+    "nilai_asli": "208",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 773,
+    "nilai_asli": "773",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 773,
+    "nilai_asli": "773",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 59,
+    "nilai_asli": "59",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 59,
+    "nilai_asli": "59",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 50,
+    "nilai_asli": "50",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 50,
+    "nilai_asli": "50",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 86,
+    "nilai_asli": "86",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 86,
+    "nilai_asli": "86",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 104,
+    "nilai_asli": "104",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 104,
+    "nilai_asli": "104",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 34,
+    "nilai_asli": "34",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 34,
+    "nilai_asli": "34",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 44,
+    "nilai_asli": "44",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 44,
+    "nilai_asli": "44",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 37,
+    "nilai_asli": "37",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 37,
+    "nilai_asli": "37",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 18,
+    "nilai_asli": "18",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 18,
+    "nilai_asli": "18",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 22,
+    "nilai_asli": "22",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 22,
+    "nilai_asli": "22",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 420,
+    "nilai_asli": "420",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 420,
+    "nilai_asli": "420",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 208,
+    "nilai_asli": "208",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 208,
+    "nilai_asli": "208",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 773,
+    "nilai_asli": "773",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 773,
+    "nilai_asli": "773",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Jumlah Pelanggaran yang Masuk",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Jumlah Pelanggaran yang Tertangani/ diselesaikan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  }
+]

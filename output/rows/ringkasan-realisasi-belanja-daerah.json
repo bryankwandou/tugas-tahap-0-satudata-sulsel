@@ -1,0 +1,1026 @@
+[
+  {
+    "kategori": "Belanja Operasi",
+    "variabel": "AWAL",
+    "nilai": 6358651066108.91,
+    "nilai_asli": "6358651066108.91",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Operasi",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Operasi",
+    "variabel": "REALISASI",
+    "nilai": 1324357761264.44,
+    "nilai_asli": "1324357761264.44",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Operasi",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 5034293304844.47,
+    "nilai_asli": "5034293304844.47",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Modal",
+    "variabel": "AWAL",
+    "nilai": 899749873187.09,
+    "nilai_asli": "899749873187.09",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Modal",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Modal",
+    "variabel": "REALISASI",
+    "nilai": 244842950,
+    "nilai_asli": "244842950.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Modal",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 899505030237.09,
+    "nilai_asli": "899505030237.09",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Tak Terduga",
+    "variabel": "AWAL",
+    "nilai": 50000000000,
+    "nilai_asli": "50000000000.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Tak Terduga",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Tak Terduga",
+    "variabel": "REALISASI",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Tak Terduga",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 50000000000,
+    "nilai_asli": "50000000000.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Transfer",
+    "variabel": "AWAL",
+    "nilai": 2302337957120,
+    "nilai_asli": "2302337957120.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Transfer",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Transfer",
+    "variabel": "REALISASI",
+    "nilai": 128962367072,
+    "nilai_asli": "128962367072.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Transfer",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 2173375590048,
+    "nilai_asli": "2173375590048.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Operasi",
+    "variabel": "AWAL",
+    "nilai": 6358651066108.91,
+    "nilai_asli": "6358651066108.91",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Operasi",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Operasi",
+    "variabel": "REALISASI",
+    "nilai": 1324357761264.44,
+    "nilai_asli": "1324357761264.44",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Operasi",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 5034293304844.47,
+    "nilai_asli": "5034293304844.47",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Modal",
+    "variabel": "AWAL",
+    "nilai": 899749873187.09,
+    "nilai_asli": "899749873187.09",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Modal",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Modal",
+    "variabel": "REALISASI",
+    "nilai": 244842950,
+    "nilai_asli": "244842950.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Modal",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 899505030237.09,
+    "nilai_asli": "899505030237.09",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Tak Terduga",
+    "variabel": "AWAL",
+    "nilai": 50000000000,
+    "nilai_asli": "50000000000.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Tak Terduga",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Tak Terduga",
+    "variabel": "REALISASI",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Tak Terduga",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 50000000000,
+    "nilai_asli": "50000000000.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Transfer",
+    "variabel": "AWAL",
+    "nilai": 2302337957120,
+    "nilai_asli": "2302337957120.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Transfer",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Transfer",
+    "variabel": "REALISASI",
+    "nilai": 128962367072,
+    "nilai_asli": "128962367072.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Transfer",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 2173375590048,
+    "nilai_asli": "2173375590048.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Operasi",
+    "variabel": "AWAL",
+    "nilai": 6358651066108.91,
+    "nilai_asli": "6358651066108.91",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Operasi",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Operasi",
+    "variabel": "REALISASI",
+    "nilai": 1324357761264.44,
+    "nilai_asli": "1324357761264.44",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Operasi",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 5034293304844.47,
+    "nilai_asli": "5034293304844.47",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Modal",
+    "variabel": "AWAL",
+    "nilai": 899749873187.09,
+    "nilai_asli": "899749873187.09",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Modal",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Modal",
+    "variabel": "REALISASI",
+    "nilai": 244842950,
+    "nilai_asli": "244842950.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Modal",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 899505030237.09,
+    "nilai_asli": "899505030237.09",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Tak Terduga",
+    "variabel": "AWAL",
+    "nilai": 50000000000,
+    "nilai_asli": "50000000000.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Tak Terduga",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Tak Terduga",
+    "variabel": "REALISASI",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Tak Terduga",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 50000000000,
+    "nilai_asli": "50000000000.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Transfer",
+    "variabel": "AWAL",
+    "nilai": 2302337957120,
+    "nilai_asli": "2302337957120.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Transfer",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Transfer",
+    "variabel": "REALISASI",
+    "nilai": 128962367072,
+    "nilai_asli": "128962367072.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Transfer",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 2173375590048,
+    "nilai_asli": "2173375590048.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Operasi",
+    "variabel": "AWAL",
+    "nilai": 6358651066108.91,
+    "nilai_asli": "6358651066108.91",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Operasi",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Operasi",
+    "variabel": "REALISASI",
+    "nilai": 1324357761264.44,
+    "nilai_asli": "1324357761264.44",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Operasi",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 5034293304844.47,
+    "nilai_asli": "5034293304844.47",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Modal",
+    "variabel": "AWAL",
+    "nilai": 899749873187.09,
+    "nilai_asli": "899749873187.09",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Modal",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Modal",
+    "variabel": "REALISASI",
+    "nilai": 244842950,
+    "nilai_asli": "244842950.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Modal",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 899505030237.09,
+    "nilai_asli": "899505030237.09",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Tak Terduga",
+    "variabel": "AWAL",
+    "nilai": 50000000000,
+    "nilai_asli": "50000000000.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Tak Terduga",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Tak Terduga",
+    "variabel": "REALISASI",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Tak Terduga",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 50000000000,
+    "nilai_asli": "50000000000.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Transfer",
+    "variabel": "AWAL",
+    "nilai": 2302337957120,
+    "nilai_asli": "2302337957120.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Transfer",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Transfer",
+    "variabel": "REALISASI",
+    "nilai": 128962367072,
+    "nilai_asli": "128962367072.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Transfer",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 2173375590048,
+    "nilai_asli": "2173375590048.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Operasi",
+    "variabel": "AWAL",
+    "nilai": 6358651066108.91,
+    "nilai_asli": "6358651066108.91",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Operasi",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Operasi",
+    "variabel": "REALISASI",
+    "nilai": 1324357761264.44,
+    "nilai_asli": "1324357761264.44",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Operasi",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 5034293304844.47,
+    "nilai_asli": "5034293304844.47",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Modal",
+    "variabel": "AWAL",
+    "nilai": 899749873187.09,
+    "nilai_asli": "899749873187.09",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Modal",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Modal",
+    "variabel": "REALISASI",
+    "nilai": 244842950,
+    "nilai_asli": "244842950.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Modal",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 899505030237.09,
+    "nilai_asli": "899505030237.09",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Tak Terduga",
+    "variabel": "AWAL",
+    "nilai": 50000000000,
+    "nilai_asli": "50000000000.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Tak Terduga",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Tak Terduga",
+    "variabel": "REALISASI",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Tak Terduga",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 50000000000,
+    "nilai_asli": "50000000000.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Transfer",
+    "variabel": "AWAL",
+    "nilai": 2302337957120,
+    "nilai_asli": "2302337957120.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Transfer",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Transfer",
+    "variabel": "REALISASI",
+    "nilai": 128962367072,
+    "nilai_asli": "128962367072.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Transfer",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 2173375590048,
+    "nilai_asli": "2173375590048.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Operasi",
+    "variabel": "AWAL",
+    "nilai": 6358651066108.91,
+    "nilai_asli": "6358651066108.91",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Operasi",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Operasi",
+    "variabel": "REALISASI",
+    "nilai": 1324357761264.44,
+    "nilai_asli": "1324357761264.44",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Operasi",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 5034293304844.47,
+    "nilai_asli": "5034293304844.47",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Modal",
+    "variabel": "AWAL",
+    "nilai": 899749873187.09,
+    "nilai_asli": "899749873187.09",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Modal",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Modal",
+    "variabel": "REALISASI",
+    "nilai": 244842950,
+    "nilai_asli": "244842950.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Modal",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 899505030237.09,
+    "nilai_asli": "899505030237.09",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Tak Terduga",
+    "variabel": "AWAL",
+    "nilai": 50000000000,
+    "nilai_asli": "50000000000.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Tak Terduga",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Tak Terduga",
+    "variabel": "REALISASI",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Tak Terduga",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 50000000000,
+    "nilai_asli": "50000000000.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Transfer",
+    "variabel": "AWAL",
+    "nilai": 2302337957120,
+    "nilai_asli": "2302337957120.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Transfer",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Transfer",
+    "variabel": "REALISASI",
+    "nilai": 128962367072,
+    "nilai_asli": "128962367072.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Transfer",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 2173375590048,
+    "nilai_asli": "2173375590048.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Operasi",
+    "variabel": "AWAL",
+    "nilai": 6358651066108.91,
+    "nilai_asli": "6358651066108.91",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Operasi",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Operasi",
+    "variabel": "REALISASI",
+    "nilai": 1324357761264.44,
+    "nilai_asli": "1324357761264.44",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Operasi",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 5034293304844.47,
+    "nilai_asli": "5034293304844.47",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Modal",
+    "variabel": "AWAL",
+    "nilai": 899749873187.09,
+    "nilai_asli": "899749873187.09",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Modal",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Modal",
+    "variabel": "REALISASI",
+    "nilai": 244842950,
+    "nilai_asli": "244842950.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Modal",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 899505030237.09,
+    "nilai_asli": "899505030237.09",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Tak Terduga",
+    "variabel": "AWAL",
+    "nilai": 50000000000,
+    "nilai_asli": "50000000000.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Tak Terduga",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Tak Terduga",
+    "variabel": "REALISASI",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Tak Terduga",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 50000000000,
+    "nilai_asli": "50000000000.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Transfer",
+    "variabel": "AWAL",
+    "nilai": 2302337957120,
+    "nilai_asli": "2302337957120.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Transfer",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Transfer",
+    "variabel": "REALISASI",
+    "nilai": 128962367072,
+    "nilai_asli": "128962367072.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Transfer",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 2173375590048,
+    "nilai_asli": "2173375590048.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Operasi",
+    "variabel": "AWAL",
+    "nilai": 6358651066108.91,
+    "nilai_asli": "6358651066108.91",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Operasi",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Operasi",
+    "variabel": "REALISASI",
+    "nilai": 1324357761264.44,
+    "nilai_asli": "1324357761264.44",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Operasi",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 5034293304844.47,
+    "nilai_asli": "5034293304844.47",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Modal",
+    "variabel": "AWAL",
+    "nilai": 899749873187.09,
+    "nilai_asli": "899749873187.09",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Modal",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Modal",
+    "variabel": "REALISASI",
+    "nilai": 244842950,
+    "nilai_asli": "244842950.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Modal",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 899505030237.09,
+    "nilai_asli": "899505030237.09",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Tak Terduga",
+    "variabel": "AWAL",
+    "nilai": 50000000000,
+    "nilai_asli": "50000000000.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Tak Terduga",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Tak Terduga",
+    "variabel": "REALISASI",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Belanja Tak Terduga",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 50000000000,
+    "nilai_asli": "50000000000.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Transfer",
+    "variabel": "AWAL",
+    "nilai": 2302337957120,
+    "nilai_asli": "2302337957120.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Transfer",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Transfer",
+    "variabel": "REALISASI",
+    "nilai": 128962367072,
+    "nilai_asli": "128962367072.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Transfer",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 2173375590048,
+    "nilai_asli": "2173375590048.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  }
+]

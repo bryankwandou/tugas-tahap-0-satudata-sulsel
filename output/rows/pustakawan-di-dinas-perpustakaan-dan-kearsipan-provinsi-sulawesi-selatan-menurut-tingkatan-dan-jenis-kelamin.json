@@ -1,0 +1,786 @@
+[
+  {
+    "kategori": "Ahli Utama",
+    "variabel": "Laki-Laki",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Ahli Utama",
+    "variabel": "Perempuan",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Madya",
+    "variabel": "Laki-Laki",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Madya",
+    "variabel": "Perempuan",
+    "nilai": 33,
+    "nilai_asli": "33",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Muda",
+    "variabel": "Laki-Laki",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Muda",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pertama",
+    "variabel": "Laki-Laki",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pertama",
+    "variabel": "Perempuan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyelia",
+    "variabel": "Laki-Laki",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyelia",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pelaksana Lanjutan",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pelaksana Lanjutan",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pelaksana",
+    "variabel": "Laki-Laki",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pelaksana",
+    "variabel": "Perempuan",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Ahli Utama",
+    "variabel": "Laki-Laki",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Ahli Utama",
+    "variabel": "Perempuan",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Madya",
+    "variabel": "Laki-Laki",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Madya",
+    "variabel": "Perempuan",
+    "nilai": 33,
+    "nilai_asli": "33",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Muda",
+    "variabel": "Laki-Laki",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Muda",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pertama",
+    "variabel": "Laki-Laki",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pertama",
+    "variabel": "Perempuan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyelia",
+    "variabel": "Laki-Laki",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyelia",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pelaksana Lanjutan",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pelaksana Lanjutan",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pelaksana",
+    "variabel": "Laki-Laki",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pelaksana",
+    "variabel": "Perempuan",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Ahli Utama",
+    "variabel": "Laki-Laki",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Ahli Utama",
+    "variabel": "Perempuan",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Madya",
+    "variabel": "Laki-Laki",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Madya",
+    "variabel": "Perempuan",
+    "nilai": 33,
+    "nilai_asli": "33",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Muda",
+    "variabel": "Laki-Laki",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Muda",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pertama",
+    "variabel": "Laki-Laki",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pertama",
+    "variabel": "Perempuan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyelia",
+    "variabel": "Laki-Laki",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyelia",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pelaksana Lanjutan",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pelaksana Lanjutan",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pelaksana",
+    "variabel": "Laki-Laki",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pelaksana",
+    "variabel": "Perempuan",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Ahli Utama",
+    "variabel": "Laki-Laki",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Ahli Utama",
+    "variabel": "Perempuan",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Madya",
+    "variabel": "Laki-Laki",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Madya",
+    "variabel": "Perempuan",
+    "nilai": 33,
+    "nilai_asli": "33",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Muda",
+    "variabel": "Laki-Laki",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Muda",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pertama",
+    "variabel": "Laki-Laki",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pertama",
+    "variabel": "Perempuan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyelia",
+    "variabel": "Laki-Laki",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyelia",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pelaksana Lanjutan",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pelaksana Lanjutan",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pelaksana",
+    "variabel": "Laki-Laki",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pelaksana",
+    "variabel": "Perempuan",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Ahli Utama",
+    "variabel": "Laki-Laki",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Ahli Utama",
+    "variabel": "Perempuan",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Madya",
+    "variabel": "Laki-Laki",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Madya",
+    "variabel": "Perempuan",
+    "nilai": 33,
+    "nilai_asli": "33",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Muda",
+    "variabel": "Laki-Laki",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Muda",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pertama",
+    "variabel": "Laki-Laki",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pertama",
+    "variabel": "Perempuan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyelia",
+    "variabel": "Laki-Laki",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyelia",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pelaksana Lanjutan",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pelaksana Lanjutan",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pelaksana",
+    "variabel": "Laki-Laki",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pelaksana",
+    "variabel": "Perempuan",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Ahli Utama",
+    "variabel": "Laki-Laki",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Ahli Utama",
+    "variabel": "Perempuan",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Madya",
+    "variabel": "Laki-Laki",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Madya",
+    "variabel": "Perempuan",
+    "nilai": 33,
+    "nilai_asli": "33",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Muda",
+    "variabel": "Laki-Laki",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Muda",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pertama",
+    "variabel": "Laki-Laki",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pertama",
+    "variabel": "Perempuan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyelia",
+    "variabel": "Laki-Laki",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyelia",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pelaksana Lanjutan",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pelaksana Lanjutan",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pelaksana",
+    "variabel": "Laki-Laki",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pelaksana",
+    "variabel": "Perempuan",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Ahli Utama",
+    "variabel": "Laki-Laki",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Ahli Utama",
+    "variabel": "Perempuan",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Madya",
+    "variabel": "Laki-Laki",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Madya",
+    "variabel": "Perempuan",
+    "nilai": 33,
+    "nilai_asli": "33",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Muda",
+    "variabel": "Laki-Laki",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Muda",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pertama",
+    "variabel": "Laki-Laki",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pertama",
+    "variabel": "Perempuan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyelia",
+    "variabel": "Laki-Laki",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyelia",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pelaksana Lanjutan",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pelaksana Lanjutan",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pelaksana",
+    "variabel": "Laki-Laki",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pelaksana",
+    "variabel": "Perempuan",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  }
+]

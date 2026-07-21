@@ -1,0 +1,6146 @@
+[
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Belum Kawin",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Kawin",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Belum Kawin",
+    "nilai": 83,
+    "nilai_asli": "83",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Kawin",
+    "nilai": 39,
+    "nilai_asli": "39",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Cerai",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "NA",
+    "nilai": 33,
+    "nilai_asli": "33",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Belum Kawin",
+    "nilai": 45,
+    "nilai_asli": "45",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Kawin",
+    "nilai": 20,
+    "nilai_asli": "20",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "NA",
+    "nilai": 22,
+    "nilai_asli": "22",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Belum Kawin",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Kawin",
+    "nilai": 13,
+    "nilai_asli": "13",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Cerai",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "NA",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Belum Kawin",
+    "nilai": 38,
+    "nilai_asli": "38",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Kawin",
+    "nilai": 19,
+    "nilai_asli": "19",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Cerai",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "NA",
+    "nilai": 32,
+    "nilai_asli": "32",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Belum Kawin",
+    "nilai": 39,
+    "nilai_asli": "39",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Kawin",
+    "nilai": 18,
+    "nilai_asli": "18",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Cerai",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "NA",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Belum Kawin",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Kawin",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Belum Kawin",
+    "nilai": 22,
+    "nilai_asli": "22",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Kawin",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Cerai",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "NA",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Belum Kawin",
+    "nilai": 31,
+    "nilai_asli": "31",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Kawin",
+    "nilai": 21,
+    "nilai_asli": "21",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "NA",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Belum Kawin",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Kawin",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "NA",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Belum Kawin",
+    "nilai": 26,
+    "nilai_asli": "26",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Kawin",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Cerai",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "NA",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Belum Kawin",
+    "nilai": 55,
+    "nilai_asli": "55",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Kawin",
+    "nilai": 24,
+    "nilai_asli": "24",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Cerai",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "NA",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Belum Kawin",
+    "nilai": 46,
+    "nilai_asli": "46",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Kawin",
+    "nilai": 38,
+    "nilai_asli": "38",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "NA",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Belum Kawin",
+    "nilai": 9,
+    "nilai_asli": "9",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Kawin",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "NA",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Belum Kawin",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Kawin",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Belum Kawin",
+    "nilai": 39,
+    "nilai_asli": "39",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Kawin",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Belum Kawin",
+    "nilai": 28,
+    "nilai_asli": "28",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Kawin",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "NA",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Belum Kawin",
+    "nilai": 18,
+    "nilai_asli": "18",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Kawin",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Belum Kawin",
+    "nilai": 25,
+    "nilai_asli": "25",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Kawin",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Cerai",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "NA",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Belum Kawin",
+    "nilai": 37,
+    "nilai_asli": "37",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Kawin",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Cerai",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "NA",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Belum Kawin",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Kawin",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Cerai",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Belum Kawin",
+    "nilai": 461,
+    "nilai_asli": "461",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Kawin",
+    "nilai": 364,
+    "nilai_asli": "364",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Cerai",
+    "nilai": 29,
+    "nilai_asli": "29",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "NA",
+    "nilai": 112,
+    "nilai_asli": "112",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Belum Kawin",
+    "nilai": 23,
+    "nilai_asli": "23",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Kawin",
+    "nilai": 38,
+    "nilai_asli": "38",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Cerai",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "NA",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Belum Kawin",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Kawin",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Belum Kawin",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Kawin",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Cerai",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Belum Kawin",
+    "nilai": 74,
+    "nilai_asli": "74",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Kawin",
+    "nilai": 31,
+    "nilai_asli": "31",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "NA",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Belum Kawin",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Kawin",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "NA",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Belum Kawin",
+    "nilai": 27,
+    "nilai_asli": "27",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Kawin",
+    "nilai": 21,
+    "nilai_asli": "21",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Cerai",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "NA",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Belum Kawin",
+    "nilai": 19,
+    "nilai_asli": "19",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Kawin",
+    "nilai": 9,
+    "nilai_asli": "9",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Cerai",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "NA",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Belum Kawin",
+    "nilai": 52,
+    "nilai_asli": "52",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Kawin",
+    "nilai": 34,
+    "nilai_asli": "34",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Cerai",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "NA",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Belum Kawin",
+    "nilai": 24,
+    "nilai_asli": "24",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Kawin",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "NA",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Belum Kawin",
+    "nilai": 22,
+    "nilai_asli": "22",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Kawin",
+    "nilai": 28,
+    "nilai_asli": "28",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Cerai",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "NA",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Belum Kawin",
+    "nilai": 35,
+    "nilai_asli": "35",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Kawin",
+    "nilai": 21,
+    "nilai_asli": "21",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Cerai",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "NA",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Belum Kawin",
+    "nilai": 9,
+    "nilai_asli": "9",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Kawin",
+    "nilai": 31,
+    "nilai_asli": "31",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "NA",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Belum Kawin",
+    "nilai": 22,
+    "nilai_asli": "22",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Kawin",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Cerai",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Belum Kawin",
+    "nilai": 40,
+    "nilai_asli": "40",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Kawin",
+    "nilai": 9,
+    "nilai_asli": "9",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Cerai",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "NA",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Belum Kawin",
+    "nilai": 28,
+    "nilai_asli": "28",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Kawin",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "NA",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Belum Kawin",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Kawin",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "NA",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Belum Kawin",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Kawin",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Belum Kawin",
+    "nilai": 41,
+    "nilai_asli": "41",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Kawin",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Cerai",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "NA",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Belum Kawin",
+    "nilai": 22,
+    "nilai_asli": "22",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Kawin",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Cerai",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "NA",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Belum Kawin",
+    "nilai": 29,
+    "nilai_asli": "29",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Kawin",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Cerai",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "NA",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Belum Kawin",
+    "nilai": 34,
+    "nilai_asli": "34",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Kawin",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Cerai",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Belum Kawin",
+    "nilai": 48,
+    "nilai_asli": "48",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Kawin",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Cerai",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "NA",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Belum Kawin",
+    "nilai": 31,
+    "nilai_asli": "31",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Kawin",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "NA",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Belum Kawin",
+    "nilai": 471,
+    "nilai_asli": "471",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Kawin",
+    "nilai": 382,
+    "nilai_asli": "382",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Cerai",
+    "nilai": 52,
+    "nilai_asli": "52",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "NA",
+    "nilai": 141,
+    "nilai_asli": "141",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Belum Kawin",
+    "nilai": 55,
+    "nilai_asli": "55",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Kawin",
+    "nilai": 64,
+    "nilai_asli": "64",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Cerai",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "NA",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Belum Kawin",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Kawin",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Belum Kawin",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Kawin",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Belum Kawin",
+    "nilai": 46,
+    "nilai_asli": "46",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Kawin",
+    "nilai": 20,
+    "nilai_asli": "20",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Cerai",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "NA",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Belum Kawin",
+    "nilai": 33,
+    "nilai_asli": "33",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Kawin",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Cerai",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "NA",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Belum Kawin",
+    "nilai": 24,
+    "nilai_asli": "24",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Kawin",
+    "nilai": 17,
+    "nilai_asli": "17",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "NA",
+    "nilai": 17,
+    "nilai_asli": "17",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Belum Kawin",
+    "nilai": 22,
+    "nilai_asli": "22",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Kawin",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Belum Kawin",
+    "nilai": 60,
+    "nilai_asli": "60",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Kawin",
+    "nilai": 40,
+    "nilai_asli": "40",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Cerai",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "NA",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Belum Kawin",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Kawin",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Cerai",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "NA",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Belum Kawin",
+    "nilai": 25,
+    "nilai_asli": "25",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Kawin",
+    "nilai": 13,
+    "nilai_asli": "13",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Cerai",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Belum Kawin",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Kawin",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Cerai",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Belum Kawin",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Kawin",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "NA",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Belum Kawin",
+    "nilai": 30,
+    "nilai_asli": "30",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Kawin",
+    "nilai": 18,
+    "nilai_asli": "18",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Cerai",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Belum Kawin",
+    "nilai": 28,
+    "nilai_asli": "28",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Kawin",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Cerai",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "NA",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Belum Kawin",
+    "nilai": 18,
+    "nilai_asli": "18",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Kawin",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Cerai",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "NA",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Belum Kawin",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Kawin",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "NA",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Belum Kawin",
+    "nilai": 32,
+    "nilai_asli": "32",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Kawin",
+    "nilai": 13,
+    "nilai_asli": "13",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "NA",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Belum Kawin",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Kawin",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Cerai",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Belum Kawin",
+    "nilai": 29,
+    "nilai_asli": "29",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Kawin",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Belum Kawin",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Kawin",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "NA",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Belum Kawin",
+    "nilai": 29,
+    "nilai_asli": "29",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Kawin",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Cerai",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Belum Kawin",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Kawin",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Belum Kawin",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Kawin",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "NA",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Belum Kawin",
+    "nilai": 625,
+    "nilai_asli": "625",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Kawin",
+    "nilai": 432,
+    "nilai_asli": "432",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Cerai",
+    "nilai": 77,
+    "nilai_asli": "77",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "NA",
+    "nilai": 17,
+    "nilai_asli": "17",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Belum Kawin",
+    "nilai": 58,
+    "nilai_asli": "58",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Kawin",
+    "nilai": 65,
+    "nilai_asli": "65",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Cerai",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Belum Kawin",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Kawin",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Belum Kawin",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Kawin",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "NA",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Belum Kawin",
+    "nilai": 22,
+    "nilai_asli": "22",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Kawin",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Cerai",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "NA",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Belum Kawin",
+    "nilai": 29,
+    "nilai_asli": "29",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Kawin",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Cerai",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "NA",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Belum Kawin",
+    "nilai": 19,
+    "nilai_asli": "19",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Kawin",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Cerai",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "NA",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Belum Kawin",
+    "nilai": 19,
+    "nilai_asli": "19",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Kawin",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Cerai",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "NA",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Belum Kawin",
+    "nilai": 61,
+    "nilai_asli": "61",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Kawin",
+    "nilai": 27,
+    "nilai_asli": "27",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Cerai",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "NA",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Belum Kawin",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Kawin",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Belum Kawin",
+    "nilai": 34,
+    "nilai_asli": "34",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Kawin",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Cerai",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "NA",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Belum Kawin",
+    "nilai": 21,
+    "nilai_asli": "21",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Kawin",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Cerai",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "NA",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Belum Kawin",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Kawin",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Cerai",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Belum Kawin",
+    "nilai": 25,
+    "nilai_asli": "25",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Kawin",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Belum Kawin",
+    "nilai": 20,
+    "nilai_asli": "20",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Kawin",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Belum Kawin",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Kawin",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Cerai",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Belum Kawin",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Kawin",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Belum Kawin",
+    "nilai": 33,
+    "nilai_asli": "33",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Kawin",
+    "nilai": 17,
+    "nilai_asli": "17",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Cerai",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Belum Kawin",
+    "nilai": 20,
+    "nilai_asli": "20",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Kawin",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "NA",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Belum Kawin",
+    "nilai": 53,
+    "nilai_asli": "53",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Kawin",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "NA",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Belum Kawin",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Kawin",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Cerai",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Belum Kawin",
+    "nilai": 25,
+    "nilai_asli": "25",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Kawin",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Cerai",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "NA",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Belum Kawin",
+    "nilai": 31,
+    "nilai_asli": "31",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Kawin",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Cerai",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "NA",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Belum Kawin",
+    "nilai": 33,
+    "nilai_asli": "33",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Kawin",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "NA",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Belum Kawin",
+    "nilai": 383,
+    "nilai_asli": "383",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Kawin",
+    "nilai": 290,
+    "nilai_asli": "290",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Cerai",
+    "nilai": 47,
+    "nilai_asli": "47",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "NA",
+    "nilai": 63,
+    "nilai_asli": "63",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Belum Kawin",
+    "nilai": 30,
+    "nilai_asli": "30",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Kawin",
+    "nilai": 34,
+    "nilai_asli": "34",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Cerai",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "NA",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Belum Kawin",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Kawin",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Belum Kawin",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Kawin",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Belum Kawin",
+    "nilai": 17,
+    "nilai_asli": "17",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Kawin",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Belum Kawin",
+    "nilai": 19,
+    "nilai_asli": "19",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Kawin",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Cerai",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "NA",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Belum Kawin",
+    "nilai": 42,
+    "nilai_asli": "42",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Kawin",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "NA",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Belum Kawin",
+    "nilai": 17,
+    "nilai_asli": "17",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Kawin",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Cerai",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "NA",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Belum Kawin",
+    "nilai": 44,
+    "nilai_asli": "44",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Kawin",
+    "nilai": 17,
+    "nilai_asli": "17",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Cerai",
+    "nilai": 9,
+    "nilai_asli": "9",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "NA",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Belum Kawin",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Kawin",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "NA",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Belum Kawin",
+    "nilai": 27,
+    "nilai_asli": "27",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Kawin",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Cerai",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Belum Kawin",
+    "nilai": 9,
+    "nilai_asli": "9",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Kawin",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Cerai",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Belum Kawin",
+    "nilai": 21,
+    "nilai_asli": "21",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Kawin",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Belum Kawin",
+    "nilai": 30,
+    "nilai_asli": "30",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Kawin",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Cerai",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Belum Kawin",
+    "nilai": 25,
+    "nilai_asli": "25",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Kawin",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Cerai",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "NA",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Belum Kawin",
+    "nilai": 20,
+    "nilai_asli": "20",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Kawin",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "NA",
+    "nilai": 42,
+    "nilai_asli": "42",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Belum Kawin",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Kawin",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Cerai",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "NA",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Belum Kawin",
+    "nilai": 21,
+    "nilai_asli": "21",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Kawin",
+    "nilai": 18,
+    "nilai_asli": "18",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Cerai",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "NA",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Belum Kawin",
+    "nilai": 27,
+    "nilai_asli": "27",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Kawin",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Cerai",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Belum Kawin",
+    "nilai": 39,
+    "nilai_asli": "39",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Kawin",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "NA",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Belum Kawin",
+    "nilai": 79,
+    "nilai_asli": "79",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Kawin",
+    "nilai": 23,
+    "nilai_asli": "23",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Cerai",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "NA",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Belum Kawin",
+    "nilai": 45,
+    "nilai_asli": "45",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Kawin",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Cerai",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "NA",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Belum Kawin",
+    "nilai": 55,
+    "nilai_asli": "55",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Kawin",
+    "nilai": 18,
+    "nilai_asli": "18",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Cerai",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Belum Kawin",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Kawin",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Belum Kawin",
+    "nilai": 331,
+    "nilai_asli": "331",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Kawin",
+    "nilai": 96,
+    "nilai_asli": "96",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Cerai",
+    "nilai": 20,
+    "nilai_asli": "20",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "NA",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Belum Kawin",
+    "nilai": 31,
+    "nilai_asli": "31",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Kawin",
+    "nilai": 17,
+    "nilai_asli": "17",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Cerai",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "NA",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Belum Kawin",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Kawin",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Belum Kawin",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Kawin",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Belum Kawin",
+    "nilai": 18,
+    "nilai_asli": "18",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Kawin",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Cerai",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Belum Kawin",
+    "nilai": 18,
+    "nilai_asli": "18",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Kawin",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Cerai",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "NA",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Belum Kawin",
+    "nilai": 48,
+    "nilai_asli": "48",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Kawin",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "NA",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Belum Kawin",
+    "nilai": 55,
+    "nilai_asli": "55",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Kawin",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Cerai",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "NA",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Belum Kawin",
+    "nilai": 83,
+    "nilai_asli": "83",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Kawin",
+    "nilai": 32,
+    "nilai_asli": "32",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Cerai",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "NA",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Belum Kawin",
+    "nilai": 23,
+    "nilai_asli": "23",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Kawin",
+    "nilai": 13,
+    "nilai_asli": "13",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "NA",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Belum Kawin",
+    "nilai": 41,
+    "nilai_asli": "41",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Kawin",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Cerai",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Belum Kawin",
+    "nilai": 47,
+    "nilai_asli": "47",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Kawin",
+    "nilai": 24,
+    "nilai_asli": "24",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Cerai",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Belum Kawin",
+    "nilai": 26,
+    "nilai_asli": "26",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Kawin",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "NA",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Belum Kawin",
+    "nilai": 32,
+    "nilai_asli": "32",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Kawin",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "NA",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Belum Kawin",
+    "nilai": 40,
+    "nilai_asli": "40",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Kawin",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Cerai",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Belum Kawin",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Kawin",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "NA",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Belum Kawin",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Kawin",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Belum Kawin",
+    "nilai": 36,
+    "nilai_asli": "36",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Kawin",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Cerai",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Belum Kawin",
+    "nilai": 24,
+    "nilai_asli": "24",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Kawin",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Cerai",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Belum Kawin",
+    "nilai": 22,
+    "nilai_asli": "22",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Kawin",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Belum Kawin",
+    "nilai": 35,
+    "nilai_asli": "35",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Kawin",
+    "nilai": 9,
+    "nilai_asli": "9",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Belum Kawin",
+    "nilai": 33,
+    "nilai_asli": "33",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Kawin",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Cerai",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "NA",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Belum Kawin",
+    "nilai": 43,
+    "nilai_asli": "43",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Kawin",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Cerai",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "NA",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Belum Kawin",
+    "nilai": 25,
+    "nilai_asli": "25",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Kawin",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Belum Kawin",
+    "nilai": 416,
+    "nilai_asli": "416",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Kawin",
+    "nilai": 94,
+    "nilai_asli": "94",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Cerai",
+    "nilai": 19,
+    "nilai_asli": "19",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "NA",
+    "nilai": 32,
+    "nilai_asli": "32",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Belum Kawin",
+    "nilai": 48,
+    "nilai_asli": "48",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Kawin",
+    "nilai": 13,
+    "nilai_asli": "13",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Cerai",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "NA",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Belum Kawin",
+    "nilai": 65,
+    "nilai_asli": "65",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Kawin",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Cerai",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "NA",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Belum Kawin",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Kawin",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Belum Kawin",
+    "nilai": 32,
+    "nilai_asli": "32",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Kawin",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Belum Kawin",
+    "nilai": 30,
+    "nilai_asli": "30",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Kawin",
+    "nilai": 18,
+    "nilai_asli": "18",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Cerai",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Belum Kawin",
+    "nilai": 26,
+    "nilai_asli": "26",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Kawin",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "NA",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Belum Kawin",
+    "nilai": 19,
+    "nilai_asli": "19",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Kawin",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Belum Kawin",
+    "nilai": 75,
+    "nilai_asli": "75",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Kawin",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Cerai",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "NA",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Belum Kawin",
+    "nilai": 26,
+    "nilai_asli": "26",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Kawin",
+    "nilai": 21,
+    "nilai_asli": "21",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Cerai",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "NA",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Belum Kawin",
+    "nilai": 72,
+    "nilai_asli": "72",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Kawin",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Cerai",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Belum Kawin",
+    "nilai": 32,
+    "nilai_asli": "32",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Kawin",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Cerai",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Belum Kawin",
+    "nilai": 24,
+    "nilai_asli": "24",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Kawin",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Cerai",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "NA",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Belum Kawin",
+    "nilai": 44,
+    "nilai_asli": "44",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Kawin",
+    "nilai": 9,
+    "nilai_asli": "9",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Belum Kawin",
+    "nilai": 34,
+    "nilai_asli": "34",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Kawin",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Cerai",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Belum Kawin",
+    "nilai": 69,
+    "nilai_asli": "69",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Kawin",
+    "nilai": 18,
+    "nilai_asli": "18",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Cerai",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "NA",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Belum Kawin",
+    "nilai": 17,
+    "nilai_asli": "17",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Kawin",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Belum Kawin",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Kawin",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Belum Kawin",
+    "nilai": 33,
+    "nilai_asli": "33",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Kawin",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Cerai",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Belum Kawin",
+    "nilai": 31,
+    "nilai_asli": "31",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Kawin",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Cerai",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Belum Kawin",
+    "nilai": 33,
+    "nilai_asli": "33",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Kawin",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Cerai",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Belum Kawin",
+    "nilai": 31,
+    "nilai_asli": "31",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Kawin",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Belum Kawin",
+    "nilai": 24,
+    "nilai_asli": "24",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Kawin",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Cerai",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Belum Kawin",
+    "nilai": 26,
+    "nilai_asli": "26",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Kawin",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Belum Kawin",
+    "nilai": 397,
+    "nilai_asli": "397",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Kawin",
+    "nilai": 73,
+    "nilai_asli": "73",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Cerai",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "NA",
+    "nilai": 9,
+    "nilai_asli": "9",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Belum Kawin",
+    "nilai": 48,
+    "nilai_asli": "48",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Kawin",
+    "nilai": 35,
+    "nilai_asli": "35",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Cerai",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Belum Kawin",
+    "nilai": 50,
+    "nilai_asli": "50",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Kawin",
+    "nilai": 30,
+    "nilai_asli": "30",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Cerai",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "NA",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "satuan": "Korban",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Belum Kawin",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Kawin",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "NA",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Belum Kawin",
+    "nilai": 35,
+    "nilai_asli": "35",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Kawin",
+    "nilai": 20,
+    "nilai_asli": "20",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Cerai",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "NA",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Belum Kawin",
+    "nilai": 29,
+    "nilai_asli": "29",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Kawin",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Cerai",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "NA",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Belum Kawin",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Kawin",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "NA",
+    "nilai": 13,
+    "nilai_asli": "13",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Belum Kawin",
+    "nilai": 28,
+    "nilai_asli": "28",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Kawin",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Belum Kawin",
+    "nilai": 83,
+    "nilai_asli": "83",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Kawin",
+    "nilai": 23,
+    "nilai_asli": "23",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Cerai",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Belum Kawin",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Kawin",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Belum Kawin",
+    "nilai": 73,
+    "nilai_asli": "73",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Kawin",
+    "nilai": 18,
+    "nilai_asli": "18",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Belum Kawin",
+    "nilai": 32,
+    "nilai_asli": "32",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Kawin",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Cerai",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Belum Kawin",
+    "nilai": 27,
+    "nilai_asli": "27",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Kawin",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "NA",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Belum Kawin",
+    "nilai": 37,
+    "nilai_asli": "37",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Kawin",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Cerai",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "NA",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Belum Kawin",
+    "nilai": 24,
+    "nilai_asli": "24",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Kawin",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Cerai",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Belum Kawin",
+    "nilai": 37,
+    "nilai_asli": "37",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Kawin",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Cerai",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "NA",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Belum Kawin",
+    "nilai": 17,
+    "nilai_asli": "17",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Kawin",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Belum Kawin",
+    "nilai": 22,
+    "nilai_asli": "22",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Kawin",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Cerai",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Belum Kawin",
+    "nilai": 24,
+    "nilai_asli": "24",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Kawin",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Cerai",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Belum Kawin",
+    "nilai": 52,
+    "nilai_asli": "52",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Kawin",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Belum Kawin",
+    "nilai": 41,
+    "nilai_asli": "41",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Kawin",
+    "nilai": 13,
+    "nilai_asli": "13",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Belum Kawin",
+    "nilai": 30,
+    "nilai_asli": "30",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Kawin",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Belum Kawin",
+    "nilai": 45,
+    "nilai_asli": "45",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Kawin",
+    "nilai": 9,
+    "nilai_asli": "9",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Cerai",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Belum Kawin",
+    "nilai": 23,
+    "nilai_asli": "23",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Kawin",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Cerai",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "NA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Belum Kawin",
+    "nilai": 558,
+    "nilai_asli": "558",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Kawin",
+    "nilai": 94,
+    "nilai_asli": "94",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Cerai",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "NA",
+    "nilai": 9,
+    "nilai_asli": "9",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Belum Kawin",
+    "nilai": 36,
+    "nilai_asli": "36",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Kawin",
+    "nilai": 19,
+    "nilai_asli": "19",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Cerai",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "NA",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Belum Kawin",
+    "nilai": 50,
+    "nilai_asli": "50",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Kawin",
+    "nilai": 20,
+    "nilai_asli": "20",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Cerai",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "Korban",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "NA",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "Korban",
+    "tahun": 2025
+  }
+]

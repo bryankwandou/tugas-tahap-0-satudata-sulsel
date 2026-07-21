@@ -1,0 +1,770 @@
+[
+  {
+    "kategori": "Pendapatan Hibah",
+    "variabel": "AWAL",
+    "nilai": 4565844000,
+    "nilai_asli": "4565844000.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Hibah",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Hibah",
+    "variabel": "REALISASI",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Hibah",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 4565844000,
+    "nilai_asli": "4565844000.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Dana Darurat",
+    "variabel": "AWAL",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Dana Darurat",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Dana Darurat",
+    "variabel": "REALISASI",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Dana Darurat",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Lainnya",
+    "variabel": "AWAL",
+    "nilai": 4256000000,
+    "nilai_asli": "4256000000.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Lainnya",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Lainnya",
+    "variabel": "REALISASI",
+    "nilai": 277561900,
+    "nilai_asli": "277561900.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Lainnya",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 3978438100,
+    "nilai_asli": "3978438100",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Hibah",
+    "variabel": "AWAL",
+    "nilai": 4565844000,
+    "nilai_asli": "4565844000.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Hibah",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Hibah",
+    "variabel": "REALISASI",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Hibah",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 4565844000,
+    "nilai_asli": "4565844000.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Dana Darurat",
+    "variabel": "AWAL",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Dana Darurat",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Dana Darurat",
+    "variabel": "REALISASI",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Dana Darurat",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Lainnya",
+    "variabel": "AWAL",
+    "nilai": 4256000000,
+    "nilai_asli": "4256000000.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Lainnya",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Lainnya",
+    "variabel": "REALISASI",
+    "nilai": 277561900,
+    "nilai_asli": "277561900.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Lainnya",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 3978438100,
+    "nilai_asli": "3978438100",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Hibah",
+    "variabel": "AWAL",
+    "nilai": 4565844000,
+    "nilai_asli": "4565844000.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Hibah",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Hibah",
+    "variabel": "REALISASI",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Hibah",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 4565844000,
+    "nilai_asli": "4565844000.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Dana Darurat",
+    "variabel": "AWAL",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Dana Darurat",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Dana Darurat",
+    "variabel": "REALISASI",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Dana Darurat",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Lainnya",
+    "variabel": "AWAL",
+    "nilai": 4256000000,
+    "nilai_asli": "4256000000.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Lainnya",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Lainnya",
+    "variabel": "REALISASI",
+    "nilai": 277561900,
+    "nilai_asli": "277561900.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Lainnya",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 3978438100,
+    "nilai_asli": "3978438100",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Hibah",
+    "variabel": "AWAL",
+    "nilai": 4565844000,
+    "nilai_asli": "4565844000.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Hibah",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Hibah",
+    "variabel": "REALISASI",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Hibah",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 4565844000,
+    "nilai_asli": "4565844000.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Dana Darurat",
+    "variabel": "AWAL",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Dana Darurat",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Dana Darurat",
+    "variabel": "REALISASI",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Dana Darurat",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Lainnya",
+    "variabel": "AWAL",
+    "nilai": 4256000000,
+    "nilai_asli": "4256000000.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Lainnya",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Lainnya",
+    "variabel": "REALISASI",
+    "nilai": 277561900,
+    "nilai_asli": "277561900.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Lainnya",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 3978438100,
+    "nilai_asli": "3978438100",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Hibah",
+    "variabel": "AWAL",
+    "nilai": 4565844000,
+    "nilai_asli": "4565844000.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Hibah",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Hibah",
+    "variabel": "REALISASI",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Hibah",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 4565844000,
+    "nilai_asli": "4565844000.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Dana Darurat",
+    "variabel": "AWAL",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Dana Darurat",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Dana Darurat",
+    "variabel": "REALISASI",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Dana Darurat",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Lainnya",
+    "variabel": "AWAL",
+    "nilai": 4256000000,
+    "nilai_asli": "4256000000.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Lainnya",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Lainnya",
+    "variabel": "REALISASI",
+    "nilai": 277561900,
+    "nilai_asli": "277561900.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Lainnya",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 3978438100,
+    "nilai_asli": "3978438100",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Hibah",
+    "variabel": "AWAL",
+    "nilai": 4565844000,
+    "nilai_asli": "4565844000.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Hibah",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Hibah",
+    "variabel": "REALISASI",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Hibah",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 4565844000,
+    "nilai_asli": "4565844000.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Dana Darurat",
+    "variabel": "AWAL",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Dana Darurat",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Dana Darurat",
+    "variabel": "REALISASI",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Dana Darurat",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Lainnya",
+    "variabel": "AWAL",
+    "nilai": 4256000000,
+    "nilai_asli": "4256000000.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Lainnya",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Lainnya",
+    "variabel": "REALISASI",
+    "nilai": 277561900,
+    "nilai_asli": "277561900.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Lainnya",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 3978438100,
+    "nilai_asli": "3978438100",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Hibah",
+    "variabel": "AWAL",
+    "nilai": 4565844000,
+    "nilai_asli": "4565844000.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Hibah",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Hibah",
+    "variabel": "REALISASI",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Hibah",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 4565844000,
+    "nilai_asli": "4565844000.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Dana Darurat",
+    "variabel": "AWAL",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Dana Darurat",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Dana Darurat",
+    "variabel": "REALISASI",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Dana Darurat",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Lainnya",
+    "variabel": "AWAL",
+    "nilai": 4256000000,
+    "nilai_asli": "4256000000.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Lainnya",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Lainnya",
+    "variabel": "REALISASI",
+    "nilai": 277561900,
+    "nilai_asli": "277561900.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Lainnya",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 3978438100,
+    "nilai_asli": "3978438100",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Hibah",
+    "variabel": "AWAL",
+    "nilai": 4565844000,
+    "nilai_asli": "4565844000.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Hibah",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Hibah",
+    "variabel": "REALISASI",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Hibah",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 4565844000,
+    "nilai_asli": "4565844000.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Dana Darurat",
+    "variabel": "AWAL",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Dana Darurat",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Dana Darurat",
+    "variabel": "REALISASI",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Dana Darurat",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Lainnya",
+    "variabel": "AWAL",
+    "nilai": 4256000000,
+    "nilai_asli": "4256000000.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Lainnya",
+    "variabel": "SETELAH PERUBAHAN",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Lainnya",
+    "variabel": "REALISASI",
+    "nilai": 277561900,
+    "nilai_asli": "277561900.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Pendapatan Lainnya",
+    "variabel": "PERTAMBAHAN/PENGURANGAN",
+    "nilai": 3978438100,
+    "nilai_asli": "3978438100",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  }
+]

@@ -1,0 +1,4802 @@
+[
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 13,
+    "nilai_asli": "13",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 37,
+    "nilai_asli": "37",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 19,
+    "nilai_asli": "19",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 22,
+    "nilai_asli": "22",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 58,
+    "nilai_asli": "58",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 13,
+    "nilai_asli": "13",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 52,
+    "nilai_asli": "52",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 20,
+    "nilai_asli": "20",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 627,
+    "nilai_asli": "627",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 251,
+    "nilai_asli": "251",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 263,
+    "nilai_asli": "263",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 414,
+    "nilai_asli": "414",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 329,
+    "nilai_asli": "329",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 653,
+    "nilai_asli": "653",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 1217,
+    "nilai_asli": "1217",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 1881,
+    "nilai_asli": "1881",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 305,
+    "nilai_asli": "305",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 148,
+    "nilai_asli": "148",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 418,
+    "nilai_asli": "418",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 340,
+    "nilai_asli": "340",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 29816,
+    "nilai_asli": "29816",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 430,
+    "nilai_asli": "430",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 1270,
+    "nilai_asli": "1270",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 342,
+    "nilai_asli": "342",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 6632,
+    "nilai_asli": "6632",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 522,
+    "nilai_asli": "522",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 13941,
+    "nilai_asli": "13941",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 263,
+    "nilai_asli": "263",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 621,
+    "nilai_asli": "621",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 6514,
+    "nilai_asli": "6514",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 5616,
+    "nilai_asli": "5616",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 254,
+    "nilai_asli": "254",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 13,
+    "nilai_asli": "13",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 37,
+    "nilai_asli": "37",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 19,
+    "nilai_asli": "19",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 22,
+    "nilai_asli": "22",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 58,
+    "nilai_asli": "58",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 13,
+    "nilai_asli": "13",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 52,
+    "nilai_asli": "52",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 20,
+    "nilai_asli": "20",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 627,
+    "nilai_asli": "627",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 251,
+    "nilai_asli": "251",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 263,
+    "nilai_asli": "263",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 414,
+    "nilai_asli": "414",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 329,
+    "nilai_asli": "329",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 653,
+    "nilai_asli": "653",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 1217,
+    "nilai_asli": "1217",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 1881,
+    "nilai_asli": "1881",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 305,
+    "nilai_asli": "305",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 148,
+    "nilai_asli": "148",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 418,
+    "nilai_asli": "418",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 340,
+    "nilai_asli": "340",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 29816,
+    "nilai_asli": "29816",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 430,
+    "nilai_asli": "430",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 1270,
+    "nilai_asli": "1270",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 342,
+    "nilai_asli": "342",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 6632,
+    "nilai_asli": "6632",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 522,
+    "nilai_asli": "522",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 13941,
+    "nilai_asli": "13941",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 263,
+    "nilai_asli": "263",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 621,
+    "nilai_asli": "621",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 6514,
+    "nilai_asli": "6514",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 5616,
+    "nilai_asli": "5616",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 254,
+    "nilai_asli": "254",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 13,
+    "nilai_asli": "13",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 37,
+    "nilai_asli": "37",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 19,
+    "nilai_asli": "19",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 22,
+    "nilai_asli": "22",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 58,
+    "nilai_asli": "58",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 13,
+    "nilai_asli": "13",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 52,
+    "nilai_asli": "52",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 20,
+    "nilai_asli": "20",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 627,
+    "nilai_asli": "627",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 251,
+    "nilai_asli": "251",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 263,
+    "nilai_asli": "263",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 414,
+    "nilai_asli": "414",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 329,
+    "nilai_asli": "329",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 653,
+    "nilai_asli": "653",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 1217,
+    "nilai_asli": "1217",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 1881,
+    "nilai_asli": "1881",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 305,
+    "nilai_asli": "305",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 148,
+    "nilai_asli": "148",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 418,
+    "nilai_asli": "418",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 340,
+    "nilai_asli": "340",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 29816,
+    "nilai_asli": "29816",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 430,
+    "nilai_asli": "430",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 1270,
+    "nilai_asli": "1270",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 342,
+    "nilai_asli": "342",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 6632,
+    "nilai_asli": "6632",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 522,
+    "nilai_asli": "522",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 13941,
+    "nilai_asli": "13941",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 263,
+    "nilai_asli": "263",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 621,
+    "nilai_asli": "621",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 6514,
+    "nilai_asli": "6514",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 5616,
+    "nilai_asli": "5616",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 254,
+    "nilai_asli": "254",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 13,
+    "nilai_asli": "13",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 37,
+    "nilai_asli": "37",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 19,
+    "nilai_asli": "19",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 22,
+    "nilai_asli": "22",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 58,
+    "nilai_asli": "58",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 13,
+    "nilai_asli": "13",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 52,
+    "nilai_asli": "52",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 20,
+    "nilai_asli": "20",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 627,
+    "nilai_asli": "627",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 251,
+    "nilai_asli": "251",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 263,
+    "nilai_asli": "263",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 414,
+    "nilai_asli": "414",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 329,
+    "nilai_asli": "329",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 653,
+    "nilai_asli": "653",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 1217,
+    "nilai_asli": "1217",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 1881,
+    "nilai_asli": "1881",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 305,
+    "nilai_asli": "305",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 148,
+    "nilai_asli": "148",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 418,
+    "nilai_asli": "418",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 340,
+    "nilai_asli": "340",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 29816,
+    "nilai_asli": "29816",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 430,
+    "nilai_asli": "430",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 1270,
+    "nilai_asli": "1270",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 342,
+    "nilai_asli": "342",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 6632,
+    "nilai_asli": "6632",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 522,
+    "nilai_asli": "522",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 13941,
+    "nilai_asli": "13941",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 263,
+    "nilai_asli": "263",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 621,
+    "nilai_asli": "621",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 6514,
+    "nilai_asli": "6514",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 5616,
+    "nilai_asli": "5616",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 254,
+    "nilai_asli": "254",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 13,
+    "nilai_asli": "13",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 37,
+    "nilai_asli": "37",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 19,
+    "nilai_asli": "19",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 22,
+    "nilai_asli": "22",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 58,
+    "nilai_asli": "58",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 13,
+    "nilai_asli": "13",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 52,
+    "nilai_asli": "52",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 20,
+    "nilai_asli": "20",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 627,
+    "nilai_asli": "627",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 251,
+    "nilai_asli": "251",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 263,
+    "nilai_asli": "263",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 414,
+    "nilai_asli": "414",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 329,
+    "nilai_asli": "329",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 653,
+    "nilai_asli": "653",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 1217,
+    "nilai_asli": "1217",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 1881,
+    "nilai_asli": "1881",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 305,
+    "nilai_asli": "305",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 148,
+    "nilai_asli": "148",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 418,
+    "nilai_asli": "418",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 340,
+    "nilai_asli": "340",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 29816,
+    "nilai_asli": "29816",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 430,
+    "nilai_asli": "430",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 1270,
+    "nilai_asli": "1270",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 342,
+    "nilai_asli": "342",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 6632,
+    "nilai_asli": "6632",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 522,
+    "nilai_asli": "522",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 13941,
+    "nilai_asli": "13941",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 263,
+    "nilai_asli": "263",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 621,
+    "nilai_asli": "621",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 6514,
+    "nilai_asli": "6514",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 5616,
+    "nilai_asli": "5616",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 254,
+    "nilai_asli": "254",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 13,
+    "nilai_asli": "13",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 37,
+    "nilai_asli": "37",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 19,
+    "nilai_asli": "19",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 22,
+    "nilai_asli": "22",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 58,
+    "nilai_asli": "58",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 13,
+    "nilai_asli": "13",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 52,
+    "nilai_asli": "52",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 20,
+    "nilai_asli": "20",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 627,
+    "nilai_asli": "627",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 251,
+    "nilai_asli": "251",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 263,
+    "nilai_asli": "263",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 414,
+    "nilai_asli": "414",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 329,
+    "nilai_asli": "329",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 653,
+    "nilai_asli": "653",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 1217,
+    "nilai_asli": "1217",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 1881,
+    "nilai_asli": "1881",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 305,
+    "nilai_asli": "305",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 148,
+    "nilai_asli": "148",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 418,
+    "nilai_asli": "418",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 340,
+    "nilai_asli": "340",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 29816,
+    "nilai_asli": "29816",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 430,
+    "nilai_asli": "430",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 1270,
+    "nilai_asli": "1270",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 342,
+    "nilai_asli": "342",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 6632,
+    "nilai_asli": "6632",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 522,
+    "nilai_asli": "522",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 13941,
+    "nilai_asli": "13941",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 263,
+    "nilai_asli": "263",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 621,
+    "nilai_asli": "621",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 6514,
+    "nilai_asli": "6514",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 5616,
+    "nilai_asli": "5616",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": 254,
+    "nilai_asli": "254",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Klasifikasi Bencana",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  }
+]

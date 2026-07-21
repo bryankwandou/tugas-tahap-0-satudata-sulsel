@@ -1,0 +1,2402 @@
+[
+  {
+    "kategori": "Fisik",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Netra/Buta",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Netra/Buta",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rungu/Wicara",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rungu/Wicara",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Mental/Jiwa",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Mental/Jiwa",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik dan Mental",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik dan Mental",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lainnya",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Netra/Buta",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Netra/Buta",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rungu/Wicara",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rungu/Wicara",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Mental/Jiwa",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Mental/Jiwa",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik dan Mental",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik dan Mental",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lainnya",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Netra/Buta",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Netra/Buta",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rungu/Wicara",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rungu/Wicara",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Mental/Jiwa",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Mental/Jiwa",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik dan Mental",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik dan Mental",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lainnya",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Netra/Buta",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Netra/Buta",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rungu/Wicara",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rungu/Wicara",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Mental/Jiwa",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Mental/Jiwa",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik dan Mental",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik dan Mental",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lainnya",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Netra/Buta",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Netra/Buta",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rungu/Wicara",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rungu/Wicara",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Mental/Jiwa",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Mental/Jiwa",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik dan Mental",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik dan Mental",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lainnya",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Netra/Buta",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Netra/Buta",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rungu/Wicara",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rungu/Wicara",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Mental/Jiwa",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Mental/Jiwa",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik dan Mental",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik dan Mental",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lainnya",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Netra/Buta",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Netra/Buta",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rungu/Wicara",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rungu/Wicara",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Mental/Jiwa",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Mental/Jiwa",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik dan Mental",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik dan Mental",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lainnya",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Netra/Buta",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Netra/Buta",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rungu/Wicara",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rungu/Wicara",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Mental/Jiwa",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Mental/Jiwa",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik dan Mental",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik dan Mental",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lainnya",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Netra/Buta",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Netra/Buta",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rungu/Wicara",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rungu/Wicara",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Mental/Jiwa",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Mental/Jiwa",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik dan Mental",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik dan Mental",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lainnya",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik",
+    "variabel": "Laki-Laki",
+    "nilai": 1708,
+    "nilai_asli": "1708",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik",
+    "variabel": "Perempuan",
+    "nilai": 1424,
+    "nilai_asli": "1424",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Netra/Buta",
+    "variabel": "Laki-Laki",
+    "nilai": 1009,
+    "nilai_asli": "1009",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Netra/Buta",
+    "variabel": "Perempuan",
+    "nilai": 928,
+    "nilai_asli": "928",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rungu/Wicara",
+    "variabel": "Laki-Laki",
+    "nilai": 1438,
+    "nilai_asli": "1438",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rungu/Wicara",
+    "variabel": "Perempuan",
+    "nilai": 1234,
+    "nilai_asli": "1234",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Mental/Jiwa",
+    "variabel": "Laki-Laki",
+    "nilai": 4106,
+    "nilai_asli": "4106",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Mental/Jiwa",
+    "variabel": "Perempuan",
+    "nilai": 2410,
+    "nilai_asli": "2410",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik dan Mental",
+    "variabel": "Laki-Laki",
+    "nilai": 410,
+    "nilai_asli": "410",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik dan Mental",
+    "variabel": "Perempuan",
+    "nilai": 331,
+    "nilai_asli": "331",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": 693,
+    "nilai_asli": "693",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lainnya",
+    "variabel": "Perempuan",
+    "nilai": 628,
+    "nilai_asli": "628",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik",
+    "variabel": "Laki-Laki",
+    "nilai": 1200,
+    "nilai_asli": "1200",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik",
+    "variabel": "Perempuan",
+    "nilai": 1095,
+    "nilai_asli": "1095",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Netra/Buta",
+    "variabel": "Laki-Laki",
+    "nilai": 449,
+    "nilai_asli": "449",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Netra/Buta",
+    "variabel": "Perempuan",
+    "nilai": 420,
+    "nilai_asli": "420",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rungu/Wicara",
+    "variabel": "Laki-Laki",
+    "nilai": 623,
+    "nilai_asli": "623",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rungu/Wicara",
+    "variabel": "Perempuan",
+    "nilai": 565,
+    "nilai_asli": "565",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Mental/Jiwa",
+    "variabel": "Laki-Laki",
+    "nilai": 787,
+    "nilai_asli": "787",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Mental/Jiwa",
+    "variabel": "Perempuan",
+    "nilai": 564,
+    "nilai_asli": "564",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik dan Mental",
+    "variabel": "Laki-Laki",
+    "nilai": 235,
+    "nilai_asli": "235",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik dan Mental",
+    "variabel": "Perempuan",
+    "nilai": 193,
+    "nilai_asli": "193",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": 294,
+    "nilai_asli": "294",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lainnya",
+    "variabel": "Perempuan",
+    "nilai": 274,
+    "nilai_asli": "274",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik",
+    "variabel": "Laki-Laki",
+    "nilai": 1168,
+    "nilai_asli": "1168",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik",
+    "variabel": "Perempuan",
+    "nilai": 1024,
+    "nilai_asli": "1024",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Netra/Buta",
+    "variabel": "Laki-Laki",
+    "nilai": 411,
+    "nilai_asli": "411",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Netra/Buta",
+    "variabel": "Perempuan",
+    "nilai": 383,
+    "nilai_asli": "383",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rungu/Wicara",
+    "variabel": "Laki-Laki",
+    "nilai": 582,
+    "nilai_asli": "582",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rungu/Wicara",
+    "variabel": "Perempuan",
+    "nilai": 520,
+    "nilai_asli": "520",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Mental/Jiwa",
+    "variabel": "Laki-Laki",
+    "nilai": 612,
+    "nilai_asli": "612",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Mental/Jiwa",
+    "variabel": "Perempuan",
+    "nilai": 431,
+    "nilai_asli": "431",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik dan Mental",
+    "variabel": "Laki-Laki",
+    "nilai": 184,
+    "nilai_asli": "184",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik dan Mental",
+    "variabel": "Perempuan",
+    "nilai": 146,
+    "nilai_asli": "146",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": 292,
+    "nilai_asli": "292",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lainnya",
+    "variabel": "Perempuan",
+    "nilai": 254,
+    "nilai_asli": "254",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Netra/Buta",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Netra/Buta",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rungu/Wicara",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rungu/Wicara",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Mental/Jiwa",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Mental/Jiwa",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik dan Mental",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik dan Mental",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lainnya",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Netra/Buta",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Netra/Buta",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rungu/Wicara",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rungu/Wicara",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Mental/Jiwa",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Mental/Jiwa",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik dan Mental",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik dan Mental",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lainnya",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Netra/Buta",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Netra/Buta",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rungu/Wicara",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rungu/Wicara",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Mental/Jiwa",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Mental/Jiwa",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik dan Mental",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik dan Mental",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lainnya",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik",
+    "variabel": "Laki-Laki",
+    "nilai": 1708,
+    "nilai_asli": "1708",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik",
+    "variabel": "Perempuan",
+    "nilai": 1424,
+    "nilai_asli": "1424",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Netra/Buta",
+    "variabel": "Laki-Laki",
+    "nilai": 1009,
+    "nilai_asli": "1009",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Netra/Buta",
+    "variabel": "Perempuan",
+    "nilai": 928,
+    "nilai_asli": "928",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rungu/Wicara",
+    "variabel": "Laki-Laki",
+    "nilai": 1438,
+    "nilai_asli": "1438",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rungu/Wicara",
+    "variabel": "Perempuan",
+    "nilai": 1234,
+    "nilai_asli": "1234",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Mental/Jiwa",
+    "variabel": "Laki-Laki",
+    "nilai": 4106,
+    "nilai_asli": "4106",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Mental/Jiwa",
+    "variabel": "Perempuan",
+    "nilai": 2410,
+    "nilai_asli": "2410",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik dan Mental",
+    "variabel": "Laki-Laki",
+    "nilai": 410,
+    "nilai_asli": "410",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik dan Mental",
+    "variabel": "Perempuan",
+    "nilai": 331,
+    "nilai_asli": "331",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": 693,
+    "nilai_asli": "693",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lainnya",
+    "variabel": "Perempuan",
+    "nilai": 628,
+    "nilai_asli": "628",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik",
+    "variabel": "Laki-Laki",
+    "nilai": 1200,
+    "nilai_asli": "1200",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik",
+    "variabel": "Perempuan",
+    "nilai": 1095,
+    "nilai_asli": "1095",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Netra/Buta",
+    "variabel": "Laki-Laki",
+    "nilai": 449,
+    "nilai_asli": "449",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Netra/Buta",
+    "variabel": "Perempuan",
+    "nilai": 420,
+    "nilai_asli": "420",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rungu/Wicara",
+    "variabel": "Laki-Laki",
+    "nilai": 623,
+    "nilai_asli": "623",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rungu/Wicara",
+    "variabel": "Perempuan",
+    "nilai": 565,
+    "nilai_asli": "565",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Mental/Jiwa",
+    "variabel": "Laki-Laki",
+    "nilai": 787,
+    "nilai_asli": "787",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Mental/Jiwa",
+    "variabel": "Perempuan",
+    "nilai": 564,
+    "nilai_asli": "564",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik dan Mental",
+    "variabel": "Laki-Laki",
+    "nilai": 235,
+    "nilai_asli": "235",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik dan Mental",
+    "variabel": "Perempuan",
+    "nilai": 193,
+    "nilai_asli": "193",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": 294,
+    "nilai_asli": "294",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lainnya",
+    "variabel": "Perempuan",
+    "nilai": 274,
+    "nilai_asli": "274",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik",
+    "variabel": "Laki-Laki",
+    "nilai": 1168,
+    "nilai_asli": "1168",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik",
+    "variabel": "Perempuan",
+    "nilai": 1024,
+    "nilai_asli": "1024",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Netra/Buta",
+    "variabel": "Laki-Laki",
+    "nilai": 411,
+    "nilai_asli": "411",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Netra/Buta",
+    "variabel": "Perempuan",
+    "nilai": 383,
+    "nilai_asli": "383",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rungu/Wicara",
+    "variabel": "Laki-Laki",
+    "nilai": 582,
+    "nilai_asli": "582",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rungu/Wicara",
+    "variabel": "Perempuan",
+    "nilai": 520,
+    "nilai_asli": "520",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Mental/Jiwa",
+    "variabel": "Laki-Laki",
+    "nilai": 612,
+    "nilai_asli": "612",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Mental/Jiwa",
+    "variabel": "Perempuan",
+    "nilai": 431,
+    "nilai_asli": "431",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik dan Mental",
+    "variabel": "Laki-Laki",
+    "nilai": 184,
+    "nilai_asli": "184",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik dan Mental",
+    "variabel": "Perempuan",
+    "nilai": 146,
+    "nilai_asli": "146",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": 292,
+    "nilai_asli": "292",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lainnya",
+    "variabel": "Perempuan",
+    "nilai": 254,
+    "nilai_asli": "254",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Netra/Buta",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Netra/Buta",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rungu/Wicara",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rungu/Wicara",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Mental/Jiwa",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Mental/Jiwa",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik dan Mental",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik dan Mental",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lainnya",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Netra/Buta",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Netra/Buta",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rungu/Wicara",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rungu/Wicara",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Mental/Jiwa",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Mental/Jiwa",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik dan Mental",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik dan Mental",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lainnya",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Netra/Buta",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Netra/Buta",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rungu/Wicara",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rungu/Wicara",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Mental/Jiwa",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Mental/Jiwa",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik dan Mental",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik dan Mental",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lainnya",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik",
+    "variabel": "Laki-Laki",
+    "nilai": 1708,
+    "nilai_asli": "1708",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik",
+    "variabel": "Perempuan",
+    "nilai": 1424,
+    "nilai_asli": "1424",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Netra/Buta",
+    "variabel": "Laki-Laki",
+    "nilai": 1009,
+    "nilai_asli": "1009",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Netra/Buta",
+    "variabel": "Perempuan",
+    "nilai": 928,
+    "nilai_asli": "928",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rungu/Wicara",
+    "variabel": "Laki-Laki",
+    "nilai": 1438,
+    "nilai_asli": "1438",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rungu/Wicara",
+    "variabel": "Perempuan",
+    "nilai": 1234,
+    "nilai_asli": "1234",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Mental/Jiwa",
+    "variabel": "Laki-Laki",
+    "nilai": 4106,
+    "nilai_asli": "4106",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Mental/Jiwa",
+    "variabel": "Perempuan",
+    "nilai": 2410,
+    "nilai_asli": "2410",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik dan Mental",
+    "variabel": "Laki-Laki",
+    "nilai": 410,
+    "nilai_asli": "410",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik dan Mental",
+    "variabel": "Perempuan",
+    "nilai": 331,
+    "nilai_asli": "331",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": 693,
+    "nilai_asli": "693",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lainnya",
+    "variabel": "Perempuan",
+    "nilai": 628,
+    "nilai_asli": "628",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik",
+    "variabel": "Laki-Laki",
+    "nilai": 1200,
+    "nilai_asli": "1200",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik",
+    "variabel": "Perempuan",
+    "nilai": 1095,
+    "nilai_asli": "1095",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Netra/Buta",
+    "variabel": "Laki-Laki",
+    "nilai": 449,
+    "nilai_asli": "449",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Netra/Buta",
+    "variabel": "Perempuan",
+    "nilai": 420,
+    "nilai_asli": "420",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rungu/Wicara",
+    "variabel": "Laki-Laki",
+    "nilai": 623,
+    "nilai_asli": "623",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rungu/Wicara",
+    "variabel": "Perempuan",
+    "nilai": 565,
+    "nilai_asli": "565",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Mental/Jiwa",
+    "variabel": "Laki-Laki",
+    "nilai": 787,
+    "nilai_asli": "787",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Mental/Jiwa",
+    "variabel": "Perempuan",
+    "nilai": 564,
+    "nilai_asli": "564",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik dan Mental",
+    "variabel": "Laki-Laki",
+    "nilai": 235,
+    "nilai_asli": "235",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik dan Mental",
+    "variabel": "Perempuan",
+    "nilai": 193,
+    "nilai_asli": "193",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": 294,
+    "nilai_asli": "294",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lainnya",
+    "variabel": "Perempuan",
+    "nilai": 274,
+    "nilai_asli": "274",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik",
+    "variabel": "Laki-Laki",
+    "nilai": 1168,
+    "nilai_asli": "1168",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik",
+    "variabel": "Perempuan",
+    "nilai": 1024,
+    "nilai_asli": "1024",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Netra/Buta",
+    "variabel": "Laki-Laki",
+    "nilai": 411,
+    "nilai_asli": "411",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Netra/Buta",
+    "variabel": "Perempuan",
+    "nilai": 383,
+    "nilai_asli": "383",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rungu/Wicara",
+    "variabel": "Laki-Laki",
+    "nilai": 582,
+    "nilai_asli": "582",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rungu/Wicara",
+    "variabel": "Perempuan",
+    "nilai": 520,
+    "nilai_asli": "520",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Mental/Jiwa",
+    "variabel": "Laki-Laki",
+    "nilai": 612,
+    "nilai_asli": "612",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Mental/Jiwa",
+    "variabel": "Perempuan",
+    "nilai": 431,
+    "nilai_asli": "431",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik dan Mental",
+    "variabel": "Laki-Laki",
+    "nilai": 184,
+    "nilai_asli": "184",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik dan Mental",
+    "variabel": "Perempuan",
+    "nilai": 146,
+    "nilai_asli": "146",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": 292,
+    "nilai_asli": "292",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lainnya",
+    "variabel": "Perempuan",
+    "nilai": 254,
+    "nilai_asli": "254",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Netra/Buta",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Netra/Buta",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rungu/Wicara",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rungu/Wicara",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Mental/Jiwa",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Mental/Jiwa",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik dan Mental",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fisik dan Mental",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lainnya",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  }
+]

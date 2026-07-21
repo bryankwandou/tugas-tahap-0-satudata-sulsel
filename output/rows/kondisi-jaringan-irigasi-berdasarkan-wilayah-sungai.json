@@ -1,0 +1,4258 @@
+[
+  {
+    "kategori": "D.I Bettu",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bettu",
+    "variabel": "Rusak",
+    "nilai": 79.4287,
+    "nilai_asli": "79.4287",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bongki-Bongki",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bongki-Bongki",
+    "variabel": "Rusak",
+    "nilai": 58.2133,
+    "nilai_asli": "58.2133",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bontonyeleng",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bontonyeleng",
+    "variabel": "Rusak",
+    "nilai": 74.0968,
+    "nilai_asli": "74.0968",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Aparang Hulu",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Aparang Hulu",
+    "variabel": "Rusak",
+    "nilai": 74.1058,
+    "nilai_asli": "74.1058",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Aparang I",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Aparang I",
+    "variabel": "Rusak",
+    "nilai": 57602,
+    "nilai_asli": "57.602",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kalamisu",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kalamisu",
+    "variabel": "Rusak",
+    "nilai": 75.3712,
+    "nilai_asli": "75.3712",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cambajawaya",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cambajawaya",
+    "variabel": "Rusak",
+    "nilai": 65.7618,
+    "nilai_asli": "65.7618",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Laiya",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Laiya",
+    "variabel": "Rusak",
+    "nilai": 71.9385,
+    "nilai_asli": "71.9385",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Leang Lonrong",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Leang Lonrong",
+    "variabel": "Rusak",
+    "nilai": 73236,
+    "nilai_asli": "73.236",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Padaelo",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Padaelo",
+    "variabel": "Rusak",
+    "nilai": 70.8702,
+    "nilai_asli": "70.8702",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lanrae",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lanrae",
+    "variabel": "Rusak",
+    "nilai": 74.5137,
+    "nilai_asli": "74.5137",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bengo",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bengo",
+    "variabel": "Rusak",
+    "nilai": 72.5311,
+    "nilai_asli": "72.5311",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Jaling",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Jaling",
+    "variabel": "Rusak",
+    "nilai": 70.9624,
+    "nilai_asli": "70.9624",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lanca",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lanca",
+    "variabel": "Rusak",
+    "nilai": 73.1802,
+    "nilai_asli": "73.1802",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Salomekko",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Salomekko",
+    "variabel": "Rusak",
+    "nilai": 73.9472,
+    "nilai_asli": "73.9472",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Selli Coppobulu",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Selli Coppobulu",
+    "variabel": "Rusak",
+    "nilai": 68.9646,
+    "nilai_asli": "68.9646",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Unyi",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Unyi",
+    "variabel": "Rusak",
+    "nilai": 63.5159,
+    "nilai_asli": "63.5159",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Waru-Waru",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Waru-Waru",
+    "variabel": "Rusak",
+    "nilai": 65.5481,
+    "nilai_asli": "65.5481",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Latenreng",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Latenreng",
+    "variabel": "Rusak",
+    "nilai": 59.5697,
+    "nilai_asli": "59.5697",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Leworeng",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Leworeng",
+    "variabel": "Rusak",
+    "nilai": 67227,
+    "nilai_asli": "67.227",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Salo Bunne",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Salo Bunne",
+    "variabel": "Rusak",
+    "nilai": 55.7605,
+    "nilai_asli": "55.7605",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cenrana",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cenrana",
+    "variabel": "Rusak",
+    "nilai": 61.5543,
+    "nilai_asli": "61.5543",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Alekarajae",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Alekarajae",
+    "variabel": "Rusak",
+    "nilai": 70.3517,
+    "nilai_asli": "70.3517",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bilokka",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bilokka",
+    "variabel": "Rusak",
+    "nilai": 77.0201,
+    "nilai_asli": "77.0201",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Torere",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Torere",
+    "variabel": "Rusak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kalosi",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kalosi",
+    "variabel": "Rusak",
+    "nilai": 73.5998,
+    "nilai_asli": "73.5998",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Taccipi",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Taccipi",
+    "variabel": "Rusak",
+    "nilai": 55.1465,
+    "nilai_asli": "55.1465",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Tallu Ura",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Tallu Ura",
+    "variabel": "Rusak",
+    "nilai": 69.9455,
+    "nilai_asli": "69.9455",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lengkong Pini",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lengkong Pini",
+    "variabel": "Rusak",
+    "nilai": 79.0187,
+    "nilai_asli": "79.0187",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Makawa",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Makawa",
+    "variabel": "Rusak",
+    "nilai": 76.8692,
+    "nilai_asli": "76.8692",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bungadidi",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bungadidi",
+    "variabel": "Rusak",
+    "nilai": 75.9253,
+    "nilai_asli": "75.9253",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kuri-Kuri Kasambi",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kuri-Kuri Kasambi",
+    "variabel": "Rusak",
+    "nilai": 48.8855,
+    "nilai_asli": "48.8855",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Angkona",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Angkona",
+    "variabel": "Rusak",
+    "nilai": 76.3374,
+    "nilai_asli": "76.3374",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Balombong",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Balombong",
+    "variabel": "Rusak",
+    "nilai": 55444,
+    "nilai_asli": "55.444",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bili-Bili",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bili-Bili",
+    "variabel": "Rusak",
+    "nilai": 74.7347,
+    "nilai_asli": "74.7347",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cilellang",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cilellang",
+    "variabel": "Rusak",
+    "nilai": 52.9202,
+    "nilai_asli": "52.9202",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Matajang",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Matajang",
+    "variabel": "Rusak",
+    "nilai": 76356,
+    "nilai_asli": "76.356",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Tubu Ampak",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Tubu Ampak",
+    "variabel": "Rusak",
+    "nilai": 82.8932,
+    "nilai_asli": "82.8932",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bettu",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bettu",
+    "variabel": "Rusak",
+    "nilai": 79.4287,
+    "nilai_asli": "79.4287",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bongki-Bongki",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bongki-Bongki",
+    "variabel": "Rusak",
+    "nilai": 58.2133,
+    "nilai_asli": "58.2133",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bontonyeleng",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bontonyeleng",
+    "variabel": "Rusak",
+    "nilai": 74.0968,
+    "nilai_asli": "74.0968",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Aparang Hulu",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Aparang Hulu",
+    "variabel": "Rusak",
+    "nilai": 74.1058,
+    "nilai_asli": "74.1058",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Aparang I",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Aparang I",
+    "variabel": "Rusak",
+    "nilai": 57602,
+    "nilai_asli": "57.602",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kalamisu",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kalamisu",
+    "variabel": "Rusak",
+    "nilai": 75.3712,
+    "nilai_asli": "75.3712",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cambajawaya",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cambajawaya",
+    "variabel": "Rusak",
+    "nilai": 65.7618,
+    "nilai_asli": "65.7618",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Laiya",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Laiya",
+    "variabel": "Rusak",
+    "nilai": 71.9385,
+    "nilai_asli": "71.9385",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Leang Lonrong",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Leang Lonrong",
+    "variabel": "Rusak",
+    "nilai": 73236,
+    "nilai_asli": "73.236",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Padaelo",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Padaelo",
+    "variabel": "Rusak",
+    "nilai": 70.8702,
+    "nilai_asli": "70.8702",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lanrae",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lanrae",
+    "variabel": "Rusak",
+    "nilai": 74.5137,
+    "nilai_asli": "74.5137",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bengo",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bengo",
+    "variabel": "Rusak",
+    "nilai": 72.5311,
+    "nilai_asli": "72.5311",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Jaling",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Jaling",
+    "variabel": "Rusak",
+    "nilai": 70.9624,
+    "nilai_asli": "70.9624",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lanca",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lanca",
+    "variabel": "Rusak",
+    "nilai": 73.1802,
+    "nilai_asli": "73.1802",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Salomekko",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Salomekko",
+    "variabel": "Rusak",
+    "nilai": 73.9472,
+    "nilai_asli": "73.9472",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Selli Coppobulu",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Selli Coppobulu",
+    "variabel": "Rusak",
+    "nilai": 68.9646,
+    "nilai_asli": "68.9646",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Unyi",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Unyi",
+    "variabel": "Rusak",
+    "nilai": 63.5159,
+    "nilai_asli": "63.5159",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Waru-Waru",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Waru-Waru",
+    "variabel": "Rusak",
+    "nilai": 65.5481,
+    "nilai_asli": "65.5481",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Latenreng",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Latenreng",
+    "variabel": "Rusak",
+    "nilai": 59.5697,
+    "nilai_asli": "59.5697",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Leworeng",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Leworeng",
+    "variabel": "Rusak",
+    "nilai": 67227,
+    "nilai_asli": "67.227",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Salo Bunne",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Salo Bunne",
+    "variabel": "Rusak",
+    "nilai": 55.7605,
+    "nilai_asli": "55.7605",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cenrana",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cenrana",
+    "variabel": "Rusak",
+    "nilai": 61.5543,
+    "nilai_asli": "61.5543",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Alekarajae",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Alekarajae",
+    "variabel": "Rusak",
+    "nilai": 70.3517,
+    "nilai_asli": "70.3517",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bilokka",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bilokka",
+    "variabel": "Rusak",
+    "nilai": 77.0201,
+    "nilai_asli": "77.0201",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Torere",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Torere",
+    "variabel": "Rusak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kalosi",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kalosi",
+    "variabel": "Rusak",
+    "nilai": 73.5998,
+    "nilai_asli": "73.5998",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Taccipi",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Taccipi",
+    "variabel": "Rusak",
+    "nilai": 55.1465,
+    "nilai_asli": "55.1465",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Tallu Ura",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Tallu Ura",
+    "variabel": "Rusak",
+    "nilai": 69.9455,
+    "nilai_asli": "69.9455",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lengkong Pini",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lengkong Pini",
+    "variabel": "Rusak",
+    "nilai": 79.0187,
+    "nilai_asli": "79.0187",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Makawa",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Makawa",
+    "variabel": "Rusak",
+    "nilai": 76.8692,
+    "nilai_asli": "76.8692",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bungadidi",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bungadidi",
+    "variabel": "Rusak",
+    "nilai": 75.9253,
+    "nilai_asli": "75.9253",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kuri-Kuri Kasambi",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kuri-Kuri Kasambi",
+    "variabel": "Rusak",
+    "nilai": 48.8855,
+    "nilai_asli": "48.8855",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Angkona",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Angkona",
+    "variabel": "Rusak",
+    "nilai": 76.3374,
+    "nilai_asli": "76.3374",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Balombong",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Balombong",
+    "variabel": "Rusak",
+    "nilai": 55444,
+    "nilai_asli": "55.444",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bili-Bili",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bili-Bili",
+    "variabel": "Rusak",
+    "nilai": 74.7347,
+    "nilai_asli": "74.7347",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cilellang",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cilellang",
+    "variabel": "Rusak",
+    "nilai": 52.9202,
+    "nilai_asli": "52.9202",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Matajang",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Matajang",
+    "variabel": "Rusak",
+    "nilai": 76356,
+    "nilai_asli": "76.356",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Tubu Ampak",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Tubu Ampak",
+    "variabel": "Rusak",
+    "nilai": 82.8932,
+    "nilai_asli": "82.8932",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bettu",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bettu",
+    "variabel": "Rusak",
+    "nilai": 79.4287,
+    "nilai_asli": "79.4287",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bongki-Bongki",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bongki-Bongki",
+    "variabel": "Rusak",
+    "nilai": 58.2133,
+    "nilai_asli": "58.2133",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bontonyeleng",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bontonyeleng",
+    "variabel": "Rusak",
+    "nilai": 74.0968,
+    "nilai_asli": "74.0968",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Aparang Hulu",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Aparang Hulu",
+    "variabel": "Rusak",
+    "nilai": 74.1058,
+    "nilai_asli": "74.1058",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Aparang I",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Aparang I",
+    "variabel": "Rusak",
+    "nilai": 57602,
+    "nilai_asli": "57.602",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kalamisu",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kalamisu",
+    "variabel": "Rusak",
+    "nilai": 75.3712,
+    "nilai_asli": "75.3712",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cambajawaya",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cambajawaya",
+    "variabel": "Rusak",
+    "nilai": 65.7618,
+    "nilai_asli": "65.7618",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Laiya",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Laiya",
+    "variabel": "Rusak",
+    "nilai": 71.9385,
+    "nilai_asli": "71.9385",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Leang Lonrong",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Leang Lonrong",
+    "variabel": "Rusak",
+    "nilai": 73236,
+    "nilai_asli": "73.236",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Padaelo",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Padaelo",
+    "variabel": "Rusak",
+    "nilai": 70.8702,
+    "nilai_asli": "70.8702",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lanrae",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lanrae",
+    "variabel": "Rusak",
+    "nilai": 74.5137,
+    "nilai_asli": "74.5137",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bengo",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bengo",
+    "variabel": "Rusak",
+    "nilai": 72.5311,
+    "nilai_asli": "72.5311",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Jaling",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Jaling",
+    "variabel": "Rusak",
+    "nilai": 70.9624,
+    "nilai_asli": "70.9624",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lanca",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lanca",
+    "variabel": "Rusak",
+    "nilai": 73.1802,
+    "nilai_asli": "73.1802",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Salomekko",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Salomekko",
+    "variabel": "Rusak",
+    "nilai": 73.9472,
+    "nilai_asli": "73.9472",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Selli Coppobulu",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Selli Coppobulu",
+    "variabel": "Rusak",
+    "nilai": 68.9646,
+    "nilai_asli": "68.9646",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Unyi",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Unyi",
+    "variabel": "Rusak",
+    "nilai": 63.5159,
+    "nilai_asli": "63.5159",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Waru-Waru",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Waru-Waru",
+    "variabel": "Rusak",
+    "nilai": 65.5481,
+    "nilai_asli": "65.5481",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Latenreng",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Latenreng",
+    "variabel": "Rusak",
+    "nilai": 59.5697,
+    "nilai_asli": "59.5697",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Leworeng",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Leworeng",
+    "variabel": "Rusak",
+    "nilai": 67227,
+    "nilai_asli": "67.227",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Salo Bunne",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Salo Bunne",
+    "variabel": "Rusak",
+    "nilai": 55.7605,
+    "nilai_asli": "55.7605",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cenrana",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cenrana",
+    "variabel": "Rusak",
+    "nilai": 61.5543,
+    "nilai_asli": "61.5543",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Alekarajae",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Alekarajae",
+    "variabel": "Rusak",
+    "nilai": 70.3517,
+    "nilai_asli": "70.3517",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bilokka",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bilokka",
+    "variabel": "Rusak",
+    "nilai": 77.0201,
+    "nilai_asli": "77.0201",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Torere",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Torere",
+    "variabel": "Rusak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kalosi",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kalosi",
+    "variabel": "Rusak",
+    "nilai": 73.5998,
+    "nilai_asli": "73.5998",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Taccipi",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Taccipi",
+    "variabel": "Rusak",
+    "nilai": 55.1465,
+    "nilai_asli": "55.1465",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Tallu Ura",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Tallu Ura",
+    "variabel": "Rusak",
+    "nilai": 69.9455,
+    "nilai_asli": "69.9455",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lengkong Pini",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lengkong Pini",
+    "variabel": "Rusak",
+    "nilai": 79.0187,
+    "nilai_asli": "79.0187",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Makawa",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Makawa",
+    "variabel": "Rusak",
+    "nilai": 76.8692,
+    "nilai_asli": "76.8692",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bungadidi",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bungadidi",
+    "variabel": "Rusak",
+    "nilai": 75.9253,
+    "nilai_asli": "75.9253",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kuri-Kuri Kasambi",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kuri-Kuri Kasambi",
+    "variabel": "Rusak",
+    "nilai": 48.8855,
+    "nilai_asli": "48.8855",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Angkona",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Angkona",
+    "variabel": "Rusak",
+    "nilai": 76.3374,
+    "nilai_asli": "76.3374",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Balombong",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Balombong",
+    "variabel": "Rusak",
+    "nilai": 55444,
+    "nilai_asli": "55.444",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bili-Bili",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bili-Bili",
+    "variabel": "Rusak",
+    "nilai": 74.7347,
+    "nilai_asli": "74.7347",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cilellang",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cilellang",
+    "variabel": "Rusak",
+    "nilai": 52.9202,
+    "nilai_asli": "52.9202",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Matajang",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Matajang",
+    "variabel": "Rusak",
+    "nilai": 76356,
+    "nilai_asli": "76.356",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Tubu Ampak",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Tubu Ampak",
+    "variabel": "Rusak",
+    "nilai": 82.8932,
+    "nilai_asli": "82.8932",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bettu",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bettu",
+    "variabel": "Rusak",
+    "nilai": 79.4287,
+    "nilai_asli": "79.4287",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bongki-Bongki",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bongki-Bongki",
+    "variabel": "Rusak",
+    "nilai": 58.2133,
+    "nilai_asli": "58.2133",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bontonyeleng",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bontonyeleng",
+    "variabel": "Rusak",
+    "nilai": 74.0968,
+    "nilai_asli": "74.0968",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Aparang Hulu",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Aparang Hulu",
+    "variabel": "Rusak",
+    "nilai": 74.1058,
+    "nilai_asli": "74.1058",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Aparang I",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Aparang I",
+    "variabel": "Rusak",
+    "nilai": 57602,
+    "nilai_asli": "57.602",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kalamisu",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kalamisu",
+    "variabel": "Rusak",
+    "nilai": 75.3712,
+    "nilai_asli": "75.3712",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cambajawaya",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cambajawaya",
+    "variabel": "Rusak",
+    "nilai": 65.7618,
+    "nilai_asli": "65.7618",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Laiya",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Laiya",
+    "variabel": "Rusak",
+    "nilai": 71.9385,
+    "nilai_asli": "71.9385",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Leang Lonrong",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Leang Lonrong",
+    "variabel": "Rusak",
+    "nilai": 73236,
+    "nilai_asli": "73.236",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Padaelo",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Padaelo",
+    "variabel": "Rusak",
+    "nilai": 70.8702,
+    "nilai_asli": "70.8702",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lanrae",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lanrae",
+    "variabel": "Rusak",
+    "nilai": 74.5137,
+    "nilai_asli": "74.5137",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bengo",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bengo",
+    "variabel": "Rusak",
+    "nilai": 72.5311,
+    "nilai_asli": "72.5311",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Jaling",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Jaling",
+    "variabel": "Rusak",
+    "nilai": 70.9624,
+    "nilai_asli": "70.9624",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lanca",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lanca",
+    "variabel": "Rusak",
+    "nilai": 73.1802,
+    "nilai_asli": "73.1802",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Salomekko",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Salomekko",
+    "variabel": "Rusak",
+    "nilai": 73.9472,
+    "nilai_asli": "73.9472",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Selli Coppobulu",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Selli Coppobulu",
+    "variabel": "Rusak",
+    "nilai": 68.9646,
+    "nilai_asli": "68.9646",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Unyi",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Unyi",
+    "variabel": "Rusak",
+    "nilai": 63.5159,
+    "nilai_asli": "63.5159",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Waru-Waru",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Waru-Waru",
+    "variabel": "Rusak",
+    "nilai": 65.5481,
+    "nilai_asli": "65.5481",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Latenreng",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Latenreng",
+    "variabel": "Rusak",
+    "nilai": 59.5697,
+    "nilai_asli": "59.5697",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Leworeng",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Leworeng",
+    "variabel": "Rusak",
+    "nilai": 67227,
+    "nilai_asli": "67.227",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Salo Bunne",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Salo Bunne",
+    "variabel": "Rusak",
+    "nilai": 55.7605,
+    "nilai_asli": "55.7605",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cenrana",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cenrana",
+    "variabel": "Rusak",
+    "nilai": 61.5543,
+    "nilai_asli": "61.5543",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Alekarajae",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Alekarajae",
+    "variabel": "Rusak",
+    "nilai": 70.3517,
+    "nilai_asli": "70.3517",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bilokka",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bilokka",
+    "variabel": "Rusak",
+    "nilai": 77.0201,
+    "nilai_asli": "77.0201",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Torere",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Torere",
+    "variabel": "Rusak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kalosi",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kalosi",
+    "variabel": "Rusak",
+    "nilai": 73.5998,
+    "nilai_asli": "73.5998",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Taccipi",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Taccipi",
+    "variabel": "Rusak",
+    "nilai": 55.1465,
+    "nilai_asli": "55.1465",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Tallu Ura",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Tallu Ura",
+    "variabel": "Rusak",
+    "nilai": 69.9455,
+    "nilai_asli": "69.9455",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lengkong Pini",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lengkong Pini",
+    "variabel": "Rusak",
+    "nilai": 79.0187,
+    "nilai_asli": "79.0187",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Makawa",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Makawa",
+    "variabel": "Rusak",
+    "nilai": 76.8692,
+    "nilai_asli": "76.8692",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bungadidi",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bungadidi",
+    "variabel": "Rusak",
+    "nilai": 75.9253,
+    "nilai_asli": "75.9253",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kuri-Kuri Kasambi",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kuri-Kuri Kasambi",
+    "variabel": "Rusak",
+    "nilai": 48.8855,
+    "nilai_asli": "48.8855",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Angkona",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Angkona",
+    "variabel": "Rusak",
+    "nilai": 76.3374,
+    "nilai_asli": "76.3374",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Balombong",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Balombong",
+    "variabel": "Rusak",
+    "nilai": 55444,
+    "nilai_asli": "55.444",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bili-Bili",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bili-Bili",
+    "variabel": "Rusak",
+    "nilai": 74.7347,
+    "nilai_asli": "74.7347",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cilellang",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cilellang",
+    "variabel": "Rusak",
+    "nilai": 52.9202,
+    "nilai_asli": "52.9202",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Matajang",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Matajang",
+    "variabel": "Rusak",
+    "nilai": 76356,
+    "nilai_asli": "76.356",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Tubu Ampak",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Tubu Ampak",
+    "variabel": "Rusak",
+    "nilai": 82.8932,
+    "nilai_asli": "82.8932",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bettu",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bettu",
+    "variabel": "Rusak",
+    "nilai": 79.4287,
+    "nilai_asli": "79.4287",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bongki-Bongki",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bongki-Bongki",
+    "variabel": "Rusak",
+    "nilai": 58.2133,
+    "nilai_asli": "58.2133",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bontonyeleng",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bontonyeleng",
+    "variabel": "Rusak",
+    "nilai": 74.0968,
+    "nilai_asli": "74.0968",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Aparang Hulu",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Aparang Hulu",
+    "variabel": "Rusak",
+    "nilai": 74.1058,
+    "nilai_asli": "74.1058",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Aparang I",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Aparang I",
+    "variabel": "Rusak",
+    "nilai": 57602,
+    "nilai_asli": "57.602",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kalamisu",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kalamisu",
+    "variabel": "Rusak",
+    "nilai": 75.3712,
+    "nilai_asli": "75.3712",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cambajawaya",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cambajawaya",
+    "variabel": "Rusak",
+    "nilai": 65.7618,
+    "nilai_asli": "65.7618",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Laiya",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Laiya",
+    "variabel": "Rusak",
+    "nilai": 71.9385,
+    "nilai_asli": "71.9385",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Leang Lonrong",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Leang Lonrong",
+    "variabel": "Rusak",
+    "nilai": 73236,
+    "nilai_asli": "73.236",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Padaelo",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Padaelo",
+    "variabel": "Rusak",
+    "nilai": 70.8702,
+    "nilai_asli": "70.8702",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lanrae",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lanrae",
+    "variabel": "Rusak",
+    "nilai": 74.5137,
+    "nilai_asli": "74.5137",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bengo",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bengo",
+    "variabel": "Rusak",
+    "nilai": 72.5311,
+    "nilai_asli": "72.5311",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Jaling",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Jaling",
+    "variabel": "Rusak",
+    "nilai": 70.9624,
+    "nilai_asli": "70.9624",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lanca",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lanca",
+    "variabel": "Rusak",
+    "nilai": 73.1802,
+    "nilai_asli": "73.1802",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Salomekko",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Salomekko",
+    "variabel": "Rusak",
+    "nilai": 73.9472,
+    "nilai_asli": "73.9472",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Selli Coppobulu",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Selli Coppobulu",
+    "variabel": "Rusak",
+    "nilai": 68.9646,
+    "nilai_asli": "68.9646",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Unyi",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Unyi",
+    "variabel": "Rusak",
+    "nilai": 63.5159,
+    "nilai_asli": "63.5159",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Waru-Waru",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Waru-Waru",
+    "variabel": "Rusak",
+    "nilai": 65.5481,
+    "nilai_asli": "65.5481",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Latenreng",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Latenreng",
+    "variabel": "Rusak",
+    "nilai": 59.5697,
+    "nilai_asli": "59.5697",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Leworeng",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Leworeng",
+    "variabel": "Rusak",
+    "nilai": 67227,
+    "nilai_asli": "67.227",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Salo Bunne",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Salo Bunne",
+    "variabel": "Rusak",
+    "nilai": 55.7605,
+    "nilai_asli": "55.7605",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cenrana",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cenrana",
+    "variabel": "Rusak",
+    "nilai": 61.5543,
+    "nilai_asli": "61.5543",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Alekarajae",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Alekarajae",
+    "variabel": "Rusak",
+    "nilai": 70.3517,
+    "nilai_asli": "70.3517",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bilokka",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bilokka",
+    "variabel": "Rusak",
+    "nilai": 77.0201,
+    "nilai_asli": "77.0201",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Torere",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Torere",
+    "variabel": "Rusak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kalosi",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kalosi",
+    "variabel": "Rusak",
+    "nilai": 73.5998,
+    "nilai_asli": "73.5998",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Taccipi",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Taccipi",
+    "variabel": "Rusak",
+    "nilai": 55.1465,
+    "nilai_asli": "55.1465",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Tallu Ura",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Tallu Ura",
+    "variabel": "Rusak",
+    "nilai": 69.9455,
+    "nilai_asli": "69.9455",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lengkong Pini",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lengkong Pini",
+    "variabel": "Rusak",
+    "nilai": 79.0187,
+    "nilai_asli": "79.0187",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Makawa",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Makawa",
+    "variabel": "Rusak",
+    "nilai": 76.8692,
+    "nilai_asli": "76.8692",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bungadidi",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bungadidi",
+    "variabel": "Rusak",
+    "nilai": 75.9253,
+    "nilai_asli": "75.9253",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kuri-Kuri Kasambi",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kuri-Kuri Kasambi",
+    "variabel": "Rusak",
+    "nilai": 48.8855,
+    "nilai_asli": "48.8855",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Angkona",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Angkona",
+    "variabel": "Rusak",
+    "nilai": 76.3374,
+    "nilai_asli": "76.3374",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Balombong",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Balombong",
+    "variabel": "Rusak",
+    "nilai": 55444,
+    "nilai_asli": "55.444",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bili-Bili",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bili-Bili",
+    "variabel": "Rusak",
+    "nilai": 74.7347,
+    "nilai_asli": "74.7347",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cilellang",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cilellang",
+    "variabel": "Rusak",
+    "nilai": 52.9202,
+    "nilai_asli": "52.9202",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Matajang",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Matajang",
+    "variabel": "Rusak",
+    "nilai": 76356,
+    "nilai_asli": "76.356",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Tubu Ampak",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Tubu Ampak",
+    "variabel": "Rusak",
+    "nilai": 82.8932,
+    "nilai_asli": "82.8932",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bettu",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bettu",
+    "variabel": "Rusak",
+    "nilai": 79.4287,
+    "nilai_asli": "79.4287",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bongki-Bongki",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bongki-Bongki",
+    "variabel": "Rusak",
+    "nilai": 58.2133,
+    "nilai_asli": "58.2133",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bontonyeleng",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bontonyeleng",
+    "variabel": "Rusak",
+    "nilai": 74.0968,
+    "nilai_asli": "74.0968",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Aparang Hulu",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Aparang Hulu",
+    "variabel": "Rusak",
+    "nilai": 74.1058,
+    "nilai_asli": "74.1058",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Aparang I",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Aparang I",
+    "variabel": "Rusak",
+    "nilai": 57602,
+    "nilai_asli": "57.602",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kalamisu",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kalamisu",
+    "variabel": "Rusak",
+    "nilai": 75.3712,
+    "nilai_asli": "75.3712",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cambajawaya",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cambajawaya",
+    "variabel": "Rusak",
+    "nilai": 65.7618,
+    "nilai_asli": "65.7618",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Laiya",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Laiya",
+    "variabel": "Rusak",
+    "nilai": 71.9385,
+    "nilai_asli": "71.9385",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Leang Lonrong",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Leang Lonrong",
+    "variabel": "Rusak",
+    "nilai": 73236,
+    "nilai_asli": "73.236",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Padaelo",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Padaelo",
+    "variabel": "Rusak",
+    "nilai": 70.8702,
+    "nilai_asli": "70.8702",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lanrae",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lanrae",
+    "variabel": "Rusak",
+    "nilai": 74.5137,
+    "nilai_asli": "74.5137",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bengo",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bengo",
+    "variabel": "Rusak",
+    "nilai": 72.5311,
+    "nilai_asli": "72.5311",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Jaling",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Jaling",
+    "variabel": "Rusak",
+    "nilai": 70.9624,
+    "nilai_asli": "70.9624",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lanca",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lanca",
+    "variabel": "Rusak",
+    "nilai": 73.1802,
+    "nilai_asli": "73.1802",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Salomekko",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Salomekko",
+    "variabel": "Rusak",
+    "nilai": 73.9472,
+    "nilai_asli": "73.9472",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Selli Coppobulu",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Selli Coppobulu",
+    "variabel": "Rusak",
+    "nilai": 68.9646,
+    "nilai_asli": "68.9646",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Unyi",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Unyi",
+    "variabel": "Rusak",
+    "nilai": 63.5159,
+    "nilai_asli": "63.5159",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Waru-Waru",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Waru-Waru",
+    "variabel": "Rusak",
+    "nilai": 65.5481,
+    "nilai_asli": "65.5481",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Latenreng",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Latenreng",
+    "variabel": "Rusak",
+    "nilai": 59.5697,
+    "nilai_asli": "59.5697",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Leworeng",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Leworeng",
+    "variabel": "Rusak",
+    "nilai": 67227,
+    "nilai_asli": "67.227",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Salo Bunne",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Salo Bunne",
+    "variabel": "Rusak",
+    "nilai": 55.7605,
+    "nilai_asli": "55.7605",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cenrana",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cenrana",
+    "variabel": "Rusak",
+    "nilai": 61.5543,
+    "nilai_asli": "61.5543",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Alekarajae",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Alekarajae",
+    "variabel": "Rusak",
+    "nilai": 70.3517,
+    "nilai_asli": "70.3517",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bilokka",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bilokka",
+    "variabel": "Rusak",
+    "nilai": 77.0201,
+    "nilai_asli": "77.0201",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Torere",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Torere",
+    "variabel": "Rusak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kalosi",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kalosi",
+    "variabel": "Rusak",
+    "nilai": 73.5998,
+    "nilai_asli": "73.5998",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Taccipi",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Taccipi",
+    "variabel": "Rusak",
+    "nilai": 55.1465,
+    "nilai_asli": "55.1465",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Tallu Ura",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Tallu Ura",
+    "variabel": "Rusak",
+    "nilai": 69.9455,
+    "nilai_asli": "69.9455",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lengkong Pini",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lengkong Pini",
+    "variabel": "Rusak",
+    "nilai": 79.0187,
+    "nilai_asli": "79.0187",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Makawa",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Makawa",
+    "variabel": "Rusak",
+    "nilai": 76.8692,
+    "nilai_asli": "76.8692",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bungadidi",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bungadidi",
+    "variabel": "Rusak",
+    "nilai": 75.9253,
+    "nilai_asli": "75.9253",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kuri-Kuri Kasambi",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kuri-Kuri Kasambi",
+    "variabel": "Rusak",
+    "nilai": 48.8855,
+    "nilai_asli": "48.8855",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Angkona",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Angkona",
+    "variabel": "Rusak",
+    "nilai": 76.3374,
+    "nilai_asli": "76.3374",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Balombong",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Balombong",
+    "variabel": "Rusak",
+    "nilai": 55444,
+    "nilai_asli": "55.444",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bili-Bili",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bili-Bili",
+    "variabel": "Rusak",
+    "nilai": 74.7347,
+    "nilai_asli": "74.7347",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cilellang",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cilellang",
+    "variabel": "Rusak",
+    "nilai": 52.9202,
+    "nilai_asli": "52.9202",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Matajang",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Matajang",
+    "variabel": "Rusak",
+    "nilai": 76356,
+    "nilai_asli": "76.356",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Tubu Ampak",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Tubu Ampak",
+    "variabel": "Rusak",
+    "nilai": 82.8932,
+    "nilai_asli": "82.8932",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bettu",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bettu",
+    "variabel": "Rusak",
+    "nilai": 79.4287,
+    "nilai_asli": "79.4287",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bongki-Bongki",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bongki-Bongki",
+    "variabel": "Rusak",
+    "nilai": 58.2133,
+    "nilai_asli": "58.2133",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bontonyeleng",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bontonyeleng",
+    "variabel": "Rusak",
+    "nilai": 74.0968,
+    "nilai_asli": "74.0968",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Aparang Hulu",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Aparang Hulu",
+    "variabel": "Rusak",
+    "nilai": 74.1058,
+    "nilai_asli": "74.1058",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Aparang I",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Aparang I",
+    "variabel": "Rusak",
+    "nilai": 57602,
+    "nilai_asli": "57.602",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kalamisu",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kalamisu",
+    "variabel": "Rusak",
+    "nilai": 75.3712,
+    "nilai_asli": "75.3712",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cambajawaya",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cambajawaya",
+    "variabel": "Rusak",
+    "nilai": 65.7618,
+    "nilai_asli": "65.7618",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Laiya",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Laiya",
+    "variabel": "Rusak",
+    "nilai": 71.9385,
+    "nilai_asli": "71.9385",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Leang Lonrong",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Leang Lonrong",
+    "variabel": "Rusak",
+    "nilai": 73236,
+    "nilai_asli": "73.236",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Padaelo",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Padaelo",
+    "variabel": "Rusak",
+    "nilai": 70.8702,
+    "nilai_asli": "70.8702",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lanrae",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lanrae",
+    "variabel": "Rusak",
+    "nilai": 74.5137,
+    "nilai_asli": "74.5137",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bengo",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bengo",
+    "variabel": "Rusak",
+    "nilai": 72.5311,
+    "nilai_asli": "72.5311",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Jaling",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Jaling",
+    "variabel": "Rusak",
+    "nilai": 70.9624,
+    "nilai_asli": "70.9624",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lanca",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lanca",
+    "variabel": "Rusak",
+    "nilai": 73.1802,
+    "nilai_asli": "73.1802",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Salomekko",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Salomekko",
+    "variabel": "Rusak",
+    "nilai": 73.9472,
+    "nilai_asli": "73.9472",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Selli Coppobulu",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Selli Coppobulu",
+    "variabel": "Rusak",
+    "nilai": 68.9646,
+    "nilai_asli": "68.9646",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Unyi",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Unyi",
+    "variabel": "Rusak",
+    "nilai": 63.5159,
+    "nilai_asli": "63.5159",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Waru-Waru",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Waru-Waru",
+    "variabel": "Rusak",
+    "nilai": 65.5481,
+    "nilai_asli": "65.5481",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Latenreng",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Latenreng",
+    "variabel": "Rusak",
+    "nilai": 59.5697,
+    "nilai_asli": "59.5697",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Leworeng",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Leworeng",
+    "variabel": "Rusak",
+    "nilai": 67227,
+    "nilai_asli": "67.227",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Salo Bunne",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Salo Bunne",
+    "variabel": "Rusak",
+    "nilai": 55.7605,
+    "nilai_asli": "55.7605",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cenrana",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cenrana",
+    "variabel": "Rusak",
+    "nilai": 61.5543,
+    "nilai_asli": "61.5543",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Alekarajae",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Alekarajae",
+    "variabel": "Rusak",
+    "nilai": 70.3517,
+    "nilai_asli": "70.3517",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bilokka",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bilokka",
+    "variabel": "Rusak",
+    "nilai": 77.0201,
+    "nilai_asli": "77.0201",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Torere",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Torere",
+    "variabel": "Rusak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kalosi",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kalosi",
+    "variabel": "Rusak",
+    "nilai": 73.5998,
+    "nilai_asli": "73.5998",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Taccipi",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Taccipi",
+    "variabel": "Rusak",
+    "nilai": 55.1465,
+    "nilai_asli": "55.1465",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Tallu Ura",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Tallu Ura",
+    "variabel": "Rusak",
+    "nilai": 69.9455,
+    "nilai_asli": "69.9455",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lengkong Pini",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lengkong Pini",
+    "variabel": "Rusak",
+    "nilai": 79.0187,
+    "nilai_asli": "79.0187",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Makawa",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Makawa",
+    "variabel": "Rusak",
+    "nilai": 76.8692,
+    "nilai_asli": "76.8692",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bungadidi",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bungadidi",
+    "variabel": "Rusak",
+    "nilai": 75.9253,
+    "nilai_asli": "75.9253",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kuri-Kuri Kasambi",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kuri-Kuri Kasambi",
+    "variabel": "Rusak",
+    "nilai": 48.8855,
+    "nilai_asli": "48.8855",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Angkona",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Angkona",
+    "variabel": "Rusak",
+    "nilai": 76.3374,
+    "nilai_asli": "76.3374",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Balombong",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Balombong",
+    "variabel": "Rusak",
+    "nilai": 55444,
+    "nilai_asli": "55.444",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bili-Bili",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bili-Bili",
+    "variabel": "Rusak",
+    "nilai": 74.7347,
+    "nilai_asli": "74.7347",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cilellang",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cilellang",
+    "variabel": "Rusak",
+    "nilai": 52.9202,
+    "nilai_asli": "52.9202",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Matajang",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Matajang",
+    "variabel": "Rusak",
+    "nilai": 76356,
+    "nilai_asli": "76.356",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Tubu Ampak",
+    "variabel": "Baik",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Tubu Ampak",
+    "variabel": "Rusak",
+    "nilai": 82.8932,
+    "nilai_asli": "82.8932",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  }
+]

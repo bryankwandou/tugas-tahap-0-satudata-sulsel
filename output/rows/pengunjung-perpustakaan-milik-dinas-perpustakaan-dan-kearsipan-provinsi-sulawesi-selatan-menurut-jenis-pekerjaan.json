@@ -1,0 +1,1922 @@
+[
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "PNS",
+    "nilai": 70,
+    "nilai_asli": "70",
+    "satuan": "ORANG",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "TNI/POLRI",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "ORANG",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "PEGAWAI SWASTA",
+    "nilai": 61,
+    "nilai_asli": "61",
+    "satuan": "ORANG",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "WIRASWASTA",
+    "nilai": 39,
+    "nilai_asli": "39",
+    "satuan": "ORANG",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "PENELITI",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "ORANG",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "DOSEN",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "ORANG",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "GURU",
+    "nilai": 126,
+    "nilai_asli": "126",
+    "satuan": "ORANG",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "MAHASISWA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "ORANG",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "PELAJAR",
+    "nilai": 8434,
+    "nilai_asli": "8434",
+    "satuan": "ORANG",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "PENSIUNAN/TIDAK BEKERJA",
+    "nilai": 687,
+    "nilai_asli": "687",
+    "satuan": "ORANG",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "PNS",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "ORANG",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "TNI/POLRI",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "ORANG",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "PEGAWAI SWASTA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "ORANG",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "WIRASWASTA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "ORANG",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "PENELITI",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "satuan": "ORANG",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "DOSEN",
+    "nilai": 18,
+    "nilai_asli": "18",
+    "satuan": "ORANG",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "GURU",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "satuan": "ORANG",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "MAHASISWA",
+    "nilai": 158,
+    "nilai_asli": "158",
+    "satuan": "ORANG",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "PELAJAR",
+    "nilai": 76,
+    "nilai_asli": "76",
+    "satuan": "ORANG",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "PENSIUNAN/TIDAK BEKERJA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "ORANG",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "PNS",
+    "nilai": 5938,
+    "nilai_asli": "5938",
+    "satuan": "ORANG",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "TNI/POLRI",
+    "nilai": 51,
+    "nilai_asli": "51",
+    "satuan": "ORANG",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "PEGAWAI SWASTA",
+    "nilai": 3456,
+    "nilai_asli": "3456",
+    "satuan": "ORANG",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "WIRASWASTA",
+    "nilai": 7098,
+    "nilai_asli": "7098",
+    "satuan": "ORANG",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "PENELITI",
+    "nilai": 810,
+    "nilai_asli": "810",
+    "satuan": "ORANG",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "DOSEN",
+    "nilai": 2686,
+    "nilai_asli": "2686",
+    "satuan": "ORANG",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "GURU",
+    "nilai": 7358,
+    "nilai_asli": "7358",
+    "satuan": "ORANG",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "MAHASISWA",
+    "nilai": 84813,
+    "nilai_asli": "84813",
+    "satuan": "ORANG",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "PELAJAR",
+    "nilai": 35563,
+    "nilai_asli": "35563",
+    "satuan": "ORANG",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "PENSIUNAN/TIDAK BEKERJA",
+    "nilai": 1523,
+    "nilai_asli": "1523",
+    "satuan": "ORANG",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "PNS",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "ORANG",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "TNI/POLRI",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "ORANG",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "PEGAWAI SWASTA",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "ORANG",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "WIRASWASTA",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "ORANG",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "PENELITI",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "ORANG",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "DOSEN",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "ORANG",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "GURU",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "ORANG",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "MAHASISWA",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "ORANG",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "PELAJAR",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "ORANG",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "PENSIUNAN/TIDAK BEKERJA",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "ORANG",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "PNS",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "ORANG",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "TNI/POLRI",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "ORANG",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "PEGAWAI SWASTA",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "ORANG",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "WIRASWASTA",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "ORANG",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "PENELITI",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "ORANG",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "DOSEN",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "ORANG",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "GURU",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "ORANG",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "MAHASISWA",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "ORANG",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "PELAJAR",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "ORANG",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "PENSIUNAN/TIDAK BEKERJA",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "ORANG",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "PNS",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "ORANG",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "TNI/POLRI",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "ORANG",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "PEGAWAI SWASTA",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "ORANG",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "WIRASWASTA",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "ORANG",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "PENELITI",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "ORANG",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "DOSEN",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "ORANG",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "GURU",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "ORANG",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "MAHASISWA",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "ORANG",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "PELAJAR",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "ORANG",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "PENSIUNAN/TIDAK BEKERJA",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "ORANG",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "PNS",
+    "nilai": 116,
+    "nilai_asli": "116",
+    "satuan": "ORANG",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "TNI/POLRI",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "ORANG",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "PEGAWAI SWASTA",
+    "nilai": 261,
+    "nilai_asli": "261",
+    "satuan": "ORANG",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "WIRASWASTA",
+    "nilai": 155,
+    "nilai_asli": "155",
+    "satuan": "ORANG",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "PENELITI",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "ORANG",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "DOSEN",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "ORANG",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "GURU",
+    "nilai": 222,
+    "nilai_asli": "222",
+    "satuan": "ORANG",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "MAHASISWA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "ORANG",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "PELAJAR",
+    "nilai": 6918,
+    "nilai_asli": "6918",
+    "satuan": "ORANG",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "PENSIUNAN/TIDAK BEKERJA",
+    "nilai": 306,
+    "nilai_asli": "306",
+    "satuan": "ORANG",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "PNS",
+    "nilai": 30,
+    "nilai_asli": "30",
+    "satuan": "ORANG",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "TNI/POLRI",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "ORANG",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "PEGAWAI SWASTA",
+    "nilai": 78,
+    "nilai_asli": "78",
+    "satuan": "ORANG",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "WIRASWASTA",
+    "nilai": 54,
+    "nilai_asli": "54",
+    "satuan": "ORANG",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "PENELITI",
+    "nilai": 91,
+    "nilai_asli": "91",
+    "satuan": "ORANG",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "DOSEN",
+    "nilai": 78,
+    "nilai_asli": "78",
+    "satuan": "ORANG",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "GURU",
+    "nilai": 67,
+    "nilai_asli": "67",
+    "satuan": "ORANG",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "MAHASISWA",
+    "nilai": 574,
+    "nilai_asli": "574",
+    "satuan": "ORANG",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "PELAJAR",
+    "nilai": 826,
+    "nilai_asli": "826",
+    "satuan": "ORANG",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "PENSIUNAN/TIDAK BEKERJA",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "satuan": "ORANG",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "PNS",
+    "nilai": 62,
+    "nilai_asli": "62",
+    "satuan": "ORANG",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "TNI/POLRI",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "satuan": "ORANG",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "PEGAWAI SWASTA",
+    "nilai": 581,
+    "nilai_asli": "581",
+    "satuan": "ORANG",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "WIRASWASTA",
+    "nilai": 586,
+    "nilai_asli": "586",
+    "satuan": "ORANG",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "PENELITI",
+    "nilai": 550,
+    "nilai_asli": "550",
+    "satuan": "ORANG",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "DOSEN",
+    "nilai": 345,
+    "nilai_asli": "345",
+    "satuan": "ORANG",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "GURU",
+    "nilai": 627,
+    "nilai_asli": "627",
+    "satuan": "ORANG",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "MAHASISWA",
+    "nilai": 7816,
+    "nilai_asli": "7816",
+    "satuan": "ORANG",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "PELAJAR",
+    "nilai": 2350,
+    "nilai_asli": "2350",
+    "satuan": "ORANG",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "PENSIUNAN/TIDAK BEKERJA",
+    "nilai": 454,
+    "nilai_asli": "454",
+    "satuan": "ORANG",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "PNS",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "ORANG",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "TNI/POLRI",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "ORANG",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "PEGAWAI SWASTA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "ORANG",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "WIRASWASTA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "ORANG",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "PENELITI",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "ORANG",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "DOSEN",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "ORANG",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "GURU",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "ORANG",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "MAHASISWA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "ORANG",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "PELAJAR",
+    "nilai": 499,
+    "nilai_asli": "499",
+    "satuan": "ORANG",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "PENSIUNAN/TIDAK BEKERJA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "ORANG",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "PNS",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "satuan": "ORANG",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "TNI/POLRI",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "ORANG",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "PEGAWAI SWASTA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "ORANG",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "WIRASWASTA",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "satuan": "ORANG",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "PENELITI",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "ORANG",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "DOSEN",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "satuan": "ORANG",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "GURU",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "satuan": "ORANG",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "MAHASISWA",
+    "nilai": 129,
+    "nilai_asli": "129",
+    "satuan": "ORANG",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "PELAJAR",
+    "nilai": 40,
+    "nilai_asli": "40",
+    "satuan": "ORANG",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "PENSIUNAN/TIDAK BEKERJA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "ORANG",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "PNS",
+    "nilai": 146,
+    "nilai_asli": "146",
+    "satuan": "ORANG",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "TNI/POLRI",
+    "nilai": 20,
+    "nilai_asli": "20",
+    "satuan": "ORANG",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "PEGAWAI SWASTA",
+    "nilai": 81,
+    "nilai_asli": "81",
+    "satuan": "ORANG",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "WIRASWASTA",
+    "nilai": 54,
+    "nilai_asli": "54",
+    "satuan": "ORANG",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "PENELITI",
+    "nilai": 72,
+    "nilai_asli": "72",
+    "satuan": "ORANG",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "DOSEN",
+    "nilai": 105,
+    "nilai_asli": "105",
+    "satuan": "ORANG",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "GURU",
+    "nilai": 99,
+    "nilai_asli": "99",
+    "satuan": "ORANG",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "MAHASISWA",
+    "nilai": 2866,
+    "nilai_asli": "2866",
+    "satuan": "ORANG",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "PELAJAR",
+    "nilai": 643,
+    "nilai_asli": "643",
+    "satuan": "ORANG",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "PENSIUNAN/TIDAK BEKERJA",
+    "nilai": 78,
+    "nilai_asli": "78",
+    "satuan": "ORANG",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "PNS",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "ORANG",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "TNI/POLRI",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "ORANG",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "PEGAWAI SWASTA",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "ORANG",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "WIRASWASTA",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "ORANG",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "PENELITI",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "ORANG",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "DOSEN",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "ORANG",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "GURU",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "ORANG",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "MAHASISWA",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "ORANG",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "PELAJAR",
+    "nilai": 4295,
+    "nilai_asli": "4295",
+    "satuan": "ORANG",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "PENSIUNAN/TIDAK BEKERJA",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "ORANG",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "PNS",
+    "nilai": 32,
+    "nilai_asli": "32",
+    "satuan": "ORANG",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "TNI/POLRI",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "satuan": "ORANG",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "PEGAWAI SWASTA",
+    "nilai": 22,
+    "nilai_asli": "22",
+    "satuan": "ORANG",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "WIRASWASTA",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "satuan": "ORANG",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "PENELITI",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "satuan": "ORANG",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "DOSEN",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "satuan": "ORANG",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "GURU",
+    "nilai": 28,
+    "nilai_asli": "28",
+    "satuan": "ORANG",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "MAHASISWA",
+    "nilai": 777,
+    "nilai_asli": "777",
+    "satuan": "ORANG",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "PELAJAR",
+    "nilai": 798,
+    "nilai_asli": "798",
+    "satuan": "ORANG",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "PENSIUNAN/TIDAK BEKERJA",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "ORANG",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "PNS",
+    "nilai": 698,
+    "nilai_asli": "698",
+    "satuan": "ORANG",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "TNI/POLRI",
+    "nilai": 337,
+    "nilai_asli": "337",
+    "satuan": "ORANG",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "PEGAWAI SWASTA",
+    "nilai": 763,
+    "nilai_asli": "763",
+    "satuan": "ORANG",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "WIRASWASTA",
+    "nilai": 855,
+    "nilai_asli": "855",
+    "satuan": "ORANG",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "PENELITI",
+    "nilai": 525,
+    "nilai_asli": "525",
+    "satuan": "ORANG",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "DOSEN",
+    "nilai": 420,
+    "nilai_asli": "420",
+    "satuan": "ORANG",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "GURU",
+    "nilai": 484,
+    "nilai_asli": "484",
+    "satuan": "ORANG",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "MAHASISWA",
+    "nilai": 4319,
+    "nilai_asli": "4319",
+    "satuan": "ORANG",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "PELAJAR",
+    "nilai": 1105,
+    "nilai_asli": "1105",
+    "satuan": "ORANG",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "PENSIUNAN/TIDAK BEKERJA",
+    "nilai": 160,
+    "nilai_asli": "160",
+    "satuan": "ORANG",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "PNS",
+    "nilai": 166,
+    "nilai_asli": "166",
+    "satuan": "ORANG",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "TNI/POLRI",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "ORANG",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "PEGAWAI SWASTA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "ORANG",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "WIRASWASTA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "ORANG",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "PENELITI",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "ORANG",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "DOSEN",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "ORANG",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "GURU",
+    "nilai": 450,
+    "nilai_asli": "450",
+    "satuan": "ORANG",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "MAHASISWA",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "ORANG",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "PELAJAR",
+    "nilai": 5205,
+    "nilai_asli": "5205",
+    "satuan": "ORANG",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "PENSIUNAN/TIDAK BEKERJA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "ORANG",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "PNS",
+    "nilai": 39,
+    "nilai_asli": "39",
+    "satuan": "ORANG",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "TNI/POLRI",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "satuan": "ORANG",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "PEGAWAI SWASTA",
+    "nilai": 19,
+    "nilai_asli": "19",
+    "satuan": "ORANG",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "WIRASWASTA",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "satuan": "ORANG",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "PENELITI",
+    "nilai": 21,
+    "nilai_asli": "21",
+    "satuan": "ORANG",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "DOSEN",
+    "nilai": 18,
+    "nilai_asli": "18",
+    "satuan": "ORANG",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "GURU",
+    "nilai": 32,
+    "nilai_asli": "32",
+    "satuan": "ORANG",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "MAHASISWA",
+    "nilai": 496,
+    "nilai_asli": "496",
+    "satuan": "ORANG",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "PELAJAR",
+    "nilai": 522,
+    "nilai_asli": "522",
+    "satuan": "ORANG",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "PENSIUNAN/TIDAK BEKERJA",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "satuan": "ORANG",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "PNS",
+    "nilai": 447,
+    "nilai_asli": "447",
+    "satuan": "ORANG",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "TNI/POLRI",
+    "nilai": 343,
+    "nilai_asli": "343",
+    "satuan": "ORANG",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "PEGAWAI SWASTA",
+    "nilai": 567,
+    "nilai_asli": "567",
+    "satuan": "ORANG",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "WIRASWASTA",
+    "nilai": 559,
+    "nilai_asli": "559",
+    "satuan": "ORANG",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "PENELITI",
+    "nilai": 564,
+    "nilai_asli": "564",
+    "satuan": "ORANG",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "DOSEN",
+    "nilai": 560,
+    "nilai_asli": "560",
+    "satuan": "ORANG",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "GURU",
+    "nilai": 582,
+    "nilai_asli": "582",
+    "satuan": "ORANG",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "MAHASISWA",
+    "nilai": 13899,
+    "nilai_asli": "13899",
+    "satuan": "ORANG",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "PELAJAR",
+    "nilai": 2623,
+    "nilai_asli": "2623",
+    "satuan": "ORANG",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "PENSIUNAN/TIDAK BEKERJA",
+    "nilai": 294,
+    "nilai_asli": "294",
+    "satuan": "ORANG",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "PNS",
+    "nilai": 212,
+    "nilai_asli": "212",
+    "satuan": "ORANG",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "TNI/POLRI",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "ORANG",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "PEGAWAI SWASTA",
+    "nilai": 327,
+    "nilai_asli": "327",
+    "satuan": "ORANG",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "WIRASWASTA",
+    "nilai": 246,
+    "nilai_asli": "246",
+    "satuan": "ORANG",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "PENELITI",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "ORANG",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "DOSEN",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "ORANG",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "GURU",
+    "nilai": 397,
+    "nilai_asli": "397",
+    "satuan": "ORANG",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "MAHASISWA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "ORANG",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "PELAJAR",
+    "nilai": 7757,
+    "nilai_asli": "7757",
+    "satuan": "ORANG",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "PENSIUNAN/TIDAK BEKERJA",
+    "nilai": 1079,
+    "nilai_asli": "1079",
+    "satuan": "ORANG",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "PNS",
+    "nilai": 39,
+    "nilai_asli": "39",
+    "satuan": "ORANG",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "TNI/POLRI",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "satuan": "ORANG",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "PEGAWAI SWASTA",
+    "nilai": 19,
+    "nilai_asli": "19",
+    "satuan": "ORANG",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "WIRASWASTA",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "satuan": "ORANG",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "PENELITI",
+    "nilai": 21,
+    "nilai_asli": "21",
+    "satuan": "ORANG",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "DOSEN",
+    "nilai": 18,
+    "nilai_asli": "18",
+    "satuan": "ORANG",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "GURU",
+    "nilai": 32,
+    "nilai_asli": "32",
+    "satuan": "ORANG",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "MAHASISWA",
+    "nilai": 496,
+    "nilai_asli": "496",
+    "satuan": "ORANG",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "PELAJAR",
+    "nilai": 522,
+    "nilai_asli": "522",
+    "satuan": "ORANG",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "PENSIUNAN/TIDAK BEKERJA",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "satuan": "ORANG",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "PNS",
+    "nilai": 95,
+    "nilai_asli": "95",
+    "satuan": "ORANG",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "TNI/POLRI",
+    "nilai": 41,
+    "nilai_asli": "41",
+    "satuan": "ORANG",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "PEGAWAI SWASTA",
+    "nilai": 111,
+    "nilai_asli": "111",
+    "satuan": "ORANG",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "WIRASWASTA",
+    "nilai": 83,
+    "nilai_asli": "83",
+    "satuan": "ORANG",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "PENELITI",
+    "nilai": 819,
+    "nilai_asli": "819",
+    "satuan": "ORANG",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "DOSEN",
+    "nilai": 110,
+    "nilai_asli": "110",
+    "satuan": "ORANG",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "GURU",
+    "nilai": 177,
+    "nilai_asli": "177",
+    "satuan": "ORANG",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "MAHASISWA",
+    "nilai": 1689,
+    "nilai_asli": "1689",
+    "satuan": "ORANG",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "PELAJAR",
+    "nilai": 1541,
+    "nilai_asli": "1541",
+    "satuan": "ORANG",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "PENSIUNAN/TIDAK BEKERJA",
+    "nilai": 607,
+    "nilai_asli": "607",
+    "satuan": "ORANG",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "PNS",
+    "nilai": 394,
+    "nilai_asli": "394",
+    "satuan": "ORANG",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "TNI/POLRI",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "ORANG",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "PEGAWAI SWASTA",
+    "nilai": 551,
+    "nilai_asli": "551",
+    "satuan": "ORANG",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "WIRASWASTA",
+    "nilai": 638,
+    "nilai_asli": "638",
+    "satuan": "ORANG",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "PENELITI",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "ORANG",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "DOSEN",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "ORANG",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "GURU",
+    "nilai": 813,
+    "nilai_asli": "813",
+    "satuan": "ORANG",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "MAHASISWA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "ORANG",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "PELAJAR",
+    "nilai": 10103,
+    "nilai_asli": "10103",
+    "satuan": "ORANG",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Perpustakaan Ibu Dan Anak",
+    "variabel": "PENSIUNAN/TIDAK BEKERJA",
+    "nilai": 1070,
+    "nilai_asli": "1070",
+    "satuan": "ORANG",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "PNS",
+    "nilai": 200,
+    "nilai_asli": "200",
+    "satuan": "ORANG",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "TNI/POLRI",
+    "nilai": 17,
+    "nilai_asli": "17",
+    "satuan": "ORANG",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "PEGAWAI SWASTA",
+    "nilai": 20,
+    "nilai_asli": "20",
+    "satuan": "ORANG",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "WIRASWASTA",
+    "nilai": 25,
+    "nilai_asli": "25",
+    "satuan": "ORANG",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "PENELITI",
+    "nilai": 46,
+    "nilai_asli": "46",
+    "satuan": "ORANG",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "DOSEN",
+    "nilai": 37,
+    "nilai_asli": "37",
+    "satuan": "ORANG",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "GURU",
+    "nilai": 129,
+    "nilai_asli": "129",
+    "satuan": "ORANG",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "MAHASISWA",
+    "nilai": 531,
+    "nilai_asli": "531",
+    "satuan": "ORANG",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "PELAJAR",
+    "nilai": 530,
+    "nilai_asli": "530",
+    "satuan": "ORANG",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Perpustakaan Abdurrasyid Daeng Lurang",
+    "variabel": "PENSIUNAN/TIDAK BEKERJA",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "satuan": "ORANG",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "PNS",
+    "nilai": 230,
+    "nilai_asli": "230",
+    "satuan": "ORANG",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "TNI/POLRI",
+    "nilai": 25,
+    "nilai_asli": "25",
+    "satuan": "ORANG",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "PEGAWAI SWASTA",
+    "nilai": 770,
+    "nilai_asli": "770",
+    "satuan": "ORANG",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "WIRASWASTA",
+    "nilai": 769,
+    "nilai_asli": "769",
+    "satuan": "ORANG",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "PENELITI",
+    "nilai": 1230,
+    "nilai_asli": "1230",
+    "satuan": "ORANG",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "DOSEN",
+    "nilai": 442,
+    "nilai_asli": "442",
+    "satuan": "ORANG",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "GURU",
+    "nilai": 676,
+    "nilai_asli": "676",
+    "satuan": "ORANG",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "MAHASISWA",
+    "nilai": 12625,
+    "nilai_asli": "12625",
+    "satuan": "ORANG",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "PELAJAR",
+    "nilai": 2494,
+    "nilai_asli": "2494",
+    "satuan": "ORANG",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Perpustakaan Umum Tala'salapang",
+    "variabel": "PENSIUNAN/TIDAK BEKERJA",
+    "nilai": 672,
+    "nilai_asli": "672",
+    "satuan": "ORANG",
+    "tahun": 2025
+  }
+]

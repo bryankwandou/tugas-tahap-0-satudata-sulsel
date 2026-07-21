@@ -1,0 +1,1538 @@
+[
+  {
+    "kode": 7301,
+    "variabel": "KABUPATEN KEPULAUAN SELAYAR",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2018
+  },
+  {
+    "kode": 7302,
+    "variabel": "KABUPATEN BULUKUMBA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2018
+  },
+  {
+    "kode": 7303,
+    "variabel": "KABUPATEN BANTAENG",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2018
+  },
+  {
+    "kode": 7304,
+    "variabel": "KABUPATEN JENEPONTO",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2018
+  },
+  {
+    "kode": 7305,
+    "variabel": "KABUPATEN TAKALAR",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2018
+  },
+  {
+    "kode": 7306,
+    "variabel": "KABUPATEN GOWA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2018
+  },
+  {
+    "kode": 7307,
+    "variabel": "KABUPATEN SINJAI",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2018
+  },
+  {
+    "kode": 7309,
+    "variabel": "KABUPATEN MAROS",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2018
+  },
+  {
+    "kode": 7310,
+    "variabel": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2018
+  },
+  {
+    "kode": 7311,
+    "variabel": "KABUPATEN BARRU",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2018
+  },
+  {
+    "kode": 7308,
+    "variabel": "KABUPATEN BONE",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2018
+  },
+  {
+    "kode": 7312,
+    "variabel": "KABUPATEN SOPPENG",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2018
+  },
+  {
+    "kode": 7313,
+    "variabel": "KABUPATEN WAJO",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2018
+  },
+  {
+    "kode": 7314,
+    "variabel": "KABUPATEN SIDENRENG RAPPANG",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2018
+  },
+  {
+    "kode": 7315,
+    "variabel": "KABUPATEN PINRANG",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2018
+  },
+  {
+    "kode": 7316,
+    "variabel": "KABUPATEN ENREKANG",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2018
+  },
+  {
+    "kode": 7317,
+    "variabel": "KABUPATEN LUWU",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2018
+  },
+  {
+    "kode": 7318,
+    "variabel": "KABUPATEN TANA TORAJA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2018
+  },
+  {
+    "kode": 7322,
+    "variabel": "KABUPATEN LUWU UTARA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2018
+  },
+  {
+    "kode": 7324,
+    "variabel": "KABUPATEN LUWU TIMUR",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2018
+  },
+  {
+    "kode": 7326,
+    "variabel": "KABUPATEN TORAJA UTARA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2018
+  },
+  {
+    "kode": 7371,
+    "variabel": "KOTA MAKASSAR",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2018
+  },
+  {
+    "kode": 7372,
+    "variabel": "KOTA PAREPARE",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2018
+  },
+  {
+    "kode": 7373,
+    "variabel": "KOTA PALOPO",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2018
+  },
+  {
+    "kode": 7301,
+    "variabel": "KABUPATEN KEPULAUAN SELAYAR",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2019
+  },
+  {
+    "kode": 7302,
+    "variabel": "KABUPATEN BULUKUMBA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2019
+  },
+  {
+    "kode": 7303,
+    "variabel": "KABUPATEN BANTAENG",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2019
+  },
+  {
+    "kode": 7304,
+    "variabel": "KABUPATEN JENEPONTO",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2019
+  },
+  {
+    "kode": 7305,
+    "variabel": "KABUPATEN TAKALAR",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2019
+  },
+  {
+    "kode": 7306,
+    "variabel": "KABUPATEN GOWA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2019
+  },
+  {
+    "kode": 7307,
+    "variabel": "KABUPATEN SINJAI",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2019
+  },
+  {
+    "kode": 7309,
+    "variabel": "KABUPATEN MAROS",
+    "nilai": 25,
+    "nilai_asli": "25",
+    "satuan": "Ha",
+    "tahun": 2019
+  },
+  {
+    "kode": 7310,
+    "variabel": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "nilai": 28,
+    "nilai_asli": "28",
+    "satuan": "Ha",
+    "tahun": 2019
+  },
+  {
+    "kode": 7311,
+    "variabel": "KABUPATEN BARRU",
+    "nilai": 25,
+    "nilai_asli": "25",
+    "satuan": "Ha",
+    "tahun": 2019
+  },
+  {
+    "kode": 7308,
+    "variabel": "KABUPATEN BONE",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2019
+  },
+  {
+    "kode": 7312,
+    "variabel": "KABUPATEN SOPPENG",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2019
+  },
+  {
+    "kode": 7313,
+    "variabel": "KABUPATEN WAJO",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2019
+  },
+  {
+    "kode": 7314,
+    "variabel": "KABUPATEN SIDENRENG RAPPANG",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2019
+  },
+  {
+    "kode": 7315,
+    "variabel": "KABUPATEN PINRANG",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2019
+  },
+  {
+    "kode": 7316,
+    "variabel": "KABUPATEN ENREKANG",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2019
+  },
+  {
+    "kode": 7317,
+    "variabel": "KABUPATEN LUWU",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2019
+  },
+  {
+    "kode": 7318,
+    "variabel": "KABUPATEN TANA TORAJA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2019
+  },
+  {
+    "kode": 7322,
+    "variabel": "KABUPATEN LUWU UTARA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2019
+  },
+  {
+    "kode": 7324,
+    "variabel": "KABUPATEN LUWU TIMUR",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2019
+  },
+  {
+    "kode": 7326,
+    "variabel": "KABUPATEN TORAJA UTARA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2019
+  },
+  {
+    "kode": 7371,
+    "variabel": "KOTA MAKASSAR",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2019
+  },
+  {
+    "kode": 7372,
+    "variabel": "KOTA PAREPARE",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2019
+  },
+  {
+    "kode": 7373,
+    "variabel": "KOTA PALOPO",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2019
+  },
+  {
+    "kode": 7301,
+    "variabel": "KABUPATEN KEPULAUAN SELAYAR",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2020
+  },
+  {
+    "kode": 7302,
+    "variabel": "KABUPATEN BULUKUMBA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2020
+  },
+  {
+    "kode": 7303,
+    "variabel": "KABUPATEN BANTAENG",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2020
+  },
+  {
+    "kode": 7304,
+    "variabel": "KABUPATEN JENEPONTO",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2020
+  },
+  {
+    "kode": 7305,
+    "variabel": "KABUPATEN TAKALAR",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2020
+  },
+  {
+    "kode": 7306,
+    "variabel": "KABUPATEN GOWA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2020
+  },
+  {
+    "kode": 7307,
+    "variabel": "KABUPATEN SINJAI",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "Ha",
+    "tahun": 2020
+  },
+  {
+    "kode": 7309,
+    "variabel": "KABUPATEN MAROS",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2020
+  },
+  {
+    "kode": 7310,
+    "variabel": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2020
+  },
+  {
+    "kode": 7311,
+    "variabel": "KABUPATEN BARRU",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2020
+  },
+  {
+    "kode": 7308,
+    "variabel": "KABUPATEN BONE",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2020
+  },
+  {
+    "kode": 7312,
+    "variabel": "KABUPATEN SOPPENG",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2020
+  },
+  {
+    "kode": 7313,
+    "variabel": "KABUPATEN WAJO",
+    "nilai": 25,
+    "nilai_asli": "25",
+    "satuan": "Ha",
+    "tahun": 2020
+  },
+  {
+    "kode": 7314,
+    "variabel": "KABUPATEN SIDENRENG RAPPANG",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2020
+  },
+  {
+    "kode": 7315,
+    "variabel": "KABUPATEN PINRANG",
+    "nilai": 43,
+    "nilai_asli": "43",
+    "satuan": "Ha",
+    "tahun": 2020
+  },
+  {
+    "kode": 7316,
+    "variabel": "KABUPATEN ENREKANG",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2020
+  },
+  {
+    "kode": 7317,
+    "variabel": "KABUPATEN LUWU",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2020
+  },
+  {
+    "kode": 7318,
+    "variabel": "KABUPATEN TANA TORAJA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2020
+  },
+  {
+    "kode": 7322,
+    "variabel": "KABUPATEN LUWU UTARA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2020
+  },
+  {
+    "kode": 7324,
+    "variabel": "KABUPATEN LUWU TIMUR",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2020
+  },
+  {
+    "kode": 7326,
+    "variabel": "KABUPATEN TORAJA UTARA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2020
+  },
+  {
+    "kode": 7371,
+    "variabel": "KOTA MAKASSAR",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "satuan": "Ha",
+    "tahun": 2020
+  },
+  {
+    "kode": 7372,
+    "variabel": "KOTA PAREPARE",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2020
+  },
+  {
+    "kode": 7373,
+    "variabel": "KOTA PALOPO",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2020
+  },
+  {
+    "kode": 7301,
+    "variabel": "KABUPATEN KEPULAUAN SELAYAR",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2021
+  },
+  {
+    "kode": 7302,
+    "variabel": "KABUPATEN BULUKUMBA",
+    "nilai": 30,
+    "nilai_asli": "30",
+    "satuan": "Ha",
+    "tahun": 2021
+  },
+  {
+    "kode": 7303,
+    "variabel": "KABUPATEN BANTAENG",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2021
+  },
+  {
+    "kode": 7304,
+    "variabel": "KABUPATEN JENEPONTO",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2021
+  },
+  {
+    "kode": 7305,
+    "variabel": "KABUPATEN TAKALAR",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2021
+  },
+  {
+    "kode": 7306,
+    "variabel": "KABUPATEN GOWA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2021
+  },
+  {
+    "kode": 7307,
+    "variabel": "KABUPATEN SINJAI",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2021
+  },
+  {
+    "kode": 7309,
+    "variabel": "KABUPATEN MAROS",
+    "nilai": 25,
+    "nilai_asli": "25",
+    "satuan": "Ha",
+    "tahun": 2021
+  },
+  {
+    "kode": 7310,
+    "variabel": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "nilai": 25,
+    "nilai_asli": "25",
+    "satuan": "Ha",
+    "tahun": 2021
+  },
+  {
+    "kode": 7311,
+    "variabel": "KABUPATEN BARRU",
+    "nilai": 40,
+    "nilai_asli": "40",
+    "satuan": "Ha",
+    "tahun": 2021
+  },
+  {
+    "kode": 7308,
+    "variabel": "KABUPATEN BONE",
+    "nilai": 30,
+    "nilai_asli": "30",
+    "satuan": "Ha",
+    "tahun": 2021
+  },
+  {
+    "kode": 7312,
+    "variabel": "KABUPATEN SOPPENG",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2021
+  },
+  {
+    "kode": 7313,
+    "variabel": "KABUPATEN WAJO",
+    "nilai": 20,
+    "nilai_asli": "20",
+    "satuan": "Ha",
+    "tahun": 2021
+  },
+  {
+    "kode": 7314,
+    "variabel": "KABUPATEN SIDENRENG RAPPANG",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2021
+  },
+  {
+    "kode": 7315,
+    "variabel": "KABUPATEN PINRANG",
+    "nilai": 25,
+    "nilai_asli": "25",
+    "satuan": "Ha",
+    "tahun": 2021
+  },
+  {
+    "kode": 7316,
+    "variabel": "KABUPATEN ENREKANG",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2021
+  },
+  {
+    "kode": 7317,
+    "variabel": "KABUPATEN LUWU",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2021
+  },
+  {
+    "kode": 7318,
+    "variabel": "KABUPATEN TANA TORAJA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2021
+  },
+  {
+    "kode": 7322,
+    "variabel": "KABUPATEN LUWU UTARA",
+    "nilai": 50,
+    "nilai_asli": "50",
+    "satuan": "Ha",
+    "tahun": 2021
+  },
+  {
+    "kode": 7324,
+    "variabel": "KABUPATEN LUWU TIMUR",
+    "nilai": 25,
+    "nilai_asli": "25",
+    "satuan": "Ha",
+    "tahun": 2021
+  },
+  {
+    "kode": 7326,
+    "variabel": "KABUPATEN TORAJA UTARA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2021
+  },
+  {
+    "kode": 7371,
+    "variabel": "KOTA MAKASSAR",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2021
+  },
+  {
+    "kode": 7372,
+    "variabel": "KOTA PAREPARE",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2021
+  },
+  {
+    "kode": 7373,
+    "variabel": "KOTA PALOPO",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2021
+  },
+  {
+    "kode": 7301,
+    "variabel": "KABUPATEN KEPULAUAN SELAYAR",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2022
+  },
+  {
+    "kode": 7302,
+    "variabel": "KABUPATEN BULUKUMBA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2022
+  },
+  {
+    "kode": 7303,
+    "variabel": "KABUPATEN BANTAENG",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2022
+  },
+  {
+    "kode": 7304,
+    "variabel": "KABUPATEN JENEPONTO",
+    "nilai": 13,
+    "nilai_asli": "13",
+    "satuan": "Ha",
+    "tahun": 2022
+  },
+  {
+    "kode": 7305,
+    "variabel": "KABUPATEN TAKALAR",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "satuan": "Ha",
+    "tahun": 2022
+  },
+  {
+    "kode": 7306,
+    "variabel": "KABUPATEN GOWA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2022
+  },
+  {
+    "kode": 7307,
+    "variabel": "KABUPATEN SINJAI",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "satuan": "Ha",
+    "tahun": 2022
+  },
+  {
+    "kode": 7309,
+    "variabel": "KABUPATEN MAROS",
+    "nilai": 1.2,
+    "nilai_asli": "1.2",
+    "satuan": "Ha",
+    "tahun": 2022
+  },
+  {
+    "kode": 7310,
+    "variabel": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "nilai": 25,
+    "nilai_asli": "25",
+    "satuan": "Ha",
+    "tahun": 2022
+  },
+  {
+    "kode": 7311,
+    "variabel": "KABUPATEN BARRU",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2022
+  },
+  {
+    "kode": 7308,
+    "variabel": "KABUPATEN BONE",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2022
+  },
+  {
+    "kode": 7312,
+    "variabel": "KABUPATEN SOPPENG",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2022
+  },
+  {
+    "kode": 7313,
+    "variabel": "KABUPATEN WAJO",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "satuan": "Ha",
+    "tahun": 2022
+  },
+  {
+    "kode": 7314,
+    "variabel": "KABUPATEN SIDENRENG RAPPANG",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2022
+  },
+  {
+    "kode": 7315,
+    "variabel": "KABUPATEN PINRANG",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2022
+  },
+  {
+    "kode": 7316,
+    "variabel": "KABUPATEN ENREKANG",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2022
+  },
+  {
+    "kode": 7317,
+    "variabel": "KABUPATEN LUWU",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "satuan": "Ha",
+    "tahun": 2022
+  },
+  {
+    "kode": 7318,
+    "variabel": "KABUPATEN TANA TORAJA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2022
+  },
+  {
+    "kode": 7322,
+    "variabel": "KABUPATEN LUWU UTARA",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "satuan": "Ha",
+    "tahun": 2022
+  },
+  {
+    "kode": 7324,
+    "variabel": "KABUPATEN LUWU TIMUR",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "satuan": "Ha",
+    "tahun": 2022
+  },
+  {
+    "kode": 7326,
+    "variabel": "KABUPATEN TORAJA UTARA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2022
+  },
+  {
+    "kode": 7371,
+    "variabel": "KOTA MAKASSAR",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2022
+  },
+  {
+    "kode": 7372,
+    "variabel": "KOTA PAREPARE",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "satuan": "Ha",
+    "tahun": 2022
+  },
+  {
+    "kode": 7373,
+    "variabel": "KOTA PALOPO",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2022
+  },
+  {
+    "kode": 7301,
+    "variabel": "KABUPATEN KEPULAUAN SELAYAR",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2023
+  },
+  {
+    "kode": 7302,
+    "variabel": "KABUPATEN BULUKUMBA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2023
+  },
+  {
+    "kode": 7303,
+    "variabel": "KABUPATEN BANTAENG",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2023
+  },
+  {
+    "kode": 7304,
+    "variabel": "KABUPATEN JENEPONTO",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2023
+  },
+  {
+    "kode": 7305,
+    "variabel": "KABUPATEN TAKALAR",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2023
+  },
+  {
+    "kode": 7306,
+    "variabel": "KABUPATEN GOWA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2023
+  },
+  {
+    "kode": 7307,
+    "variabel": "KABUPATEN SINJAI",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "satuan": "Ha",
+    "tahun": 2023
+  },
+  {
+    "kode": 7309,
+    "variabel": "KABUPATEN MAROS",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2023
+  },
+  {
+    "kode": 7310,
+    "variabel": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2023
+  },
+  {
+    "kode": 7311,
+    "variabel": "KABUPATEN BARRU",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2023
+  },
+  {
+    "kode": 7308,
+    "variabel": "KABUPATEN BONE",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2023
+  },
+  {
+    "kode": 7312,
+    "variabel": "KABUPATEN SOPPENG",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2023
+  },
+  {
+    "kode": 7313,
+    "variabel": "KABUPATEN WAJO",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2023
+  },
+  {
+    "kode": 7314,
+    "variabel": "KABUPATEN SIDENRENG RAPPANG",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2023
+  },
+  {
+    "kode": 7315,
+    "variabel": "KABUPATEN PINRANG",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "satuan": "Ha",
+    "tahun": 2023
+  },
+  {
+    "kode": 7316,
+    "variabel": "KABUPATEN ENREKANG",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2023
+  },
+  {
+    "kode": 7317,
+    "variabel": "KABUPATEN LUWU",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2023
+  },
+  {
+    "kode": 7318,
+    "variabel": "KABUPATEN TANA TORAJA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2023
+  },
+  {
+    "kode": 7322,
+    "variabel": "KABUPATEN LUWU UTARA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2023
+  },
+  {
+    "kode": 7324,
+    "variabel": "KABUPATEN LUWU TIMUR",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2023
+  },
+  {
+    "kode": 7326,
+    "variabel": "KABUPATEN TORAJA UTARA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2023
+  },
+  {
+    "kode": 7371,
+    "variabel": "KOTA MAKASSAR",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2023
+  },
+  {
+    "kode": 7372,
+    "variabel": "KOTA PAREPARE",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2023
+  },
+  {
+    "kode": 7373,
+    "variabel": "KOTA PALOPO",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "satuan": "Ha",
+    "tahun": 2023
+  },
+  {
+    "kode": 7301,
+    "variabel": "KABUPATEN KEPULAUAN SELAYAR",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "satuan": "Ha",
+    "tahun": 2024
+  },
+  {
+    "kode": 7302,
+    "variabel": "KABUPATEN BULUKUMBA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2024
+  },
+  {
+    "kode": 7303,
+    "variabel": "KABUPATEN BANTAENG",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2024
+  },
+  {
+    "kode": 7304,
+    "variabel": "KABUPATEN JENEPONTO",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2024
+  },
+  {
+    "kode": 7305,
+    "variabel": "KABUPATEN TAKALAR",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2024
+  },
+  {
+    "kode": 7306,
+    "variabel": "KABUPATEN GOWA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2024
+  },
+  {
+    "kode": 7307,
+    "variabel": "KABUPATEN SINJAI",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2024
+  },
+  {
+    "kode": 7309,
+    "variabel": "KABUPATEN MAROS",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2024
+  },
+  {
+    "kode": 7310,
+    "variabel": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2024
+  },
+  {
+    "kode": 7311,
+    "variabel": "KABUPATEN BARRU",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2024
+  },
+  {
+    "kode": 7308,
+    "variabel": "KABUPATEN BONE",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2024
+  },
+  {
+    "kode": 7312,
+    "variabel": "KABUPATEN SOPPENG",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2024
+  },
+  {
+    "kode": 7313,
+    "variabel": "KABUPATEN WAJO",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2024
+  },
+  {
+    "kode": 7314,
+    "variabel": "KABUPATEN SIDENRENG RAPPANG",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2024
+  },
+  {
+    "kode": 7315,
+    "variabel": "KABUPATEN PINRANG",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2024
+  },
+  {
+    "kode": 7316,
+    "variabel": "KABUPATEN ENREKANG",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2024
+  },
+  {
+    "kode": 7317,
+    "variabel": "KABUPATEN LUWU",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2024
+  },
+  {
+    "kode": 7318,
+    "variabel": "KABUPATEN TANA TORAJA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2024
+  },
+  {
+    "kode": 7322,
+    "variabel": "KABUPATEN LUWU UTARA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2024
+  },
+  {
+    "kode": 7324,
+    "variabel": "KABUPATEN LUWU TIMUR",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2024
+  },
+  {
+    "kode": 7326,
+    "variabel": "KABUPATEN TORAJA UTARA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2024
+  },
+  {
+    "kode": 7371,
+    "variabel": "KOTA MAKASSAR",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2024
+  },
+  {
+    "kode": 7372,
+    "variabel": "KOTA PAREPARE",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2024
+  },
+  {
+    "kode": 7373,
+    "variabel": "KOTA PALOPO",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2024
+  },
+  {
+    "kode": 7301,
+    "variabel": "KABUPATEN KEPULAUAN SELAYAR",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2025
+  },
+  {
+    "kode": 7302,
+    "variabel": "KABUPATEN BULUKUMBA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2025
+  },
+  {
+    "kode": 7303,
+    "variabel": "KABUPATEN BANTAENG",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2025
+  },
+  {
+    "kode": 7304,
+    "variabel": "KABUPATEN JENEPONTO",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2025
+  },
+  {
+    "kode": 7305,
+    "variabel": "KABUPATEN TAKALAR",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2025
+  },
+  {
+    "kode": 7306,
+    "variabel": "KABUPATEN GOWA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2025
+  },
+  {
+    "kode": 7307,
+    "variabel": "KABUPATEN SINJAI",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2025
+  },
+  {
+    "kode": 7309,
+    "variabel": "KABUPATEN MAROS",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2025
+  },
+  {
+    "kode": 7310,
+    "variabel": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2025
+  },
+  {
+    "kode": 7311,
+    "variabel": "KABUPATEN BARRU",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2025
+  },
+  {
+    "kode": 7308,
+    "variabel": "KABUPATEN BONE",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2025
+  },
+  {
+    "kode": 7312,
+    "variabel": "KABUPATEN SOPPENG",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2025
+  },
+  {
+    "kode": 7313,
+    "variabel": "KABUPATEN WAJO",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2025
+  },
+  {
+    "kode": 7314,
+    "variabel": "KABUPATEN SIDENRENG RAPPANG",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2025
+  },
+  {
+    "kode": 7315,
+    "variabel": "KABUPATEN PINRANG",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2025
+  },
+  {
+    "kode": 7316,
+    "variabel": "KABUPATEN ENREKANG",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2025
+  },
+  {
+    "kode": 7317,
+    "variabel": "KABUPATEN LUWU",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2025
+  },
+  {
+    "kode": 7318,
+    "variabel": "KABUPATEN TANA TORAJA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2025
+  },
+  {
+    "kode": 7322,
+    "variabel": "KABUPATEN LUWU UTARA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2025
+  },
+  {
+    "kode": 7324,
+    "variabel": "KABUPATEN LUWU TIMUR",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2025
+  },
+  {
+    "kode": 7326,
+    "variabel": "KABUPATEN TORAJA UTARA",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2025
+  },
+  {
+    "kode": 7371,
+    "variabel": "KOTA MAKASSAR",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2025
+  },
+  {
+    "kode": 7372,
+    "variabel": "KOTA PAREPARE",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2025
+  },
+  {
+    "kode": 7373,
+    "variabel": "KOTA PALOPO",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Ha",
+    "tahun": 2025
+  }
+]

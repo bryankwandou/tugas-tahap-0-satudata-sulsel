@@ -1,0 +1,8258 @@
+[
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Jumlah",
+    "nilai": 37,
+    "nilai_asli": "37",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Jumlah",
+    "nilai": 51,
+    "nilai_asli": "51",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Jumlah",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Jumlah",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Jumlah",
+    "nilai": 21,
+    "nilai_asli": "21",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Jumlah",
+    "nilai": 26,
+    "nilai_asli": "26",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Jumlah",
+    "nilai": 50,
+    "nilai_asli": "50",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Jumlah",
+    "nilai": 48,
+    "nilai_asli": "48",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Jumlah",
+    "nilai": 57,
+    "nilai_asli": "57",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Jumlah",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Jumlah",
+    "nilai": 24,
+    "nilai_asli": "24",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Jumlah",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Jumlah",
+    "nilai": 70,
+    "nilai_asli": "70",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Jumlah",
+    "nilai": 29,
+    "nilai_asli": "29",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Jumlah",
+    "nilai": 24,
+    "nilai_asli": "24",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Jumlah",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Jumlah",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Jumlah",
+    "nilai": 36,
+    "nilai_asli": "36",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Jumlah",
+    "nilai": 21,
+    "nilai_asli": "21",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Jumlah",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Jumlah",
+    "nilai": 34,
+    "nilai_asli": "34",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Jumlah",
+    "nilai": 128,
+    "nilai_asli": "128",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Jumlah",
+    "nilai": 37,
+    "nilai_asli": "37",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Jumlah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Jumlah",
+    "nilai": 37,
+    "nilai_asli": "37",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Jumlah",
+    "nilai": 51,
+    "nilai_asli": "51",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Jumlah",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Jumlah",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Jumlah",
+    "nilai": 21,
+    "nilai_asli": "21",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Jumlah",
+    "nilai": 26,
+    "nilai_asli": "26",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Jumlah",
+    "nilai": 50,
+    "nilai_asli": "50",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Jumlah",
+    "nilai": 48,
+    "nilai_asli": "48",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Jumlah",
+    "nilai": 57,
+    "nilai_asli": "57",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Jumlah",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Jumlah",
+    "nilai": 24,
+    "nilai_asli": "24",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Jumlah",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Jumlah",
+    "nilai": 70,
+    "nilai_asli": "70",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Jumlah",
+    "nilai": 29,
+    "nilai_asli": "29",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Jumlah",
+    "nilai": 24,
+    "nilai_asli": "24",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Jumlah",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Jumlah",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Jumlah",
+    "nilai": 36,
+    "nilai_asli": "36",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Jumlah",
+    "nilai": 21,
+    "nilai_asli": "21",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Jumlah",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Jumlah",
+    "nilai": 34,
+    "nilai_asli": "34",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Jumlah",
+    "nilai": 128,
+    "nilai_asli": "128",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Jumlah",
+    "nilai": 37,
+    "nilai_asli": "37",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Jumlah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Jumlah",
+    "nilai": 37,
+    "nilai_asli": "37",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Jumlah",
+    "nilai": 51,
+    "nilai_asli": "51",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Jumlah",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Jumlah",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Jumlah",
+    "nilai": 21,
+    "nilai_asli": "21",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Jumlah",
+    "nilai": 26,
+    "nilai_asli": "26",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Jumlah",
+    "nilai": 50,
+    "nilai_asli": "50",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Jumlah",
+    "nilai": 48,
+    "nilai_asli": "48",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Jumlah",
+    "nilai": 57,
+    "nilai_asli": "57",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Jumlah",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Jumlah",
+    "nilai": 24,
+    "nilai_asli": "24",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Jumlah",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Jumlah",
+    "nilai": 70,
+    "nilai_asli": "70",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Jumlah",
+    "nilai": 29,
+    "nilai_asli": "29",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Jumlah",
+    "nilai": 24,
+    "nilai_asli": "24",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Jumlah",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Jumlah",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Jumlah",
+    "nilai": 36,
+    "nilai_asli": "36",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Jumlah",
+    "nilai": 21,
+    "nilai_asli": "21",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Jumlah",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Jumlah",
+    "nilai": 34,
+    "nilai_asli": "34",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Jumlah",
+    "nilai": 128,
+    "nilai_asli": "128",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Jumlah",
+    "nilai": 37,
+    "nilai_asli": "37",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Jumlah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Jumlah",
+    "nilai": 37,
+    "nilai_asli": "37",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Jumlah",
+    "nilai": 51,
+    "nilai_asli": "51",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Jumlah",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Jumlah",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Jumlah",
+    "nilai": 21,
+    "nilai_asli": "21",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Jumlah",
+    "nilai": 26,
+    "nilai_asli": "26",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Jumlah",
+    "nilai": 50,
+    "nilai_asli": "50",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Jumlah",
+    "nilai": 48,
+    "nilai_asli": "48",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Jumlah",
+    "nilai": 57,
+    "nilai_asli": "57",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Jumlah",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Jumlah",
+    "nilai": 24,
+    "nilai_asli": "24",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Jumlah",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Jumlah",
+    "nilai": 70,
+    "nilai_asli": "70",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Jumlah",
+    "nilai": 29,
+    "nilai_asli": "29",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Jumlah",
+    "nilai": 24,
+    "nilai_asli": "24",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Jumlah",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Jumlah",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Jumlah",
+    "nilai": 36,
+    "nilai_asli": "36",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Jumlah",
+    "nilai": 21,
+    "nilai_asli": "21",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Jumlah",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Jumlah",
+    "nilai": 34,
+    "nilai_asli": "34",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Jumlah",
+    "nilai": 128,
+    "nilai_asli": "128",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Jumlah",
+    "nilai": 37,
+    "nilai_asli": "37",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Jumlah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Jumlah",
+    "nilai": 37,
+    "nilai_asli": "37",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Jumlah",
+    "nilai": 51,
+    "nilai_asli": "51",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Jumlah",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Jumlah",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Jumlah",
+    "nilai": 21,
+    "nilai_asli": "21",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Jumlah",
+    "nilai": 26,
+    "nilai_asli": "26",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Jumlah",
+    "nilai": 50,
+    "nilai_asli": "50",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Jumlah",
+    "nilai": 48,
+    "nilai_asli": "48",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Jumlah",
+    "nilai": 57,
+    "nilai_asli": "57",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Jumlah",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Jumlah",
+    "nilai": 24,
+    "nilai_asli": "24",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Jumlah",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Jumlah",
+    "nilai": 70,
+    "nilai_asli": "70",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Jumlah",
+    "nilai": 29,
+    "nilai_asli": "29",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Jumlah",
+    "nilai": 24,
+    "nilai_asli": "24",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Jumlah",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Jumlah",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Jumlah",
+    "nilai": 36,
+    "nilai_asli": "36",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Jumlah",
+    "nilai": 21,
+    "nilai_asli": "21",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Jumlah",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Jumlah",
+    "nilai": 34,
+    "nilai_asli": "34",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Jumlah",
+    "nilai": 128,
+    "nilai_asli": "128",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Jumlah",
+    "nilai": 37,
+    "nilai_asli": "37",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Jumlah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Jumlah",
+    "nilai": 37,
+    "nilai_asli": "37",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Jumlah",
+    "nilai": 51,
+    "nilai_asli": "51",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Jumlah",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Jumlah",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Jumlah",
+    "nilai": 21,
+    "nilai_asli": "21",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Jumlah",
+    "nilai": 26,
+    "nilai_asli": "26",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Jumlah",
+    "nilai": 50,
+    "nilai_asli": "50",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Jumlah",
+    "nilai": 48,
+    "nilai_asli": "48",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Jumlah",
+    "nilai": 57,
+    "nilai_asli": "57",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Jumlah",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Jumlah",
+    "nilai": 24,
+    "nilai_asli": "24",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Jumlah",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Jumlah",
+    "nilai": 70,
+    "nilai_asli": "70",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Jumlah",
+    "nilai": 29,
+    "nilai_asli": "29",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Jumlah",
+    "nilai": 24,
+    "nilai_asli": "24",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Jumlah",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Jumlah",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Jumlah",
+    "nilai": 36,
+    "nilai_asli": "36",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Jumlah",
+    "nilai": 21,
+    "nilai_asli": "21",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Jumlah",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Jumlah",
+    "nilai": 34,
+    "nilai_asli": "34",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Jumlah",
+    "nilai": 128,
+    "nilai_asli": "128",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Jumlah",
+    "nilai": 37,
+    "nilai_asli": "37",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Jumlah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Jumlah",
+    "nilai": 37,
+    "nilai_asli": "37",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Jumlah",
+    "nilai": 51,
+    "nilai_asli": "51",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Jumlah",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Jumlah",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Jumlah",
+    "nilai": 21,
+    "nilai_asli": "21",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Jumlah",
+    "nilai": 26,
+    "nilai_asli": "26",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Jumlah",
+    "nilai": 50,
+    "nilai_asli": "50",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Jumlah",
+    "nilai": 48,
+    "nilai_asli": "48",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Jumlah",
+    "nilai": 57,
+    "nilai_asli": "57",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Jumlah",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Jumlah",
+    "nilai": 24,
+    "nilai_asli": "24",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Jumlah",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Jumlah",
+    "nilai": 70,
+    "nilai_asli": "70",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Jumlah",
+    "nilai": 29,
+    "nilai_asli": "29",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Jumlah",
+    "nilai": 24,
+    "nilai_asli": "24",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Jumlah",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Jumlah",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Jumlah",
+    "nilai": 36,
+    "nilai_asli": "36",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Jumlah",
+    "nilai": 21,
+    "nilai_asli": "21",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Jumlah",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Jumlah",
+    "nilai": 34,
+    "nilai_asli": "34",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Jumlah",
+    "nilai": 128,
+    "nilai_asli": "128",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Jumlah",
+    "nilai": 37,
+    "nilai_asli": "37",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Jumlah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Jumlah",
+    "nilai": 37,
+    "nilai_asli": "37",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Jumlah",
+    "nilai": 51,
+    "nilai_asli": "51",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Jumlah",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Jumlah",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Jumlah",
+    "nilai": 21,
+    "nilai_asli": "21",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Jumlah",
+    "nilai": 26,
+    "nilai_asli": "26",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Jumlah",
+    "nilai": 50,
+    "nilai_asli": "50",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Jumlah",
+    "nilai": 48,
+    "nilai_asli": "48",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Jumlah",
+    "nilai": 57,
+    "nilai_asli": "57",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Jumlah",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Jumlah",
+    "nilai": 24,
+    "nilai_asli": "24",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Jumlah",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Jumlah",
+    "nilai": 70,
+    "nilai_asli": "70",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Jumlah",
+    "nilai": 29,
+    "nilai_asli": "29",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Jumlah",
+    "nilai": 24,
+    "nilai_asli": "24",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Jumlah",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Jumlah",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Jumlah",
+    "nilai": 36,
+    "nilai_asli": "36",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Jumlah",
+    "nilai": 21,
+    "nilai_asli": "21",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Jumlah",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Jumlah",
+    "nilai": 34,
+    "nilai_asli": "34",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Jumlah",
+    "nilai": 128,
+    "nilai_asli": "128",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Jumlah",
+    "nilai": 37,
+    "nilai_asli": "37",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Jumlah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Jumlah",
+    "nilai": 37,
+    "nilai_asli": "37",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Jumlah",
+    "nilai": 51,
+    "nilai_asli": "51",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Jumlah",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Jumlah",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Jumlah",
+    "nilai": 21,
+    "nilai_asli": "21",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Jumlah",
+    "nilai": 26,
+    "nilai_asli": "26",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Jumlah",
+    "nilai": 50,
+    "nilai_asli": "50",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Jumlah",
+    "nilai": 48,
+    "nilai_asli": "48",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Jumlah",
+    "nilai": 57,
+    "nilai_asli": "57",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Jumlah",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Jumlah",
+    "nilai": 24,
+    "nilai_asli": "24",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Jumlah",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Jumlah",
+    "nilai": 70,
+    "nilai_asli": "70",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Jumlah",
+    "nilai": 29,
+    "nilai_asli": "29",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Jumlah",
+    "nilai": 24,
+    "nilai_asli": "24",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Jumlah",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Jumlah",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Jumlah",
+    "nilai": 36,
+    "nilai_asli": "36",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Jumlah",
+    "nilai": 21,
+    "nilai_asli": "21",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Jumlah",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Jumlah",
+    "nilai": 34,
+    "nilai_asli": "34",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Jumlah",
+    "nilai": 128,
+    "nilai_asli": "128",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Jumlah",
+    "nilai": 37,
+    "nilai_asli": "37",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Jumlah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Jumlah",
+    "nilai": 37,
+    "nilai_asli": "37",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Jumlah",
+    "nilai": 51,
+    "nilai_asli": "51",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Jumlah",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Jumlah",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Jumlah",
+    "nilai": 21,
+    "nilai_asli": "21",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Jumlah",
+    "nilai": 26,
+    "nilai_asli": "26",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Jumlah",
+    "nilai": 50,
+    "nilai_asli": "50",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Jumlah",
+    "nilai": 48,
+    "nilai_asli": "48",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Jumlah",
+    "nilai": 57,
+    "nilai_asli": "57",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Jumlah",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Jumlah",
+    "nilai": 24,
+    "nilai_asli": "24",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Jumlah",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Jumlah",
+    "nilai": 70,
+    "nilai_asli": "70",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Jumlah",
+    "nilai": 29,
+    "nilai_asli": "29",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Jumlah",
+    "nilai": 24,
+    "nilai_asli": "24",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Jumlah",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Jumlah",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Jumlah",
+    "nilai": 36,
+    "nilai_asli": "36",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Jumlah",
+    "nilai": 21,
+    "nilai_asli": "21",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Jumlah",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Jumlah",
+    "nilai": 34,
+    "nilai_asli": "34",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Jumlah",
+    "nilai": 128,
+    "nilai_asli": "128",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Jumlah",
+    "nilai": 37,
+    "nilai_asli": "37",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Jumlah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Jumlah",
+    "nilai": 37,
+    "nilai_asli": "37",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Jumlah",
+    "nilai": 51,
+    "nilai_asli": "51",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Jumlah",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Jumlah",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Jumlah",
+    "nilai": 21,
+    "nilai_asli": "21",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Jumlah",
+    "nilai": 26,
+    "nilai_asli": "26",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Jumlah",
+    "nilai": 50,
+    "nilai_asli": "50",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Jumlah",
+    "nilai": 48,
+    "nilai_asli": "48",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Jumlah",
+    "nilai": 57,
+    "nilai_asli": "57",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Jumlah",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Jumlah",
+    "nilai": 24,
+    "nilai_asli": "24",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Jumlah",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Jumlah",
+    "nilai": 70,
+    "nilai_asli": "70",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Jumlah",
+    "nilai": 29,
+    "nilai_asli": "29",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Jumlah",
+    "nilai": 24,
+    "nilai_asli": "24",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Jumlah",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Jumlah",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Jumlah",
+    "nilai": 36,
+    "nilai_asli": "36",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Jumlah",
+    "nilai": 21,
+    "nilai_asli": "21",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Jumlah",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Jumlah",
+    "nilai": 34,
+    "nilai_asli": "34",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Jumlah",
+    "nilai": 128,
+    "nilai_asli": "128",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Jumlah",
+    "nilai": 37,
+    "nilai_asli": "37",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Jumlah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Jumlah",
+    "nilai": 37,
+    "nilai_asli": "37",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Jumlah",
+    "nilai": 51,
+    "nilai_asli": "51",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Jumlah",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Jumlah",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Jumlah",
+    "nilai": 21,
+    "nilai_asli": "21",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Jumlah",
+    "nilai": 26,
+    "nilai_asli": "26",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Jumlah",
+    "nilai": 50,
+    "nilai_asli": "50",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Jumlah",
+    "nilai": 48,
+    "nilai_asli": "48",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Jumlah",
+    "nilai": 57,
+    "nilai_asli": "57",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Jumlah",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Jumlah",
+    "nilai": 24,
+    "nilai_asli": "24",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Jumlah",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Jumlah",
+    "nilai": 70,
+    "nilai_asli": "70",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Jumlah",
+    "nilai": 29,
+    "nilai_asli": "29",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Jumlah",
+    "nilai": 24,
+    "nilai_asli": "24",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Jumlah",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Jumlah",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Jumlah",
+    "nilai": 36,
+    "nilai_asli": "36",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Jumlah",
+    "nilai": 21,
+    "nilai_asli": "21",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Jumlah",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Jumlah",
+    "nilai": 34,
+    "nilai_asli": "34",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Jumlah",
+    "nilai": 128,
+    "nilai_asli": "128",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Jumlah",
+    "nilai": 37,
+    "nilai_asli": "37",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Jumlah",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Jumlah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  }
+]

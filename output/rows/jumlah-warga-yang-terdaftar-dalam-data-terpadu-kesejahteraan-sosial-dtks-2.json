@@ -1,0 +1,3074 @@
+[
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2018
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2019
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2020
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2021
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2022
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Jiwa",
+    "nilai": 43549,
+    "nilai_asli": "43549",
+    "satuan": "Jiwa",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Jiwa",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Jiwa",
+    "nilai": 116791,
+    "nilai_asli": "116791",
+    "satuan": "Jiwa",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Jiwa",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Jiwa",
+    "nilai": 65711,
+    "nilai_asli": "65711",
+    "satuan": "Jiwa",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Jiwa",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Jiwa",
+    "nilai": 142575,
+    "nilai_asli": "142575",
+    "satuan": "Jiwa",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Jiwa",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Jiwa",
+    "nilai": 19914,
+    "nilai_asli": "19914",
+    "satuan": "Jiwa",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Jiwa",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Jiwa",
+    "nilai": 223947,
+    "nilai_asli": "223947",
+    "satuan": "Jiwa",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Jiwa",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Jiwa",
+    "nilai": 72743,
+    "nilai_asli": "72743",
+    "satuan": "Jiwa",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Jiwa",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Jiwa",
+    "nilai": 26187,
+    "nilai_asli": "26187",
+    "satuan": "Jiwa",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Jiwa",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Jiwa",
+    "nilai": 129790,
+    "nilai_asli": "129790",
+    "satuan": "Jiwa",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Jiwa",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Jiwa",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Jiwa",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Jiwa",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Jiwa",
+    "nilai": 109322,
+    "nilai_asli": "109322",
+    "satuan": "Jiwa",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Jiwa",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Jiwa",
+    "nilai": 16188,
+    "nilai_asli": "16188",
+    "satuan": "Jiwa",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Jiwa",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Jiwa",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Jiwa",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Jiwa",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Jiwa",
+    "nilai": 14176,
+    "nilai_asli": "14176",
+    "satuan": "Jiwa",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Jiwa",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Jiwa",
+    "nilai": 119381,
+    "nilai_asli": "119381",
+    "satuan": "Jiwa",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Jiwa",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Jiwa",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Jiwa",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Jiwa",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Jiwa",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Jiwa",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Jiwa",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Jiwa",
+    "nilai": 96611,
+    "nilai_asli": "96611",
+    "satuan": "Jiwa",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Jiwa",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Jiwa",
+    "nilai": 28859,
+    "nilai_asli": "28859",
+    "satuan": "Jiwa",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Jiwa",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Jiwa",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "Jiwa",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Jiwa",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Jiwa",
+    "nilai": 83991,
+    "nilai_asli": "83991",
+    "satuan": "Jiwa",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Jiwa",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Jiwa",
+    "nilai": 228596,
+    "nilai_asli": "228596",
+    "satuan": "Jiwa",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Jiwa",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Jiwa",
+    "nilai": 25908,
+    "nilai_asli": "25908",
+    "satuan": "Jiwa",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Jiwa",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Jiwa",
+    "nilai": 17178,
+    "nilai_asli": "17178",
+    "satuan": "Jiwa",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Jiwa",
+    "tahun": 2023
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Jiwa",
+    "nilai": 62397,
+    "nilai_asli": "62397",
+    "satuan": "Jiwa",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Keluarga",
+    "nilai": 14624,
+    "nilai_asli": "14624",
+    "satuan": "Jiwa",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Jiwa",
+    "nilai": 170869,
+    "nilai_asli": "170869",
+    "satuan": "Jiwa",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Keluarga",
+    "nilai": 42424,
+    "nilai_asli": "42424",
+    "satuan": "Jiwa",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Jiwa",
+    "nilai": 94419,
+    "nilai_asli": "94419",
+    "satuan": "Jiwa",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Keluarga",
+    "nilai": 24864,
+    "nilai_asli": "24864",
+    "satuan": "Jiwa",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Jiwa",
+    "nilai": 187342,
+    "nilai_asli": "187342",
+    "satuan": "Jiwa",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Keluarga",
+    "nilai": 46150,
+    "nilai_asli": "46150",
+    "satuan": "Jiwa",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Jiwa",
+    "nilai": 124824,
+    "nilai_asli": "124824",
+    "satuan": "Jiwa",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Keluarga",
+    "nilai": 30226,
+    "nilai_asli": "30226",
+    "satuan": "Jiwa",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Jiwa",
+    "nilai": 331830,
+    "nilai_asli": "331830",
+    "satuan": "Jiwa",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Keluarga",
+    "nilai": 78495,
+    "nilai_asli": "78495",
+    "satuan": "Jiwa",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Jiwa",
+    "nilai": 93979,
+    "nilai_asli": "93979",
+    "satuan": "Jiwa",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Keluarga",
+    "nilai": 19656,
+    "nilai_asli": "19656",
+    "satuan": "Jiwa",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Jiwa",
+    "nilai": 158402,
+    "nilai_asli": "158402",
+    "satuan": "Jiwa",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Keluarga",
+    "nilai": 37947,
+    "nilai_asli": "37947",
+    "satuan": "Jiwa",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Jiwa",
+    "nilai": 168004,
+    "nilai_asli": "168004",
+    "satuan": "Jiwa",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Keluarga",
+    "nilai": 41168,
+    "nilai_asli": "41168",
+    "satuan": "Jiwa",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Jiwa",
+    "nilai": 74770,
+    "nilai_asli": "74770",
+    "satuan": "Jiwa",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Keluarga",
+    "nilai": 16516,
+    "nilai_asli": "16516",
+    "satuan": "Jiwa",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Jiwa",
+    "nilai": 320880,
+    "nilai_asli": "320880",
+    "satuan": "Jiwa",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Keluarga",
+    "nilai": 73165,
+    "nilai_asli": "73165",
+    "satuan": "Jiwa",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Jiwa",
+    "nilai": 93798,
+    "nilai_asli": "93798",
+    "satuan": "Jiwa",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Keluarga",
+    "nilai": 23219,
+    "nilai_asli": "23219",
+    "satuan": "Jiwa",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Jiwa",
+    "nilai": 133484,
+    "nilai_asli": "133484",
+    "satuan": "Jiwa",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Keluarga",
+    "nilai": 31828,
+    "nilai_asli": "31828",
+    "satuan": "Jiwa",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Jiwa",
+    "nilai": 95460,
+    "nilai_asli": "95460",
+    "satuan": "Jiwa",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Keluarga",
+    "nilai": 21556,
+    "nilai_asli": "21556",
+    "satuan": "Jiwa",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Jiwa",
+    "nilai": 166384,
+    "nilai_asli": "166384",
+    "satuan": "Jiwa",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Keluarga",
+    "nilai": 37828,
+    "nilai_asli": "37828",
+    "satuan": "Jiwa",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Jiwa",
+    "nilai": 90403,
+    "nilai_asli": "90403",
+    "satuan": "Jiwa",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Keluarga",
+    "nilai": 17895,
+    "nilai_asli": "17895",
+    "satuan": "Jiwa",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Jiwa",
+    "nilai": 154463,
+    "nilai_asli": "154463",
+    "satuan": "Jiwa",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Keluarga",
+    "nilai": 31668,
+    "nilai_asli": "31668",
+    "satuan": "Jiwa",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Jiwa",
+    "nilai": 117530,
+    "nilai_asli": "117530",
+    "satuan": "Jiwa",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Keluarga",
+    "nilai": 22192,
+    "nilai_asli": "22192",
+    "satuan": "Jiwa",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Jiwa",
+    "nilai": 169203,
+    "nilai_asli": "169203",
+    "satuan": "Jiwa",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Keluarga",
+    "nilai": 39753,
+    "nilai_asli": "39753",
+    "satuan": "Jiwa",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Jiwa",
+    "nilai": 107737,
+    "nilai_asli": "107737",
+    "satuan": "Jiwa",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Keluarga",
+    "nilai": 23070,
+    "nilai_asli": "23070",
+    "satuan": "Jiwa",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Jiwa",
+    "nilai": 116957,
+    "nilai_asli": "116957",
+    "satuan": "Jiwa",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Keluarga",
+    "nilai": 21126,
+    "nilai_asli": "21126",
+    "satuan": "Jiwa",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Jiwa",
+    "nilai": 342270,
+    "nilai_asli": "342270",
+    "satuan": "Jiwa",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Keluarga",
+    "nilai": 74159,
+    "nilai_asli": "74159",
+    "satuan": "Jiwa",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Jiwa",
+    "nilai": 39247,
+    "nilai_asli": "39247",
+    "satuan": "Jiwa",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Keluarga",
+    "nilai": 8015,
+    "nilai_asli": "8015",
+    "satuan": "Jiwa",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Jiwa",
+    "nilai": 72986,
+    "nilai_asli": "72986",
+    "satuan": "Jiwa",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Keluarga",
+    "nilai": 15889,
+    "nilai_asli": "15889",
+    "satuan": "Jiwa",
+    "tahun": 2024
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Jiwa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2025
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Keluarga",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Jiwa",
+    "tahun": 2025
+  }
+]

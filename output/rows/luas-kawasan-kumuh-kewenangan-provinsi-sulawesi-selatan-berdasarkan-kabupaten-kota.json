@@ -1,0 +1,1538 @@
+[
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 93.05,
+    "nilai_asli": "93.05",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 24.08,
+    "nilai_asli": "24.08",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 14.04,
+    "nilai_asli": "14.04",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 95.84,
+    "nilai_asli": "95.84",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 22.41,
+    "nilai_asli": "22.41",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 10.01,
+    "nilai_asli": "10.01",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 11.5,
+    "nilai_asli": "11.5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 25.56,
+    "nilai_asli": "25.56",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 23.15,
+    "nilai_asli": "23.15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 23.5,
+    "nilai_asli": "23.5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 36.96,
+    "nilai_asli": "36.96",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 43.23,
+    "nilai_asli": "43.23",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 34.15,
+    "nilai_asli": "34.15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 83.15,
+    "nilai_asli": "83.15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 10.99,
+    "nilai_asli": "10.99",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 134.7,
+    "nilai_asli": "134.7",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 64.03,
+    "nilai_asli": "64.03",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 62.94,
+    "nilai_asli": "62.94",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 49.7,
+    "nilai_asli": "49.7",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 12.28,
+    "nilai_asli": "12.28",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 52.27,
+    "nilai_asli": "52.27",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 84.02,
+    "nilai_asli": "84.02",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 126.41,
+    "nilai_asli": "126.41",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 93.05,
+    "nilai_asli": "93.05",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 24.08,
+    "nilai_asli": "24.08",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 14.04,
+    "nilai_asli": "14.04",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 95.84,
+    "nilai_asli": "95.84",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 22.41,
+    "nilai_asli": "22.41",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 10.01,
+    "nilai_asli": "10.01",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 11.5,
+    "nilai_asli": "11.5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 25.56,
+    "nilai_asli": "25.56",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 23.15,
+    "nilai_asli": "23.15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 23.5,
+    "nilai_asli": "23.5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 36.96,
+    "nilai_asli": "36.96",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 43.23,
+    "nilai_asli": "43.23",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 34.15,
+    "nilai_asli": "34.15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 83.15,
+    "nilai_asli": "83.15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 10.99,
+    "nilai_asli": "10.99",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 134.7,
+    "nilai_asli": "134.7",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 64.03,
+    "nilai_asli": "64.03",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 62.94,
+    "nilai_asli": "62.94",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 49.7,
+    "nilai_asli": "49.7",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 12.28,
+    "nilai_asli": "12.28",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 52.27,
+    "nilai_asli": "52.27",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 84.02,
+    "nilai_asli": "84.02",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 126.41,
+    "nilai_asli": "126.41",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 93.05,
+    "nilai_asli": "93.05",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 24.08,
+    "nilai_asli": "24.08",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 14.04,
+    "nilai_asli": "14.04",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 95.84,
+    "nilai_asli": "95.84",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 22.41,
+    "nilai_asli": "22.41",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 10.01,
+    "nilai_asli": "10.01",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 11.5,
+    "nilai_asli": "11.5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 25.56,
+    "nilai_asli": "25.56",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 23.15,
+    "nilai_asli": "23.15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 23.5,
+    "nilai_asli": "23.5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 36.96,
+    "nilai_asli": "36.96",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 43.23,
+    "nilai_asli": "43.23",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 34.15,
+    "nilai_asli": "34.15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 83.15,
+    "nilai_asli": "83.15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 10.99,
+    "nilai_asli": "10.99",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 134.7,
+    "nilai_asli": "134.7",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 64.03,
+    "nilai_asli": "64.03",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 62.94,
+    "nilai_asli": "62.94",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 49.7,
+    "nilai_asli": "49.7",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 12.28,
+    "nilai_asli": "12.28",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 52.27,
+    "nilai_asli": "52.27",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 84.02,
+    "nilai_asli": "84.02",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 126.41,
+    "nilai_asli": "126.41",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 93.05,
+    "nilai_asli": "93.05",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 24.08,
+    "nilai_asli": "24.08",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 14.04,
+    "nilai_asli": "14.04",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 95.84,
+    "nilai_asli": "95.84",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 22.41,
+    "nilai_asli": "22.41",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 10.01,
+    "nilai_asli": "10.01",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 11.5,
+    "nilai_asli": "11.5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 25.56,
+    "nilai_asli": "25.56",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 23.15,
+    "nilai_asli": "23.15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 23.5,
+    "nilai_asli": "23.5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 36.96,
+    "nilai_asli": "36.96",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 43.23,
+    "nilai_asli": "43.23",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 34.15,
+    "nilai_asli": "34.15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 83.15,
+    "nilai_asli": "83.15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 10.99,
+    "nilai_asli": "10.99",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 134.7,
+    "nilai_asli": "134.7",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 64.03,
+    "nilai_asli": "64.03",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 62.94,
+    "nilai_asli": "62.94",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 49.7,
+    "nilai_asli": "49.7",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 12.28,
+    "nilai_asli": "12.28",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 52.27,
+    "nilai_asli": "52.27",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 84.02,
+    "nilai_asli": "84.02",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 126.41,
+    "nilai_asli": "126.41",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 93.05,
+    "nilai_asli": "93.05",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 24.08,
+    "nilai_asli": "24.08",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 14.04,
+    "nilai_asli": "14.04",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 95.84,
+    "nilai_asli": "95.84",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 22.41,
+    "nilai_asli": "22.41",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 10.01,
+    "nilai_asli": "10.01",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 11.5,
+    "nilai_asli": "11.5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 25.56,
+    "nilai_asli": "25.56",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 23.15,
+    "nilai_asli": "23.15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 23.5,
+    "nilai_asli": "23.5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 36.96,
+    "nilai_asli": "36.96",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 43.23,
+    "nilai_asli": "43.23",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 34.15,
+    "nilai_asli": "34.15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 83.15,
+    "nilai_asli": "83.15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 10.99,
+    "nilai_asli": "10.99",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 134.7,
+    "nilai_asli": "134.7",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 64.03,
+    "nilai_asli": "64.03",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 62.94,
+    "nilai_asli": "62.94",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 49.7,
+    "nilai_asli": "49.7",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 12.28,
+    "nilai_asli": "12.28",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 52.27,
+    "nilai_asli": "52.27",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 84.02,
+    "nilai_asli": "84.02",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 126.41,
+    "nilai_asli": "126.41",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 93.05,
+    "nilai_asli": "93.05",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 24.08,
+    "nilai_asli": "24.08",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 14.04,
+    "nilai_asli": "14.04",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 95.84,
+    "nilai_asli": "95.84",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 22.41,
+    "nilai_asli": "22.41",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 10.01,
+    "nilai_asli": "10.01",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 11.5,
+    "nilai_asli": "11.5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 25.56,
+    "nilai_asli": "25.56",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 23.15,
+    "nilai_asli": "23.15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 23.5,
+    "nilai_asli": "23.5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 36.96,
+    "nilai_asli": "36.96",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 43.23,
+    "nilai_asli": "43.23",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 34.15,
+    "nilai_asli": "34.15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 83.15,
+    "nilai_asli": "83.15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 10.99,
+    "nilai_asli": "10.99",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 134.7,
+    "nilai_asli": "134.7",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 64.03,
+    "nilai_asli": "64.03",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 62.94,
+    "nilai_asli": "62.94",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 49.7,
+    "nilai_asli": "49.7",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 12.28,
+    "nilai_asli": "12.28",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 52.27,
+    "nilai_asli": "52.27",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 84.02,
+    "nilai_asli": "84.02",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 126.41,
+    "nilai_asli": "126.41",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 93.05,
+    "nilai_asli": "93.05",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 24.08,
+    "nilai_asli": "24.08",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 14.04,
+    "nilai_asli": "14.04",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 95.84,
+    "nilai_asli": "95.84",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 22.41,
+    "nilai_asli": "22.41",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 10.01,
+    "nilai_asli": "10.01",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 11.5,
+    "nilai_asli": "11.5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 25.56,
+    "nilai_asli": "25.56",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 23.15,
+    "nilai_asli": "23.15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 23.5,
+    "nilai_asli": "23.5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 36.96,
+    "nilai_asli": "36.96",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 43.23,
+    "nilai_asli": "43.23",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 34.15,
+    "nilai_asli": "34.15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 83.15,
+    "nilai_asli": "83.15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 10.99,
+    "nilai_asli": "10.99",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 134.7,
+    "nilai_asli": "134.7",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 64.03,
+    "nilai_asli": "64.03",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 62.94,
+    "nilai_asli": "62.94",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 49.7,
+    "nilai_asli": "49.7",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 12.28,
+    "nilai_asli": "12.28",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 52.27,
+    "nilai_asli": "52.27",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 84.02,
+    "nilai_asli": "84.02",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 126.41,
+    "nilai_asli": "126.41",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 93.05,
+    "nilai_asli": "93.05",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 24.08,
+    "nilai_asli": "24.08",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 14.04,
+    "nilai_asli": "14.04",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 95.84,
+    "nilai_asli": "95.84",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 22.41,
+    "nilai_asli": "22.41",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 10.01,
+    "nilai_asli": "10.01",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 11.5,
+    "nilai_asli": "11.5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 25.56,
+    "nilai_asli": "25.56",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 23.15,
+    "nilai_asli": "23.15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 23.5,
+    "nilai_asli": "23.5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 36.96,
+    "nilai_asli": "36.96",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 43.23,
+    "nilai_asli": "43.23",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 34.15,
+    "nilai_asli": "34.15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 83.15,
+    "nilai_asli": "83.15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 10.99,
+    "nilai_asli": "10.99",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 134.7,
+    "nilai_asli": "134.7",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 64.03,
+    "nilai_asli": "64.03",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 62.94,
+    "nilai_asli": "62.94",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 49.7,
+    "nilai_asli": "49.7",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 12.28,
+    "nilai_asli": "12.28",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 52.27,
+    "nilai_asli": "52.27",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 84.02,
+    "nilai_asli": "84.02",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Kawasan Kumuh",
+    "nilai": 126.41,
+    "nilai_asli": "126.41",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  }
+]

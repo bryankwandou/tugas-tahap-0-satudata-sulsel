@@ -1,0 +1,3074 @@
+[
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 3542.64,
+    "nilai_asli": "3542.64",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 14848.46,
+    "nilai_asli": "14848.46",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 4983.31,
+    "nilai_asli": "4983.31",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 1842,
+    "nilai_asli": "1842.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 977.58,
+    "nilai_asli": "977.58",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 1582.58,
+    "nilai_asli": "1582.58",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 853.46,
+    "nilai_asli": "853.46",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 1209.74,
+    "nilai_asli": "1209.74",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 2639.62,
+    "nilai_asli": "2639.62",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 465.87,
+    "nilai_asli": "465.87",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 9524.1,
+    "nilai_asli": "9524.10",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 20934.31,
+    "nilai_asli": "20934.31",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 4765.33,
+    "nilai_asli": "4765.33",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 8036.53,
+    "nilai_asli": "8036.53",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 13240.36,
+    "nilai_asli": "13240.36",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 5811.07,
+    "nilai_asli": "5811.07",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 2718.28,
+    "nilai_asli": "2718.28",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 1110.41,
+    "nilai_asli": "1110.41",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 10189.94,
+    "nilai_asli": "10189.94",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 5830.21,
+    "nilai_asli": "5830.21",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 24440.06,
+    "nilai_asli": "24440.06",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 13458.01,
+    "nilai_asli": "13458.01",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 5090.02,
+    "nilai_asli": "5090.02",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 4501.11,
+    "nilai_asli": "4501.11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 7612.81,
+    "nilai_asli": "7612.81",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 2341.15,
+    "nilai_asli": "2341.15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 8398.66,
+    "nilai_asli": "8398.66",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 5047.7,
+    "nilai_asli": "5047.70",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 7913.8,
+    "nilai_asli": "7913.80",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 6312.79,
+    "nilai_asli": "6312.79",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 3145.63,
+    "nilai_asli": "3145.63",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 6227.33,
+    "nilai_asli": "6227.33",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 9127.61,
+    "nilai_asli": "9127.61",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 16158.25,
+    "nilai_asli": "16158.25",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 7735.05,
+    "nilai_asli": "7735.05",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 13927.45,
+    "nilai_asli": "13927.45",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 5518.26,
+    "nilai_asli": "5518.26",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 14048.64,
+    "nilai_asli": "14048.64",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 59220.06,
+    "nilai_asli": "59220.06",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 22241.5,
+    "nilai_asli": "22241.50",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 1103.56,
+    "nilai_asli": "1103.56",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 5338.39,
+    "nilai_asli": "5338.39",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 197.78,
+    "nilai_asli": "197.78",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 550.53,
+    "nilai_asli": "550.53",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 105.16,
+    "nilai_asli": "105.16",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 687.13,
+    "nilai_asli": "687.13",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 3542.64,
+    "nilai_asli": "3542.64",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 14848.46,
+    "nilai_asli": "14848.46",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 4983.31,
+    "nilai_asli": "4983.31",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 1842,
+    "nilai_asli": "1842.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 977.58,
+    "nilai_asli": "977.58",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 1582.58,
+    "nilai_asli": "1582.58",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 853.46,
+    "nilai_asli": "853.46",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 1209.74,
+    "nilai_asli": "1209.74",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 2639.62,
+    "nilai_asli": "2639.62",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 465.87,
+    "nilai_asli": "465.87",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 9524.1,
+    "nilai_asli": "9524.10",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 20934.31,
+    "nilai_asli": "20934.31",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 4765.33,
+    "nilai_asli": "4765.33",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 8036.53,
+    "nilai_asli": "8036.53",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 13240.36,
+    "nilai_asli": "13240.36",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 5811.07,
+    "nilai_asli": "5811.07",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 2718.28,
+    "nilai_asli": "2718.28",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 1110.41,
+    "nilai_asli": "1110.41",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 10189.94,
+    "nilai_asli": "10189.94",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 5830.21,
+    "nilai_asli": "5830.21",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 24440.06,
+    "nilai_asli": "24440.06",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 13458.01,
+    "nilai_asli": "13458.01",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 5090.02,
+    "nilai_asli": "5090.02",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 4501.11,
+    "nilai_asli": "4501.11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 7612.81,
+    "nilai_asli": "7612.81",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 2341.15,
+    "nilai_asli": "2341.15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 8398.66,
+    "nilai_asli": "8398.66",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 5047.7,
+    "nilai_asli": "5047.70",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 7913.8,
+    "nilai_asli": "7913.80",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 6312.79,
+    "nilai_asli": "6312.79",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 3145.63,
+    "nilai_asli": "3145.63",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 6227.33,
+    "nilai_asli": "6227.33",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 9127.61,
+    "nilai_asli": "9127.61",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 16158.25,
+    "nilai_asli": "16158.25",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 7735.05,
+    "nilai_asli": "7735.05",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 13927.45,
+    "nilai_asli": "13927.45",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 5518.26,
+    "nilai_asli": "5518.26",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 14048.64,
+    "nilai_asli": "14048.64",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 59220.06,
+    "nilai_asli": "59220.06",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 22241.5,
+    "nilai_asli": "22241.50",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 1103.56,
+    "nilai_asli": "1103.56",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 5338.39,
+    "nilai_asli": "5338.39",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 197.78,
+    "nilai_asli": "197.78",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 550.53,
+    "nilai_asli": "550.53",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 105.16,
+    "nilai_asli": "105.16",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 687.13,
+    "nilai_asli": "687.13",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 3542.64,
+    "nilai_asli": "3542.64",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 14848.46,
+    "nilai_asli": "14848.46",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 4983.31,
+    "nilai_asli": "4983.31",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 1842,
+    "nilai_asli": "1842.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 977.58,
+    "nilai_asli": "977.58",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 1582.58,
+    "nilai_asli": "1582.58",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 853.46,
+    "nilai_asli": "853.46",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 1209.74,
+    "nilai_asli": "1209.74",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 2639.62,
+    "nilai_asli": "2639.62",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 465.87,
+    "nilai_asli": "465.87",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 9524.1,
+    "nilai_asli": "9524.10",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 20934.31,
+    "nilai_asli": "20934.31",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 4765.33,
+    "nilai_asli": "4765.33",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 8036.53,
+    "nilai_asli": "8036.53",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 13240.36,
+    "nilai_asli": "13240.36",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 5811.07,
+    "nilai_asli": "5811.07",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 2718.28,
+    "nilai_asli": "2718.28",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 1110.41,
+    "nilai_asli": "1110.41",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 10189.94,
+    "nilai_asli": "10189.94",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 5830.21,
+    "nilai_asli": "5830.21",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 24440.06,
+    "nilai_asli": "24440.06",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 13458.01,
+    "nilai_asli": "13458.01",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 5090.02,
+    "nilai_asli": "5090.02",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 4501.11,
+    "nilai_asli": "4501.11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 7612.81,
+    "nilai_asli": "7612.81",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 2341.15,
+    "nilai_asli": "2341.15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 8398.66,
+    "nilai_asli": "8398.66",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 5047.7,
+    "nilai_asli": "5047.70",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 7913.8,
+    "nilai_asli": "7913.80",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 6312.79,
+    "nilai_asli": "6312.79",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 3145.63,
+    "nilai_asli": "3145.63",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 6227.33,
+    "nilai_asli": "6227.33",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 9127.61,
+    "nilai_asli": "9127.61",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 16158.25,
+    "nilai_asli": "16158.25",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 7735.05,
+    "nilai_asli": "7735.05",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 13927.45,
+    "nilai_asli": "13927.45",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 5518.26,
+    "nilai_asli": "5518.26",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 14048.64,
+    "nilai_asli": "14048.64",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 59220.06,
+    "nilai_asli": "59220.06",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 22241.5,
+    "nilai_asli": "22241.50",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 1103.56,
+    "nilai_asli": "1103.56",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 5338.39,
+    "nilai_asli": "5338.39",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 197.78,
+    "nilai_asli": "197.78",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 550.53,
+    "nilai_asli": "550.53",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 105.16,
+    "nilai_asli": "105.16",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 687.13,
+    "nilai_asli": "687.13",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 3542.64,
+    "nilai_asli": "3542.64",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 14848.46,
+    "nilai_asli": "14848.46",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 4983.31,
+    "nilai_asli": "4983.31",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 1842,
+    "nilai_asli": "1842.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 977.58,
+    "nilai_asli": "977.58",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 1582.58,
+    "nilai_asli": "1582.58",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 853.46,
+    "nilai_asli": "853.46",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 1209.74,
+    "nilai_asli": "1209.74",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 2639.62,
+    "nilai_asli": "2639.62",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 465.87,
+    "nilai_asli": "465.87",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 9524.1,
+    "nilai_asli": "9524.10",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 20934.31,
+    "nilai_asli": "20934.31",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 4765.33,
+    "nilai_asli": "4765.33",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 8036.53,
+    "nilai_asli": "8036.53",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 13240.36,
+    "nilai_asli": "13240.36",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 5811.07,
+    "nilai_asli": "5811.07",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 2718.28,
+    "nilai_asli": "2718.28",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 1110.41,
+    "nilai_asli": "1110.41",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 10189.94,
+    "nilai_asli": "10189.94",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 5830.21,
+    "nilai_asli": "5830.21",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 24440.06,
+    "nilai_asli": "24440.06",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 13458.01,
+    "nilai_asli": "13458.01",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 5090.02,
+    "nilai_asli": "5090.02",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 4501.11,
+    "nilai_asli": "4501.11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 7612.81,
+    "nilai_asli": "7612.81",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 2341.15,
+    "nilai_asli": "2341.15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 8398.66,
+    "nilai_asli": "8398.66",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 5047.7,
+    "nilai_asli": "5047.70",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 7913.8,
+    "nilai_asli": "7913.80",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 6312.79,
+    "nilai_asli": "6312.79",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 3145.63,
+    "nilai_asli": "3145.63",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 6227.33,
+    "nilai_asli": "6227.33",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 9127.61,
+    "nilai_asli": "9127.61",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 16158.25,
+    "nilai_asli": "16158.25",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 7735.05,
+    "nilai_asli": "7735.05",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 13927.45,
+    "nilai_asli": "13927.45",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 5518.26,
+    "nilai_asli": "5518.26",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 14048.64,
+    "nilai_asli": "14048.64",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 59220.06,
+    "nilai_asli": "59220.06",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 22241.5,
+    "nilai_asli": "22241.50",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 1103.56,
+    "nilai_asli": "1103.56",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 5338.39,
+    "nilai_asli": "5338.39",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 197.78,
+    "nilai_asli": "197.78",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 550.53,
+    "nilai_asli": "550.53",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 105.16,
+    "nilai_asli": "105.16",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 687.13,
+    "nilai_asli": "687.13",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 3542.64,
+    "nilai_asli": "3542.64",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 14848.46,
+    "nilai_asli": "14848.46",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 4983.31,
+    "nilai_asli": "4983.31",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 1842,
+    "nilai_asli": "1842.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 977.58,
+    "nilai_asli": "977.58",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 1582.58,
+    "nilai_asli": "1582.58",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 853.46,
+    "nilai_asli": "853.46",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 1209.74,
+    "nilai_asli": "1209.74",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 2639.62,
+    "nilai_asli": "2639.62",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 465.87,
+    "nilai_asli": "465.87",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 9524.1,
+    "nilai_asli": "9524.10",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 20934.31,
+    "nilai_asli": "20934.31",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 4765.33,
+    "nilai_asli": "4765.33",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 8036.53,
+    "nilai_asli": "8036.53",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 13240.36,
+    "nilai_asli": "13240.36",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 5811.07,
+    "nilai_asli": "5811.07",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 2718.28,
+    "nilai_asli": "2718.28",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 1110.41,
+    "nilai_asli": "1110.41",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 10189.94,
+    "nilai_asli": "10189.94",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 5830.21,
+    "nilai_asli": "5830.21",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 24440.06,
+    "nilai_asli": "24440.06",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 13458.01,
+    "nilai_asli": "13458.01",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 5090.02,
+    "nilai_asli": "5090.02",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 4501.11,
+    "nilai_asli": "4501.11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 7612.81,
+    "nilai_asli": "7612.81",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 2341.15,
+    "nilai_asli": "2341.15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 8398.66,
+    "nilai_asli": "8398.66",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 5047.7,
+    "nilai_asli": "5047.70",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 7913.8,
+    "nilai_asli": "7913.80",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 6312.79,
+    "nilai_asli": "6312.79",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 3145.63,
+    "nilai_asli": "3145.63",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 6227.33,
+    "nilai_asli": "6227.33",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 9127.61,
+    "nilai_asli": "9127.61",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 16158.25,
+    "nilai_asli": "16158.25",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 7735.05,
+    "nilai_asli": "7735.05",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 13927.45,
+    "nilai_asli": "13927.45",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 5518.26,
+    "nilai_asli": "5518.26",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 14048.64,
+    "nilai_asli": "14048.64",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 59220.06,
+    "nilai_asli": "59220.06",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 22241.5,
+    "nilai_asli": "22241.50",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 1103.56,
+    "nilai_asli": "1103.56",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 5338.39,
+    "nilai_asli": "5338.39",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 197.78,
+    "nilai_asli": "197.78",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 550.53,
+    "nilai_asli": "550.53",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 105.16,
+    "nilai_asli": "105.16",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 687.13,
+    "nilai_asli": "687.13",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 3542.64,
+    "nilai_asli": "3542.64",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 14848.46,
+    "nilai_asli": "14848.46",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 4983.31,
+    "nilai_asli": "4983.31",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 1842,
+    "nilai_asli": "1842.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 977.58,
+    "nilai_asli": "977.58",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 1582.58,
+    "nilai_asli": "1582.58",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 853.46,
+    "nilai_asli": "853.46",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 1209.74,
+    "nilai_asli": "1209.74",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 2639.62,
+    "nilai_asli": "2639.62",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 465.87,
+    "nilai_asli": "465.87",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 9524.1,
+    "nilai_asli": "9524.10",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 20934.31,
+    "nilai_asli": "20934.31",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 4765.33,
+    "nilai_asli": "4765.33",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 8036.53,
+    "nilai_asli": "8036.53",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 13240.36,
+    "nilai_asli": "13240.36",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 5811.07,
+    "nilai_asli": "5811.07",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 2718.28,
+    "nilai_asli": "2718.28",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 1110.41,
+    "nilai_asli": "1110.41",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 10189.94,
+    "nilai_asli": "10189.94",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 5830.21,
+    "nilai_asli": "5830.21",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 24440.06,
+    "nilai_asli": "24440.06",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 13458.01,
+    "nilai_asli": "13458.01",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 5090.02,
+    "nilai_asli": "5090.02",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 4501.11,
+    "nilai_asli": "4501.11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 7612.81,
+    "nilai_asli": "7612.81",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 2341.15,
+    "nilai_asli": "2341.15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 8398.66,
+    "nilai_asli": "8398.66",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 5047.7,
+    "nilai_asli": "5047.70",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 7913.8,
+    "nilai_asli": "7913.80",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 6312.79,
+    "nilai_asli": "6312.79",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 3145.63,
+    "nilai_asli": "3145.63",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 6227.33,
+    "nilai_asli": "6227.33",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 9127.61,
+    "nilai_asli": "9127.61",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 16158.25,
+    "nilai_asli": "16158.25",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 7735.05,
+    "nilai_asli": "7735.05",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 13927.45,
+    "nilai_asli": "13927.45",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 5518.26,
+    "nilai_asli": "5518.26",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 14048.64,
+    "nilai_asli": "14048.64",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 59220.06,
+    "nilai_asli": "59220.06",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 22241.5,
+    "nilai_asli": "22241.50",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 1103.56,
+    "nilai_asli": "1103.56",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 5338.39,
+    "nilai_asli": "5338.39",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 197.78,
+    "nilai_asli": "197.78",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 550.53,
+    "nilai_asli": "550.53",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 105.16,
+    "nilai_asli": "105.16",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 687.13,
+    "nilai_asli": "687.13",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 3542.64,
+    "nilai_asli": "3542.64",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 14848.46,
+    "nilai_asli": "14848.46",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 4983.31,
+    "nilai_asli": "4983.31",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 1842,
+    "nilai_asli": "1842.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 977.58,
+    "nilai_asli": "977.58",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 1582.58,
+    "nilai_asli": "1582.58",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 853.46,
+    "nilai_asli": "853.46",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 1209.74,
+    "nilai_asli": "1209.74",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 2639.62,
+    "nilai_asli": "2639.62",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 465.87,
+    "nilai_asli": "465.87",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 9524.1,
+    "nilai_asli": "9524.10",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 20934.31,
+    "nilai_asli": "20934.31",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 4765.33,
+    "nilai_asli": "4765.33",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 8036.53,
+    "nilai_asli": "8036.53",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 13240.36,
+    "nilai_asli": "13240.36",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 5811.07,
+    "nilai_asli": "5811.07",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 2718.28,
+    "nilai_asli": "2718.28",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 1110.41,
+    "nilai_asli": "1110.41",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 10189.94,
+    "nilai_asli": "10189.94",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 5830.21,
+    "nilai_asli": "5830.21",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 24440.06,
+    "nilai_asli": "24440.06",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 13458.01,
+    "nilai_asli": "13458.01",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 5090.02,
+    "nilai_asli": "5090.02",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 4501.11,
+    "nilai_asli": "4501.11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 7612.81,
+    "nilai_asli": "7612.81",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 2341.15,
+    "nilai_asli": "2341.15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 8398.66,
+    "nilai_asli": "8398.66",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 5047.7,
+    "nilai_asli": "5047.70",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 7913.8,
+    "nilai_asli": "7913.80",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 6312.79,
+    "nilai_asli": "6312.79",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 3145.63,
+    "nilai_asli": "3145.63",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 6227.33,
+    "nilai_asli": "6227.33",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 9127.61,
+    "nilai_asli": "9127.61",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 16158.25,
+    "nilai_asli": "16158.25",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 7735.05,
+    "nilai_asli": "7735.05",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 13927.45,
+    "nilai_asli": "13927.45",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 5518.26,
+    "nilai_asli": "5518.26",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 14048.64,
+    "nilai_asli": "14048.64",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 59220.06,
+    "nilai_asli": "59220.06",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 22241.5,
+    "nilai_asli": "22241.50",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 1103.56,
+    "nilai_asli": "1103.56",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 5338.39,
+    "nilai_asli": "5338.39",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 197.78,
+    "nilai_asli": "197.78",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 550.53,
+    "nilai_asli": "550.53",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 105.16,
+    "nilai_asli": "105.16",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 687.13,
+    "nilai_asli": "687.13",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 3542.64,
+    "nilai_asli": "3542.64",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 14848.46,
+    "nilai_asli": "14848.46",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 4983.31,
+    "nilai_asli": "4983.31",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 1842,
+    "nilai_asli": "1842.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 977.58,
+    "nilai_asli": "977.58",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 1582.58,
+    "nilai_asli": "1582.58",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 853.46,
+    "nilai_asli": "853.46",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 1209.74,
+    "nilai_asli": "1209.74",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 2639.62,
+    "nilai_asli": "2639.62",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 465.87,
+    "nilai_asli": "465.87",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 9524.1,
+    "nilai_asli": "9524.10",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 20934.31,
+    "nilai_asli": "20934.31",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 4765.33,
+    "nilai_asli": "4765.33",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 8036.53,
+    "nilai_asli": "8036.53",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 13240.36,
+    "nilai_asli": "13240.36",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 5811.07,
+    "nilai_asli": "5811.07",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 2718.28,
+    "nilai_asli": "2718.28",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 1110.41,
+    "nilai_asli": "1110.41",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 10189.94,
+    "nilai_asli": "10189.94",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 5830.21,
+    "nilai_asli": "5830.21",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 24440.06,
+    "nilai_asli": "24440.06",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 13458.01,
+    "nilai_asli": "13458.01",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 5090.02,
+    "nilai_asli": "5090.02",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 4501.11,
+    "nilai_asli": "4501.11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 7612.81,
+    "nilai_asli": "7612.81",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 2341.15,
+    "nilai_asli": "2341.15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 8398.66,
+    "nilai_asli": "8398.66",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 5047.7,
+    "nilai_asli": "5047.70",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 7913.8,
+    "nilai_asli": "7913.80",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 6312.79,
+    "nilai_asli": "6312.79",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 3145.63,
+    "nilai_asli": "3145.63",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 6227.33,
+    "nilai_asli": "6227.33",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 9127.61,
+    "nilai_asli": "9127.61",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 16158.25,
+    "nilai_asli": "16158.25",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 7735.05,
+    "nilai_asli": "7735.05",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 13927.45,
+    "nilai_asli": "13927.45",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 5518.26,
+    "nilai_asli": "5518.26",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 14048.64,
+    "nilai_asli": "14048.64",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 59220.06,
+    "nilai_asli": "59220.06",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 22241.5,
+    "nilai_asli": "22241.50",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 1103.56,
+    "nilai_asli": "1103.56",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 5338.39,
+    "nilai_asli": "5338.39",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 197.78,
+    "nilai_asli": "197.78",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 550.53,
+    "nilai_asli": "550.53",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Luas Lahan Kritis (Dalam Kawasan)",
+    "nilai": 105.16,
+    "nilai_asli": "105.16",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Luas Lahan Kritis (Luar Kawasan)",
+    "nilai": 687.13,
+    "nilai_asli": "687.13",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  }
+]

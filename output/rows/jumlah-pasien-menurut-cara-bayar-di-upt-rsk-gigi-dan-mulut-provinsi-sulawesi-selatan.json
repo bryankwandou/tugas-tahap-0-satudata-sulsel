@@ -1,0 +1,1986 @@
+[
+  {
+    "kategori": "Membayar sendiri",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Pemerintah",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Swasta",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Keringanan (Cost Sharing)",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Kartu Sehat)",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Keterangan tidak mampu)",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinsos",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Lain-lain)",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Membayar sendiri",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Pemerintah",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Swasta",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Keringanan (Cost Sharing)",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Kartu Sehat)",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Keterangan tidak mampu)",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinsos",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Lain-lain)",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Membayar sendiri",
+    "variabel": "Jumlah Pasien",
+    "nilai": 143,
+    "nilai_asli": "143",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Pemerintah",
+    "variabel": "Jumlah Pasien",
+    "nilai": 4401,
+    "nilai_asli": "4401",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Swasta",
+    "variabel": "Jumlah Pasien",
+    "nilai": 103,
+    "nilai_asli": "103",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Keringanan (Cost Sharing)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Kartu Sehat)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Keterangan tidak mampu)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinsos",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Lain-lain)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Membayar sendiri",
+    "variabel": "Jumlah Pasien",
+    "nilai": 187,
+    "nilai_asli": "187",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Pemerintah",
+    "variabel": "Jumlah Pasien",
+    "nilai": 2807,
+    "nilai_asli": "2807",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Swasta",
+    "variabel": "Jumlah Pasien",
+    "nilai": 107,
+    "nilai_asli": "107",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Keringanan (Cost Sharing)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Kartu Sehat)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Keterangan tidak mampu)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinsos",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Lain-lain)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Membayar sendiri",
+    "variabel": "Jumlah Pasien",
+    "nilai": 187,
+    "nilai_asli": "187",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Pemerintah",
+    "variabel": "Jumlah Pasien",
+    "nilai": 2807,
+    "nilai_asli": "2807",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Swasta",
+    "variabel": "Jumlah Pasien",
+    "nilai": 107,
+    "nilai_asli": "107",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Keringanan (Cost Sharing)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Kartu Sehat)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Keterangan tidak mampu)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinsos",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Lain-lain)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Membayar sendiri",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Pemerintah",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Swasta",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Keringanan (Cost Sharing)",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Kartu Sehat)",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Keterangan tidak mampu)",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinsos",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Lain-lain)",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Membayar sendiri",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Pemerintah",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Swasta",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Keringanan (Cost Sharing)",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Kartu Sehat)",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Keterangan tidak mampu)",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinsos",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Lain-lain)",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Membayar sendiri",
+    "variabel": "Jumlah Pasien",
+    "nilai": 143,
+    "nilai_asli": "143",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Pemerintah",
+    "variabel": "Jumlah Pasien",
+    "nilai": 4401,
+    "nilai_asli": "4401",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Swasta",
+    "variabel": "Jumlah Pasien",
+    "nilai": 103,
+    "nilai_asli": "103",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Keringanan (Cost Sharing)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Kartu Sehat)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Keterangan tidak mampu)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinsos",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Lain-lain)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Membayar sendiri",
+    "variabel": "Jumlah Pasien",
+    "nilai": 187,
+    "nilai_asli": "187",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Pemerintah",
+    "variabel": "Jumlah Pasien",
+    "nilai": 2807,
+    "nilai_asli": "2807",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Swasta",
+    "variabel": "Jumlah Pasien",
+    "nilai": 107,
+    "nilai_asli": "107",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Keringanan (Cost Sharing)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Kartu Sehat)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Keterangan tidak mampu)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinsos",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Lain-lain)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Membayar sendiri",
+    "variabel": "Jumlah Pasien",
+    "nilai": 187,
+    "nilai_asli": "187",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Pemerintah",
+    "variabel": "Jumlah Pasien",
+    "nilai": 2807,
+    "nilai_asli": "2807",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Swasta",
+    "variabel": "Jumlah Pasien",
+    "nilai": 107,
+    "nilai_asli": "107",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Keringanan (Cost Sharing)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Kartu Sehat)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Keterangan tidak mampu)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinsos",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Lain-lain)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Membayar sendiri",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Pemerintah",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Swasta",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Keringanan (Cost Sharing)",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Kartu Sehat)",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Keterangan tidak mampu)",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinsos",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Lain-lain)",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Membayar sendiri",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Pemerintah",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Swasta",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Keringanan (Cost Sharing)",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Kartu Sehat)",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Keterangan tidak mampu)",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinsos",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Lain-lain)",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Membayar sendiri",
+    "variabel": "Jumlah Pasien",
+    "nilai": 143,
+    "nilai_asli": "143",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Pemerintah",
+    "variabel": "Jumlah Pasien",
+    "nilai": 4401,
+    "nilai_asli": "4401",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Swasta",
+    "variabel": "Jumlah Pasien",
+    "nilai": 103,
+    "nilai_asli": "103",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Keringanan (Cost Sharing)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Kartu Sehat)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Keterangan tidak mampu)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinsos",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Lain-lain)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Membayar sendiri",
+    "variabel": "Jumlah Pasien",
+    "nilai": 187,
+    "nilai_asli": "187",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Pemerintah",
+    "variabel": "Jumlah Pasien",
+    "nilai": 2807,
+    "nilai_asli": "2807",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Swasta",
+    "variabel": "Jumlah Pasien",
+    "nilai": 107,
+    "nilai_asli": "107",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Keringanan (Cost Sharing)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Kartu Sehat)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Keterangan tidak mampu)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinsos",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Lain-lain)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Membayar sendiri",
+    "variabel": "Jumlah Pasien",
+    "nilai": 187,
+    "nilai_asli": "187",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Pemerintah",
+    "variabel": "Jumlah Pasien",
+    "nilai": 2807,
+    "nilai_asli": "2807",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Swasta",
+    "variabel": "Jumlah Pasien",
+    "nilai": 107,
+    "nilai_asli": "107",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Keringanan (Cost Sharing)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Kartu Sehat)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Keterangan tidak mampu)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinsos",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Lain-lain)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Membayar sendiri",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Pemerintah",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Swasta",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Keringanan (Cost Sharing)",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Kartu Sehat)",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Keterangan tidak mampu)",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinsos",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Lain-lain)",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Membayar sendiri",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Pemerintah",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Swasta",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Keringanan (Cost Sharing)",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Kartu Sehat)",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Keterangan tidak mampu)",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinsos",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Lain-lain)",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Membayar sendiri",
+    "variabel": "Jumlah Pasien",
+    "nilai": 143,
+    "nilai_asli": "143",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Pemerintah",
+    "variabel": "Jumlah Pasien",
+    "nilai": 4401,
+    "nilai_asli": "4401",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Swasta",
+    "variabel": "Jumlah Pasien",
+    "nilai": 103,
+    "nilai_asli": "103",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Keringanan (Cost Sharing)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Kartu Sehat)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Keterangan tidak mampu)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinsos",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Lain-lain)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Membayar sendiri",
+    "variabel": "Jumlah Pasien",
+    "nilai": 187,
+    "nilai_asli": "187",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Pemerintah",
+    "variabel": "Jumlah Pasien",
+    "nilai": 2807,
+    "nilai_asli": "2807",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Swasta",
+    "variabel": "Jumlah Pasien",
+    "nilai": 107,
+    "nilai_asli": "107",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Keringanan (Cost Sharing)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Kartu Sehat)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Keterangan tidak mampu)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinsos",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Lain-lain)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Membayar sendiri",
+    "variabel": "Jumlah Pasien",
+    "nilai": 187,
+    "nilai_asli": "187",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Pemerintah",
+    "variabel": "Jumlah Pasien",
+    "nilai": 2807,
+    "nilai_asli": "2807",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Swasta",
+    "variabel": "Jumlah Pasien",
+    "nilai": 107,
+    "nilai_asli": "107",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Keringanan (Cost Sharing)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Kartu Sehat)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Keterangan tidak mampu)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinsos",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Lain-lain)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Membayar sendiri",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Pemerintah",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Swasta",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Keringanan (Cost Sharing)",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Kartu Sehat)",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Keterangan tidak mampu)",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinsos",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Lain-lain)",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Membayar sendiri",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Pemerintah",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Swasta",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Keringanan (Cost Sharing)",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Kartu Sehat)",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Keterangan tidak mampu)",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinsos",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Lain-lain)",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Membayar sendiri",
+    "variabel": "Jumlah Pasien",
+    "nilai": 143,
+    "nilai_asli": "143",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Pemerintah",
+    "variabel": "Jumlah Pasien",
+    "nilai": 4401,
+    "nilai_asli": "4401",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Swasta",
+    "variabel": "Jumlah Pasien",
+    "nilai": 103,
+    "nilai_asli": "103",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Keringanan (Cost Sharing)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Kartu Sehat)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Keterangan tidak mampu)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinsos",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Lain-lain)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Membayar sendiri",
+    "variabel": "Jumlah Pasien",
+    "nilai": 187,
+    "nilai_asli": "187",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Pemerintah",
+    "variabel": "Jumlah Pasien",
+    "nilai": 2807,
+    "nilai_asli": "2807",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Swasta",
+    "variabel": "Jumlah Pasien",
+    "nilai": 107,
+    "nilai_asli": "107",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Keringanan (Cost Sharing)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Kartu Sehat)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Keterangan tidak mampu)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinsos",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Lain-lain)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Membayar sendiri",
+    "variabel": "Jumlah Pasien",
+    "nilai": 187,
+    "nilai_asli": "187",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Pemerintah",
+    "variabel": "Jumlah Pasien",
+    "nilai": 2807,
+    "nilai_asli": "2807",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Swasta",
+    "variabel": "Jumlah Pasien",
+    "nilai": 107,
+    "nilai_asli": "107",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Keringanan (Cost Sharing)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Kartu Sehat)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Keterangan tidak mampu)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinsos",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Lain-lain)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Membayar sendiri",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Pemerintah",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Swasta",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Keringanan (Cost Sharing)",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Kartu Sehat)",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Keterangan tidak mampu)",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinsos",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Lain-lain)",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Membayar sendiri",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Pemerintah",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Swasta",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Keringanan (Cost Sharing)",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Kartu Sehat)",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Keterangan tidak mampu)",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinsos",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Lain-lain)",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Membayar sendiri",
+    "variabel": "Jumlah Pasien",
+    "nilai": 143,
+    "nilai_asli": "143",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Pemerintah",
+    "variabel": "Jumlah Pasien",
+    "nilai": 4401,
+    "nilai_asli": "4401",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Swasta",
+    "variabel": "Jumlah Pasien",
+    "nilai": 103,
+    "nilai_asli": "103",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Keringanan (Cost Sharing)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Kartu Sehat)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Keterangan tidak mampu)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinsos",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Lain-lain)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Membayar sendiri",
+    "variabel": "Jumlah Pasien",
+    "nilai": 187,
+    "nilai_asli": "187",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Pemerintah",
+    "variabel": "Jumlah Pasien",
+    "nilai": 2807,
+    "nilai_asli": "2807",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Swasta",
+    "variabel": "Jumlah Pasien",
+    "nilai": 107,
+    "nilai_asli": "107",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Keringanan (Cost Sharing)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Kartu Sehat)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Keterangan tidak mampu)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinsos",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Lain-lain)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Membayar sendiri",
+    "variabel": "Jumlah Pasien",
+    "nilai": 187,
+    "nilai_asli": "187",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Pemerintah",
+    "variabel": "Jumlah Pasien",
+    "nilai": 2807,
+    "nilai_asli": "2807",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Swasta",
+    "variabel": "Jumlah Pasien",
+    "nilai": 107,
+    "nilai_asli": "107",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Keringanan (Cost Sharing)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Kartu Sehat)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Keterangan tidak mampu)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinsos",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Lain-lain)",
+    "variabel": "Jumlah Pasien",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Membayar sendiri",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Pemerintah",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Asuransi Swasta",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Keringanan (Cost Sharing)",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Kartu Sehat)",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Keterangan tidak mampu)",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinsos",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gratis (Lain-lain)",
+    "variabel": "Jumlah Pasien",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  }
+]

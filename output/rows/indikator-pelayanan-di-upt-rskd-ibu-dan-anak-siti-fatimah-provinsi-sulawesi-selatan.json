@@ -1,0 +1,338 @@
+[
+  {
+    "kategori": "Bed Occupation Rate (BOR) (%)",
+    "variabel": "Capaian Pelayanan",
+    "nilai": 50.54,
+    "nilai_asli": "50.54",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lenght Of Stay (LOS) (Hari)",
+    "variabel": "Capaian Pelayanan",
+    "nilai": 2.6,
+    "nilai_asli": "2.60",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gross Death Rate (GDR) (%)",
+    "variabel": "Capaian Pelayanan",
+    "nilai": 0,
+    "nilai_asli": "0.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Net Death Rate (NDR) (%)",
+    "variabel": "Capaian Pelayanan",
+    "nilai": 0,
+    "nilai_asli": "0.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Turn Over Interval (TOI) (Hari)",
+    "variabel": "Capaian Pelayanan",
+    "nilai": 2.67,
+    "nilai_asli": "2.67",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Bed Turn Over (BTO) (Kali)",
+    "variabel": "Capaian Pelayanan",
+    "nilai": 5.75,
+    "nilai_asli": "5.75",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Bed Occupation Rate (BOR) (%)",
+    "variabel": "Capaian Pelayanan",
+    "nilai": 50.54,
+    "nilai_asli": "50.54",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lenght Of Stay (LOS) (Hari)",
+    "variabel": "Capaian Pelayanan",
+    "nilai": 2.6,
+    "nilai_asli": "2.60",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gross Death Rate (GDR) (%)",
+    "variabel": "Capaian Pelayanan",
+    "nilai": 0,
+    "nilai_asli": "0.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Net Death Rate (NDR) (%)",
+    "variabel": "Capaian Pelayanan",
+    "nilai": 0,
+    "nilai_asli": "0.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Turn Over Interval (TOI) (Hari)",
+    "variabel": "Capaian Pelayanan",
+    "nilai": 2.67,
+    "nilai_asli": "2.67",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Bed Turn Over (BTO) (Kali)",
+    "variabel": "Capaian Pelayanan",
+    "nilai": 5.75,
+    "nilai_asli": "5.75",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Bed Occupation Rate (BOR) (%)",
+    "variabel": "Capaian Pelayanan",
+    "nilai": 50.54,
+    "nilai_asli": "50.54",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lenght Of Stay (LOS) (Hari)",
+    "variabel": "Capaian Pelayanan",
+    "nilai": 2.6,
+    "nilai_asli": "2.60",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gross Death Rate (GDR) (%)",
+    "variabel": "Capaian Pelayanan",
+    "nilai": 0,
+    "nilai_asli": "0.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Net Death Rate (NDR) (%)",
+    "variabel": "Capaian Pelayanan",
+    "nilai": 0,
+    "nilai_asli": "0.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Turn Over Interval (TOI) (Hari)",
+    "variabel": "Capaian Pelayanan",
+    "nilai": 2.67,
+    "nilai_asli": "2.67",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Bed Turn Over (BTO) (Kali)",
+    "variabel": "Capaian Pelayanan",
+    "nilai": 5.75,
+    "nilai_asli": "5.75",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Bed Occupation Rate (BOR) (%)",
+    "variabel": "Capaian Pelayanan",
+    "nilai": 50.54,
+    "nilai_asli": "50.54",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lenght Of Stay (LOS) (Hari)",
+    "variabel": "Capaian Pelayanan",
+    "nilai": 2.6,
+    "nilai_asli": "2.60",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gross Death Rate (GDR) (%)",
+    "variabel": "Capaian Pelayanan",
+    "nilai": 0,
+    "nilai_asli": "0.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Net Death Rate (NDR) (%)",
+    "variabel": "Capaian Pelayanan",
+    "nilai": 0,
+    "nilai_asli": "0.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Turn Over Interval (TOI) (Hari)",
+    "variabel": "Capaian Pelayanan",
+    "nilai": 2.67,
+    "nilai_asli": "2.67",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Bed Turn Over (BTO) (Kali)",
+    "variabel": "Capaian Pelayanan",
+    "nilai": 5.75,
+    "nilai_asli": "5.75",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Bed Occupation Rate (BOR) (%)",
+    "variabel": "Capaian Pelayanan",
+    "nilai": 50.54,
+    "nilai_asli": "50.54",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lenght Of Stay (LOS) (Hari)",
+    "variabel": "Capaian Pelayanan",
+    "nilai": 2.6,
+    "nilai_asli": "2.60",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gross Death Rate (GDR) (%)",
+    "variabel": "Capaian Pelayanan",
+    "nilai": 0,
+    "nilai_asli": "0.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Net Death Rate (NDR) (%)",
+    "variabel": "Capaian Pelayanan",
+    "nilai": 0,
+    "nilai_asli": "0.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Turn Over Interval (TOI) (Hari)",
+    "variabel": "Capaian Pelayanan",
+    "nilai": 2.67,
+    "nilai_asli": "2.67",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Bed Turn Over (BTO) (Kali)",
+    "variabel": "Capaian Pelayanan",
+    "nilai": 5.75,
+    "nilai_asli": "5.75",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Bed Occupation Rate (BOR) (%)",
+    "variabel": "Capaian Pelayanan",
+    "nilai": 50.54,
+    "nilai_asli": "50.54",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lenght Of Stay (LOS) (Hari)",
+    "variabel": "Capaian Pelayanan",
+    "nilai": 2.6,
+    "nilai_asli": "2.60",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gross Death Rate (GDR) (%)",
+    "variabel": "Capaian Pelayanan",
+    "nilai": 0,
+    "nilai_asli": "0.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Net Death Rate (NDR) (%)",
+    "variabel": "Capaian Pelayanan",
+    "nilai": 0,
+    "nilai_asli": "0.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Turn Over Interval (TOI) (Hari)",
+    "variabel": "Capaian Pelayanan",
+    "nilai": 2.67,
+    "nilai_asli": "2.67",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Bed Turn Over (BTO) (Kali)",
+    "variabel": "Capaian Pelayanan",
+    "nilai": 5.75,
+    "nilai_asli": "5.75",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Bed Occupation Rate (BOR) (%)",
+    "variabel": "Capaian Pelayanan",
+    "nilai": 50.54,
+    "nilai_asli": "50.54",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Lenght Of Stay (LOS) (Hari)",
+    "variabel": "Capaian Pelayanan",
+    "nilai": 2.6,
+    "nilai_asli": "2.60",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gross Death Rate (GDR) (%)",
+    "variabel": "Capaian Pelayanan",
+    "nilai": 0,
+    "nilai_asli": "0.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Net Death Rate (NDR) (%)",
+    "variabel": "Capaian Pelayanan",
+    "nilai": 0,
+    "nilai_asli": "0.00",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Turn Over Interval (TOI) (Hari)",
+    "variabel": "Capaian Pelayanan",
+    "nilai": 2.67,
+    "nilai_asli": "2.67",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Bed Turn Over (BTO) (Kali)",
+    "variabel": "Capaian Pelayanan",
+    "nilai": 5.75,
+    "nilai_asli": "5.75",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  }
+]

@@ -1,0 +1,618 @@
+[
+  {
+    "kategori": "Beras",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 433709,
+    "nilai_asli": "433.709",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Jagung",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 764222,
+    "nilai_asli": "764.222",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Daging Sapi",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 4564,
+    "nilai_asli": "4.564",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Daging Ayam",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 27286,
+    "nilai_asli": "27.286",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Telur Ayam",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 37547,
+    "nilai_asli": "37.547",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Minyak Goreng",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 9213,
+    "nilai_asli": "9.213",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gula Pasir",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 8620,
+    "nilai_asli": "8.620",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Cabe Rawit",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 3636,
+    "nilai_asli": "3.636",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Cabe Merah/Keriting",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 2358,
+    "nilai_asli": "2.358",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Bawang Merah",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 89960,
+    "nilai_asli": "89.960",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Bawang Putih",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": "-164",
+    "nilai_asli": "-164",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Beras",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 433709,
+    "nilai_asli": "433.709",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Jagung",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 764222,
+    "nilai_asli": "764.222",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Daging Sapi",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 4564,
+    "nilai_asli": "4.564",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Daging Ayam",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 27286,
+    "nilai_asli": "27.286",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Telur Ayam",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 37547,
+    "nilai_asli": "37.547",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Minyak Goreng",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 9213,
+    "nilai_asli": "9.213",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gula Pasir",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 8620,
+    "nilai_asli": "8.620",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Cabe Rawit",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 3636,
+    "nilai_asli": "3.636",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Cabe Merah/Keriting",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 2358,
+    "nilai_asli": "2.358",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Bawang Merah",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 89960,
+    "nilai_asli": "89.960",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Bawang Putih",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": "-164",
+    "nilai_asli": "-164",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Beras",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 433709,
+    "nilai_asli": "433.709",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Jagung",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 764222,
+    "nilai_asli": "764.222",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Daging Sapi",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 4564,
+    "nilai_asli": "4.564",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Daging Ayam",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 27286,
+    "nilai_asli": "27.286",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Telur Ayam",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 37547,
+    "nilai_asli": "37.547",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Minyak Goreng",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 9213,
+    "nilai_asli": "9.213",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gula Pasir",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 8620,
+    "nilai_asli": "8.620",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Cabe Rawit",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 3636,
+    "nilai_asli": "3.636",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Cabe Merah/Keriting",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 2358,
+    "nilai_asli": "2.358",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Bawang Merah",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 89960,
+    "nilai_asli": "89.960",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Bawang Putih",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": "-164",
+    "nilai_asli": "-164",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Beras",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 433709,
+    "nilai_asli": "433.709",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Jagung",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 764222,
+    "nilai_asli": "764.222",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Daging Sapi",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 4564,
+    "nilai_asli": "4.564",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Daging Ayam",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 27286,
+    "nilai_asli": "27.286",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Telur Ayam",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 37547,
+    "nilai_asli": "37.547",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Minyak Goreng",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 9213,
+    "nilai_asli": "9.213",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gula Pasir",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 8620,
+    "nilai_asli": "8.620",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Cabe Rawit",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 3636,
+    "nilai_asli": "3.636",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Cabe Merah/Keriting",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 2358,
+    "nilai_asli": "2.358",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Bawang Merah",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 89960,
+    "nilai_asli": "89.960",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Bawang Putih",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": "-164",
+    "nilai_asli": "-164",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Beras",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 433709,
+    "nilai_asli": "433.709",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Jagung",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 764222,
+    "nilai_asli": "764.222",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Daging Sapi",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 4564,
+    "nilai_asli": "4.564",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Daging Ayam",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 27286,
+    "nilai_asli": "27.286",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Telur Ayam",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 37547,
+    "nilai_asli": "37.547",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Minyak Goreng",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 9213,
+    "nilai_asli": "9.213",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gula Pasir",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 8620,
+    "nilai_asli": "8.620",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Cabe Rawit",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 3636,
+    "nilai_asli": "3.636",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Cabe Merah/Keriting",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 2358,
+    "nilai_asli": "2.358",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Bawang Merah",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 89960,
+    "nilai_asli": "89.960",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Bawang Putih",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": "-164",
+    "nilai_asli": "-164",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Beras",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 433709,
+    "nilai_asli": "433.709",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Jagung",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 764222,
+    "nilai_asli": "764.222",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Daging Sapi",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 4564,
+    "nilai_asli": "4.564",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Daging Ayam",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 27286,
+    "nilai_asli": "27.286",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Telur Ayam",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 37547,
+    "nilai_asli": "37.547",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Minyak Goreng",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 9213,
+    "nilai_asli": "9.213",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gula Pasir",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 8620,
+    "nilai_asli": "8.620",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Cabe Rawit",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 3636,
+    "nilai_asli": "3.636",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Cabe Merah/Keriting",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 2358,
+    "nilai_asli": "2.358",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Bawang Merah",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 89960,
+    "nilai_asli": "89.960",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Bawang Putih",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": "-164",
+    "nilai_asli": "-164",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Beras",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 433709,
+    "nilai_asli": "433.709",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Jagung",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 764222,
+    "nilai_asli": "764.222",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Daging Sapi",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 4564,
+    "nilai_asli": "4.564",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Daging Ayam",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 27286,
+    "nilai_asli": "27.286",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Telur Ayam",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 37547,
+    "nilai_asli": "37.547",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Minyak Goreng",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 9213,
+    "nilai_asli": "9.213",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gula Pasir",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 8620,
+    "nilai_asli": "8.620",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Cabe Rawit",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 3636,
+    "nilai_asli": "3.636",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Cabe Merah/Keriting",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 2358,
+    "nilai_asli": "2.358",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Bawang Merah",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": 89960,
+    "nilai_asli": "89.960",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Bawang Putih",
+    "variabel": "Jumlah Ketersediaan Pangan Strategis",
+    "nilai": "-164",
+    "nilai_asli": "-164",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  }
+]

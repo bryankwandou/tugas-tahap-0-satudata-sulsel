@@ -1,0 +1,17 @@
+{
+  "name": "satudata-scraper",
+  "version": "1.0.0",
+  "description": "Pengumpulan data terbuka Portal Satu Data Sulawesi Selatan",
+  "type": "module",
+  "scripts": {
+    "indeks": "node scripts/01-index.js",
+    "detail": "node scripts/02-detail.js",
+    "berkas": "node scripts/03-files.js",
+    "normalisasi": "node scripts/04-normalize.js",
+    "excel": "node scripts/05-excel.js"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "exceljs": "^4.4.0"
+  }
+}

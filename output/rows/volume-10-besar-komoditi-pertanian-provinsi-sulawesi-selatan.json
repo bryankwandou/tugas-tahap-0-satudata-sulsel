@@ -1,0 +1,2477 @@
+[
+  {
+    "kode": null,
+    "variabel": "Rumput Laut",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur ikan terbang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Biji kakao",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Udang segar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cangkang kelapa sawit",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Biji kopi",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan laut segar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cengkeh",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Gurita",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Damar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Getah Pinus",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Rumput Laut",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur ikan terbang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Biji kakao",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Udang segar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cangkang kelapa sawit",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Biji kopi",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan laut segar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cengkeh",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Gurita",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Damar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Getah Pinus",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Rumput Laut",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur ikan terbang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Biji kakao",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Udang segar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cangkang kelapa sawit",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Biji kopi",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan laut segar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cengkeh",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Gurita",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Damar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Getah Pinus",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Rumput Laut",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur ikan terbang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Biji kakao",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Udang segar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cangkang kelapa sawit",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Biji kopi",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan laut segar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cengkeh",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Gurita",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Damar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Getah Pinus",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Rumput Laut",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur ikan terbang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Biji kakao",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Udang segar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cangkang kelapa sawit",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Biji kopi",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan laut segar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cengkeh",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Gurita",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Damar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Getah Pinus",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Rumput Laut",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur ikan terbang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Biji kakao",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Udang segar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cangkang kelapa sawit",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Biji kopi",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan laut segar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cengkeh",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Gurita",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Damar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Getah Pinus",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Rumput Laut",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur ikan terbang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Biji kakao",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Udang segar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cangkang kelapa sawit",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Biji kopi",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan laut segar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cengkeh",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Gurita",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Damar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Getah Pinus",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Rumput Laut",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur ikan terbang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Biji kakao",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Udang segar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cangkang kelapa sawit",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Biji kopi",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan laut segar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cengkeh",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Gurita",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Damar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Getah Pinus",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Rumput Laut",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur ikan terbang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Biji kakao",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Udang segar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cangkang kelapa sawit",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Biji kopi",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan laut segar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cengkeh",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Gurita",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Damar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Getah Pinus",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Rumput Laut",
+    "nilai": 4530.15,
+    "nilai_asli": "4530.15",
+    "satuan": "7061.107",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur ikan terbang",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "satuan": null,
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Biji kakao",
+    "nilai": 999.88,
+    "nilai_asli": "999.88",
+    "satuan": "673.61",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Udang segar",
+    "nilai": 247.7219,
+    "nilai_asli": "247.7219",
+    "satuan": "322.8445",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cangkang kelapa sawit",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": null,
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Biji kopi",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": null,
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan laut segar",
+    "nilai": 65.87206,
+    "nilai_asli": "65.87206",
+    "satuan": "151.2302",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cengkeh",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "satuan": "22",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Gurita",
+    "nilai": 53.96037,
+    "nilai_asli": "53.96037",
+    "satuan": "121.39311",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Damar",
+    "nilai": 121.47,
+    "nilai_asli": "121.47",
+    "satuan": "223.658",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Getah Pinus",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": null,
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Rumput Laut",
+    "nilai": 5001.28,
+    "nilai_asli": "5001.28",
+    "satuan": "7589.42",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur ikan terbang",
+    "nilai": 32.72,
+    "nilai_asli": "32.72",
+    "satuan": "32.50",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Biji kakao",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "900.30",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Udang segar",
+    "nilai": 452.26,
+    "nilai_asli": "452.26",
+    "satuan": "694.89",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cangkang kelapa sawit",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": null,
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Biji kopi",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": null,
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan laut segar",
+    "nilai": 122.58,
+    "nilai_asli": "122.58",
+    "satuan": "374.32",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cengkeh",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": null,
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Gurita",
+    "nilai": 151.03,
+    "nilai_asli": "151.03",
+    "satuan": "180.23",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Damar",
+    "nilai": 172.2,
+    "nilai_asli": "172.20",
+    "satuan": "105.34",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Getah Pinus",
+    "nilai": 205.75,
+    "nilai_asli": "205.75",
+    "satuan": "92.82",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Rumput Laut",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur ikan terbang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Biji kakao",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Udang segar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cangkang kelapa sawit",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Biji kopi",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan laut segar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cengkeh",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Gurita",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Damar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Getah Pinus",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Rumput Laut",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur ikan terbang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Biji kakao",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Udang segar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cangkang kelapa sawit",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Biji kopi",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan laut segar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cengkeh",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Gurita",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Damar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Getah Pinus",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Rumput Laut",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur ikan terbang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Biji kakao",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Udang segar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cangkang kelapa sawit",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Biji kopi",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan laut segar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cengkeh",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Gurita",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Damar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Getah Pinus",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Rumput Laut",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur ikan terbang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Biji kakao",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Udang segar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cangkang kelapa sawit",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Biji kopi",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan laut segar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cengkeh",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Gurita",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Damar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Getah Pinus",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Rumput Laut",
+    "nilai": 4530.15,
+    "nilai_asli": "4530.15",
+    "satuan": "7061.107",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur ikan terbang",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "satuan": null,
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Biji kakao",
+    "nilai": 999.88,
+    "nilai_asli": "999.88",
+    "satuan": "673.61",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Udang segar",
+    "nilai": 247.7219,
+    "nilai_asli": "247.7219",
+    "satuan": "322.8445",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cangkang kelapa sawit",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": null,
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Biji kopi",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": null,
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan laut segar",
+    "nilai": 65.87206,
+    "nilai_asli": "65.87206",
+    "satuan": "151.2302",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cengkeh",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "satuan": "22",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Gurita",
+    "nilai": 53.96037,
+    "nilai_asli": "53.96037",
+    "satuan": "121.39311",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Damar",
+    "nilai": 121.47,
+    "nilai_asli": "121.47",
+    "satuan": "223.658",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Getah Pinus",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": null,
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Rumput Laut",
+    "nilai": 5001.28,
+    "nilai_asli": "5001.28",
+    "satuan": "7589.42",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur ikan terbang",
+    "nilai": 32.72,
+    "nilai_asli": "32.72",
+    "satuan": "32.50",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Biji kakao",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "900.30",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Udang segar",
+    "nilai": 452.26,
+    "nilai_asli": "452.26",
+    "satuan": "694.89",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cangkang kelapa sawit",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": null,
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Biji kopi",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": null,
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan laut segar",
+    "nilai": 122.58,
+    "nilai_asli": "122.58",
+    "satuan": "374.32",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cengkeh",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": null,
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Gurita",
+    "nilai": 151.03,
+    "nilai_asli": "151.03",
+    "satuan": "180.23",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Damar",
+    "nilai": 172.2,
+    "nilai_asli": "172.20",
+    "satuan": "105.34",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Getah Pinus",
+    "nilai": 205.75,
+    "nilai_asli": "205.75",
+    "satuan": "92.82",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Rumput Laut",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur ikan terbang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Biji kakao",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Udang segar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cangkang kelapa sawit",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Biji kopi",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan laut segar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cengkeh",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Gurita",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Damar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Getah Pinus",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Rumput Laut",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur ikan terbang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Biji kakao",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Udang segar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cangkang kelapa sawit",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Biji kopi",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan laut segar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cengkeh",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Gurita",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Damar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Getah Pinus",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Rumput Laut",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur ikan terbang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Biji kakao",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Udang segar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cangkang kelapa sawit",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Biji kopi",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan laut segar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cengkeh",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Gurita",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Damar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Getah Pinus",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Rumput Laut",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur ikan terbang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Biji kakao",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Udang segar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cangkang kelapa sawit",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Biji kopi",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan laut segar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cengkeh",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Gurita",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Damar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Getah Pinus",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Rumput Laut",
+    "nilai": 4530.15,
+    "nilai_asli": "4530.15",
+    "satuan": "7061.107",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur ikan terbang",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "satuan": null,
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Biji kakao",
+    "nilai": 999.88,
+    "nilai_asli": "999.88",
+    "satuan": "673.61",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Udang segar",
+    "nilai": 247.7219,
+    "nilai_asli": "247.7219",
+    "satuan": "322.8445",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cangkang kelapa sawit",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": null,
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Biji kopi",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": null,
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan laut segar",
+    "nilai": 65.87206,
+    "nilai_asli": "65.87206",
+    "satuan": "151.2302",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cengkeh",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "satuan": "22",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Gurita",
+    "nilai": 53.96037,
+    "nilai_asli": "53.96037",
+    "satuan": "121.39311",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Damar",
+    "nilai": 121.47,
+    "nilai_asli": "121.47",
+    "satuan": "223.658",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Getah Pinus",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": null,
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Rumput Laut",
+    "nilai": 5001.28,
+    "nilai_asli": "5001.28",
+    "satuan": "7589.42",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur ikan terbang",
+    "nilai": 32.72,
+    "nilai_asli": "32.72",
+    "satuan": "32.50",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Biji kakao",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "900.30",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Udang segar",
+    "nilai": 452.26,
+    "nilai_asli": "452.26",
+    "satuan": "694.89",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cangkang kelapa sawit",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": null,
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Biji kopi",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": null,
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan laut segar",
+    "nilai": 122.58,
+    "nilai_asli": "122.58",
+    "satuan": "374.32",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cengkeh",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": null,
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Gurita",
+    "nilai": 151.03,
+    "nilai_asli": "151.03",
+    "satuan": "180.23",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Damar",
+    "nilai": 172.2,
+    "nilai_asli": "172.20",
+    "satuan": "105.34",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Getah Pinus",
+    "nilai": 205.75,
+    "nilai_asli": "205.75",
+    "satuan": "92.82",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Rumput Laut",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur ikan terbang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Biji kakao",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Udang segar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cangkang kelapa sawit",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Biji kopi",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan laut segar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cengkeh",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Gurita",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Damar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Getah Pinus",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Rumput Laut",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur ikan terbang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Biji kakao",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Udang segar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cangkang kelapa sawit",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Biji kopi",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan laut segar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cengkeh",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Gurita",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Damar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Getah Pinus",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "TON",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  }
+]

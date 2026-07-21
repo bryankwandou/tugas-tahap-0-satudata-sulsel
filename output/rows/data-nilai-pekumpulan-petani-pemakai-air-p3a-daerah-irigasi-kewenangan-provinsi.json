@@ -1,0 +1,4258 @@
+[
+  {
+    "kategori": "D.I Bettu",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bettu",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bongki-Bongki",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bongki-Bongki",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bontonyeleng",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bontonyeleng",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Aparang Hulu",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Aparang Hulu",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Aparang I",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Aparang I",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kalamisu",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kalamisu",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cambajawaya",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cambajawaya",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Laiya",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Laiya",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Leang Lonrong",
+    "variabel": "Berbadan Hukum",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Leang Lonrong",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Padaelo",
+    "variabel": "Berbadan Hukum",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Padaelo",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lanrae",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lanrae",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bengo",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bengo",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Jaling",
+    "variabel": "Berbadan Hukum",
+    "nilai": 21,
+    "nilai_asli": "21",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Jaling",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lanca",
+    "variabel": "Berbadan Hukum",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lanca",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Salomekko",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Salomekko",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Selli Coppobulu",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Selli Coppobulu",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Unyi",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Unyi",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Waru-Waru",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Waru-Waru",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Latenreng",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Latenreng",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Leworeng",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Leworeng",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Salo Bunne",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Salo Bunne",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cenrana",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cenrana",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Alekarajae",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Alekarajae",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bilokka",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bilokka",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Torere",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Torere",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kalosi",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kalosi",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Taccipi",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Taccipi",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Tallu Ura",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Tallu Ura",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lengkong Pini",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lengkong Pini",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Makawa",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Makawa",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bungadidi",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bungadidi",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kuri-Kuri Kasambi",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kuri-Kuri Kasambi",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Angkona",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Angkona",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Balombong",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Balombong",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bili-Bili",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bili-Bili",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cilellang",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cilellang",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Matajang",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Matajang",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Tubu Ampak",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Tubu Ampak",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bettu",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bettu",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bongki-Bongki",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bongki-Bongki",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bontonyeleng",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bontonyeleng",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Aparang Hulu",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Aparang Hulu",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Aparang I",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Aparang I",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kalamisu",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kalamisu",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cambajawaya",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cambajawaya",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Laiya",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Laiya",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Leang Lonrong",
+    "variabel": "Berbadan Hukum",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Leang Lonrong",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Padaelo",
+    "variabel": "Berbadan Hukum",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Padaelo",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lanrae",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lanrae",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bengo",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bengo",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Jaling",
+    "variabel": "Berbadan Hukum",
+    "nilai": 21,
+    "nilai_asli": "21",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Jaling",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lanca",
+    "variabel": "Berbadan Hukum",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lanca",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Salomekko",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Salomekko",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Selli Coppobulu",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Selli Coppobulu",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Unyi",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Unyi",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Waru-Waru",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Waru-Waru",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Latenreng",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Latenreng",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Leworeng",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Leworeng",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Salo Bunne",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Salo Bunne",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cenrana",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cenrana",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Alekarajae",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Alekarajae",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bilokka",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bilokka",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Torere",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Torere",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kalosi",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kalosi",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Taccipi",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Taccipi",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Tallu Ura",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Tallu Ura",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lengkong Pini",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lengkong Pini",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Makawa",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Makawa",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bungadidi",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bungadidi",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kuri-Kuri Kasambi",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kuri-Kuri Kasambi",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Angkona",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Angkona",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Balombong",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Balombong",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bili-Bili",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bili-Bili",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cilellang",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cilellang",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Matajang",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Matajang",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Tubu Ampak",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Tubu Ampak",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bettu",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bettu",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bongki-Bongki",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bongki-Bongki",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bontonyeleng",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bontonyeleng",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Aparang Hulu",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Aparang Hulu",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Aparang I",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Aparang I",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kalamisu",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kalamisu",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cambajawaya",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cambajawaya",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Laiya",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Laiya",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Leang Lonrong",
+    "variabel": "Berbadan Hukum",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Leang Lonrong",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Padaelo",
+    "variabel": "Berbadan Hukum",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Padaelo",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lanrae",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lanrae",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bengo",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bengo",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Jaling",
+    "variabel": "Berbadan Hukum",
+    "nilai": 21,
+    "nilai_asli": "21",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Jaling",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lanca",
+    "variabel": "Berbadan Hukum",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lanca",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Salomekko",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Salomekko",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Selli Coppobulu",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Selli Coppobulu",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Unyi",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Unyi",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Waru-Waru",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Waru-Waru",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Latenreng",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Latenreng",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Leworeng",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Leworeng",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Salo Bunne",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Salo Bunne",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cenrana",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cenrana",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Alekarajae",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Alekarajae",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bilokka",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bilokka",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Torere",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Torere",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kalosi",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kalosi",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Taccipi",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Taccipi",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Tallu Ura",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Tallu Ura",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lengkong Pini",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lengkong Pini",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Makawa",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Makawa",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bungadidi",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bungadidi",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kuri-Kuri Kasambi",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kuri-Kuri Kasambi",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Angkona",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Angkona",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Balombong",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Balombong",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bili-Bili",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bili-Bili",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cilellang",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cilellang",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Matajang",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Matajang",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Tubu Ampak",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Tubu Ampak",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bettu",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bettu",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bongki-Bongki",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bongki-Bongki",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bontonyeleng",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bontonyeleng",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Aparang Hulu",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Aparang Hulu",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Aparang I",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Aparang I",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kalamisu",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kalamisu",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cambajawaya",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cambajawaya",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Laiya",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Laiya",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Leang Lonrong",
+    "variabel": "Berbadan Hukum",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Leang Lonrong",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Padaelo",
+    "variabel": "Berbadan Hukum",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Padaelo",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lanrae",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lanrae",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bengo",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bengo",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Jaling",
+    "variabel": "Berbadan Hukum",
+    "nilai": 21,
+    "nilai_asli": "21",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Jaling",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lanca",
+    "variabel": "Berbadan Hukum",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lanca",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Salomekko",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Salomekko",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Selli Coppobulu",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Selli Coppobulu",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Unyi",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Unyi",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Waru-Waru",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Waru-Waru",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Latenreng",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Latenreng",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Leworeng",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Leworeng",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Salo Bunne",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Salo Bunne",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cenrana",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cenrana",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Alekarajae",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Alekarajae",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bilokka",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bilokka",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Torere",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Torere",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kalosi",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kalosi",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Taccipi",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Taccipi",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Tallu Ura",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Tallu Ura",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lengkong Pini",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lengkong Pini",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Makawa",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Makawa",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bungadidi",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bungadidi",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kuri-Kuri Kasambi",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kuri-Kuri Kasambi",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Angkona",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Angkona",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Balombong",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Balombong",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bili-Bili",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bili-Bili",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cilellang",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cilellang",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Matajang",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Matajang",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Tubu Ampak",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Tubu Ampak",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bettu",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bettu",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bongki-Bongki",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bongki-Bongki",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bontonyeleng",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bontonyeleng",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Aparang Hulu",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Aparang Hulu",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Aparang I",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Aparang I",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kalamisu",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kalamisu",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cambajawaya",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cambajawaya",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Laiya",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Laiya",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Leang Lonrong",
+    "variabel": "Berbadan Hukum",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Leang Lonrong",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Padaelo",
+    "variabel": "Berbadan Hukum",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Padaelo",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lanrae",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lanrae",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bengo",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bengo",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Jaling",
+    "variabel": "Berbadan Hukum",
+    "nilai": 21,
+    "nilai_asli": "21",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Jaling",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lanca",
+    "variabel": "Berbadan Hukum",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lanca",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Salomekko",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Salomekko",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Selli Coppobulu",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Selli Coppobulu",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Unyi",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Unyi",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Waru-Waru",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Waru-Waru",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Latenreng",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Latenreng",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Leworeng",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Leworeng",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Salo Bunne",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Salo Bunne",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cenrana",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cenrana",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Alekarajae",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Alekarajae",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bilokka",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bilokka",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Torere",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Torere",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kalosi",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kalosi",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Taccipi",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Taccipi",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Tallu Ura",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Tallu Ura",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lengkong Pini",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lengkong Pini",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Makawa",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Makawa",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bungadidi",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bungadidi",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kuri-Kuri Kasambi",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kuri-Kuri Kasambi",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Angkona",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Angkona",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Balombong",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Balombong",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bili-Bili",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bili-Bili",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cilellang",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cilellang",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Matajang",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Matajang",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Tubu Ampak",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Tubu Ampak",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bettu",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bettu",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bongki-Bongki",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bongki-Bongki",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bontonyeleng",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bontonyeleng",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Aparang Hulu",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Aparang Hulu",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Aparang I",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Aparang I",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kalamisu",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kalamisu",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cambajawaya",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cambajawaya",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Laiya",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Laiya",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Leang Lonrong",
+    "variabel": "Berbadan Hukum",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Leang Lonrong",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Padaelo",
+    "variabel": "Berbadan Hukum",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Padaelo",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lanrae",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lanrae",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bengo",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bengo",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Jaling",
+    "variabel": "Berbadan Hukum",
+    "nilai": 21,
+    "nilai_asli": "21",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Jaling",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lanca",
+    "variabel": "Berbadan Hukum",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lanca",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Salomekko",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Salomekko",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Selli Coppobulu",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Selli Coppobulu",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Unyi",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Unyi",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Waru-Waru",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Waru-Waru",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Latenreng",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Latenreng",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Leworeng",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Leworeng",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Salo Bunne",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Salo Bunne",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cenrana",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cenrana",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Alekarajae",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Alekarajae",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bilokka",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bilokka",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Torere",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Torere",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kalosi",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kalosi",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Taccipi",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Taccipi",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Tallu Ura",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Tallu Ura",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lengkong Pini",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lengkong Pini",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Makawa",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Makawa",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bungadidi",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bungadidi",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kuri-Kuri Kasambi",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kuri-Kuri Kasambi",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Angkona",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Angkona",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Balombong",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Balombong",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bili-Bili",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bili-Bili",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cilellang",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cilellang",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Matajang",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Matajang",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Tubu Ampak",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Tubu Ampak",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bettu",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bettu",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bongki-Bongki",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bongki-Bongki",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bontonyeleng",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bontonyeleng",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Aparang Hulu",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Aparang Hulu",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Aparang I",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Aparang I",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kalamisu",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kalamisu",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cambajawaya",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cambajawaya",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Laiya",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Laiya",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Leang Lonrong",
+    "variabel": "Berbadan Hukum",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Leang Lonrong",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Padaelo",
+    "variabel": "Berbadan Hukum",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Padaelo",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lanrae",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lanrae",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bengo",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bengo",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Jaling",
+    "variabel": "Berbadan Hukum",
+    "nilai": 21,
+    "nilai_asli": "21",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Jaling",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lanca",
+    "variabel": "Berbadan Hukum",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lanca",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Salomekko",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Salomekko",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Selli Coppobulu",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Selli Coppobulu",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Unyi",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Unyi",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Waru-Waru",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Waru-Waru",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Latenreng",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Latenreng",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Leworeng",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Leworeng",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Salo Bunne",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Salo Bunne",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cenrana",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cenrana",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Alekarajae",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Alekarajae",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bilokka",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bilokka",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Torere",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Torere",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kalosi",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kalosi",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Taccipi",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Taccipi",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Tallu Ura",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Tallu Ura",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lengkong Pini",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Lengkong Pini",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Makawa",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Makawa",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bungadidi",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bungadidi",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kuri-Kuri Kasambi",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Kuri-Kuri Kasambi",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Angkona",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Angkona",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Balombong",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Balombong",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bili-Bili",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Bili-Bili",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cilellang",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Cilellang",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Matajang",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Matajang",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Tubu Ampak",
+    "variabel": "Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "D.I Tubu Ampak",
+    "variabel": "Belum Berbadan Hukum",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  }
+]

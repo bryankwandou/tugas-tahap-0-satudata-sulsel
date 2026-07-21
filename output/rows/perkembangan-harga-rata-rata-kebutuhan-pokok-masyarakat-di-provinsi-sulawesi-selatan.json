@@ -1,0 +1,8102 @@
+[
+  {
+    "kode": null,
+    "variabel": "Beras Medium",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Beras Premium",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Gula Pasir",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Minyak Goreng Curah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Minyak Goreng Kemasan Premium",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Tepung Terigu",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Paha Belakang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Paha Depan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Tetelan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Has Dalam",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Has Luar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Ayam Broiler",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Ayam Kampung",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur Ayam Broiler",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur Ayam Kampung",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabai Merah Keriting",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabai Merah Biasa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabe Rawit Hijau",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabe Rawit Merah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Bawang Merah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Bawang Putih",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Susu Kental Manis",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Susu Bubuk",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Garam",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Kedelai Impor",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Kedelai Lokal",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Tanah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Hijau",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Mie Instan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Asin Teri",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Gembung",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ketela Pohon",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Bandeng",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Kembung",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Tongkol/Tuna/Cakalang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Jagung Pipilan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Beras Medium",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Beras Premium",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Gula Pasir",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Minyak Goreng Curah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Minyak Goreng Kemasan Premium",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Tepung Terigu",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Paha Belakang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Paha Depan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Tetelan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Has Dalam",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Has Luar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Ayam Broiler",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Ayam Kampung",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur Ayam Broiler",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur Ayam Kampung",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabai Merah Keriting",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabai Merah Biasa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabe Rawit Hijau",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabe Rawit Merah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Bawang Merah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Bawang Putih",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Susu Kental Manis",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Susu Bubuk",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Garam",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Kedelai Impor",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Kedelai Lokal",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Tanah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Hijau",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Mie Instan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Asin Teri",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Gembung",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ketela Pohon",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Bandeng",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Kembung",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Tongkol/Tuna/Cakalang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Jagung Pipilan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Beras Medium",
+    "nilai": 13000,
+    "nilai_asli": "13000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Beras Premium",
+    "nilai": 14000,
+    "nilai_asli": "14000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Gula Pasir",
+    "nilai": 17000,
+    "nilai_asli": "17000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Minyak Goreng Curah",
+    "nilai": 14136,
+    "nilai_asli": "14136",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Minyak Goreng Kemasan Premium",
+    "nilai": 20364,
+    "nilai_asli": "20364",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Tepung Terigu",
+    "nilai": 12000,
+    "nilai_asli": "12000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Paha Belakang",
+    "nilai": 114773,
+    "nilai_asli": "114773",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Paha Depan",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Tetelan",
+    "nilai": 54318,
+    "nilai_asli": "54318",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Has Dalam",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Has Luar",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Ayam Broiler",
+    "nilai": 28909,
+    "nilai_asli": "28909",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Ayam Kampung",
+    "nilai": 60000,
+    "nilai_asli": "60000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur Ayam Broiler",
+    "nilai": 26773,
+    "nilai_asli": "26773",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur Ayam Kampung",
+    "nilai": 54091,
+    "nilai_asli": "54091",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabai Merah Keriting",
+    "nilai": 42045,
+    "nilai_asli": "42045",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabai Merah Biasa",
+    "nilai": 37045,
+    "nilai_asli": "37045",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabe Rawit Hijau",
+    "nilai": 27727,
+    "nilai_asli": "27727",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabe Rawit Merah",
+    "nilai": 53591,
+    "nilai_asli": "53591",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Bawang Merah",
+    "nilai": 37273,
+    "nilai_asli": "37273",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Bawang Putih",
+    "nilai": 35273,
+    "nilai_asli": "35273",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Susu Kental Manis",
+    "nilai": 12000,
+    "nilai_asli": "12000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Susu Bubuk",
+    "nilai": 45000,
+    "nilai_asli": "45000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Garam",
+    "nilai": 10000,
+    "nilai_asli": "10000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Kedelai Impor",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Kedelai Lokal",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Tanah",
+    "nilai": 30000,
+    "nilai_asli": "30000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Hijau",
+    "nilai": 20000,
+    "nilai_asli": "20000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Mie Instan",
+    "nilai": 3200,
+    "nilai_asli": "3200",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Asin Teri",
+    "nilai": 85000,
+    "nilai_asli": "85000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Gembung",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ketela Pohon",
+    "nilai": 5000,
+    "nilai_asli": "5000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Bandeng",
+    "nilai": 35000,
+    "nilai_asli": "35000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Kembung",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Tongkol/Tuna/Cakalang",
+    "nilai": 35000,
+    "nilai_asli": "35000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Jagung Pipilan",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Beras Medium",
+    "nilai": 9981,
+    "nilai_asli": "9981",
+    "satuan": "9925",
+    "tahun": 9925,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Beras Premium",
+    "nilai": 11487,
+    "nilai_asli": "11487",
+    "satuan": "11402",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Gula Pasir",
+    "nilai": 13952,
+    "nilai_asli": "13952",
+    "satuan": "14159",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Minyak Goreng Curah",
+    "nilai": 15376,
+    "nilai_asli": "15376",
+    "satuan": "16159",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Minyak Goreng Kemasan Premium",
+    "nilai": 20960,
+    "nilai_asli": "20960",
+    "satuan": "20476",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Tepung Terigu",
+    "nilai": 11333,
+    "nilai_asli": "11333",
+    "satuan": "11254",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Paha Belakang",
+    "nilai": 105873,
+    "nilai_asli": "105873",
+    "satuan": "106984",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Paha Depan",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": null,
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Tetelan",
+    "nilai": 51825,
+    "nilai_asli": "51825",
+    "satuan": "52619",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Has Dalam",
+    "nilai": 113651,
+    "nilai_asli": "113651",
+    "satuan": "113016",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Has Luar",
+    "nilai": 113651,
+    "nilai_asli": "113651",
+    "satuan": "113016",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Ayam Broiler",
+    "nilai": 27492,
+    "nilai_asli": "27492",
+    "satuan": "27540",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Ayam Kampung",
+    "nilai": 62619,
+    "nilai_asli": "62619",
+    "satuan": "60524",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur Ayam Broiler",
+    "nilai": 26349,
+    "nilai_asli": "26349",
+    "satuan": "26063",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur Ayam Kampung",
+    "nilai": 51270,
+    "nilai_asli": "51270",
+    "satuan": "51762",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabai Merah Keriting",
+    "nilai": 15079,
+    "nilai_asli": "15079",
+    "satuan": "22619",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabai Merah Biasa",
+    "nilai": 13048,
+    "nilai_asli": "13048",
+    "satuan": "20968",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabe Rawit Hijau",
+    "nilai": 21222,
+    "nilai_asli": "21222",
+    "satuan": "23540",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabe Rawit Merah",
+    "nilai": 33873,
+    "nilai_asli": "33873",
+    "satuan": "33889",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Bawang Merah",
+    "nilai": 34556,
+    "nilai_asli": "34556",
+    "satuan": "35540",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Bawang Putih",
+    "nilai": 24333,
+    "nilai_asli": "24333",
+    "satuan": "25508",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Susu Kental Manis",
+    "nilai": 12492,
+    "nilai_asli": "12492",
+    "satuan": "11698",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Susu Bubuk",
+    "nilai": 43143,
+    "nilai_asli": "43143",
+    "satuan": "44619",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Garam",
+    "nilai": 9333,
+    "nilai_asli": "9333",
+    "satuan": "9333",
+    "tahun": 9333,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Kedelai Impor",
+    "nilai": 13667,
+    "nilai_asli": "13667",
+    "satuan": "13667",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Kedelai Lokal",
+    "nilai": 13476,
+    "nilai_asli": "13476",
+    "satuan": "13524",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Tanah",
+    "nilai": 29063,
+    "nilai_asli": "29063",
+    "satuan": "29048",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Hijau",
+    "nilai": 19810,
+    "nilai_asli": "19810",
+    "satuan": "20000",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Mie Instan",
+    "nilai": 3132,
+    "nilai_asli": "3132",
+    "satuan": "3117",
+    "tahun": 3117,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Asin Teri",
+    "nilai": 84032,
+    "nilai_asli": "84032",
+    "satuan": "84667",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Gembung",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": null,
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ketela Pohon",
+    "nilai": 5333,
+    "nilai_asli": "5333",
+    "satuan": "5222",
+    "tahun": 5222,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Bandeng",
+    "nilai": 29048,
+    "nilai_asli": "29048",
+    "satuan": "31810",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Kembung",
+    "nilai": 10000,
+    "nilai_asli": "10000",
+    "satuan": "9524",
+    "tahun": 9524,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Tongkol/Tuna/Cakalang",
+    "nilai": 29000,
+    "nilai_asli": "29000",
+    "satuan": null,
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Jagung Pipilan",
+    "nilai": 6000,
+    "nilai_asli": "6000",
+    "satuan": "6000",
+    "tahun": 6000,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Beras Medium",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Beras Premium",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Gula Pasir",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Minyak Goreng Curah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Minyak Goreng Kemasan Premium",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Tepung Terigu",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Paha Belakang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Paha Depan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Tetelan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Has Dalam",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Has Luar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Ayam Broiler",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Ayam Kampung",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur Ayam Broiler",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur Ayam Kampung",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabai Merah Keriting",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabai Merah Biasa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabe Rawit Hijau",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabe Rawit Merah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Bawang Merah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Bawang Putih",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Susu Kental Manis",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Susu Bubuk",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Garam",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Kedelai Impor",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Kedelai Lokal",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Tanah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Hijau",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Mie Instan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Asin Teri",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Gembung",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ketela Pohon",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Bandeng",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Kembung",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Tongkol/Tuna/Cakalang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Jagung Pipilan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Beras Medium",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Beras Premium",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Gula Pasir",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Minyak Goreng Curah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Minyak Goreng Kemasan Premium",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Tepung Terigu",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Paha Belakang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Paha Depan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Tetelan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Has Dalam",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Has Luar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Ayam Broiler",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Ayam Kampung",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur Ayam Broiler",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur Ayam Kampung",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabai Merah Keriting",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabai Merah Biasa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabe Rawit Hijau",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabe Rawit Merah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Bawang Merah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Bawang Putih",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Susu Kental Manis",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Susu Bubuk",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Garam",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Kedelai Impor",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Kedelai Lokal",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Tanah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Hijau",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Mie Instan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Asin Teri",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Gembung",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ketela Pohon",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Bandeng",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Kembung",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Tongkol/Tuna/Cakalang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Jagung Pipilan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Beras Medium",
+    "nilai": 13000,
+    "nilai_asli": "13000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Beras Premium",
+    "nilai": 14000,
+    "nilai_asli": "14000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Gula Pasir",
+    "nilai": 17000,
+    "nilai_asli": "17000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Minyak Goreng Curah",
+    "nilai": 14136,
+    "nilai_asli": "14136",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Minyak Goreng Kemasan Premium",
+    "nilai": 20364,
+    "nilai_asli": "20364",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Tepung Terigu",
+    "nilai": 12000,
+    "nilai_asli": "12000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Paha Belakang",
+    "nilai": 114773,
+    "nilai_asli": "114773",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Paha Depan",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Tetelan",
+    "nilai": 54318,
+    "nilai_asli": "54318",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Has Dalam",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Has Luar",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Ayam Broiler",
+    "nilai": 28909,
+    "nilai_asli": "28909",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Ayam Kampung",
+    "nilai": 60000,
+    "nilai_asli": "60000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur Ayam Broiler",
+    "nilai": 26773,
+    "nilai_asli": "26773",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur Ayam Kampung",
+    "nilai": 54091,
+    "nilai_asli": "54091",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabai Merah Keriting",
+    "nilai": 42045,
+    "nilai_asli": "42045",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabai Merah Biasa",
+    "nilai": 37045,
+    "nilai_asli": "37045",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabe Rawit Hijau",
+    "nilai": 27727,
+    "nilai_asli": "27727",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabe Rawit Merah",
+    "nilai": 53591,
+    "nilai_asli": "53591",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Bawang Merah",
+    "nilai": 37273,
+    "nilai_asli": "37273",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Bawang Putih",
+    "nilai": 35273,
+    "nilai_asli": "35273",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Susu Kental Manis",
+    "nilai": 12000,
+    "nilai_asli": "12000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Susu Bubuk",
+    "nilai": 45000,
+    "nilai_asli": "45000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Garam",
+    "nilai": 10000,
+    "nilai_asli": "10000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Kedelai Impor",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Kedelai Lokal",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Tanah",
+    "nilai": 30000,
+    "nilai_asli": "30000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Hijau",
+    "nilai": 20000,
+    "nilai_asli": "20000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Mie Instan",
+    "nilai": 3200,
+    "nilai_asli": "3200",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Asin Teri",
+    "nilai": 85000,
+    "nilai_asli": "85000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Gembung",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ketela Pohon",
+    "nilai": 5000,
+    "nilai_asli": "5000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Bandeng",
+    "nilai": 35000,
+    "nilai_asli": "35000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Kembung",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Tongkol/Tuna/Cakalang",
+    "nilai": 35000,
+    "nilai_asli": "35000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Jagung Pipilan",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Beras Medium",
+    "nilai": 9981,
+    "nilai_asli": "9981",
+    "satuan": "9925",
+    "tahun": 9925,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Beras Premium",
+    "nilai": 11487,
+    "nilai_asli": "11487",
+    "satuan": "11402",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Gula Pasir",
+    "nilai": 13952,
+    "nilai_asli": "13952",
+    "satuan": "14159",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Minyak Goreng Curah",
+    "nilai": 15376,
+    "nilai_asli": "15376",
+    "satuan": "16159",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Minyak Goreng Kemasan Premium",
+    "nilai": 20960,
+    "nilai_asli": "20960",
+    "satuan": "20476",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Tepung Terigu",
+    "nilai": 11333,
+    "nilai_asli": "11333",
+    "satuan": "11254",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Paha Belakang",
+    "nilai": 105873,
+    "nilai_asli": "105873",
+    "satuan": "106984",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Paha Depan",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": null,
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Tetelan",
+    "nilai": 51825,
+    "nilai_asli": "51825",
+    "satuan": "52619",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Has Dalam",
+    "nilai": 113651,
+    "nilai_asli": "113651",
+    "satuan": "113016",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Has Luar",
+    "nilai": 113651,
+    "nilai_asli": "113651",
+    "satuan": "113016",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Ayam Broiler",
+    "nilai": 27492,
+    "nilai_asli": "27492",
+    "satuan": "27540",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Ayam Kampung",
+    "nilai": 62619,
+    "nilai_asli": "62619",
+    "satuan": "60524",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur Ayam Broiler",
+    "nilai": 26349,
+    "nilai_asli": "26349",
+    "satuan": "26063",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur Ayam Kampung",
+    "nilai": 51270,
+    "nilai_asli": "51270",
+    "satuan": "51762",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabai Merah Keriting",
+    "nilai": 15079,
+    "nilai_asli": "15079",
+    "satuan": "22619",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabai Merah Biasa",
+    "nilai": 13048,
+    "nilai_asli": "13048",
+    "satuan": "20968",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabe Rawit Hijau",
+    "nilai": 21222,
+    "nilai_asli": "21222",
+    "satuan": "23540",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabe Rawit Merah",
+    "nilai": 33873,
+    "nilai_asli": "33873",
+    "satuan": "33889",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Bawang Merah",
+    "nilai": 34556,
+    "nilai_asli": "34556",
+    "satuan": "35540",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Bawang Putih",
+    "nilai": 24333,
+    "nilai_asli": "24333",
+    "satuan": "25508",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Susu Kental Manis",
+    "nilai": 12492,
+    "nilai_asli": "12492",
+    "satuan": "11698",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Susu Bubuk",
+    "nilai": 43143,
+    "nilai_asli": "43143",
+    "satuan": "44619",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Garam",
+    "nilai": 9333,
+    "nilai_asli": "9333",
+    "satuan": "9333",
+    "tahun": 9333,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Kedelai Impor",
+    "nilai": 13667,
+    "nilai_asli": "13667",
+    "satuan": "13667",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Kedelai Lokal",
+    "nilai": 13476,
+    "nilai_asli": "13476",
+    "satuan": "13524",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Tanah",
+    "nilai": 29063,
+    "nilai_asli": "29063",
+    "satuan": "29048",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Hijau",
+    "nilai": 19810,
+    "nilai_asli": "19810",
+    "satuan": "20000",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Mie Instan",
+    "nilai": 3132,
+    "nilai_asli": "3132",
+    "satuan": "3117",
+    "tahun": 3117,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Asin Teri",
+    "nilai": 84032,
+    "nilai_asli": "84032",
+    "satuan": "84667",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Gembung",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": null,
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ketela Pohon",
+    "nilai": 5333,
+    "nilai_asli": "5333",
+    "satuan": "5222",
+    "tahun": 5222,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Bandeng",
+    "nilai": 29048,
+    "nilai_asli": "29048",
+    "satuan": "31810",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Kembung",
+    "nilai": 10000,
+    "nilai_asli": "10000",
+    "satuan": "9524",
+    "tahun": 9524,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Tongkol/Tuna/Cakalang",
+    "nilai": 29000,
+    "nilai_asli": "29000",
+    "satuan": null,
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Jagung Pipilan",
+    "nilai": 6000,
+    "nilai_asli": "6000",
+    "satuan": "6000",
+    "tahun": 6000,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Beras Medium",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Beras Premium",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Gula Pasir",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Minyak Goreng Curah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Minyak Goreng Kemasan Premium",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Tepung Terigu",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Paha Belakang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Paha Depan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Tetelan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Has Dalam",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Has Luar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Ayam Broiler",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Ayam Kampung",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur Ayam Broiler",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur Ayam Kampung",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabai Merah Keriting",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabai Merah Biasa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabe Rawit Hijau",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabe Rawit Merah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Bawang Merah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Bawang Putih",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Susu Kental Manis",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Susu Bubuk",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Garam",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Kedelai Impor",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Kedelai Lokal",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Tanah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Hijau",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Mie Instan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Asin Teri",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Gembung",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ketela Pohon",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Bandeng",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Kembung",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Tongkol/Tuna/Cakalang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Jagung Pipilan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Beras Medium",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Beras Premium",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Gula Pasir",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Minyak Goreng Curah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Minyak Goreng Kemasan Premium",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Tepung Terigu",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Paha Belakang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Paha Depan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Tetelan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Has Dalam",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Has Luar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Ayam Broiler",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Ayam Kampung",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur Ayam Broiler",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur Ayam Kampung",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabai Merah Keriting",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabai Merah Biasa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabe Rawit Hijau",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabe Rawit Merah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Bawang Merah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Bawang Putih",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Susu Kental Manis",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Susu Bubuk",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Garam",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Kedelai Impor",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Kedelai Lokal",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Tanah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Hijau",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Mie Instan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Asin Teri",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Gembung",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ketela Pohon",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Bandeng",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Kembung",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Tongkol/Tuna/Cakalang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Jagung Pipilan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Beras Medium",
+    "nilai": 13000,
+    "nilai_asli": "13000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Beras Premium",
+    "nilai": 14000,
+    "nilai_asli": "14000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Gula Pasir",
+    "nilai": 17000,
+    "nilai_asli": "17000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Minyak Goreng Curah",
+    "nilai": 14136,
+    "nilai_asli": "14136",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Minyak Goreng Kemasan Premium",
+    "nilai": 20364,
+    "nilai_asli": "20364",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Tepung Terigu",
+    "nilai": 12000,
+    "nilai_asli": "12000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Paha Belakang",
+    "nilai": 114773,
+    "nilai_asli": "114773",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Paha Depan",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Tetelan",
+    "nilai": 54318,
+    "nilai_asli": "54318",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Has Dalam",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Has Luar",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Ayam Broiler",
+    "nilai": 28909,
+    "nilai_asli": "28909",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Ayam Kampung",
+    "nilai": 60000,
+    "nilai_asli": "60000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur Ayam Broiler",
+    "nilai": 26773,
+    "nilai_asli": "26773",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur Ayam Kampung",
+    "nilai": 54091,
+    "nilai_asli": "54091",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabai Merah Keriting",
+    "nilai": 42045,
+    "nilai_asli": "42045",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabai Merah Biasa",
+    "nilai": 37045,
+    "nilai_asli": "37045",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabe Rawit Hijau",
+    "nilai": 27727,
+    "nilai_asli": "27727",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabe Rawit Merah",
+    "nilai": 53591,
+    "nilai_asli": "53591",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Bawang Merah",
+    "nilai": 37273,
+    "nilai_asli": "37273",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Bawang Putih",
+    "nilai": 35273,
+    "nilai_asli": "35273",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Susu Kental Manis",
+    "nilai": 12000,
+    "nilai_asli": "12000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Susu Bubuk",
+    "nilai": 45000,
+    "nilai_asli": "45000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Garam",
+    "nilai": 10000,
+    "nilai_asli": "10000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Kedelai Impor",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Kedelai Lokal",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Tanah",
+    "nilai": 30000,
+    "nilai_asli": "30000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Hijau",
+    "nilai": 20000,
+    "nilai_asli": "20000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Mie Instan",
+    "nilai": 3200,
+    "nilai_asli": "3200",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Asin Teri",
+    "nilai": 85000,
+    "nilai_asli": "85000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Gembung",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ketela Pohon",
+    "nilai": 5000,
+    "nilai_asli": "5000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Bandeng",
+    "nilai": 35000,
+    "nilai_asli": "35000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Kembung",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Tongkol/Tuna/Cakalang",
+    "nilai": 35000,
+    "nilai_asli": "35000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Jagung Pipilan",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Beras Medium",
+    "nilai": 9981,
+    "nilai_asli": "9981",
+    "satuan": "9925",
+    "tahun": 9925,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Beras Premium",
+    "nilai": 11487,
+    "nilai_asli": "11487",
+    "satuan": "11402",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Gula Pasir",
+    "nilai": 13952,
+    "nilai_asli": "13952",
+    "satuan": "14159",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Minyak Goreng Curah",
+    "nilai": 15376,
+    "nilai_asli": "15376",
+    "satuan": "16159",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Minyak Goreng Kemasan Premium",
+    "nilai": 20960,
+    "nilai_asli": "20960",
+    "satuan": "20476",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Tepung Terigu",
+    "nilai": 11333,
+    "nilai_asli": "11333",
+    "satuan": "11254",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Paha Belakang",
+    "nilai": 105873,
+    "nilai_asli": "105873",
+    "satuan": "106984",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Paha Depan",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": null,
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Tetelan",
+    "nilai": 51825,
+    "nilai_asli": "51825",
+    "satuan": "52619",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Has Dalam",
+    "nilai": 113651,
+    "nilai_asli": "113651",
+    "satuan": "113016",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Has Luar",
+    "nilai": 113651,
+    "nilai_asli": "113651",
+    "satuan": "113016",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Ayam Broiler",
+    "nilai": 27492,
+    "nilai_asli": "27492",
+    "satuan": "27540",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Ayam Kampung",
+    "nilai": 62619,
+    "nilai_asli": "62619",
+    "satuan": "60524",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur Ayam Broiler",
+    "nilai": 26349,
+    "nilai_asli": "26349",
+    "satuan": "26063",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur Ayam Kampung",
+    "nilai": 51270,
+    "nilai_asli": "51270",
+    "satuan": "51762",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabai Merah Keriting",
+    "nilai": 15079,
+    "nilai_asli": "15079",
+    "satuan": "22619",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabai Merah Biasa",
+    "nilai": 13048,
+    "nilai_asli": "13048",
+    "satuan": "20968",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabe Rawit Hijau",
+    "nilai": 21222,
+    "nilai_asli": "21222",
+    "satuan": "23540",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabe Rawit Merah",
+    "nilai": 33873,
+    "nilai_asli": "33873",
+    "satuan": "33889",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Bawang Merah",
+    "nilai": 34556,
+    "nilai_asli": "34556",
+    "satuan": "35540",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Bawang Putih",
+    "nilai": 24333,
+    "nilai_asli": "24333",
+    "satuan": "25508",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Susu Kental Manis",
+    "nilai": 12492,
+    "nilai_asli": "12492",
+    "satuan": "11698",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Susu Bubuk",
+    "nilai": 43143,
+    "nilai_asli": "43143",
+    "satuan": "44619",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Garam",
+    "nilai": 9333,
+    "nilai_asli": "9333",
+    "satuan": "9333",
+    "tahun": 9333,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Kedelai Impor",
+    "nilai": 13667,
+    "nilai_asli": "13667",
+    "satuan": "13667",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Kedelai Lokal",
+    "nilai": 13476,
+    "nilai_asli": "13476",
+    "satuan": "13524",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Tanah",
+    "nilai": 29063,
+    "nilai_asli": "29063",
+    "satuan": "29048",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Hijau",
+    "nilai": 19810,
+    "nilai_asli": "19810",
+    "satuan": "20000",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Mie Instan",
+    "nilai": 3132,
+    "nilai_asli": "3132",
+    "satuan": "3117",
+    "tahun": 3117,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Asin Teri",
+    "nilai": 84032,
+    "nilai_asli": "84032",
+    "satuan": "84667",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Gembung",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": null,
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ketela Pohon",
+    "nilai": 5333,
+    "nilai_asli": "5333",
+    "satuan": "5222",
+    "tahun": 5222,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Bandeng",
+    "nilai": 29048,
+    "nilai_asli": "29048",
+    "satuan": "31810",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Kembung",
+    "nilai": 10000,
+    "nilai_asli": "10000",
+    "satuan": "9524",
+    "tahun": 9524,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Tongkol/Tuna/Cakalang",
+    "nilai": 29000,
+    "nilai_asli": "29000",
+    "satuan": null,
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Jagung Pipilan",
+    "nilai": 6000,
+    "nilai_asli": "6000",
+    "satuan": "6000",
+    "tahun": 6000,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Beras Medium",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Beras Premium",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Gula Pasir",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Minyak Goreng Curah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Minyak Goreng Kemasan Premium",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Tepung Terigu",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Paha Belakang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Paha Depan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Tetelan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Has Dalam",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Has Luar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Ayam Broiler",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Ayam Kampung",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur Ayam Broiler",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur Ayam Kampung",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabai Merah Keriting",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabai Merah Biasa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabe Rawit Hijau",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabe Rawit Merah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Bawang Merah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Bawang Putih",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Susu Kental Manis",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Susu Bubuk",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Garam",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Kedelai Impor",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Kedelai Lokal",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Tanah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Hijau",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Mie Instan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Asin Teri",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Gembung",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ketela Pohon",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Bandeng",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Kembung",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Tongkol/Tuna/Cakalang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Jagung Pipilan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Beras Medium",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Beras Premium",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Gula Pasir",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Minyak Goreng Curah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Minyak Goreng Kemasan Premium",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Tepung Terigu",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Paha Belakang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Paha Depan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Tetelan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Has Dalam",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Has Luar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Ayam Broiler",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Ayam Kampung",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur Ayam Broiler",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur Ayam Kampung",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabai Merah Keriting",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabai Merah Biasa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabe Rawit Hijau",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabe Rawit Merah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Bawang Merah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Bawang Putih",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Susu Kental Manis",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Susu Bubuk",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Garam",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Kedelai Impor",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Kedelai Lokal",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Tanah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Hijau",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Mie Instan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Asin Teri",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Gembung",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ketela Pohon",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Bandeng",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Kembung",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Tongkol/Tuna/Cakalang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Jagung Pipilan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Beras Medium",
+    "nilai": 13000,
+    "nilai_asli": "13000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Beras Premium",
+    "nilai": 14000,
+    "nilai_asli": "14000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Gula Pasir",
+    "nilai": 17000,
+    "nilai_asli": "17000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Minyak Goreng Curah",
+    "nilai": 14136,
+    "nilai_asli": "14136",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Minyak Goreng Kemasan Premium",
+    "nilai": 20364,
+    "nilai_asli": "20364",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Tepung Terigu",
+    "nilai": 12000,
+    "nilai_asli": "12000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Paha Belakang",
+    "nilai": 114773,
+    "nilai_asli": "114773",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Paha Depan",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Tetelan",
+    "nilai": 54318,
+    "nilai_asli": "54318",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Has Dalam",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Has Luar",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Ayam Broiler",
+    "nilai": 28909,
+    "nilai_asli": "28909",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Ayam Kampung",
+    "nilai": 60000,
+    "nilai_asli": "60000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur Ayam Broiler",
+    "nilai": 26773,
+    "nilai_asli": "26773",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur Ayam Kampung",
+    "nilai": 54091,
+    "nilai_asli": "54091",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabai Merah Keriting",
+    "nilai": 42045,
+    "nilai_asli": "42045",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabai Merah Biasa",
+    "nilai": 37045,
+    "nilai_asli": "37045",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabe Rawit Hijau",
+    "nilai": 27727,
+    "nilai_asli": "27727",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabe Rawit Merah",
+    "nilai": 53591,
+    "nilai_asli": "53591",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Bawang Merah",
+    "nilai": 37273,
+    "nilai_asli": "37273",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Bawang Putih",
+    "nilai": 35273,
+    "nilai_asli": "35273",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Susu Kental Manis",
+    "nilai": 12000,
+    "nilai_asli": "12000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Susu Bubuk",
+    "nilai": 45000,
+    "nilai_asli": "45000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Garam",
+    "nilai": 10000,
+    "nilai_asli": "10000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Kedelai Impor",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Kedelai Lokal",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Tanah",
+    "nilai": 30000,
+    "nilai_asli": "30000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Hijau",
+    "nilai": 20000,
+    "nilai_asli": "20000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Mie Instan",
+    "nilai": 3200,
+    "nilai_asli": "3200",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Asin Teri",
+    "nilai": 85000,
+    "nilai_asli": "85000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Gembung",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ketela Pohon",
+    "nilai": 5000,
+    "nilai_asli": "5000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Bandeng",
+    "nilai": 35000,
+    "nilai_asli": "35000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Kembung",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Tongkol/Tuna/Cakalang",
+    "nilai": 35000,
+    "nilai_asli": "35000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Jagung Pipilan",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Beras Medium",
+    "nilai": 9981,
+    "nilai_asli": "9981",
+    "satuan": "9925",
+    "tahun": 9925,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Beras Premium",
+    "nilai": 11487,
+    "nilai_asli": "11487",
+    "satuan": "11402",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Gula Pasir",
+    "nilai": 13952,
+    "nilai_asli": "13952",
+    "satuan": "14159",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Minyak Goreng Curah",
+    "nilai": 15376,
+    "nilai_asli": "15376",
+    "satuan": "16159",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Minyak Goreng Kemasan Premium",
+    "nilai": 20960,
+    "nilai_asli": "20960",
+    "satuan": "20476",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Tepung Terigu",
+    "nilai": 11333,
+    "nilai_asli": "11333",
+    "satuan": "11254",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Paha Belakang",
+    "nilai": 105873,
+    "nilai_asli": "105873",
+    "satuan": "106984",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Paha Depan",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": null,
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Tetelan",
+    "nilai": 51825,
+    "nilai_asli": "51825",
+    "satuan": "52619",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Has Dalam",
+    "nilai": 113651,
+    "nilai_asli": "113651",
+    "satuan": "113016",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Has Luar",
+    "nilai": 113651,
+    "nilai_asli": "113651",
+    "satuan": "113016",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Ayam Broiler",
+    "nilai": 27492,
+    "nilai_asli": "27492",
+    "satuan": "27540",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Ayam Kampung",
+    "nilai": 62619,
+    "nilai_asli": "62619",
+    "satuan": "60524",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur Ayam Broiler",
+    "nilai": 26349,
+    "nilai_asli": "26349",
+    "satuan": "26063",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur Ayam Kampung",
+    "nilai": 51270,
+    "nilai_asli": "51270",
+    "satuan": "51762",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabai Merah Keriting",
+    "nilai": 15079,
+    "nilai_asli": "15079",
+    "satuan": "22619",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabai Merah Biasa",
+    "nilai": 13048,
+    "nilai_asli": "13048",
+    "satuan": "20968",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabe Rawit Hijau",
+    "nilai": 21222,
+    "nilai_asli": "21222",
+    "satuan": "23540",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabe Rawit Merah",
+    "nilai": 33873,
+    "nilai_asli": "33873",
+    "satuan": "33889",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Bawang Merah",
+    "nilai": 34556,
+    "nilai_asli": "34556",
+    "satuan": "35540",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Bawang Putih",
+    "nilai": 24333,
+    "nilai_asli": "24333",
+    "satuan": "25508",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Susu Kental Manis",
+    "nilai": 12492,
+    "nilai_asli": "12492",
+    "satuan": "11698",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Susu Bubuk",
+    "nilai": 43143,
+    "nilai_asli": "43143",
+    "satuan": "44619",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Garam",
+    "nilai": 9333,
+    "nilai_asli": "9333",
+    "satuan": "9333",
+    "tahun": 9333,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Kedelai Impor",
+    "nilai": 13667,
+    "nilai_asli": "13667",
+    "satuan": "13667",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Kedelai Lokal",
+    "nilai": 13476,
+    "nilai_asli": "13476",
+    "satuan": "13524",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Tanah",
+    "nilai": 29063,
+    "nilai_asli": "29063",
+    "satuan": "29048",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Hijau",
+    "nilai": 19810,
+    "nilai_asli": "19810",
+    "satuan": "20000",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Mie Instan",
+    "nilai": 3132,
+    "nilai_asli": "3132",
+    "satuan": "3117",
+    "tahun": 3117,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Asin Teri",
+    "nilai": 84032,
+    "nilai_asli": "84032",
+    "satuan": "84667",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Gembung",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": null,
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ketela Pohon",
+    "nilai": 5333,
+    "nilai_asli": "5333",
+    "satuan": "5222",
+    "tahun": 5222,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Bandeng",
+    "nilai": 29048,
+    "nilai_asli": "29048",
+    "satuan": "31810",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Kembung",
+    "nilai": 10000,
+    "nilai_asli": "10000",
+    "satuan": "9524",
+    "tahun": 9524,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Tongkol/Tuna/Cakalang",
+    "nilai": 29000,
+    "nilai_asli": "29000",
+    "satuan": null,
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Jagung Pipilan",
+    "nilai": 6000,
+    "nilai_asli": "6000",
+    "satuan": "6000",
+    "tahun": 6000,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Beras Medium",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Beras Premium",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Gula Pasir",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Minyak Goreng Curah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Minyak Goreng Kemasan Premium",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Tepung Terigu",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Paha Belakang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Paha Depan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Tetelan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Has Dalam",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Has Luar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Ayam Broiler",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Ayam Kampung",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur Ayam Broiler",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur Ayam Kampung",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabai Merah Keriting",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabai Merah Biasa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabe Rawit Hijau",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabe Rawit Merah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Bawang Merah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Bawang Putih",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Susu Kental Manis",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Susu Bubuk",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Garam",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Kedelai Impor",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Kedelai Lokal",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Tanah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Hijau",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Mie Instan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Asin Teri",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Gembung",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ketela Pohon",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Bandeng",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Kembung",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Tongkol/Tuna/Cakalang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Jagung Pipilan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Beras Medium",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Beras Premium",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Gula Pasir",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Minyak Goreng Curah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Minyak Goreng Kemasan Premium",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Tepung Terigu",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Paha Belakang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Paha Depan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Tetelan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Has Dalam",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Has Luar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Ayam Broiler",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Ayam Kampung",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur Ayam Broiler",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur Ayam Kampung",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabai Merah Keriting",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabai Merah Biasa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabe Rawit Hijau",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabe Rawit Merah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Bawang Merah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Bawang Putih",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Susu Kental Manis",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Susu Bubuk",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Garam",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Kedelai Impor",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Kedelai Lokal",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Tanah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Hijau",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Mie Instan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Asin Teri",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Gembung",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ketela Pohon",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Bandeng",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Kembung",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Tongkol/Tuna/Cakalang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Jagung Pipilan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Beras Medium",
+    "nilai": 13000,
+    "nilai_asli": "13000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Beras Premium",
+    "nilai": 14000,
+    "nilai_asli": "14000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Gula Pasir",
+    "nilai": 17000,
+    "nilai_asli": "17000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Minyak Goreng Curah",
+    "nilai": 14136,
+    "nilai_asli": "14136",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Minyak Goreng Kemasan Premium",
+    "nilai": 20364,
+    "nilai_asli": "20364",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Tepung Terigu",
+    "nilai": 12000,
+    "nilai_asli": "12000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Paha Belakang",
+    "nilai": 114773,
+    "nilai_asli": "114773",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Paha Depan",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Tetelan",
+    "nilai": 54318,
+    "nilai_asli": "54318",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Has Dalam",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Has Luar",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Ayam Broiler",
+    "nilai": 28909,
+    "nilai_asli": "28909",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Ayam Kampung",
+    "nilai": 60000,
+    "nilai_asli": "60000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur Ayam Broiler",
+    "nilai": 26773,
+    "nilai_asli": "26773",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur Ayam Kampung",
+    "nilai": 54091,
+    "nilai_asli": "54091",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabai Merah Keriting",
+    "nilai": 42045,
+    "nilai_asli": "42045",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabai Merah Biasa",
+    "nilai": 37045,
+    "nilai_asli": "37045",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabe Rawit Hijau",
+    "nilai": 27727,
+    "nilai_asli": "27727",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabe Rawit Merah",
+    "nilai": 53591,
+    "nilai_asli": "53591",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Bawang Merah",
+    "nilai": 37273,
+    "nilai_asli": "37273",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Bawang Putih",
+    "nilai": 35273,
+    "nilai_asli": "35273",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Susu Kental Manis",
+    "nilai": 12000,
+    "nilai_asli": "12000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Susu Bubuk",
+    "nilai": 45000,
+    "nilai_asli": "45000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Garam",
+    "nilai": 10000,
+    "nilai_asli": "10000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Kedelai Impor",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Kedelai Lokal",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Tanah",
+    "nilai": 30000,
+    "nilai_asli": "30000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Hijau",
+    "nilai": 20000,
+    "nilai_asli": "20000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Mie Instan",
+    "nilai": 3200,
+    "nilai_asli": "3200",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Asin Teri",
+    "nilai": 85000,
+    "nilai_asli": "85000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Gembung",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ketela Pohon",
+    "nilai": 5000,
+    "nilai_asli": "5000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Bandeng",
+    "nilai": 35000,
+    "nilai_asli": "35000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Kembung",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Tongkol/Tuna/Cakalang",
+    "nilai": 35000,
+    "nilai_asli": "35000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Jagung Pipilan",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Beras Medium",
+    "nilai": 9981,
+    "nilai_asli": "9981",
+    "satuan": "9925",
+    "tahun": 9925,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Beras Premium",
+    "nilai": 11487,
+    "nilai_asli": "11487",
+    "satuan": "11402",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Gula Pasir",
+    "nilai": 13952,
+    "nilai_asli": "13952",
+    "satuan": "14159",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Minyak Goreng Curah",
+    "nilai": 15376,
+    "nilai_asli": "15376",
+    "satuan": "16159",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Minyak Goreng Kemasan Premium",
+    "nilai": 20960,
+    "nilai_asli": "20960",
+    "satuan": "20476",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Tepung Terigu",
+    "nilai": 11333,
+    "nilai_asli": "11333",
+    "satuan": "11254",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Paha Belakang",
+    "nilai": 105873,
+    "nilai_asli": "105873",
+    "satuan": "106984",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Paha Depan",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": null,
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Tetelan",
+    "nilai": 51825,
+    "nilai_asli": "51825",
+    "satuan": "52619",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Has Dalam",
+    "nilai": 113651,
+    "nilai_asli": "113651",
+    "satuan": "113016",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Has Luar",
+    "nilai": 113651,
+    "nilai_asli": "113651",
+    "satuan": "113016",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Ayam Broiler",
+    "nilai": 27492,
+    "nilai_asli": "27492",
+    "satuan": "27540",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Ayam Kampung",
+    "nilai": 62619,
+    "nilai_asli": "62619",
+    "satuan": "60524",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur Ayam Broiler",
+    "nilai": 26349,
+    "nilai_asli": "26349",
+    "satuan": "26063",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur Ayam Kampung",
+    "nilai": 51270,
+    "nilai_asli": "51270",
+    "satuan": "51762",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabai Merah Keriting",
+    "nilai": 15079,
+    "nilai_asli": "15079",
+    "satuan": "22619",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabai Merah Biasa",
+    "nilai": 13048,
+    "nilai_asli": "13048",
+    "satuan": "20968",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabe Rawit Hijau",
+    "nilai": 21222,
+    "nilai_asli": "21222",
+    "satuan": "23540",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabe Rawit Merah",
+    "nilai": 33873,
+    "nilai_asli": "33873",
+    "satuan": "33889",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Bawang Merah",
+    "nilai": 34556,
+    "nilai_asli": "34556",
+    "satuan": "35540",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Bawang Putih",
+    "nilai": 24333,
+    "nilai_asli": "24333",
+    "satuan": "25508",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Susu Kental Manis",
+    "nilai": 12492,
+    "nilai_asli": "12492",
+    "satuan": "11698",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Susu Bubuk",
+    "nilai": 43143,
+    "nilai_asli": "43143",
+    "satuan": "44619",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Garam",
+    "nilai": 9333,
+    "nilai_asli": "9333",
+    "satuan": "9333",
+    "tahun": 9333,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Kedelai Impor",
+    "nilai": 13667,
+    "nilai_asli": "13667",
+    "satuan": "13667",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Kedelai Lokal",
+    "nilai": 13476,
+    "nilai_asli": "13476",
+    "satuan": "13524",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Tanah",
+    "nilai": 29063,
+    "nilai_asli": "29063",
+    "satuan": "29048",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Hijau",
+    "nilai": 19810,
+    "nilai_asli": "19810",
+    "satuan": "20000",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Mie Instan",
+    "nilai": 3132,
+    "nilai_asli": "3132",
+    "satuan": "3117",
+    "tahun": 3117,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Asin Teri",
+    "nilai": 84032,
+    "nilai_asli": "84032",
+    "satuan": "84667",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Gembung",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": null,
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ketela Pohon",
+    "nilai": 5333,
+    "nilai_asli": "5333",
+    "satuan": "5222",
+    "tahun": 5222,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Bandeng",
+    "nilai": 29048,
+    "nilai_asli": "29048",
+    "satuan": "31810",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Kembung",
+    "nilai": 10000,
+    "nilai_asli": "10000",
+    "satuan": "9524",
+    "tahun": 9524,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Tongkol/Tuna/Cakalang",
+    "nilai": 29000,
+    "nilai_asli": "29000",
+    "satuan": null,
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Jagung Pipilan",
+    "nilai": 6000,
+    "nilai_asli": "6000",
+    "satuan": "6000",
+    "tahun": 6000,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Beras Medium",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Beras Premium",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Gula Pasir",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Minyak Goreng Curah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Minyak Goreng Kemasan Premium",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Tepung Terigu",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Paha Belakang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Paha Depan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Tetelan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Has Dalam",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Has Luar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Ayam Broiler",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Ayam Kampung",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur Ayam Broiler",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur Ayam Kampung",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabai Merah Keriting",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabai Merah Biasa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabe Rawit Hijau",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabe Rawit Merah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Bawang Merah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Bawang Putih",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Susu Kental Manis",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Susu Bubuk",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Garam",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Kedelai Impor",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Kedelai Lokal",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Tanah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Hijau",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Mie Instan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Asin Teri",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Gembung",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ketela Pohon",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Bandeng",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Kembung",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Tongkol/Tuna/Cakalang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Jagung Pipilan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Beras Medium",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Beras Premium",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Gula Pasir",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Minyak Goreng Curah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Minyak Goreng Kemasan Premium",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Tepung Terigu",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Paha Belakang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Paha Depan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Tetelan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Has Dalam",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Has Luar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Ayam Broiler",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Ayam Kampung",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur Ayam Broiler",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur Ayam Kampung",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabai Merah Keriting",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabai Merah Biasa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabe Rawit Hijau",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabe Rawit Merah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Bawang Merah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Bawang Putih",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Susu Kental Manis",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Susu Bubuk",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Garam",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Kedelai Impor",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Kedelai Lokal",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Tanah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Hijau",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Mie Instan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Asin Teri",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Gembung",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ketela Pohon",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Bandeng",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Kembung",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Tongkol/Tuna/Cakalang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Jagung Pipilan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Beras Medium",
+    "nilai": 13000,
+    "nilai_asli": "13000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Beras Premium",
+    "nilai": 14000,
+    "nilai_asli": "14000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Gula Pasir",
+    "nilai": 17000,
+    "nilai_asli": "17000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Minyak Goreng Curah",
+    "nilai": 14136,
+    "nilai_asli": "14136",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Minyak Goreng Kemasan Premium",
+    "nilai": 20364,
+    "nilai_asli": "20364",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Tepung Terigu",
+    "nilai": 12000,
+    "nilai_asli": "12000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Paha Belakang",
+    "nilai": 114773,
+    "nilai_asli": "114773",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Paha Depan",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Tetelan",
+    "nilai": 54318,
+    "nilai_asli": "54318",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Has Dalam",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Has Luar",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Ayam Broiler",
+    "nilai": 28909,
+    "nilai_asli": "28909",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Ayam Kampung",
+    "nilai": 60000,
+    "nilai_asli": "60000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur Ayam Broiler",
+    "nilai": 26773,
+    "nilai_asli": "26773",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur Ayam Kampung",
+    "nilai": 54091,
+    "nilai_asli": "54091",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabai Merah Keriting",
+    "nilai": 42045,
+    "nilai_asli": "42045",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabai Merah Biasa",
+    "nilai": 37045,
+    "nilai_asli": "37045",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabe Rawit Hijau",
+    "nilai": 27727,
+    "nilai_asli": "27727",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabe Rawit Merah",
+    "nilai": 53591,
+    "nilai_asli": "53591",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Bawang Merah",
+    "nilai": 37273,
+    "nilai_asli": "37273",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Bawang Putih",
+    "nilai": 35273,
+    "nilai_asli": "35273",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Susu Kental Manis",
+    "nilai": 12000,
+    "nilai_asli": "12000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Susu Bubuk",
+    "nilai": 45000,
+    "nilai_asli": "45000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Garam",
+    "nilai": 10000,
+    "nilai_asli": "10000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Kedelai Impor",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Kedelai Lokal",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Tanah",
+    "nilai": 30000,
+    "nilai_asli": "30000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Hijau",
+    "nilai": 20000,
+    "nilai_asli": "20000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Mie Instan",
+    "nilai": 3200,
+    "nilai_asli": "3200",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Asin Teri",
+    "nilai": 85000,
+    "nilai_asli": "85000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Gembung",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ketela Pohon",
+    "nilai": 5000,
+    "nilai_asli": "5000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Bandeng",
+    "nilai": 35000,
+    "nilai_asli": "35000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Kembung",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Tongkol/Tuna/Cakalang",
+    "nilai": 35000,
+    "nilai_asli": "35000",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Jagung Pipilan",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "Rupiah",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Beras Medium",
+    "nilai": 9981,
+    "nilai_asli": "9981",
+    "satuan": "9925",
+    "tahun": 9925,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Beras Premium",
+    "nilai": 11487,
+    "nilai_asli": "11487",
+    "satuan": "11402",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Gula Pasir",
+    "nilai": 13952,
+    "nilai_asli": "13952",
+    "satuan": "14159",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Minyak Goreng Curah",
+    "nilai": 15376,
+    "nilai_asli": "15376",
+    "satuan": "16159",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Minyak Goreng Kemasan Premium",
+    "nilai": 20960,
+    "nilai_asli": "20960",
+    "satuan": "20476",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Tepung Terigu",
+    "nilai": 11333,
+    "nilai_asli": "11333",
+    "satuan": "11254",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Paha Belakang",
+    "nilai": 105873,
+    "nilai_asli": "105873",
+    "satuan": "106984",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Paha Depan",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": null,
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Tetelan",
+    "nilai": 51825,
+    "nilai_asli": "51825",
+    "satuan": "52619",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Has Dalam",
+    "nilai": 113651,
+    "nilai_asli": "113651",
+    "satuan": "113016",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Has Luar",
+    "nilai": 113651,
+    "nilai_asli": "113651",
+    "satuan": "113016",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Ayam Broiler",
+    "nilai": 27492,
+    "nilai_asli": "27492",
+    "satuan": "27540",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Ayam Kampung",
+    "nilai": 62619,
+    "nilai_asli": "62619",
+    "satuan": "60524",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur Ayam Broiler",
+    "nilai": 26349,
+    "nilai_asli": "26349",
+    "satuan": "26063",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur Ayam Kampung",
+    "nilai": 51270,
+    "nilai_asli": "51270",
+    "satuan": "51762",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabai Merah Keriting",
+    "nilai": 15079,
+    "nilai_asli": "15079",
+    "satuan": "22619",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabai Merah Biasa",
+    "nilai": 13048,
+    "nilai_asli": "13048",
+    "satuan": "20968",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabe Rawit Hijau",
+    "nilai": 21222,
+    "nilai_asli": "21222",
+    "satuan": "23540",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabe Rawit Merah",
+    "nilai": 33873,
+    "nilai_asli": "33873",
+    "satuan": "33889",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Bawang Merah",
+    "nilai": 34556,
+    "nilai_asli": "34556",
+    "satuan": "35540",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Bawang Putih",
+    "nilai": 24333,
+    "nilai_asli": "24333",
+    "satuan": "25508",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Susu Kental Manis",
+    "nilai": 12492,
+    "nilai_asli": "12492",
+    "satuan": "11698",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Susu Bubuk",
+    "nilai": 43143,
+    "nilai_asli": "43143",
+    "satuan": "44619",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Garam",
+    "nilai": 9333,
+    "nilai_asli": "9333",
+    "satuan": "9333",
+    "tahun": 9333,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Kedelai Impor",
+    "nilai": 13667,
+    "nilai_asli": "13667",
+    "satuan": "13667",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Kedelai Lokal",
+    "nilai": 13476,
+    "nilai_asli": "13476",
+    "satuan": "13524",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Tanah",
+    "nilai": 29063,
+    "nilai_asli": "29063",
+    "satuan": "29048",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Hijau",
+    "nilai": 19810,
+    "nilai_asli": "19810",
+    "satuan": "20000",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Mie Instan",
+    "nilai": 3132,
+    "nilai_asli": "3132",
+    "satuan": "3117",
+    "tahun": 3117,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Asin Teri",
+    "nilai": 84032,
+    "nilai_asli": "84032",
+    "satuan": "84667",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Gembung",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": null,
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ketela Pohon",
+    "nilai": 5333,
+    "nilai_asli": "5333",
+    "satuan": "5222",
+    "tahun": 5222,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Bandeng",
+    "nilai": 29048,
+    "nilai_asli": "29048",
+    "satuan": "31810",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Kembung",
+    "nilai": 10000,
+    "nilai_asli": "10000",
+    "satuan": "9524",
+    "tahun": 9524,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Tongkol/Tuna/Cakalang",
+    "nilai": 29000,
+    "nilai_asli": "29000",
+    "satuan": null,
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Jagung Pipilan",
+    "nilai": 6000,
+    "nilai_asli": "6000",
+    "satuan": "6000",
+    "tahun": 6000,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Beras Medium",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Beras Premium",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Gula Pasir",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Minyak Goreng Curah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Minyak Goreng Kemasan Premium",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Tepung Terigu",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Paha Belakang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Paha Depan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Tetelan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Has Dalam",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Sapi Has Luar",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Ayam Broiler",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Daging Ayam Kampung",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur Ayam Broiler",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Telur Ayam Kampung",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabai Merah Keriting",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabai Merah Biasa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabe Rawit Hijau",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cabe Rawit Merah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Bawang Merah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Bawang Putih",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Susu Kental Manis",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Susu Bubuk",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Garam",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Kedelai Impor",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Kedelai Lokal",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Tanah",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kacang Hijau",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Mie Instan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Asin Teri",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Gembung",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ketela Pohon",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Bandeng",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Kembung",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Ikan Segar Tongkol/Tuna/Cakalang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Jagung Pipilan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Rupiah",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  }
+]

@@ -1,0 +1,4402 @@
+[
+  {
+    "kategori": "Dapil I",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil I",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil II",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil II",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil III",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil III",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IV",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IV",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil V",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil V",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VI",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VI",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VII",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VII",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VIII",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VIII",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IX",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IX",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil X",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil X",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil XI",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil XI",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil I",
+    "variabel": "Laki-Laki",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil I",
+    "variabel": "Perempuan",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil II",
+    "variabel": "Laki-Laki",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil II",
+    "variabel": "Perempuan",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil III",
+    "variabel": "Laki-Laki",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil III",
+    "variabel": "Perempuan",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IV",
+    "variabel": "Laki-Laki",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IV",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil V",
+    "variabel": "Laki-Laki",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil V",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VI",
+    "variabel": "Laki-Laki",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VI",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VII",
+    "variabel": "Laki-Laki",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VII",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VIII",
+    "variabel": "Laki-Laki",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VIII",
+    "variabel": "Perempuan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IX",
+    "variabel": "Laki-Laki",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IX",
+    "variabel": "Perempuan",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil X",
+    "variabel": "Laki-Laki",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil X",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil XI",
+    "variabel": "Laki-Laki",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil XI",
+    "variabel": "Perempuan",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil I",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil I",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil II",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil II",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil III",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil III",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IV",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IV",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil V",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil V",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VI",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VI",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VII",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VII",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VIII",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VIII",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IX",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IX",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil X",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil X",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil XI",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil XI",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil I",
+    "variabel": "Laki-Laki",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil I",
+    "variabel": "Perempuan",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil II",
+    "variabel": "Laki-Laki",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil II",
+    "variabel": "Perempuan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil III",
+    "variabel": "Laki-Laki",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil III",
+    "variabel": "Perempuan",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IV",
+    "variabel": "Laki-Laki",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IV",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil V",
+    "variabel": "Laki-Laki",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil V",
+    "variabel": "Perempuan",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VI",
+    "variabel": "Laki-Laki",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VI",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VII",
+    "variabel": "Laki-Laki",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VII",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VIII",
+    "variabel": "Laki-Laki",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VIII",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IX",
+    "variabel": "Laki-Laki",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IX",
+    "variabel": "Perempuan",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil X",
+    "variabel": "Laki-Laki",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil X",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil XI",
+    "variabel": "Laki-Laki",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil XI",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil I",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil I",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil II",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil II",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil III",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil III",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IV",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IV",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil V",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil V",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VI",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VI",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VII",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VII",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VIII",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VIII",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IX",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IX",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil X",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil X",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil XI",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil XI",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil I",
+    "variabel": "Laki-Laki",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil I",
+    "variabel": "Perempuan",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil II",
+    "variabel": "Laki-Laki",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil II",
+    "variabel": "Perempuan",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil III",
+    "variabel": "Laki-Laki",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil III",
+    "variabel": "Perempuan",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IV",
+    "variabel": "Laki-Laki",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IV",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil V",
+    "variabel": "Laki-Laki",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil V",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VI",
+    "variabel": "Laki-Laki",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VI",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VII",
+    "variabel": "Laki-Laki",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VII",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VIII",
+    "variabel": "Laki-Laki",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VIII",
+    "variabel": "Perempuan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IX",
+    "variabel": "Laki-Laki",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IX",
+    "variabel": "Perempuan",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil X",
+    "variabel": "Laki-Laki",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil X",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil XI",
+    "variabel": "Laki-Laki",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil XI",
+    "variabel": "Perempuan",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil I",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil I",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil II",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil II",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil III",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil III",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IV",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IV",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil V",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil V",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VI",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VI",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VII",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VII",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VIII",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VIII",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IX",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IX",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil X",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil X",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil XI",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil XI",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil I",
+    "variabel": "Laki-Laki",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil I",
+    "variabel": "Perempuan",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil II",
+    "variabel": "Laki-Laki",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil II",
+    "variabel": "Perempuan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil III",
+    "variabel": "Laki-Laki",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil III",
+    "variabel": "Perempuan",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IV",
+    "variabel": "Laki-Laki",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IV",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil V",
+    "variabel": "Laki-Laki",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil V",
+    "variabel": "Perempuan",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VI",
+    "variabel": "Laki-Laki",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VI",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VII",
+    "variabel": "Laki-Laki",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VII",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VIII",
+    "variabel": "Laki-Laki",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VIII",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IX",
+    "variabel": "Laki-Laki",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IX",
+    "variabel": "Perempuan",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil X",
+    "variabel": "Laki-Laki",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil X",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil XI",
+    "variabel": "Laki-Laki",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil XI",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil I",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil I",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil II",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil II",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil III",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil III",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IV",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IV",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil V",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil V",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VI",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VI",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VII",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VII",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VIII",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VIII",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IX",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IX",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil X",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil X",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil XI",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil XI",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil I",
+    "variabel": "Laki-Laki",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil I",
+    "variabel": "Perempuan",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil II",
+    "variabel": "Laki-Laki",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil II",
+    "variabel": "Perempuan",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil III",
+    "variabel": "Laki-Laki",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil III",
+    "variabel": "Perempuan",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IV",
+    "variabel": "Laki-Laki",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IV",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil V",
+    "variabel": "Laki-Laki",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil V",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VI",
+    "variabel": "Laki-Laki",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VI",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VII",
+    "variabel": "Laki-Laki",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VII",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VIII",
+    "variabel": "Laki-Laki",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VIII",
+    "variabel": "Perempuan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IX",
+    "variabel": "Laki-Laki",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IX",
+    "variabel": "Perempuan",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil X",
+    "variabel": "Laki-Laki",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil X",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil XI",
+    "variabel": "Laki-Laki",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil XI",
+    "variabel": "Perempuan",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil I",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil I",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil II",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil II",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil III",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil III",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IV",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IV",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil V",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil V",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VI",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VI",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VII",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VII",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VIII",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VIII",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IX",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IX",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil X",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil X",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil XI",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil XI",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil I",
+    "variabel": "Laki-Laki",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil I",
+    "variabel": "Perempuan",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil II",
+    "variabel": "Laki-Laki",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil II",
+    "variabel": "Perempuan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil III",
+    "variabel": "Laki-Laki",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil III",
+    "variabel": "Perempuan",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IV",
+    "variabel": "Laki-Laki",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IV",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil V",
+    "variabel": "Laki-Laki",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil V",
+    "variabel": "Perempuan",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VI",
+    "variabel": "Laki-Laki",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VI",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VII",
+    "variabel": "Laki-Laki",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VII",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VIII",
+    "variabel": "Laki-Laki",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VIII",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IX",
+    "variabel": "Laki-Laki",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IX",
+    "variabel": "Perempuan",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil X",
+    "variabel": "Laki-Laki",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil X",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil XI",
+    "variabel": "Laki-Laki",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil XI",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil I",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil I",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil II",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil II",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil III",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil III",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IV",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IV",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil V",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil V",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VI",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VI",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VII",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VII",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VIII",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VIII",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IX",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IX",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil X",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil X",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil XI",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil XI",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil I",
+    "variabel": "Laki-Laki",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil I",
+    "variabel": "Perempuan",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil II",
+    "variabel": "Laki-Laki",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil II",
+    "variabel": "Perempuan",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil III",
+    "variabel": "Laki-Laki",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil III",
+    "variabel": "Perempuan",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IV",
+    "variabel": "Laki-Laki",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IV",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil V",
+    "variabel": "Laki-Laki",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil V",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VI",
+    "variabel": "Laki-Laki",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VI",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VII",
+    "variabel": "Laki-Laki",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VII",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VIII",
+    "variabel": "Laki-Laki",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VIII",
+    "variabel": "Perempuan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IX",
+    "variabel": "Laki-Laki",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IX",
+    "variabel": "Perempuan",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil X",
+    "variabel": "Laki-Laki",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil X",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil XI",
+    "variabel": "Laki-Laki",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil XI",
+    "variabel": "Perempuan",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil I",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil I",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil II",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil II",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil III",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil III",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IV",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IV",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil V",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil V",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VI",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VI",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VII",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VII",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VIII",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VIII",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IX",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IX",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil X",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil X",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil XI",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil XI",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil I",
+    "variabel": "Laki-Laki",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil I",
+    "variabel": "Perempuan",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil II",
+    "variabel": "Laki-Laki",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil II",
+    "variabel": "Perempuan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil III",
+    "variabel": "Laki-Laki",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil III",
+    "variabel": "Perempuan",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IV",
+    "variabel": "Laki-Laki",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IV",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil V",
+    "variabel": "Laki-Laki",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil V",
+    "variabel": "Perempuan",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VI",
+    "variabel": "Laki-Laki",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VI",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VII",
+    "variabel": "Laki-Laki",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VII",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VIII",
+    "variabel": "Laki-Laki",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VIII",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IX",
+    "variabel": "Laki-Laki",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IX",
+    "variabel": "Perempuan",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil X",
+    "variabel": "Laki-Laki",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil X",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil XI",
+    "variabel": "Laki-Laki",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil XI",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil I",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil I",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil II",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil II",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil III",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil III",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IV",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IV",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil V",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil V",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VI",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VI",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VII",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VII",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VIII",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VIII",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IX",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IX",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil X",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil X",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil XI",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil XI",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil I",
+    "variabel": "Laki-Laki",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil I",
+    "variabel": "Perempuan",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil II",
+    "variabel": "Laki-Laki",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil II",
+    "variabel": "Perempuan",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil III",
+    "variabel": "Laki-Laki",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil III",
+    "variabel": "Perempuan",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IV",
+    "variabel": "Laki-Laki",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IV",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil V",
+    "variabel": "Laki-Laki",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil V",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VI",
+    "variabel": "Laki-Laki",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VI",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VII",
+    "variabel": "Laki-Laki",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VII",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VIII",
+    "variabel": "Laki-Laki",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VIII",
+    "variabel": "Perempuan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IX",
+    "variabel": "Laki-Laki",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IX",
+    "variabel": "Perempuan",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil X",
+    "variabel": "Laki-Laki",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil X",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil XI",
+    "variabel": "Laki-Laki",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil XI",
+    "variabel": "Perempuan",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil I",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil I",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil II",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil II",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil III",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil III",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IV",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IV",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil V",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil V",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VI",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VI",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VII",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VII",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VIII",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VIII",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IX",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IX",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil X",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil X",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil XI",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil XI",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil I",
+    "variabel": "Laki-Laki",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil I",
+    "variabel": "Perempuan",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil II",
+    "variabel": "Laki-Laki",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil II",
+    "variabel": "Perempuan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil III",
+    "variabel": "Laki-Laki",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil III",
+    "variabel": "Perempuan",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IV",
+    "variabel": "Laki-Laki",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IV",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil V",
+    "variabel": "Laki-Laki",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil V",
+    "variabel": "Perempuan",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VI",
+    "variabel": "Laki-Laki",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VI",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VII",
+    "variabel": "Laki-Laki",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VII",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VIII",
+    "variabel": "Laki-Laki",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VIII",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IX",
+    "variabel": "Laki-Laki",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IX",
+    "variabel": "Perempuan",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil X",
+    "variabel": "Laki-Laki",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil X",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil XI",
+    "variabel": "Laki-Laki",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil XI",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil I",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil I",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil II",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil II",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil III",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil III",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IV",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IV",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil V",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil V",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VI",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VI",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VII",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VII",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VIII",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VIII",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IX",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IX",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil X",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil X",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil XI",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil XI",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil I",
+    "variabel": "Laki-Laki",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil I",
+    "variabel": "Perempuan",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil II",
+    "variabel": "Laki-Laki",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil II",
+    "variabel": "Perempuan",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil III",
+    "variabel": "Laki-Laki",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil III",
+    "variabel": "Perempuan",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IV",
+    "variabel": "Laki-Laki",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IV",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil V",
+    "variabel": "Laki-Laki",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil V",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VI",
+    "variabel": "Laki-Laki",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VI",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VII",
+    "variabel": "Laki-Laki",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VII",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VIII",
+    "variabel": "Laki-Laki",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VIII",
+    "variabel": "Perempuan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IX",
+    "variabel": "Laki-Laki",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IX",
+    "variabel": "Perempuan",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil X",
+    "variabel": "Laki-Laki",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil X",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil XI",
+    "variabel": "Laki-Laki",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil XI",
+    "variabel": "Perempuan",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil I",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil I",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil II",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil II",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil III",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil III",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IV",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IV",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil V",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil V",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VI",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VI",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VII",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VII",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VIII",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VIII",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IX",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IX",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil X",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil X",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil XI",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil XI",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil I",
+    "variabel": "Laki-Laki",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil I",
+    "variabel": "Perempuan",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil II",
+    "variabel": "Laki-Laki",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil II",
+    "variabel": "Perempuan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil III",
+    "variabel": "Laki-Laki",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil III",
+    "variabel": "Perempuan",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IV",
+    "variabel": "Laki-Laki",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IV",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil V",
+    "variabel": "Laki-Laki",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil V",
+    "variabel": "Perempuan",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VI",
+    "variabel": "Laki-Laki",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VI",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VII",
+    "variabel": "Laki-Laki",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VII",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VIII",
+    "variabel": "Laki-Laki",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VIII",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IX",
+    "variabel": "Laki-Laki",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IX",
+    "variabel": "Perempuan",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil X",
+    "variabel": "Laki-Laki",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil X",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil XI",
+    "variabel": "Laki-Laki",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil XI",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil I",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil I",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil II",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil II",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil III",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil III",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IV",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IV",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil V",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil V",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VI",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VI",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VII",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VII",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VIII",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil VIII",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IX",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil IX",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil X",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil X",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil XI",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dapil XI",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  }
+]

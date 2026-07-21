@@ -1,0 +1,2578 @@
+[
+  {
+    "kategori": "Biro Pemerintahan dan Otonomi Daerah",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro kesejahteraan Rakyat",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Hukum",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Perekonomian dan Administrasi pembangunan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Pengadaan Barang/Rasa",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Organisasi",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Umum",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Administrasi Pimpinan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Sekretariat Dewan Perwakilan Rakyat Daerah",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Inspektorat Provinsi Sulawesi selatan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Pendapatan Daerah",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 19,
+    "nilai_asli": "19",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Kepegawaian Daerah",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Pengembangan Sumber Daya Manusia",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan kesatuan Bangsa dan Politik",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Penghubung Daerah",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Penanggulangan Bencana daerah",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Keuangan dan Aset Daerah",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Perencanaan Pembangunan,Penelitian dan Pembangunan Daerah",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pendidikan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 707,
+    "nilai_asli": "707",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas kesehatan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 80,
+    "nilai_asli": "80",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perumahan,kawasan Permukiman dan pertanahan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Satuan polisi pamong Praja",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas sosial",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 19,
+    "nilai_asli": "19",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas pengelolaan lingkungan hidup",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 27,
+    "nilai_asli": "27",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas perhubungan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Penanaman Modal dan Pelayanan Terpadu satu pintu",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kebudayaan dan Kepariwisataan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kelautan dan Perikanan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Peternakan Dan Kesehatan Hewan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kehutanan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Energi dan sumber daya mineral",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perindustrian",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pekerjaan Umum dan Tata Ruang",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 31,
+    "nilai_asli": "31",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pemberdayaan Perempuan,Perlindungan Anak,Pengendalian Penduduk dan Keluarga Berencana",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perpustakaan dan Kearsipan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kepemudaan dan Olahraga",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas koperasi,Usaha kecil dan menengah",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Tenaga kerja dan Transmigrasi",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perdagangangan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Tanaman Pangan,Hortikultura dan perkebunan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 41,
+    "nilai_asli": "41",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas kependudukan Dan Pencatatan Sipil",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Ketahanan Pangan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Komunikasi,Informatika,Statistik,dan Persandian",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pemberdayaan Masyarakat dan Desa",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rumah sakit umum Daerah Labuang Baji",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rumah sakit Umum Daerah Haji Makassar",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Pemerintahan dan Otonomi Daerah",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro kesejahteraan Rakyat",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Hukum",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Perekonomian dan Administrasi pembangunan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Pengadaan Barang/Rasa",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Organisasi",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Umum",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Administrasi Pimpinan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Sekretariat Dewan Perwakilan Rakyat Daerah",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Inspektorat Provinsi Sulawesi selatan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Pendapatan Daerah",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 19,
+    "nilai_asli": "19",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Kepegawaian Daerah",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Pengembangan Sumber Daya Manusia",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan kesatuan Bangsa dan Politik",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Penghubung Daerah",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Penanggulangan Bencana daerah",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Keuangan dan Aset Daerah",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Perencanaan Pembangunan,Penelitian dan Pembangunan Daerah",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pendidikan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 707,
+    "nilai_asli": "707",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas kesehatan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 80,
+    "nilai_asli": "80",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perumahan,kawasan Permukiman dan pertanahan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Satuan polisi pamong Praja",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas sosial",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 19,
+    "nilai_asli": "19",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas pengelolaan lingkungan hidup",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 27,
+    "nilai_asli": "27",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas perhubungan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Penanaman Modal dan Pelayanan Terpadu satu pintu",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kebudayaan dan Kepariwisataan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kelautan dan Perikanan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Peternakan Dan Kesehatan Hewan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kehutanan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Energi dan sumber daya mineral",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perindustrian",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pekerjaan Umum dan Tata Ruang",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 31,
+    "nilai_asli": "31",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pemberdayaan Perempuan,Perlindungan Anak,Pengendalian Penduduk dan Keluarga Berencana",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perpustakaan dan Kearsipan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kepemudaan dan Olahraga",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas koperasi,Usaha kecil dan menengah",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Tenaga kerja dan Transmigrasi",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perdagangangan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Tanaman Pangan,Hortikultura dan perkebunan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 41,
+    "nilai_asli": "41",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas kependudukan Dan Pencatatan Sipil",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Ketahanan Pangan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Komunikasi,Informatika,Statistik,dan Persandian",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pemberdayaan Masyarakat dan Desa",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rumah sakit umum Daerah Labuang Baji",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rumah sakit Umum Daerah Haji Makassar",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Pemerintahan dan Otonomi Daerah",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro kesejahteraan Rakyat",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Hukum",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Perekonomian dan Administrasi pembangunan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Pengadaan Barang/Rasa",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Organisasi",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Umum",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Administrasi Pimpinan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Sekretariat Dewan Perwakilan Rakyat Daerah",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Inspektorat Provinsi Sulawesi selatan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Pendapatan Daerah",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 19,
+    "nilai_asli": "19",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Kepegawaian Daerah",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Pengembangan Sumber Daya Manusia",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan kesatuan Bangsa dan Politik",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Penghubung Daerah",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Penanggulangan Bencana daerah",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Keuangan dan Aset Daerah",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Perencanaan Pembangunan,Penelitian dan Pembangunan Daerah",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pendidikan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 707,
+    "nilai_asli": "707",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas kesehatan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 80,
+    "nilai_asli": "80",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perumahan,kawasan Permukiman dan pertanahan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Satuan polisi pamong Praja",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas sosial",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 19,
+    "nilai_asli": "19",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas pengelolaan lingkungan hidup",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 27,
+    "nilai_asli": "27",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas perhubungan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Penanaman Modal dan Pelayanan Terpadu satu pintu",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kebudayaan dan Kepariwisataan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kelautan dan Perikanan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Peternakan Dan Kesehatan Hewan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kehutanan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Energi dan sumber daya mineral",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perindustrian",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pekerjaan Umum dan Tata Ruang",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 31,
+    "nilai_asli": "31",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pemberdayaan Perempuan,Perlindungan Anak,Pengendalian Penduduk dan Keluarga Berencana",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perpustakaan dan Kearsipan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kepemudaan dan Olahraga",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas koperasi,Usaha kecil dan menengah",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Tenaga kerja dan Transmigrasi",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perdagangangan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Tanaman Pangan,Hortikultura dan perkebunan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 41,
+    "nilai_asli": "41",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas kependudukan Dan Pencatatan Sipil",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Ketahanan Pangan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Komunikasi,Informatika,Statistik,dan Persandian",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pemberdayaan Masyarakat dan Desa",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rumah sakit umum Daerah Labuang Baji",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rumah sakit Umum Daerah Haji Makassar",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Pemerintahan dan Otonomi Daerah",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro kesejahteraan Rakyat",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Hukum",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Perekonomian dan Administrasi pembangunan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Pengadaan Barang/Rasa",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Organisasi",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Umum",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Administrasi Pimpinan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Sekretariat Dewan Perwakilan Rakyat Daerah",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Inspektorat Provinsi Sulawesi selatan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Pendapatan Daerah",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 19,
+    "nilai_asli": "19",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Kepegawaian Daerah",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Pengembangan Sumber Daya Manusia",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan kesatuan Bangsa dan Politik",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Penghubung Daerah",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Penanggulangan Bencana daerah",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Keuangan dan Aset Daerah",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Perencanaan Pembangunan,Penelitian dan Pembangunan Daerah",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pendidikan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 707,
+    "nilai_asli": "707",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas kesehatan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 80,
+    "nilai_asli": "80",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perumahan,kawasan Permukiman dan pertanahan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Satuan polisi pamong Praja",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas sosial",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 19,
+    "nilai_asli": "19",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas pengelolaan lingkungan hidup",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 27,
+    "nilai_asli": "27",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas perhubungan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Penanaman Modal dan Pelayanan Terpadu satu pintu",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kebudayaan dan Kepariwisataan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kelautan dan Perikanan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Peternakan Dan Kesehatan Hewan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kehutanan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Energi dan sumber daya mineral",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perindustrian",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pekerjaan Umum dan Tata Ruang",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 31,
+    "nilai_asli": "31",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pemberdayaan Perempuan,Perlindungan Anak,Pengendalian Penduduk dan Keluarga Berencana",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perpustakaan dan Kearsipan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kepemudaan dan Olahraga",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas koperasi,Usaha kecil dan menengah",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Tenaga kerja dan Transmigrasi",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perdagangangan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Tanaman Pangan,Hortikultura dan perkebunan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 41,
+    "nilai_asli": "41",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas kependudukan Dan Pencatatan Sipil",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Ketahanan Pangan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Komunikasi,Informatika,Statistik,dan Persandian",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pemberdayaan Masyarakat dan Desa",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rumah sakit umum Daerah Labuang Baji",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rumah sakit Umum Daerah Haji Makassar",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Pemerintahan dan Otonomi Daerah",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro kesejahteraan Rakyat",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Hukum",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Perekonomian dan Administrasi pembangunan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Pengadaan Barang/Rasa",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Organisasi",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Umum",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Administrasi Pimpinan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Sekretariat Dewan Perwakilan Rakyat Daerah",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Inspektorat Provinsi Sulawesi selatan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Pendapatan Daerah",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 19,
+    "nilai_asli": "19",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Kepegawaian Daerah",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Pengembangan Sumber Daya Manusia",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan kesatuan Bangsa dan Politik",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Penghubung Daerah",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Penanggulangan Bencana daerah",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Keuangan dan Aset Daerah",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Perencanaan Pembangunan,Penelitian dan Pembangunan Daerah",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pendidikan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 707,
+    "nilai_asli": "707",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas kesehatan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 80,
+    "nilai_asli": "80",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perumahan,kawasan Permukiman dan pertanahan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Satuan polisi pamong Praja",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas sosial",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 19,
+    "nilai_asli": "19",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas pengelolaan lingkungan hidup",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 27,
+    "nilai_asli": "27",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas perhubungan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Penanaman Modal dan Pelayanan Terpadu satu pintu",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kebudayaan dan Kepariwisataan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kelautan dan Perikanan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Peternakan Dan Kesehatan Hewan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kehutanan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Energi dan sumber daya mineral",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perindustrian",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pekerjaan Umum dan Tata Ruang",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 31,
+    "nilai_asli": "31",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pemberdayaan Perempuan,Perlindungan Anak,Pengendalian Penduduk dan Keluarga Berencana",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perpustakaan dan Kearsipan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kepemudaan dan Olahraga",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas koperasi,Usaha kecil dan menengah",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Tenaga kerja dan Transmigrasi",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perdagangangan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Tanaman Pangan,Hortikultura dan perkebunan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 41,
+    "nilai_asli": "41",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas kependudukan Dan Pencatatan Sipil",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Ketahanan Pangan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Komunikasi,Informatika,Statistik,dan Persandian",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pemberdayaan Masyarakat dan Desa",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rumah sakit umum Daerah Labuang Baji",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rumah sakit Umum Daerah Haji Makassar",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Pemerintahan dan Otonomi Daerah",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro kesejahteraan Rakyat",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Hukum",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Perekonomian dan Administrasi pembangunan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Pengadaan Barang/Rasa",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Organisasi",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Umum",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Administrasi Pimpinan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Sekretariat Dewan Perwakilan Rakyat Daerah",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Inspektorat Provinsi Sulawesi selatan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Pendapatan Daerah",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 19,
+    "nilai_asli": "19",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Kepegawaian Daerah",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Pengembangan Sumber Daya Manusia",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan kesatuan Bangsa dan Politik",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Penghubung Daerah",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Penanggulangan Bencana daerah",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Keuangan dan Aset Daerah",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Perencanaan Pembangunan,Penelitian dan Pembangunan Daerah",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pendidikan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 707,
+    "nilai_asli": "707",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas kesehatan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 80,
+    "nilai_asli": "80",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perumahan,kawasan Permukiman dan pertanahan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Satuan polisi pamong Praja",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas sosial",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 19,
+    "nilai_asli": "19",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas pengelolaan lingkungan hidup",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 27,
+    "nilai_asli": "27",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas perhubungan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Penanaman Modal dan Pelayanan Terpadu satu pintu",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kebudayaan dan Kepariwisataan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kelautan dan Perikanan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Peternakan Dan Kesehatan Hewan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kehutanan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Energi dan sumber daya mineral",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perindustrian",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pekerjaan Umum dan Tata Ruang",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 31,
+    "nilai_asli": "31",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pemberdayaan Perempuan,Perlindungan Anak,Pengendalian Penduduk dan Keluarga Berencana",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perpustakaan dan Kearsipan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kepemudaan dan Olahraga",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas koperasi,Usaha kecil dan menengah",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Tenaga kerja dan Transmigrasi",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perdagangangan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Tanaman Pangan,Hortikultura dan perkebunan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 41,
+    "nilai_asli": "41",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas kependudukan Dan Pencatatan Sipil",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Ketahanan Pangan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Komunikasi,Informatika,Statistik,dan Persandian",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pemberdayaan Masyarakat dan Desa",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rumah sakit umum Daerah Labuang Baji",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rumah sakit Umum Daerah Haji Makassar",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Pemerintahan dan Otonomi Daerah",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro kesejahteraan Rakyat",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Hukum",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Perekonomian dan Administrasi pembangunan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Pengadaan Barang/Rasa",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Organisasi",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Umum",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Administrasi Pimpinan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Sekretariat Dewan Perwakilan Rakyat Daerah",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Inspektorat Provinsi Sulawesi selatan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Pendapatan Daerah",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 19,
+    "nilai_asli": "19",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Kepegawaian Daerah",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Pengembangan Sumber Daya Manusia",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan kesatuan Bangsa dan Politik",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Penghubung Daerah",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Penanggulangan Bencana daerah",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Keuangan dan Aset Daerah",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Perencanaan Pembangunan,Penelitian dan Pembangunan Daerah",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pendidikan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 707,
+    "nilai_asli": "707",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas kesehatan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 80,
+    "nilai_asli": "80",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perumahan,kawasan Permukiman dan pertanahan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Satuan polisi pamong Praja",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas sosial",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 19,
+    "nilai_asli": "19",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas pengelolaan lingkungan hidup",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 27,
+    "nilai_asli": "27",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas perhubungan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Penanaman Modal dan Pelayanan Terpadu satu pintu",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kebudayaan dan Kepariwisataan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kelautan dan Perikanan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Peternakan Dan Kesehatan Hewan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kehutanan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Energi dan sumber daya mineral",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perindustrian",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pekerjaan Umum dan Tata Ruang",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 31,
+    "nilai_asli": "31",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pemberdayaan Perempuan,Perlindungan Anak,Pengendalian Penduduk dan Keluarga Berencana",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perpustakaan dan Kearsipan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kepemudaan dan Olahraga",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas koperasi,Usaha kecil dan menengah",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Tenaga kerja dan Transmigrasi",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perdagangangan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Tanaman Pangan,Hortikultura dan perkebunan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 41,
+    "nilai_asli": "41",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas kependudukan Dan Pencatatan Sipil",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Ketahanan Pangan",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Komunikasi,Informatika,Statistik,dan Persandian",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pemberdayaan Masyarakat dan Desa",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rumah sakit umum Daerah Labuang Baji",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rumah sakit Umum Daerah Haji Makassar",
+    "variabel": "Jumlah PNS Purnabakti",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  }
+]

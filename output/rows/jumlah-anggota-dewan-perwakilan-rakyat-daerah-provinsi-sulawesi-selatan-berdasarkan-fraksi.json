@@ -1,0 +1,3602 @@
+[
+  {
+    "kategori": "Golkar",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Golkar",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "NasDem",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "NasDem",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gerindra",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gerindra",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Demokrat",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Demokrat",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Partai Keadilan Sejahtera",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Partai Keadilan Sejahtera",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PDI Perjuangan",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PDI Perjuangan",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PAN",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PAN",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PPP",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PPP",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PKB",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PKB",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Golkar",
+    "variabel": "Laki-Laki",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Golkar",
+    "variabel": "Perempuan",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "NasDem",
+    "variabel": "Laki-Laki",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "NasDem",
+    "variabel": "Perempuan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gerindra",
+    "variabel": "Laki-Laki",
+    "nilai": 9,
+    "nilai_asli": "9",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gerindra",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Demokrat",
+    "variabel": "Laki-Laki",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Demokrat",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Partai Keadilan Sejahtera",
+    "variabel": "Laki-Laki",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Partai Keadilan Sejahtera",
+    "variabel": "Perempuan",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PDI Perjuangan",
+    "variabel": "Laki-Laki",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PDI Perjuangan",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PAN",
+    "variabel": "Laki-Laki",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PAN",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PPP",
+    "variabel": "Laki-Laki",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PPP",
+    "variabel": "Perempuan",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PKB",
+    "variabel": "Laki-Laki",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PKB",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Golkar",
+    "variabel": "Laki-Laki",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Golkar",
+    "variabel": "Perempuan",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "NasDem",
+    "variabel": "Laki-Laki",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "NasDem",
+    "variabel": "Perempuan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gerindra",
+    "variabel": "Laki-Laki",
+    "nilai": 9,
+    "nilai_asli": "9",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gerindra",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Demokrat",
+    "variabel": "Laki-Laki",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Demokrat",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Partai Keadilan Sejahtera",
+    "variabel": "Laki-Laki",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Partai Keadilan Sejahtera",
+    "variabel": "Perempuan",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PDI Perjuangan",
+    "variabel": "Laki-Laki",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PDI Perjuangan",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PAN",
+    "variabel": "Laki-Laki",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PAN",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PPP",
+    "variabel": "Laki-Laki",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PPP",
+    "variabel": "Perempuan",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PKB",
+    "variabel": "Laki-Laki",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PKB",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Golkar",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Golkar",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "NasDem",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "NasDem",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gerindra",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gerindra",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Demokrat",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Demokrat",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Partai Keadilan Sejahtera",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Partai Keadilan Sejahtera",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PDI Perjuangan",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PDI Perjuangan",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PAN",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PAN",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PPP",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PPP",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PKB",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PKB",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Golkar",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Golkar",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "NasDem",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "NasDem",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gerindra",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gerindra",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Demokrat",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Demokrat",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Partai Keadilan Sejahtera",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Partai Keadilan Sejahtera",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PDI Perjuangan",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PDI Perjuangan",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PAN",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PAN",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PPP",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PPP",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PKB",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PKB",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Golkar",
+    "variabel": "Laki-Laki",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Golkar",
+    "variabel": "Perempuan",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "NasDem",
+    "variabel": "Laki-Laki",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "NasDem",
+    "variabel": "Perempuan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gerindra",
+    "variabel": "Laki-Laki",
+    "nilai": 9,
+    "nilai_asli": "9",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gerindra",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Demokrat",
+    "variabel": "Laki-Laki",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Demokrat",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Partai Keadilan Sejahtera",
+    "variabel": "Laki-Laki",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Partai Keadilan Sejahtera",
+    "variabel": "Perempuan",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PDI Perjuangan",
+    "variabel": "Laki-Laki",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PDI Perjuangan",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PAN",
+    "variabel": "Laki-Laki",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PAN",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PPP",
+    "variabel": "Laki-Laki",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PPP",
+    "variabel": "Perempuan",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PKB",
+    "variabel": "Laki-Laki",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PKB",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Golkar",
+    "variabel": "Laki-Laki",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Golkar",
+    "variabel": "Perempuan",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "NasDem",
+    "variabel": "Laki-Laki",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "NasDem",
+    "variabel": "Perempuan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gerindra",
+    "variabel": "Laki-Laki",
+    "nilai": 9,
+    "nilai_asli": "9",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gerindra",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Demokrat",
+    "variabel": "Laki-Laki",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Demokrat",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Partai Keadilan Sejahtera",
+    "variabel": "Laki-Laki",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Partai Keadilan Sejahtera",
+    "variabel": "Perempuan",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PDI Perjuangan",
+    "variabel": "Laki-Laki",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PDI Perjuangan",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PAN",
+    "variabel": "Laki-Laki",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PAN",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PPP",
+    "variabel": "Laki-Laki",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PPP",
+    "variabel": "Perempuan",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PKB",
+    "variabel": "Laki-Laki",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PKB",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Golkar",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Golkar",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "NasDem",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "NasDem",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gerindra",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gerindra",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Demokrat",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Demokrat",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Partai Keadilan Sejahtera",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Partai Keadilan Sejahtera",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PDI Perjuangan",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PDI Perjuangan",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PAN",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PAN",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PPP",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PPP",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PKB",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PKB",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Golkar",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Golkar",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "NasDem",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "NasDem",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gerindra",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gerindra",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Demokrat",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Demokrat",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Partai Keadilan Sejahtera",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Partai Keadilan Sejahtera",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PDI Perjuangan",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PDI Perjuangan",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PAN",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PAN",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PPP",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PPP",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PKB",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PKB",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Golkar",
+    "variabel": "Laki-Laki",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Golkar",
+    "variabel": "Perempuan",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "NasDem",
+    "variabel": "Laki-Laki",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "NasDem",
+    "variabel": "Perempuan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gerindra",
+    "variabel": "Laki-Laki",
+    "nilai": 9,
+    "nilai_asli": "9",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gerindra",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Demokrat",
+    "variabel": "Laki-Laki",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Demokrat",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Partai Keadilan Sejahtera",
+    "variabel": "Laki-Laki",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Partai Keadilan Sejahtera",
+    "variabel": "Perempuan",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PDI Perjuangan",
+    "variabel": "Laki-Laki",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PDI Perjuangan",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PAN",
+    "variabel": "Laki-Laki",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PAN",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PPP",
+    "variabel": "Laki-Laki",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PPP",
+    "variabel": "Perempuan",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PKB",
+    "variabel": "Laki-Laki",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PKB",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Golkar",
+    "variabel": "Laki-Laki",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Golkar",
+    "variabel": "Perempuan",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "NasDem",
+    "variabel": "Laki-Laki",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "NasDem",
+    "variabel": "Perempuan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gerindra",
+    "variabel": "Laki-Laki",
+    "nilai": 9,
+    "nilai_asli": "9",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gerindra",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Demokrat",
+    "variabel": "Laki-Laki",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Demokrat",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Partai Keadilan Sejahtera",
+    "variabel": "Laki-Laki",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Partai Keadilan Sejahtera",
+    "variabel": "Perempuan",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PDI Perjuangan",
+    "variabel": "Laki-Laki",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PDI Perjuangan",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PAN",
+    "variabel": "Laki-Laki",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PAN",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PPP",
+    "variabel": "Laki-Laki",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PPP",
+    "variabel": "Perempuan",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PKB",
+    "variabel": "Laki-Laki",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PKB",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Golkar",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Golkar",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "NasDem",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "NasDem",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gerindra",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gerindra",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Demokrat",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Demokrat",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Partai Keadilan Sejahtera",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Partai Keadilan Sejahtera",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PDI Perjuangan",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PDI Perjuangan",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PAN",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PAN",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PPP",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PPP",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PKB",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PKB",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Golkar",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Golkar",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "NasDem",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "NasDem",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gerindra",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gerindra",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Demokrat",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Demokrat",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Partai Keadilan Sejahtera",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Partai Keadilan Sejahtera",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PDI Perjuangan",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PDI Perjuangan",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PAN",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PAN",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PPP",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PPP",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PKB",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PKB",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Golkar",
+    "variabel": "Laki-Laki",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Golkar",
+    "variabel": "Perempuan",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "NasDem",
+    "variabel": "Laki-Laki",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "NasDem",
+    "variabel": "Perempuan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gerindra",
+    "variabel": "Laki-Laki",
+    "nilai": 9,
+    "nilai_asli": "9",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gerindra",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Demokrat",
+    "variabel": "Laki-Laki",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Demokrat",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Partai Keadilan Sejahtera",
+    "variabel": "Laki-Laki",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Partai Keadilan Sejahtera",
+    "variabel": "Perempuan",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PDI Perjuangan",
+    "variabel": "Laki-Laki",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PDI Perjuangan",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PAN",
+    "variabel": "Laki-Laki",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PAN",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PPP",
+    "variabel": "Laki-Laki",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PPP",
+    "variabel": "Perempuan",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PKB",
+    "variabel": "Laki-Laki",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PKB",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Golkar",
+    "variabel": "Laki-Laki",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Golkar",
+    "variabel": "Perempuan",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "NasDem",
+    "variabel": "Laki-Laki",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "NasDem",
+    "variabel": "Perempuan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gerindra",
+    "variabel": "Laki-Laki",
+    "nilai": 9,
+    "nilai_asli": "9",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gerindra",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Demokrat",
+    "variabel": "Laki-Laki",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Demokrat",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Partai Keadilan Sejahtera",
+    "variabel": "Laki-Laki",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Partai Keadilan Sejahtera",
+    "variabel": "Perempuan",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PDI Perjuangan",
+    "variabel": "Laki-Laki",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PDI Perjuangan",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PAN",
+    "variabel": "Laki-Laki",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PAN",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PPP",
+    "variabel": "Laki-Laki",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PPP",
+    "variabel": "Perempuan",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PKB",
+    "variabel": "Laki-Laki",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PKB",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Golkar",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Golkar",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "NasDem",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "NasDem",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gerindra",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gerindra",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Demokrat",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Demokrat",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Partai Keadilan Sejahtera",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Partai Keadilan Sejahtera",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PDI Perjuangan",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PDI Perjuangan",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PAN",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PAN",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PPP",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PPP",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PKB",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PKB",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Golkar",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Golkar",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "NasDem",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "NasDem",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gerindra",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gerindra",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Demokrat",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Demokrat",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Partai Keadilan Sejahtera",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Partai Keadilan Sejahtera",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PDI Perjuangan",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PDI Perjuangan",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PAN",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PAN",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PPP",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PPP",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PKB",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PKB",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Golkar",
+    "variabel": "Laki-Laki",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Golkar",
+    "variabel": "Perempuan",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "NasDem",
+    "variabel": "Laki-Laki",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "NasDem",
+    "variabel": "Perempuan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gerindra",
+    "variabel": "Laki-Laki",
+    "nilai": 9,
+    "nilai_asli": "9",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gerindra",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Demokrat",
+    "variabel": "Laki-Laki",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Demokrat",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Partai Keadilan Sejahtera",
+    "variabel": "Laki-Laki",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Partai Keadilan Sejahtera",
+    "variabel": "Perempuan",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PDI Perjuangan",
+    "variabel": "Laki-Laki",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PDI Perjuangan",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PAN",
+    "variabel": "Laki-Laki",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PAN",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PPP",
+    "variabel": "Laki-Laki",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PPP",
+    "variabel": "Perempuan",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PKB",
+    "variabel": "Laki-Laki",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PKB",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Golkar",
+    "variabel": "Laki-Laki",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Golkar",
+    "variabel": "Perempuan",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "NasDem",
+    "variabel": "Laki-Laki",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "NasDem",
+    "variabel": "Perempuan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gerindra",
+    "variabel": "Laki-Laki",
+    "nilai": 9,
+    "nilai_asli": "9",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gerindra",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Demokrat",
+    "variabel": "Laki-Laki",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Demokrat",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Partai Keadilan Sejahtera",
+    "variabel": "Laki-Laki",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Partai Keadilan Sejahtera",
+    "variabel": "Perempuan",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PDI Perjuangan",
+    "variabel": "Laki-Laki",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PDI Perjuangan",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PAN",
+    "variabel": "Laki-Laki",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PAN",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PPP",
+    "variabel": "Laki-Laki",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PPP",
+    "variabel": "Perempuan",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PKB",
+    "variabel": "Laki-Laki",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PKB",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Golkar",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Golkar",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "NasDem",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "NasDem",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gerindra",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gerindra",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Demokrat",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Demokrat",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Partai Keadilan Sejahtera",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Partai Keadilan Sejahtera",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PDI Perjuangan",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PDI Perjuangan",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PAN",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PAN",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PPP",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PPP",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PKB",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PKB",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Golkar",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Golkar",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "NasDem",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "NasDem",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gerindra",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gerindra",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Demokrat",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Demokrat",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Partai Keadilan Sejahtera",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Partai Keadilan Sejahtera",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PDI Perjuangan",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PDI Perjuangan",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PAN",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PAN",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PPP",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PPP",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PKB",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PKB",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Golkar",
+    "variabel": "Laki-Laki",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Golkar",
+    "variabel": "Perempuan",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "NasDem",
+    "variabel": "Laki-Laki",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "NasDem",
+    "variabel": "Perempuan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gerindra",
+    "variabel": "Laki-Laki",
+    "nilai": 9,
+    "nilai_asli": "9",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gerindra",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Demokrat",
+    "variabel": "Laki-Laki",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Demokrat",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Partai Keadilan Sejahtera",
+    "variabel": "Laki-Laki",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Partai Keadilan Sejahtera",
+    "variabel": "Perempuan",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PDI Perjuangan",
+    "variabel": "Laki-Laki",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PDI Perjuangan",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PAN",
+    "variabel": "Laki-Laki",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PAN",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PPP",
+    "variabel": "Laki-Laki",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PPP",
+    "variabel": "Perempuan",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PKB",
+    "variabel": "Laki-Laki",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PKB",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Golkar",
+    "variabel": "Laki-Laki",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Golkar",
+    "variabel": "Perempuan",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "NasDem",
+    "variabel": "Laki-Laki",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "NasDem",
+    "variabel": "Perempuan",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gerindra",
+    "variabel": "Laki-Laki",
+    "nilai": 9,
+    "nilai_asli": "9",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gerindra",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Demokrat",
+    "variabel": "Laki-Laki",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Demokrat",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Partai Keadilan Sejahtera",
+    "variabel": "Laki-Laki",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Partai Keadilan Sejahtera",
+    "variabel": "Perempuan",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PDI Perjuangan",
+    "variabel": "Laki-Laki",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PDI Perjuangan",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PAN",
+    "variabel": "Laki-Laki",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PAN",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PPP",
+    "variabel": "Laki-Laki",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PPP",
+    "variabel": "Perempuan",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PKB",
+    "variabel": "Laki-Laki",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PKB",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Golkar",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Golkar",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "NasDem",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "NasDem",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gerindra",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gerindra",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Demokrat",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Demokrat",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Partai Keadilan Sejahtera",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Partai Keadilan Sejahtera",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PDI Perjuangan",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PDI Perjuangan",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PAN",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PAN",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PPP",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PPP",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PKB",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PKB",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Golkar",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Golkar",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "NasDem",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "NasDem",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gerindra",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gerindra",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Demokrat",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Demokrat",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Partai Keadilan Sejahtera",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Partai Keadilan Sejahtera",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PDI Perjuangan",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PDI Perjuangan",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PAN",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PAN",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PPP",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PPP",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PKB",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "PKB",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  }
+]

@@ -1,0 +1,130 @@
+[
+  {
+    "kode": null,
+    "variabel": "Laki-Laki",
+    "nilai": 24,
+    "nilai_asli": "24",
+    "satuan": "Orang",
+    "tahun": 2018
+  },
+  {
+    "kode": null,
+    "variabel": "Perempuan",
+    "nilai": 33,
+    "nilai_asli": "33",
+    "satuan": "Orang",
+    "tahun": 2018
+  },
+  {
+    "kode": null,
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Orang",
+    "tahun": 2019
+  },
+  {
+    "kode": null,
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Orang",
+    "tahun": 2019
+  },
+  {
+    "kode": null,
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Orang",
+    "tahun": 2020
+  },
+  {
+    "kode": null,
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Orang",
+    "tahun": 2020
+  },
+  {
+    "kode": null,
+    "variabel": "Laki-Laki",
+    "nilai": 96,
+    "nilai_asli": "96",
+    "satuan": 96,
+    "tahun": "Orang"
+  },
+  {
+    "kode": null,
+    "variabel": "Perempuan",
+    "nilai": 123,
+    "nilai_asli": "123",
+    "satuan": 123,
+    "tahun": "Orang"
+  },
+  {
+    "kode": null,
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Orang",
+    "tahun": 2022
+  },
+  {
+    "kode": null,
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Orang",
+    "tahun": 2022
+  },
+  {
+    "kode": null,
+    "variabel": "Laki-Laki",
+    "nilai": 181,
+    "nilai_asli": "181",
+    "satuan": "Orang",
+    "tahun": 2023
+  },
+  {
+    "kode": null,
+    "variabel": "Perempuan",
+    "nilai": 211,
+    "nilai_asli": "211",
+    "satuan": "Orang",
+    "tahun": 2023
+  },
+  {
+    "kode": null,
+    "variabel": "Laki-Laki",
+    "nilai": 185,
+    "nilai_asli": "185",
+    "satuan": "Orang",
+    "tahun": 2024
+  },
+  {
+    "kode": null,
+    "variabel": "Perempuan",
+    "nilai": 215,
+    "nilai_asli": "215",
+    "satuan": "Orang",
+    "tahun": 2024
+  },
+  {
+    "kode": null,
+    "variabel": "Laki-Laki",
+    "nilai": 124,
+    "nilai_asli": "124",
+    "satuan": "Orang",
+    "tahun": 2025
+  },
+  {
+    "kode": null,
+    "variabel": "Perempuan",
+    "nilai": 182,
+    "nilai_asli": "182",
+    "satuan": "Orang",
+    "tahun": 2025
+  }
+]

@@ -1,0 +1,770 @@
+[
+  {
+    "kode": null,
+    "variabel": "Januari",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "KG",
+    "tahun": 2018
+  },
+  {
+    "kode": null,
+    "variabel": "Februari",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "KG",
+    "tahun": 2018
+  },
+  {
+    "kode": null,
+    "variabel": "Maret",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "KG",
+    "tahun": 2018
+  },
+  {
+    "kode": null,
+    "variabel": "April",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "KG",
+    "tahun": 2018
+  },
+  {
+    "kode": null,
+    "variabel": "Mei",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "KG",
+    "tahun": 2018
+  },
+  {
+    "kode": null,
+    "variabel": "Juni",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "KG",
+    "tahun": 2018
+  },
+  {
+    "kode": null,
+    "variabel": "Juli",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "KG",
+    "tahun": 2018
+  },
+  {
+    "kode": null,
+    "variabel": "Agustus",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "KG",
+    "tahun": 2018
+  },
+  {
+    "kode": null,
+    "variabel": "September",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "KG",
+    "tahun": 2018
+  },
+  {
+    "kode": null,
+    "variabel": "Oktober",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "KG",
+    "tahun": 2018
+  },
+  {
+    "kode": null,
+    "variabel": "November",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "KG",
+    "tahun": 2018
+  },
+  {
+    "kode": null,
+    "variabel": "Desember",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "KG",
+    "tahun": 2018
+  },
+  {
+    "kode": null,
+    "variabel": "Januari",
+    "nilai": 5730,
+    "nilai_asli": "5730",
+    "satuan": "KG",
+    "tahun": 2019
+  },
+  {
+    "kode": null,
+    "variabel": "Februari",
+    "nilai": 4377,
+    "nilai_asli": "4377",
+    "satuan": "KG",
+    "tahun": 2019
+  },
+  {
+    "kode": null,
+    "variabel": "Maret",
+    "nilai": 4777,
+    "nilai_asli": "4777",
+    "satuan": "KG",
+    "tahun": 2019
+  },
+  {
+    "kode": null,
+    "variabel": "April",
+    "nilai": 4608,
+    "nilai_asli": "4608",
+    "satuan": "KG",
+    "tahun": 2019
+  },
+  {
+    "kode": null,
+    "variabel": "Mei",
+    "nilai": 4998,
+    "nilai_asli": "4998",
+    "satuan": "KG",
+    "tahun": 2019
+  },
+  {
+    "kode": null,
+    "variabel": "Juni",
+    "nilai": 3104,
+    "nilai_asli": "3104",
+    "satuan": "KG",
+    "tahun": 2019
+  },
+  {
+    "kode": null,
+    "variabel": "Juli",
+    "nilai": 4442,
+    "nilai_asli": "4442",
+    "satuan": "KG",
+    "tahun": 2019
+  },
+  {
+    "kode": null,
+    "variabel": "Agustus",
+    "nilai": 3885,
+    "nilai_asli": "3885",
+    "satuan": "KG",
+    "tahun": 2019
+  },
+  {
+    "kode": null,
+    "variabel": "September",
+    "nilai": 3775,
+    "nilai_asli": "3775",
+    "satuan": "KG",
+    "tahun": 2019
+  },
+  {
+    "kode": null,
+    "variabel": "Oktober",
+    "nilai": 3946,
+    "nilai_asli": "3946",
+    "satuan": "KG",
+    "tahun": 2019
+  },
+  {
+    "kode": null,
+    "variabel": "November",
+    "nilai": 4041,
+    "nilai_asli": "4041",
+    "satuan": "KG",
+    "tahun": 2019
+  },
+  {
+    "kode": null,
+    "variabel": "Desember",
+    "nilai": 4357,
+    "nilai_asli": "4357",
+    "satuan": "KG",
+    "tahun": 2019
+  },
+  {
+    "kode": null,
+    "variabel": "Januari",
+    "nilai": 4235,
+    "nilai_asli": "4235",
+    "satuan": "KG",
+    "tahun": 2020
+  },
+  {
+    "kode": null,
+    "variabel": "Februari",
+    "nilai": 3776,
+    "nilai_asli": "3776",
+    "satuan": "KG",
+    "tahun": 2020
+  },
+  {
+    "kode": null,
+    "variabel": "Maret",
+    "nilai": 3734,
+    "nilai_asli": "3734",
+    "satuan": "KG",
+    "tahun": 2020
+  },
+  {
+    "kode": null,
+    "variabel": "April",
+    "nilai": 4141,
+    "nilai_asli": "4141",
+    "satuan": "KG",
+    "tahun": 2020
+  },
+  {
+    "kode": null,
+    "variabel": "Mei",
+    "nilai": 3368,
+    "nilai_asli": "3368",
+    "satuan": "KG",
+    "tahun": 2020
+  },
+  {
+    "kode": null,
+    "variabel": "Juni",
+    "nilai": 5012,
+    "nilai_asli": "5012",
+    "satuan": "KG",
+    "tahun": 2020
+  },
+  {
+    "kode": null,
+    "variabel": "Juli",
+    "nilai": 6112,
+    "nilai_asli": "6112",
+    "satuan": "KG",
+    "tahun": 2020
+  },
+  {
+    "kode": null,
+    "variabel": "Agustus",
+    "nilai": 6124,
+    "nilai_asli": "6124",
+    "satuan": "KG",
+    "tahun": 2020
+  },
+  {
+    "kode": null,
+    "variabel": "September",
+    "nilai": 6674,
+    "nilai_asli": "6674",
+    "satuan": "KG",
+    "tahun": 2020
+  },
+  {
+    "kode": null,
+    "variabel": "Oktober",
+    "nilai": 7287,
+    "nilai_asli": "7287",
+    "satuan": "KG",
+    "tahun": 2020
+  },
+  {
+    "kode": null,
+    "variabel": "November",
+    "nilai": 7154,
+    "nilai_asli": "7154",
+    "satuan": "KG",
+    "tahun": 2020
+  },
+  {
+    "kode": null,
+    "variabel": "Desember",
+    "nilai": 7944,
+    "nilai_asli": "7944",
+    "satuan": "KG",
+    "tahun": 2020
+  },
+  {
+    "kode": null,
+    "variabel": "Januari",
+    "nilai": 6900,
+    "nilai_asli": "6900",
+    "satuan": "KG",
+    "tahun": 2021
+  },
+  {
+    "kode": null,
+    "variabel": "Februari",
+    "nilai": 5908,
+    "nilai_asli": "5908",
+    "satuan": "KG",
+    "tahun": 2021
+  },
+  {
+    "kode": null,
+    "variabel": "Maret",
+    "nilai": 6485,
+    "nilai_asli": "6485",
+    "satuan": "KG",
+    "tahun": 2021
+  },
+  {
+    "kode": null,
+    "variabel": "April",
+    "nilai": 6579,
+    "nilai_asli": "6579",
+    "satuan": "KG",
+    "tahun": 2021
+  },
+  {
+    "kode": null,
+    "variabel": "Mei",
+    "nilai": 5143,
+    "nilai_asli": "5143",
+    "satuan": "KG",
+    "tahun": 2021
+  },
+  {
+    "kode": null,
+    "variabel": "Juni",
+    "nilai": 5548,
+    "nilai_asli": "5548",
+    "satuan": "KG",
+    "tahun": 2021
+  },
+  {
+    "kode": null,
+    "variabel": "Juli",
+    "nilai": 5728,
+    "nilai_asli": "5728",
+    "satuan": "KG",
+    "tahun": 2021
+  },
+  {
+    "kode": null,
+    "variabel": "Agustus",
+    "nilai": 5941,
+    "nilai_asli": "5941",
+    "satuan": "KG",
+    "tahun": 2021
+  },
+  {
+    "kode": null,
+    "variabel": "September",
+    "nilai": 6750,
+    "nilai_asli": "6750",
+    "satuan": "KG",
+    "tahun": 2021
+  },
+  {
+    "kode": null,
+    "variabel": "Oktober",
+    "nilai": 7363,
+    "nilai_asli": "7363",
+    "satuan": "KG",
+    "tahun": 2021
+  },
+  {
+    "kode": null,
+    "variabel": "November",
+    "nilai": 7273,
+    "nilai_asli": "7273",
+    "satuan": "KG",
+    "tahun": 2021
+  },
+  {
+    "kode": null,
+    "variabel": "Desember",
+    "nilai": 7946,
+    "nilai_asli": "7946",
+    "satuan": "KG",
+    "tahun": 2021
+  },
+  {
+    "kode": null,
+    "variabel": "Januari",
+    "nilai": 7143,
+    "nilai_asli": "7143",
+    "satuan": "KG",
+    "tahun": 2022
+  },
+  {
+    "kode": null,
+    "variabel": "Februari",
+    "nilai": 5941,
+    "nilai_asli": "5941",
+    "satuan": "KG",
+    "tahun": 2022
+  },
+  {
+    "kode": null,
+    "variabel": "Maret",
+    "nilai": 6646,
+    "nilai_asli": "6646",
+    "satuan": "KG",
+    "tahun": 2022
+  },
+  {
+    "kode": null,
+    "variabel": "April",
+    "nilai": 7526,
+    "nilai_asli": "7526",
+    "satuan": "KG",
+    "tahun": 2022
+  },
+  {
+    "kode": null,
+    "variabel": "Mei",
+    "nilai": 5692,
+    "nilai_asli": "5692",
+    "satuan": "KG",
+    "tahun": 2022
+  },
+  {
+    "kode": null,
+    "variabel": "Juni",
+    "nilai": 6923,
+    "nilai_asli": "6923",
+    "satuan": "KG",
+    "tahun": 2022
+  },
+  {
+    "kode": null,
+    "variabel": "Juli",
+    "nilai": 6949,
+    "nilai_asli": "6949",
+    "satuan": "KG",
+    "tahun": 2022
+  },
+  {
+    "kode": null,
+    "variabel": "Agustus",
+    "nilai": 6858,
+    "nilai_asli": "6858",
+    "satuan": "KG",
+    "tahun": 2022
+  },
+  {
+    "kode": null,
+    "variabel": "September",
+    "nilai": 6801,
+    "nilai_asli": "6801",
+    "satuan": "KG",
+    "tahun": 2022
+  },
+  {
+    "kode": null,
+    "variabel": "Oktober",
+    "nilai": 7029,
+    "nilai_asli": "7029",
+    "satuan": "KG",
+    "tahun": 2022
+  },
+  {
+    "kode": null,
+    "variabel": "November",
+    "nilai": 7029,
+    "nilai_asli": "7029",
+    "satuan": "KG",
+    "tahun": 2022
+  },
+  {
+    "kode": null,
+    "variabel": "Desember",
+    "nilai": 7642,
+    "nilai_asli": "7642",
+    "satuan": "KG",
+    "tahun": 2022
+  },
+  {
+    "kode": null,
+    "variabel": "Januari",
+    "nilai": 6564,
+    "nilai_asli": "6564",
+    "satuan": "KG",
+    "tahun": 2023
+  },
+  {
+    "kode": null,
+    "variabel": "Februari",
+    "nilai": 5740,
+    "nilai_asli": "5740",
+    "satuan": "KG",
+    "tahun": 2023
+  },
+  {
+    "kode": null,
+    "variabel": "Maret",
+    "nilai": 6996,
+    "nilai_asli": "6996",
+    "satuan": "KG",
+    "tahun": 2023
+  },
+  {
+    "kode": null,
+    "variabel": "April",
+    "nilai": 6608,
+    "nilai_asli": "6608",
+    "satuan": "KG",
+    "tahun": 2023
+  },
+  {
+    "kode": null,
+    "variabel": "Mei",
+    "nilai": 6812,
+    "nilai_asli": "6812",
+    "satuan": "KG",
+    "tahun": 2023
+  },
+  {
+    "kode": null,
+    "variabel": "Juni",
+    "nilai": 6626,
+    "nilai_asli": "6626",
+    "satuan": "KG",
+    "tahun": 2023
+  },
+  {
+    "kode": null,
+    "variabel": "Juli",
+    "nilai": 6788,
+    "nilai_asli": "6788",
+    "satuan": "KG",
+    "tahun": 2023
+  },
+  {
+    "kode": null,
+    "variabel": "Agustus",
+    "nilai": 6676,
+    "nilai_asli": "6676",
+    "satuan": "KG",
+    "tahun": 2023
+  },
+  {
+    "kode": null,
+    "variabel": "September",
+    "nilai": 6416,
+    "nilai_asli": "6416",
+    "satuan": "KG",
+    "tahun": 2023
+  },
+  {
+    "kode": null,
+    "variabel": "Oktober",
+    "nilai": 5792,
+    "nilai_asli": "5792",
+    "satuan": "KG",
+    "tahun": 2023
+  },
+  {
+    "kode": null,
+    "variabel": "November",
+    "nilai": 5926,
+    "nilai_asli": "5926",
+    "satuan": "KG",
+    "tahun": 2023
+  },
+  {
+    "kode": null,
+    "variabel": "Desember",
+    "nilai": 7394,
+    "nilai_asli": "7394",
+    "satuan": "KG",
+    "tahun": 2023
+  },
+  {
+    "kode": null,
+    "variabel": "Januari",
+    "nilai": 8362593,
+    "nilai_asli": "8362593",
+    "satuan": "KG",
+    "tahun": 2024
+  },
+  {
+    "kode": null,
+    "variabel": "Februari",
+    "nilai": 7826869,
+    "nilai_asli": "7826869",
+    "satuan": "KG",
+    "tahun": 2024
+  },
+  {
+    "kode": null,
+    "variabel": "Maret",
+    "nilai": 9088493,
+    "nilai_asli": "9088493",
+    "satuan": "KG",
+    "tahun": 2024
+  },
+  {
+    "kode": null,
+    "variabel": "April",
+    "nilai": 8069256,
+    "nilai_asli": "8069256",
+    "satuan": "KG",
+    "tahun": 2024
+  },
+  {
+    "kode": null,
+    "variabel": "Mei",
+    "nilai": 8374915,
+    "nilai_asli": "8374915",
+    "satuan": "KG",
+    "tahun": 2024
+  },
+  {
+    "kode": null,
+    "variabel": "Juni",
+    "nilai": 8006050,
+    "nilai_asli": "8006050",
+    "satuan": "KG",
+    "tahun": 2024
+  },
+  {
+    "kode": null,
+    "variabel": "Juli",
+    "nilai": 8585954,
+    "nilai_asli": "8585954",
+    "satuan": "KG",
+    "tahun": 2024
+  },
+  {
+    "kode": null,
+    "variabel": "Agustus",
+    "nilai": 8582362,
+    "nilai_asli": "8582362",
+    "satuan": "KG",
+    "tahun": 2024
+  },
+  {
+    "kode": null,
+    "variabel": "September",
+    "nilai": 8509176,
+    "nilai_asli": "8509176",
+    "satuan": "KG",
+    "tahun": 2024
+  },
+  {
+    "kode": null,
+    "variabel": "Oktober",
+    "nilai": 8894895,
+    "nilai_asli": "8894895",
+    "satuan": "KG",
+    "tahun": 2024
+  },
+  {
+    "kode": null,
+    "variabel": "November",
+    "nilai": 8900514,
+    "nilai_asli": "8900514",
+    "satuan": "KG",
+    "tahun": 2024
+  },
+  {
+    "kode": null,
+    "variabel": "Desember",
+    "nilai": 9827744,
+    "nilai_asli": "9827744",
+    "satuan": "KG",
+    "tahun": 2024
+  },
+  {
+    "kode": null,
+    "variabel": "Januari",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "KG",
+    "tahun": 2025
+  },
+  {
+    "kode": null,
+    "variabel": "Februari",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "KG",
+    "tahun": 2025
+  },
+  {
+    "kode": null,
+    "variabel": "Maret",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "KG",
+    "tahun": 2025
+  },
+  {
+    "kode": null,
+    "variabel": "April",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "KG",
+    "tahun": 2025
+  },
+  {
+    "kode": null,
+    "variabel": "Mei",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "KG",
+    "tahun": 2025
+  },
+  {
+    "kode": null,
+    "variabel": "Juni",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "KG",
+    "tahun": 2025
+  },
+  {
+    "kode": null,
+    "variabel": "Juli",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "KG",
+    "tahun": 2025
+  },
+  {
+    "kode": null,
+    "variabel": "Agustus",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "KG",
+    "tahun": 2025
+  },
+  {
+    "kode": null,
+    "variabel": "September",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "KG",
+    "tahun": 2025
+  },
+  {
+    "kode": null,
+    "variabel": "Oktober",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "KG",
+    "tahun": 2025
+  },
+  {
+    "kode": null,
+    "variabel": "November",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "KG",
+    "tahun": 2025
+  },
+  {
+    "kode": null,
+    "variabel": "Desember",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "KG",
+    "tahun": 2025
+  }
+]

@@ -1,0 +1,37 @@
+{
+  "slug": "jumlah-pengunjung-tmii",
+  "id": "706",
+  "url": "https://satudata.sulselprov.go.id/dataset/detail/jumlah-pengunjung-tmii",
+  "diambil_pada": "2026-07-21 13:08",
+  "tahun_tersedia": [
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+  ],
+  "grafik": {
+    "2025": [
+      [
+        "Pelajar",
+        "Mahasiswa",
+        "Tamu Lokal",
+        "Tamu Asing"
+      ],
+      [
+        "values"
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "catatan": "halaman_detail_html, data_per_tahun, dan metadata_html dipotong di contoh ini; file raw/ sebenarnya menyimpannya utuh.",
+  "data_per_tahun_2024_potongan": "<div class=\"d-flex flex-column mt-10 ml-10\">\n    <div class=\"d-flex align-items-center mb-2\">\n        <a href=\"\" class=\"text-dark text-hover-primary fs-4 me-3 fw-bold\">Deskripsi Dataset\n        </a>\n    </div>\n    <span class=\"text-muted fw-bold fs-6\">\n        <div>Menyajikan angka kunjungan wisatawan ke Anjungan Sulawesi Selatan di Taman Mini Indonesia Indah (TMII).</div>\n    </span>\n</div>\n<div class=\"d-flex flex-column mt-10 ml-10\">\n    <div class=\"notice d-flex bg-light-warning rounded border-warning border border-dashed mb-9 p-6\">\n        <span class=\"svg-icon svg-icon-2tx svg-icon-warning me-4\">\n            <svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\">\n                <rect opacity=\"0.3\" x=\"2\" y=\"2\" width=\"20\" height=\"20\" rx=\"10\" fill=\"currentColor\"></rect>\n                <rect x=\"11\" y=\"14\" width=\"7\" height=\"2\" rx=\"1\" transform=\"rotate(-90 11 14)\" fill=\"currentColor\">\n                </rect>\n                <rect x=\"11\" y=\"17\" width=\"2\" height=\"2\" rx=\"1\" transform=\"rotate(-90 11 17)\" fill=\"currentColor\">\n                </rect>\n            </svg>\n        </span>\n        <div class=\"d-flex flex-stack flex-grow-1\">\n            <div class=\"fw-bold\">\n                <h4 class=\"text-gray-900 fw-bolder\">Bantuan</h4>\n                <div class=\"fs-6 text-gray-700\">Ingin mengetahui bagaimana cara untuk menggunakan fitur preview grafik?\n                    Temukan caranya disini.\n                    <br>\n                    <a "
+}

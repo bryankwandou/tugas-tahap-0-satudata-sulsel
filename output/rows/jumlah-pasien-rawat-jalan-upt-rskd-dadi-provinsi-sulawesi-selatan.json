@@ -1,0 +1,452 @@
+[
+  {
+    "kode": null,
+    "variabel": "Pasien Baru",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Pasien",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pasien Lama",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Pasien",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pasien Baru",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Pasien",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pasien Lama",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Pasien",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pasien Baru",
+    "nilai": 412,
+    "nilai_asli": "412",
+    "satuan": "219",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pasien Lama",
+    "nilai": 2726,
+    "nilai_asli": "2726",
+    "satuan": "2410",
+    "tahun": 2579,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pasien Baru",
+    "nilai": 276,
+    "nilai_asli": "276",
+    "satuan": "203",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pasien Lama",
+    "nilai": 2050,
+    "nilai_asli": "2050",
+    "satuan": "2107",
+    "tahun": 2622,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pasien Baru",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Pasien",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pasien Lama",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Pasien",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pasien Baru",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Pasien",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pasien Lama",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Pasien",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pasien Baru",
+    "nilai": 412,
+    "nilai_asli": "412",
+    "satuan": "219",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pasien Lama",
+    "nilai": 2726,
+    "nilai_asli": "2726",
+    "satuan": "2410",
+    "tahun": 2579,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pasien Baru",
+    "nilai": 276,
+    "nilai_asli": "276",
+    "satuan": "203",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pasien Lama",
+    "nilai": 2050,
+    "nilai_asli": "2050",
+    "satuan": "2107",
+    "tahun": 2622,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pasien Baru",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Pasien",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pasien Lama",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Pasien",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pasien Baru",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Pasien",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pasien Lama",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Pasien",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pasien Baru",
+    "nilai": 412,
+    "nilai_asli": "412",
+    "satuan": "219",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pasien Lama",
+    "nilai": 2726,
+    "nilai_asli": "2726",
+    "satuan": "2410",
+    "tahun": 2579,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pasien Baru",
+    "nilai": 276,
+    "nilai_asli": "276",
+    "satuan": "203",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pasien Lama",
+    "nilai": 2050,
+    "nilai_asli": "2050",
+    "satuan": "2107",
+    "tahun": 2622,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pasien Baru",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Pasien",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pasien Lama",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Pasien",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pasien Baru",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Pasien",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pasien Lama",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Pasien",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pasien Baru",
+    "nilai": 412,
+    "nilai_asli": "412",
+    "satuan": "219",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pasien Lama",
+    "nilai": 2726,
+    "nilai_asli": "2726",
+    "satuan": "2410",
+    "tahun": 2579,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pasien Baru",
+    "nilai": 276,
+    "nilai_asli": "276",
+    "satuan": "203",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pasien Lama",
+    "nilai": 2050,
+    "nilai_asli": "2050",
+    "satuan": "2107",
+    "tahun": 2622,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pasien Baru",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Pasien",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pasien Lama",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Pasien",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pasien Baru",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Pasien",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pasien Lama",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Pasien",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pasien Baru",
+    "nilai": 412,
+    "nilai_asli": "412",
+    "satuan": "219",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pasien Lama",
+    "nilai": 2726,
+    "nilai_asli": "2726",
+    "satuan": "2410",
+    "tahun": 2579,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pasien Baru",
+    "nilai": 276,
+    "nilai_asli": "276",
+    "satuan": "203",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pasien Lama",
+    "nilai": 2050,
+    "nilai_asli": "2050",
+    "satuan": "2107",
+    "tahun": 2622,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pasien Baru",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Pasien",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pasien Lama",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Pasien",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pasien Baru",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Pasien",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pasien Lama",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Pasien",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pasien Baru",
+    "nilai": 412,
+    "nilai_asli": "412",
+    "satuan": "219",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pasien Lama",
+    "nilai": 2726,
+    "nilai_asli": "2726",
+    "satuan": "2410",
+    "tahun": 2579,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pasien Baru",
+    "nilai": 276,
+    "nilai_asli": "276",
+    "satuan": "203",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pasien Lama",
+    "nilai": 2050,
+    "nilai_asli": "2050",
+    "satuan": "2107",
+    "tahun": 2622,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pasien Baru",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Pasien",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Pasien Lama",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "Pasien",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  }
+]

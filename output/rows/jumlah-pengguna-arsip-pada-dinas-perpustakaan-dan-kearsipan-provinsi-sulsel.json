@@ -1,0 +1,898 @@
+[
+  {
+    "kategori": "pelajar",
+    "variabel": "Laki-Laki",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "satuan": "ORANG",
+    "tahun": 2018
+  },
+  {
+    "kategori": "pelajar",
+    "variabel": "Perempuan",
+    "nilai": 21,
+    "nilai_asli": "21",
+    "satuan": "ORANG",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Mahasiswa",
+    "variabel": "Laki-Laki",
+    "nilai": 81,
+    "nilai_asli": "81",
+    "satuan": "ORANG",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Mahasiswa",
+    "variabel": "Perempuan",
+    "nilai": 75,
+    "nilai_asli": "75",
+    "satuan": "ORANG",
+    "tahun": 2018
+  },
+  {
+    "kategori": "PNS",
+    "variabel": "Laki-Laki",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "satuan": "ORANG",
+    "tahun": 2018
+  },
+  {
+    "kategori": "PNS",
+    "variabel": "Perempuan",
+    "nilai": 19,
+    "nilai_asli": "19",
+    "satuan": "ORANG",
+    "tahun": 2018
+  },
+  {
+    "kategori": "TNI/POLRI",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "ORANG",
+    "tahun": 2018
+  },
+  {
+    "kategori": "TNI/POLRI",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "ORANG",
+    "tahun": 2018
+  },
+  {
+    "kategori": "SWASTA",
+    "variabel": "Laki-Laki",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "satuan": "ORANG",
+    "tahun": 2018
+  },
+  {
+    "kategori": "SWASTA",
+    "variabel": "Perempuan",
+    "nilai": 13,
+    "nilai_asli": "13",
+    "satuan": "ORANG",
+    "tahun": 2018
+  },
+  {
+    "kategori": "ORMAS",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "ORANG",
+    "tahun": 2018
+  },
+  {
+    "kategori": "ORMAS",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "ORANG",
+    "tahun": 2018
+  },
+  {
+    "kategori": "WNA",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "ORANG",
+    "tahun": 2018
+  },
+  {
+    "kategori": "WNA",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "ORANG",
+    "tahun": 2018
+  },
+  {
+    "kategori": "pelajar",
+    "variabel": "Laki-Laki",
+    "nilai": 19,
+    "nilai_asli": "19",
+    "satuan": "ORANG",
+    "tahun": 2019
+  },
+  {
+    "kategori": "pelajar",
+    "variabel": "Perempuan",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "satuan": "ORANG",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Mahasiswa",
+    "variabel": "Laki-Laki",
+    "nilai": 75,
+    "nilai_asli": "75",
+    "satuan": "ORANG",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Mahasiswa",
+    "variabel": "Perempuan",
+    "nilai": 89,
+    "nilai_asli": "89",
+    "satuan": "ORANG",
+    "tahun": 2019
+  },
+  {
+    "kategori": "PNS",
+    "variabel": "Laki-Laki",
+    "nilai": 13,
+    "nilai_asli": "13",
+    "satuan": "ORANG",
+    "tahun": 2019
+  },
+  {
+    "kategori": "PNS",
+    "variabel": "Perempuan",
+    "nilai": 26,
+    "nilai_asli": "26",
+    "satuan": "ORANG",
+    "tahun": 2019
+  },
+  {
+    "kategori": "TNI/POLRI",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "ORANG",
+    "tahun": 2019
+  },
+  {
+    "kategori": "TNI/POLRI",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "ORANG",
+    "tahun": 2019
+  },
+  {
+    "kategori": "SWASTA",
+    "variabel": "Laki-Laki",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "satuan": "ORANG",
+    "tahun": 2019
+  },
+  {
+    "kategori": "SWASTA",
+    "variabel": "Perempuan",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "satuan": "ORANG",
+    "tahun": 2019
+  },
+  {
+    "kategori": "ORMAS",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "ORANG",
+    "tahun": 2019
+  },
+  {
+    "kategori": "ORMAS",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "ORANG",
+    "tahun": 2019
+  },
+  {
+    "kategori": "WNA",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "ORANG",
+    "tahun": 2019
+  },
+  {
+    "kategori": "WNA",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "ORANG",
+    "tahun": 2019
+  },
+  {
+    "kategori": "pelajar",
+    "variabel": "Laki-Laki",
+    "nilai": 13,
+    "nilai_asli": "13",
+    "satuan": "ORANG",
+    "tahun": 2020
+  },
+  {
+    "kategori": "pelajar",
+    "variabel": "Perempuan",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "satuan": "ORANG",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Mahasiswa",
+    "variabel": "Laki-Laki",
+    "nilai": 57,
+    "nilai_asli": "57",
+    "satuan": "ORANG",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Mahasiswa",
+    "variabel": "Perempuan",
+    "nilai": 51,
+    "nilai_asli": "51",
+    "satuan": "ORANG",
+    "tahun": 2020
+  },
+  {
+    "kategori": "PNS",
+    "variabel": "Laki-Laki",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "satuan": "ORANG",
+    "tahun": 2020
+  },
+  {
+    "kategori": "PNS",
+    "variabel": "Perempuan",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "satuan": "ORANG",
+    "tahun": 2020
+  },
+  {
+    "kategori": "TNI/POLRI",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "ORANG",
+    "tahun": 2020
+  },
+  {
+    "kategori": "TNI/POLRI",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "ORANG",
+    "tahun": 2020
+  },
+  {
+    "kategori": "SWASTA",
+    "variabel": "Laki-Laki",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "satuan": "ORANG",
+    "tahun": 2020
+  },
+  {
+    "kategori": "SWASTA",
+    "variabel": "Perempuan",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "satuan": "ORANG",
+    "tahun": 2020
+  },
+  {
+    "kategori": "ORMAS",
+    "variabel": "Laki-Laki",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "satuan": "ORANG",
+    "tahun": 2020
+  },
+  {
+    "kategori": "ORMAS",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "ORANG",
+    "tahun": 2020
+  },
+  {
+    "kategori": "WNA",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "ORANG",
+    "tahun": 2020
+  },
+  {
+    "kategori": "WNA",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "ORANG",
+    "tahun": 2020
+  },
+  {
+    "kategori": "pelajar",
+    "variabel": "Laki-Laki",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "satuan": "ORANG",
+    "tahun": 2021
+  },
+  {
+    "kategori": "pelajar",
+    "variabel": "Perempuan",
+    "nilai": 18,
+    "nilai_asli": "18",
+    "satuan": "ORANG",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Mahasiswa",
+    "variabel": "Laki-Laki",
+    "nilai": 69,
+    "nilai_asli": "69",
+    "satuan": "ORANG",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Mahasiswa",
+    "variabel": "Perempuan",
+    "nilai": 119,
+    "nilai_asli": "119",
+    "satuan": "ORANG",
+    "tahun": 2021
+  },
+  {
+    "kategori": "PNS",
+    "variabel": "Laki-Laki",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "satuan": "ORANG",
+    "tahun": 2021
+  },
+  {
+    "kategori": "PNS",
+    "variabel": "Perempuan",
+    "nilai": 27,
+    "nilai_asli": "27",
+    "satuan": "ORANG",
+    "tahun": 2021
+  },
+  {
+    "kategori": "TNI/POLRI",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "ORANG",
+    "tahun": 2021
+  },
+  {
+    "kategori": "TNI/POLRI",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "ORANG",
+    "tahun": 2021
+  },
+  {
+    "kategori": "SWASTA",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "ORANG",
+    "tahun": 2021
+  },
+  {
+    "kategori": "SWASTA",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "ORANG",
+    "tahun": 2021
+  },
+  {
+    "kategori": "ORMAS",
+    "variabel": "Laki-Laki",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "ORANG",
+    "tahun": 2021
+  },
+  {
+    "kategori": "ORMAS",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "ORANG",
+    "tahun": 2021
+  },
+  {
+    "kategori": "WNA",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "ORANG",
+    "tahun": 2021
+  },
+  {
+    "kategori": "WNA",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "ORANG",
+    "tahun": 2021
+  },
+  {
+    "kategori": "pelajar",
+    "variabel": "Laki-Laki",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "ORANG",
+    "tahun": 2022
+  },
+  {
+    "kategori": "pelajar",
+    "variabel": "Perempuan",
+    "nilai": 65,
+    "nilai_asli": "65",
+    "satuan": "ORANG",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Mahasiswa",
+    "variabel": "Laki-Laki",
+    "nilai": 78,
+    "nilai_asli": "78",
+    "satuan": "ORANG",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Mahasiswa",
+    "variabel": "Perempuan",
+    "nilai": 118,
+    "nilai_asli": "118",
+    "satuan": "ORANG",
+    "tahun": 2022
+  },
+  {
+    "kategori": "PNS",
+    "variabel": "Laki-Laki",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "satuan": "ORANG",
+    "tahun": 2022
+  },
+  {
+    "kategori": "PNS",
+    "variabel": "Perempuan",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "satuan": "ORANG",
+    "tahun": 2022
+  },
+  {
+    "kategori": "TNI/POLRI",
+    "variabel": "Laki-Laki",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "ORANG",
+    "tahun": 2022
+  },
+  {
+    "kategori": "TNI/POLRI",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "ORANG",
+    "tahun": 2022
+  },
+  {
+    "kategori": "SWASTA",
+    "variabel": "Laki-Laki",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "satuan": "ORANG",
+    "tahun": 2022
+  },
+  {
+    "kategori": "SWASTA",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "ORANG",
+    "tahun": 2022
+  },
+  {
+    "kategori": "ORMAS",
+    "variabel": "Laki-Laki",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "ORANG",
+    "tahun": 2022
+  },
+  {
+    "kategori": "ORMAS",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "ORANG",
+    "tahun": 2022
+  },
+  {
+    "kategori": "WNA",
+    "variabel": "Laki-Laki",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "ORANG",
+    "tahun": 2022
+  },
+  {
+    "kategori": "WNA",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "ORANG",
+    "tahun": 2022
+  },
+  {
+    "kategori": "pelajar",
+    "variabel": "Laki-Laki",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "ORANG",
+    "tahun": 2023
+  },
+  {
+    "kategori": "pelajar",
+    "variabel": "Perempuan",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "satuan": "ORANG",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Mahasiswa",
+    "variabel": "Laki-Laki",
+    "nilai": 145,
+    "nilai_asli": "145",
+    "satuan": "ORANG",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Mahasiswa",
+    "variabel": "Perempuan",
+    "nilai": 243,
+    "nilai_asli": "243",
+    "satuan": "ORANG",
+    "tahun": 2023
+  },
+  {
+    "kategori": "PNS",
+    "variabel": "Laki-Laki",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "ORANG",
+    "tahun": 2023
+  },
+  {
+    "kategori": "PNS",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "ORANG",
+    "tahun": 2023
+  },
+  {
+    "kategori": "TNI/POLRI",
+    "variabel": "Laki-Laki",
+    "nilai": 17,
+    "nilai_asli": "17",
+    "satuan": "ORANG",
+    "tahun": 2023
+  },
+  {
+    "kategori": "TNI/POLRI",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "ORANG",
+    "tahun": 2023
+  },
+  {
+    "kategori": "SWASTA",
+    "variabel": "Laki-Laki",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "satuan": "ORANG",
+    "tahun": 2023
+  },
+  {
+    "kategori": "SWASTA",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "ORANG",
+    "tahun": 2023
+  },
+  {
+    "kategori": "ORMAS",
+    "variabel": "Laki-Laki",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "ORANG",
+    "tahun": 2023
+  },
+  {
+    "kategori": "ORMAS",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "ORANG",
+    "tahun": 2023
+  },
+  {
+    "kategori": "WNA",
+    "variabel": "Laki-Laki",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "ORANG",
+    "tahun": 2023
+  },
+  {
+    "kategori": "WNA",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "ORANG",
+    "tahun": 2023
+  },
+  {
+    "kategori": "pelajar",
+    "variabel": "Laki-Laki",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "satuan": "ORANG",
+    "tahun": 2024
+  },
+  {
+    "kategori": "pelajar",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "ORANG",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Mahasiswa",
+    "variabel": "Laki-Laki",
+    "nilai": 91,
+    "nilai_asli": "91",
+    "satuan": "ORANG",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Mahasiswa",
+    "variabel": "Perempuan",
+    "nilai": 140,
+    "nilai_asli": "140",
+    "satuan": "ORANG",
+    "tahun": 2024
+  },
+  {
+    "kategori": "PNS",
+    "variabel": "Laki-Laki",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "ORANG",
+    "tahun": 2024
+  },
+  {
+    "kategori": "PNS",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "ORANG",
+    "tahun": 2024
+  },
+  {
+    "kategori": "TNI/POLRI",
+    "variabel": "Laki-Laki",
+    "nilai": 41,
+    "nilai_asli": "41",
+    "satuan": "ORANG",
+    "tahun": 2024
+  },
+  {
+    "kategori": "TNI/POLRI",
+    "variabel": "Perempuan",
+    "nilai": 50,
+    "nilai_asli": "50",
+    "satuan": "ORANG",
+    "tahun": 2024
+  },
+  {
+    "kategori": "SWASTA",
+    "variabel": "Laki-Laki",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "satuan": "ORANG",
+    "tahun": 2024
+  },
+  {
+    "kategori": "SWASTA",
+    "variabel": "Perempuan",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "satuan": "ORANG",
+    "tahun": 2024
+  },
+  {
+    "kategori": "ORMAS",
+    "variabel": "Laki-Laki",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "ORANG",
+    "tahun": 2024
+  },
+  {
+    "kategori": "ORMAS",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "ORANG",
+    "tahun": 2024
+  },
+  {
+    "kategori": "WNA",
+    "variabel": "Laki-Laki",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "satuan": "ORANG",
+    "tahun": 2024
+  },
+  {
+    "kategori": "WNA",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "ORANG",
+    "tahun": 2024
+  },
+  {
+    "kategori": "pelajar",
+    "variabel": "Laki-Laki",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "satuan": "ORANG",
+    "tahun": 2025
+  },
+  {
+    "kategori": "pelajar",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "ORANG",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Mahasiswa",
+    "variabel": "Laki-Laki",
+    "nilai": 91,
+    "nilai_asli": "91",
+    "satuan": "ORANG",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Mahasiswa",
+    "variabel": "Perempuan",
+    "nilai": 141,
+    "nilai_asli": "141",
+    "satuan": "ORANG",
+    "tahun": 2025
+  },
+  {
+    "kategori": "PNS",
+    "variabel": "Laki-Laki",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "ORANG",
+    "tahun": 2025
+  },
+  {
+    "kategori": "PNS",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "ORANG",
+    "tahun": 2025
+  },
+  {
+    "kategori": "TNI/POLRI",
+    "variabel": "Laki-Laki",
+    "nilai": 41,
+    "nilai_asli": "41",
+    "satuan": "ORANG",
+    "tahun": 2025
+  },
+  {
+    "kategori": "TNI/POLRI",
+    "variabel": "Perempuan",
+    "nilai": 50,
+    "nilai_asli": "50",
+    "satuan": "ORANG",
+    "tahun": 2025
+  },
+  {
+    "kategori": "SWASTA",
+    "variabel": "Laki-Laki",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "satuan": "ORANG",
+    "tahun": 2025
+  },
+  {
+    "kategori": "SWASTA",
+    "variabel": "Perempuan",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "satuan": "ORANG",
+    "tahun": 2025
+  },
+  {
+    "kategori": "ORMAS",
+    "variabel": "Laki-Laki",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "ORANG",
+    "tahun": 2025
+  },
+  {
+    "kategori": "ORMAS",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "ORANG",
+    "tahun": 2025
+  },
+  {
+    "kategori": "WNA",
+    "variabel": "Laki-Laki",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "satuan": "ORANG",
+    "tahun": 2025
+  },
+  {
+    "kategori": "WNA",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "ORANG",
+    "tahun": 2025
+  }
+]

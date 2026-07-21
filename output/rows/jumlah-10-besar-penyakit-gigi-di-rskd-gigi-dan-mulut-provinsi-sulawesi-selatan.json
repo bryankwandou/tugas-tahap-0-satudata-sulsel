@@ -1,0 +1,4402 @@
+[
+  {
+    "kategori": "Penyakit Pulpa dan Periapikal",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Pulpa dan Periapikal",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gusi, Jaringan Periodontal dan Tulang Alveolar",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gusi, Jaringan Periodontal dan Tulang Alveolar",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gangguan Perkembangan dab Erupsi Gigi Termasuk Impaksi",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gangguan Perkembangan dab Erupsi Gigi Termasuk Impaksi",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Karies Gigi",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Karies Gigi",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Orang yang Mendapatkan Pelayanan Kesehatan untuk Pemeriksaan Khusus dan Investigasi Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Orang yang Mendapatkan Pelayanan Kesehatan untuk Pemeriksaan Khusus dan Investigasi Lainnya",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fracture pada Gigi",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fracture pada Gigi",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Jaringan Keras Gigi Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Jaringan Keras Gigi Lainnya",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kista Rongga Mulut dan Penyakit pada Rahang",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kista Rongga Mulut dan Penyakit pada Rahang",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kelainan Dentofasial Termasuk Maloklusi",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kelainan Dentofasial Termasuk Maloklusi",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Kelenjar Liur",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Kelenjar Liur",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gigi dan Mulut Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gigi dan Mulut Lainnya",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Pulpa dan Periapikal",
+    "variabel": "Laki-Laki",
+    "nilai": 2990,
+    "nilai_asli": "2990",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Pulpa dan Periapikal",
+    "variabel": "Perempuan",
+    "nilai": 6143,
+    "nilai_asli": "6143",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gusi, Jaringan Periodontal dan Tulang Alveolar",
+    "variabel": "Laki-Laki",
+    "nilai": 464,
+    "nilai_asli": "464",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gusi, Jaringan Periodontal dan Tulang Alveolar",
+    "variabel": "Perempuan",
+    "nilai": 785,
+    "nilai_asli": "785",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gangguan Perkembangan dab Erupsi Gigi Termasuk Impaksi",
+    "variabel": "Laki-Laki",
+    "nilai": 303,
+    "nilai_asli": "303",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gangguan Perkembangan dab Erupsi Gigi Termasuk Impaksi",
+    "variabel": "Perempuan",
+    "nilai": 1023,
+    "nilai_asli": "1023",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Karies Gigi",
+    "variabel": "Laki-Laki",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Karies Gigi",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Orang yang Mendapatkan Pelayanan Kesehatan untuk Pemeriksaan Khusus dan Investigasi Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Orang yang Mendapatkan Pelayanan Kesehatan untuk Pemeriksaan Khusus dan Investigasi Lainnya",
+    "variabel": "Perempuan",
+    "nilai": 379,
+    "nilai_asli": "379",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fracture pada Gigi",
+    "variabel": "Laki-Laki",
+    "nilai": 50,
+    "nilai_asli": "50",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fracture pada Gigi",
+    "variabel": "Perempuan",
+    "nilai": 85,
+    "nilai_asli": "85",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Jaringan Keras Gigi Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Jaringan Keras Gigi Lainnya",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kista Rongga Mulut dan Penyakit pada Rahang",
+    "variabel": "Laki-Laki",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kista Rongga Mulut dan Penyakit pada Rahang",
+    "variabel": "Perempuan",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kelainan Dentofasial Termasuk Maloklusi",
+    "variabel": "Laki-Laki",
+    "nilai": 80,
+    "nilai_asli": "80",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kelainan Dentofasial Termasuk Maloklusi",
+    "variabel": "Perempuan",
+    "nilai": 162,
+    "nilai_asli": "162",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Kelenjar Liur",
+    "variabel": "Laki-Laki",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Kelenjar Liur",
+    "variabel": "Perempuan",
+    "nilai": 40,
+    "nilai_asli": "40",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gigi dan Mulut Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gigi dan Mulut Lainnya",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Pulpa dan Periapikal",
+    "variabel": "Laki-Laki",
+    "nilai": 2315,
+    "nilai_asli": "2315",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Pulpa dan Periapikal",
+    "variabel": "Perempuan",
+    "nilai": 4058,
+    "nilai_asli": "4058",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gusi, Jaringan Periodontal dan Tulang Alveolar",
+    "variabel": "Laki-Laki",
+    "nilai": 280,
+    "nilai_asli": "280",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gusi, Jaringan Periodontal dan Tulang Alveolar",
+    "variabel": "Perempuan",
+    "nilai": 376,
+    "nilai_asli": "376",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gangguan Perkembangan dab Erupsi Gigi Termasuk Impaksi",
+    "variabel": "Laki-Laki",
+    "nilai": 311,
+    "nilai_asli": "311",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gangguan Perkembangan dab Erupsi Gigi Termasuk Impaksi",
+    "variabel": "Perempuan",
+    "nilai": 596,
+    "nilai_asli": "596",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Karies Gigi",
+    "variabel": "Laki-Laki",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Karies Gigi",
+    "variabel": "Perempuan",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Orang yang Mendapatkan Pelayanan Kesehatan untuk Pemeriksaan Khusus dan Investigasi Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": 126,
+    "nilai_asli": "126",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Orang yang Mendapatkan Pelayanan Kesehatan untuk Pemeriksaan Khusus dan Investigasi Lainnya",
+    "variabel": "Perempuan",
+    "nilai": 220,
+    "nilai_asli": "220",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fracture pada Gigi",
+    "variabel": "Laki-Laki",
+    "nilai": 49,
+    "nilai_asli": "49",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fracture pada Gigi",
+    "variabel": "Perempuan",
+    "nilai": 57,
+    "nilai_asli": "57",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Jaringan Keras Gigi Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Jaringan Keras Gigi Lainnya",
+    "variabel": "Perempuan",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kista Rongga Mulut dan Penyakit pada Rahang",
+    "variabel": "Laki-Laki",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kista Rongga Mulut dan Penyakit pada Rahang",
+    "variabel": "Perempuan",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kelainan Dentofasial Termasuk Maloklusi",
+    "variabel": "Laki-Laki",
+    "nilai": 96,
+    "nilai_asli": "96",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kelainan Dentofasial Termasuk Maloklusi",
+    "variabel": "Perempuan",
+    "nilai": 153,
+    "nilai_asli": "153",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Kelenjar Liur",
+    "variabel": "Laki-Laki",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Kelenjar Liur",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gigi dan Mulut Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gigi dan Mulut Lainnya",
+    "variabel": "Perempuan",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Pulpa dan Periapikal",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Pulpa dan Periapikal",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gusi, Jaringan Periodontal dan Tulang Alveolar",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gusi, Jaringan Periodontal dan Tulang Alveolar",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gangguan Perkembangan dab Erupsi Gigi Termasuk Impaksi",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gangguan Perkembangan dab Erupsi Gigi Termasuk Impaksi",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Karies Gigi",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Karies Gigi",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Orang yang Mendapatkan Pelayanan Kesehatan untuk Pemeriksaan Khusus dan Investigasi Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Orang yang Mendapatkan Pelayanan Kesehatan untuk Pemeriksaan Khusus dan Investigasi Lainnya",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fracture pada Gigi",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fracture pada Gigi",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Jaringan Keras Gigi Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Jaringan Keras Gigi Lainnya",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kista Rongga Mulut dan Penyakit pada Rahang",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kista Rongga Mulut dan Penyakit pada Rahang",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kelainan Dentofasial Termasuk Maloklusi",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kelainan Dentofasial Termasuk Maloklusi",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Kelenjar Liur",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Kelenjar Liur",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gigi dan Mulut Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gigi dan Mulut Lainnya",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Pulpa dan Periapikal",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Pulpa dan Periapikal",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gusi, Jaringan Periodontal dan Tulang Alveolar",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gusi, Jaringan Periodontal dan Tulang Alveolar",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gangguan Perkembangan dab Erupsi Gigi Termasuk Impaksi",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gangguan Perkembangan dab Erupsi Gigi Termasuk Impaksi",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Karies Gigi",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Karies Gigi",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Orang yang Mendapatkan Pelayanan Kesehatan untuk Pemeriksaan Khusus dan Investigasi Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Orang yang Mendapatkan Pelayanan Kesehatan untuk Pemeriksaan Khusus dan Investigasi Lainnya",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fracture pada Gigi",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fracture pada Gigi",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Jaringan Keras Gigi Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Jaringan Keras Gigi Lainnya",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kista Rongga Mulut dan Penyakit pada Rahang",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kista Rongga Mulut dan Penyakit pada Rahang",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kelainan Dentofasial Termasuk Maloklusi",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kelainan Dentofasial Termasuk Maloklusi",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Kelenjar Liur",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Kelenjar Liur",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gigi dan Mulut Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gigi dan Mulut Lainnya",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Pulpa dan Periapikal",
+    "variabel": "Laki-Laki",
+    "nilai": 2990,
+    "nilai_asli": "2990",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Pulpa dan Periapikal",
+    "variabel": "Perempuan",
+    "nilai": 6143,
+    "nilai_asli": "6143",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gusi, Jaringan Periodontal dan Tulang Alveolar",
+    "variabel": "Laki-Laki",
+    "nilai": 464,
+    "nilai_asli": "464",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gusi, Jaringan Periodontal dan Tulang Alveolar",
+    "variabel": "Perempuan",
+    "nilai": 785,
+    "nilai_asli": "785",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gangguan Perkembangan dab Erupsi Gigi Termasuk Impaksi",
+    "variabel": "Laki-Laki",
+    "nilai": 303,
+    "nilai_asli": "303",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gangguan Perkembangan dab Erupsi Gigi Termasuk Impaksi",
+    "variabel": "Perempuan",
+    "nilai": 1023,
+    "nilai_asli": "1023",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Karies Gigi",
+    "variabel": "Laki-Laki",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Karies Gigi",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Orang yang Mendapatkan Pelayanan Kesehatan untuk Pemeriksaan Khusus dan Investigasi Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Orang yang Mendapatkan Pelayanan Kesehatan untuk Pemeriksaan Khusus dan Investigasi Lainnya",
+    "variabel": "Perempuan",
+    "nilai": 379,
+    "nilai_asli": "379",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fracture pada Gigi",
+    "variabel": "Laki-Laki",
+    "nilai": 50,
+    "nilai_asli": "50",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fracture pada Gigi",
+    "variabel": "Perempuan",
+    "nilai": 85,
+    "nilai_asli": "85",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Jaringan Keras Gigi Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Jaringan Keras Gigi Lainnya",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kista Rongga Mulut dan Penyakit pada Rahang",
+    "variabel": "Laki-Laki",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kista Rongga Mulut dan Penyakit pada Rahang",
+    "variabel": "Perempuan",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kelainan Dentofasial Termasuk Maloklusi",
+    "variabel": "Laki-Laki",
+    "nilai": 80,
+    "nilai_asli": "80",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kelainan Dentofasial Termasuk Maloklusi",
+    "variabel": "Perempuan",
+    "nilai": 162,
+    "nilai_asli": "162",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Kelenjar Liur",
+    "variabel": "Laki-Laki",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Kelenjar Liur",
+    "variabel": "Perempuan",
+    "nilai": 40,
+    "nilai_asli": "40",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gigi dan Mulut Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gigi dan Mulut Lainnya",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Pulpa dan Periapikal",
+    "variabel": "Laki-Laki",
+    "nilai": 2315,
+    "nilai_asli": "2315",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Pulpa dan Periapikal",
+    "variabel": "Perempuan",
+    "nilai": 4058,
+    "nilai_asli": "4058",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gusi, Jaringan Periodontal dan Tulang Alveolar",
+    "variabel": "Laki-Laki",
+    "nilai": 280,
+    "nilai_asli": "280",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gusi, Jaringan Periodontal dan Tulang Alveolar",
+    "variabel": "Perempuan",
+    "nilai": 376,
+    "nilai_asli": "376",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gangguan Perkembangan dab Erupsi Gigi Termasuk Impaksi",
+    "variabel": "Laki-Laki",
+    "nilai": 311,
+    "nilai_asli": "311",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gangguan Perkembangan dab Erupsi Gigi Termasuk Impaksi",
+    "variabel": "Perempuan",
+    "nilai": 596,
+    "nilai_asli": "596",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Karies Gigi",
+    "variabel": "Laki-Laki",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Karies Gigi",
+    "variabel": "Perempuan",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Orang yang Mendapatkan Pelayanan Kesehatan untuk Pemeriksaan Khusus dan Investigasi Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": 126,
+    "nilai_asli": "126",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Orang yang Mendapatkan Pelayanan Kesehatan untuk Pemeriksaan Khusus dan Investigasi Lainnya",
+    "variabel": "Perempuan",
+    "nilai": 220,
+    "nilai_asli": "220",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fracture pada Gigi",
+    "variabel": "Laki-Laki",
+    "nilai": 49,
+    "nilai_asli": "49",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fracture pada Gigi",
+    "variabel": "Perempuan",
+    "nilai": 57,
+    "nilai_asli": "57",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Jaringan Keras Gigi Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Jaringan Keras Gigi Lainnya",
+    "variabel": "Perempuan",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kista Rongga Mulut dan Penyakit pada Rahang",
+    "variabel": "Laki-Laki",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kista Rongga Mulut dan Penyakit pada Rahang",
+    "variabel": "Perempuan",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kelainan Dentofasial Termasuk Maloklusi",
+    "variabel": "Laki-Laki",
+    "nilai": 96,
+    "nilai_asli": "96",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kelainan Dentofasial Termasuk Maloklusi",
+    "variabel": "Perempuan",
+    "nilai": 153,
+    "nilai_asli": "153",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Kelenjar Liur",
+    "variabel": "Laki-Laki",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Kelenjar Liur",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gigi dan Mulut Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gigi dan Mulut Lainnya",
+    "variabel": "Perempuan",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Pulpa dan Periapikal",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Pulpa dan Periapikal",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gusi, Jaringan Periodontal dan Tulang Alveolar",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gusi, Jaringan Periodontal dan Tulang Alveolar",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gangguan Perkembangan dab Erupsi Gigi Termasuk Impaksi",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gangguan Perkembangan dab Erupsi Gigi Termasuk Impaksi",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Karies Gigi",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Karies Gigi",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Orang yang Mendapatkan Pelayanan Kesehatan untuk Pemeriksaan Khusus dan Investigasi Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Orang yang Mendapatkan Pelayanan Kesehatan untuk Pemeriksaan Khusus dan Investigasi Lainnya",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fracture pada Gigi",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fracture pada Gigi",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Jaringan Keras Gigi Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Jaringan Keras Gigi Lainnya",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kista Rongga Mulut dan Penyakit pada Rahang",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kista Rongga Mulut dan Penyakit pada Rahang",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kelainan Dentofasial Termasuk Maloklusi",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kelainan Dentofasial Termasuk Maloklusi",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Kelenjar Liur",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Kelenjar Liur",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gigi dan Mulut Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gigi dan Mulut Lainnya",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Pulpa dan Periapikal",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Pulpa dan Periapikal",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gusi, Jaringan Periodontal dan Tulang Alveolar",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gusi, Jaringan Periodontal dan Tulang Alveolar",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gangguan Perkembangan dab Erupsi Gigi Termasuk Impaksi",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gangguan Perkembangan dab Erupsi Gigi Termasuk Impaksi",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Karies Gigi",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Karies Gigi",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Orang yang Mendapatkan Pelayanan Kesehatan untuk Pemeriksaan Khusus dan Investigasi Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Orang yang Mendapatkan Pelayanan Kesehatan untuk Pemeriksaan Khusus dan Investigasi Lainnya",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fracture pada Gigi",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fracture pada Gigi",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Jaringan Keras Gigi Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Jaringan Keras Gigi Lainnya",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kista Rongga Mulut dan Penyakit pada Rahang",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kista Rongga Mulut dan Penyakit pada Rahang",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kelainan Dentofasial Termasuk Maloklusi",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kelainan Dentofasial Termasuk Maloklusi",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Kelenjar Liur",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Kelenjar Liur",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gigi dan Mulut Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gigi dan Mulut Lainnya",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Pulpa dan Periapikal",
+    "variabel": "Laki-Laki",
+    "nilai": 2990,
+    "nilai_asli": "2990",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Pulpa dan Periapikal",
+    "variabel": "Perempuan",
+    "nilai": 6143,
+    "nilai_asli": "6143",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gusi, Jaringan Periodontal dan Tulang Alveolar",
+    "variabel": "Laki-Laki",
+    "nilai": 464,
+    "nilai_asli": "464",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gusi, Jaringan Periodontal dan Tulang Alveolar",
+    "variabel": "Perempuan",
+    "nilai": 785,
+    "nilai_asli": "785",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gangguan Perkembangan dab Erupsi Gigi Termasuk Impaksi",
+    "variabel": "Laki-Laki",
+    "nilai": 303,
+    "nilai_asli": "303",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gangguan Perkembangan dab Erupsi Gigi Termasuk Impaksi",
+    "variabel": "Perempuan",
+    "nilai": 1023,
+    "nilai_asli": "1023",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Karies Gigi",
+    "variabel": "Laki-Laki",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Karies Gigi",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Orang yang Mendapatkan Pelayanan Kesehatan untuk Pemeriksaan Khusus dan Investigasi Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Orang yang Mendapatkan Pelayanan Kesehatan untuk Pemeriksaan Khusus dan Investigasi Lainnya",
+    "variabel": "Perempuan",
+    "nilai": 379,
+    "nilai_asli": "379",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fracture pada Gigi",
+    "variabel": "Laki-Laki",
+    "nilai": 50,
+    "nilai_asli": "50",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fracture pada Gigi",
+    "variabel": "Perempuan",
+    "nilai": 85,
+    "nilai_asli": "85",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Jaringan Keras Gigi Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Jaringan Keras Gigi Lainnya",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kista Rongga Mulut dan Penyakit pada Rahang",
+    "variabel": "Laki-Laki",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kista Rongga Mulut dan Penyakit pada Rahang",
+    "variabel": "Perempuan",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kelainan Dentofasial Termasuk Maloklusi",
+    "variabel": "Laki-Laki",
+    "nilai": 80,
+    "nilai_asli": "80",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kelainan Dentofasial Termasuk Maloklusi",
+    "variabel": "Perempuan",
+    "nilai": 162,
+    "nilai_asli": "162",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Kelenjar Liur",
+    "variabel": "Laki-Laki",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Kelenjar Liur",
+    "variabel": "Perempuan",
+    "nilai": 40,
+    "nilai_asli": "40",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gigi dan Mulut Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gigi dan Mulut Lainnya",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Pulpa dan Periapikal",
+    "variabel": "Laki-Laki",
+    "nilai": 2315,
+    "nilai_asli": "2315",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Pulpa dan Periapikal",
+    "variabel": "Perempuan",
+    "nilai": 4058,
+    "nilai_asli": "4058",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gusi, Jaringan Periodontal dan Tulang Alveolar",
+    "variabel": "Laki-Laki",
+    "nilai": 280,
+    "nilai_asli": "280",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gusi, Jaringan Periodontal dan Tulang Alveolar",
+    "variabel": "Perempuan",
+    "nilai": 376,
+    "nilai_asli": "376",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gangguan Perkembangan dab Erupsi Gigi Termasuk Impaksi",
+    "variabel": "Laki-Laki",
+    "nilai": 311,
+    "nilai_asli": "311",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gangguan Perkembangan dab Erupsi Gigi Termasuk Impaksi",
+    "variabel": "Perempuan",
+    "nilai": 596,
+    "nilai_asli": "596",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Karies Gigi",
+    "variabel": "Laki-Laki",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Karies Gigi",
+    "variabel": "Perempuan",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Orang yang Mendapatkan Pelayanan Kesehatan untuk Pemeriksaan Khusus dan Investigasi Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": 126,
+    "nilai_asli": "126",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Orang yang Mendapatkan Pelayanan Kesehatan untuk Pemeriksaan Khusus dan Investigasi Lainnya",
+    "variabel": "Perempuan",
+    "nilai": 220,
+    "nilai_asli": "220",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fracture pada Gigi",
+    "variabel": "Laki-Laki",
+    "nilai": 49,
+    "nilai_asli": "49",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fracture pada Gigi",
+    "variabel": "Perempuan",
+    "nilai": 57,
+    "nilai_asli": "57",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Jaringan Keras Gigi Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Jaringan Keras Gigi Lainnya",
+    "variabel": "Perempuan",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kista Rongga Mulut dan Penyakit pada Rahang",
+    "variabel": "Laki-Laki",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kista Rongga Mulut dan Penyakit pada Rahang",
+    "variabel": "Perempuan",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kelainan Dentofasial Termasuk Maloklusi",
+    "variabel": "Laki-Laki",
+    "nilai": 96,
+    "nilai_asli": "96",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kelainan Dentofasial Termasuk Maloklusi",
+    "variabel": "Perempuan",
+    "nilai": 153,
+    "nilai_asli": "153",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Kelenjar Liur",
+    "variabel": "Laki-Laki",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Kelenjar Liur",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gigi dan Mulut Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gigi dan Mulut Lainnya",
+    "variabel": "Perempuan",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Pulpa dan Periapikal",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Pulpa dan Periapikal",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gusi, Jaringan Periodontal dan Tulang Alveolar",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gusi, Jaringan Periodontal dan Tulang Alveolar",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gangguan Perkembangan dab Erupsi Gigi Termasuk Impaksi",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gangguan Perkembangan dab Erupsi Gigi Termasuk Impaksi",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Karies Gigi",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Karies Gigi",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Orang yang Mendapatkan Pelayanan Kesehatan untuk Pemeriksaan Khusus dan Investigasi Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Orang yang Mendapatkan Pelayanan Kesehatan untuk Pemeriksaan Khusus dan Investigasi Lainnya",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fracture pada Gigi",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fracture pada Gigi",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Jaringan Keras Gigi Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Jaringan Keras Gigi Lainnya",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kista Rongga Mulut dan Penyakit pada Rahang",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kista Rongga Mulut dan Penyakit pada Rahang",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kelainan Dentofasial Termasuk Maloklusi",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kelainan Dentofasial Termasuk Maloklusi",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Kelenjar Liur",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Kelenjar Liur",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gigi dan Mulut Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gigi dan Mulut Lainnya",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Pulpa dan Periapikal",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Pulpa dan Periapikal",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gusi, Jaringan Periodontal dan Tulang Alveolar",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gusi, Jaringan Periodontal dan Tulang Alveolar",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gangguan Perkembangan dab Erupsi Gigi Termasuk Impaksi",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gangguan Perkembangan dab Erupsi Gigi Termasuk Impaksi",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Karies Gigi",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Karies Gigi",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Orang yang Mendapatkan Pelayanan Kesehatan untuk Pemeriksaan Khusus dan Investigasi Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Orang yang Mendapatkan Pelayanan Kesehatan untuk Pemeriksaan Khusus dan Investigasi Lainnya",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fracture pada Gigi",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fracture pada Gigi",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Jaringan Keras Gigi Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Jaringan Keras Gigi Lainnya",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kista Rongga Mulut dan Penyakit pada Rahang",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kista Rongga Mulut dan Penyakit pada Rahang",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kelainan Dentofasial Termasuk Maloklusi",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kelainan Dentofasial Termasuk Maloklusi",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Kelenjar Liur",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Kelenjar Liur",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gigi dan Mulut Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gigi dan Mulut Lainnya",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Pulpa dan Periapikal",
+    "variabel": "Laki-Laki",
+    "nilai": 2990,
+    "nilai_asli": "2990",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Pulpa dan Periapikal",
+    "variabel": "Perempuan",
+    "nilai": 6143,
+    "nilai_asli": "6143",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gusi, Jaringan Periodontal dan Tulang Alveolar",
+    "variabel": "Laki-Laki",
+    "nilai": 464,
+    "nilai_asli": "464",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gusi, Jaringan Periodontal dan Tulang Alveolar",
+    "variabel": "Perempuan",
+    "nilai": 785,
+    "nilai_asli": "785",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gangguan Perkembangan dab Erupsi Gigi Termasuk Impaksi",
+    "variabel": "Laki-Laki",
+    "nilai": 303,
+    "nilai_asli": "303",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gangguan Perkembangan dab Erupsi Gigi Termasuk Impaksi",
+    "variabel": "Perempuan",
+    "nilai": 1023,
+    "nilai_asli": "1023",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Karies Gigi",
+    "variabel": "Laki-Laki",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Karies Gigi",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Orang yang Mendapatkan Pelayanan Kesehatan untuk Pemeriksaan Khusus dan Investigasi Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Orang yang Mendapatkan Pelayanan Kesehatan untuk Pemeriksaan Khusus dan Investigasi Lainnya",
+    "variabel": "Perempuan",
+    "nilai": 379,
+    "nilai_asli": "379",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fracture pada Gigi",
+    "variabel": "Laki-Laki",
+    "nilai": 50,
+    "nilai_asli": "50",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fracture pada Gigi",
+    "variabel": "Perempuan",
+    "nilai": 85,
+    "nilai_asli": "85",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Jaringan Keras Gigi Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Jaringan Keras Gigi Lainnya",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kista Rongga Mulut dan Penyakit pada Rahang",
+    "variabel": "Laki-Laki",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kista Rongga Mulut dan Penyakit pada Rahang",
+    "variabel": "Perempuan",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kelainan Dentofasial Termasuk Maloklusi",
+    "variabel": "Laki-Laki",
+    "nilai": 80,
+    "nilai_asli": "80",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kelainan Dentofasial Termasuk Maloklusi",
+    "variabel": "Perempuan",
+    "nilai": 162,
+    "nilai_asli": "162",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Kelenjar Liur",
+    "variabel": "Laki-Laki",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Kelenjar Liur",
+    "variabel": "Perempuan",
+    "nilai": 40,
+    "nilai_asli": "40",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gigi dan Mulut Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gigi dan Mulut Lainnya",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Pulpa dan Periapikal",
+    "variabel": "Laki-Laki",
+    "nilai": 2315,
+    "nilai_asli": "2315",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Pulpa dan Periapikal",
+    "variabel": "Perempuan",
+    "nilai": 4058,
+    "nilai_asli": "4058",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gusi, Jaringan Periodontal dan Tulang Alveolar",
+    "variabel": "Laki-Laki",
+    "nilai": 280,
+    "nilai_asli": "280",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gusi, Jaringan Periodontal dan Tulang Alveolar",
+    "variabel": "Perempuan",
+    "nilai": 376,
+    "nilai_asli": "376",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gangguan Perkembangan dab Erupsi Gigi Termasuk Impaksi",
+    "variabel": "Laki-Laki",
+    "nilai": 311,
+    "nilai_asli": "311",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gangguan Perkembangan dab Erupsi Gigi Termasuk Impaksi",
+    "variabel": "Perempuan",
+    "nilai": 596,
+    "nilai_asli": "596",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Karies Gigi",
+    "variabel": "Laki-Laki",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Karies Gigi",
+    "variabel": "Perempuan",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Orang yang Mendapatkan Pelayanan Kesehatan untuk Pemeriksaan Khusus dan Investigasi Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": 126,
+    "nilai_asli": "126",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Orang yang Mendapatkan Pelayanan Kesehatan untuk Pemeriksaan Khusus dan Investigasi Lainnya",
+    "variabel": "Perempuan",
+    "nilai": 220,
+    "nilai_asli": "220",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fracture pada Gigi",
+    "variabel": "Laki-Laki",
+    "nilai": 49,
+    "nilai_asli": "49",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fracture pada Gigi",
+    "variabel": "Perempuan",
+    "nilai": 57,
+    "nilai_asli": "57",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Jaringan Keras Gigi Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Jaringan Keras Gigi Lainnya",
+    "variabel": "Perempuan",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kista Rongga Mulut dan Penyakit pada Rahang",
+    "variabel": "Laki-Laki",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kista Rongga Mulut dan Penyakit pada Rahang",
+    "variabel": "Perempuan",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kelainan Dentofasial Termasuk Maloklusi",
+    "variabel": "Laki-Laki",
+    "nilai": 96,
+    "nilai_asli": "96",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kelainan Dentofasial Termasuk Maloklusi",
+    "variabel": "Perempuan",
+    "nilai": 153,
+    "nilai_asli": "153",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Kelenjar Liur",
+    "variabel": "Laki-Laki",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Kelenjar Liur",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gigi dan Mulut Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gigi dan Mulut Lainnya",
+    "variabel": "Perempuan",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Pulpa dan Periapikal",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Pulpa dan Periapikal",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gusi, Jaringan Periodontal dan Tulang Alveolar",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gusi, Jaringan Periodontal dan Tulang Alveolar",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gangguan Perkembangan dab Erupsi Gigi Termasuk Impaksi",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gangguan Perkembangan dab Erupsi Gigi Termasuk Impaksi",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Karies Gigi",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Karies Gigi",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Orang yang Mendapatkan Pelayanan Kesehatan untuk Pemeriksaan Khusus dan Investigasi Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Orang yang Mendapatkan Pelayanan Kesehatan untuk Pemeriksaan Khusus dan Investigasi Lainnya",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fracture pada Gigi",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fracture pada Gigi",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Jaringan Keras Gigi Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Jaringan Keras Gigi Lainnya",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kista Rongga Mulut dan Penyakit pada Rahang",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kista Rongga Mulut dan Penyakit pada Rahang",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kelainan Dentofasial Termasuk Maloklusi",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kelainan Dentofasial Termasuk Maloklusi",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Kelenjar Liur",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Kelenjar Liur",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gigi dan Mulut Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gigi dan Mulut Lainnya",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Pulpa dan Periapikal",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Pulpa dan Periapikal",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gusi, Jaringan Periodontal dan Tulang Alveolar",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gusi, Jaringan Periodontal dan Tulang Alveolar",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gangguan Perkembangan dab Erupsi Gigi Termasuk Impaksi",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gangguan Perkembangan dab Erupsi Gigi Termasuk Impaksi",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Karies Gigi",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Karies Gigi",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Orang yang Mendapatkan Pelayanan Kesehatan untuk Pemeriksaan Khusus dan Investigasi Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Orang yang Mendapatkan Pelayanan Kesehatan untuk Pemeriksaan Khusus dan Investigasi Lainnya",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fracture pada Gigi",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fracture pada Gigi",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Jaringan Keras Gigi Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Jaringan Keras Gigi Lainnya",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kista Rongga Mulut dan Penyakit pada Rahang",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kista Rongga Mulut dan Penyakit pada Rahang",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kelainan Dentofasial Termasuk Maloklusi",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kelainan Dentofasial Termasuk Maloklusi",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Kelenjar Liur",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Kelenjar Liur",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gigi dan Mulut Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gigi dan Mulut Lainnya",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Pulpa dan Periapikal",
+    "variabel": "Laki-Laki",
+    "nilai": 2990,
+    "nilai_asli": "2990",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Pulpa dan Periapikal",
+    "variabel": "Perempuan",
+    "nilai": 6143,
+    "nilai_asli": "6143",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gusi, Jaringan Periodontal dan Tulang Alveolar",
+    "variabel": "Laki-Laki",
+    "nilai": 464,
+    "nilai_asli": "464",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gusi, Jaringan Periodontal dan Tulang Alveolar",
+    "variabel": "Perempuan",
+    "nilai": 785,
+    "nilai_asli": "785",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gangguan Perkembangan dab Erupsi Gigi Termasuk Impaksi",
+    "variabel": "Laki-Laki",
+    "nilai": 303,
+    "nilai_asli": "303",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gangguan Perkembangan dab Erupsi Gigi Termasuk Impaksi",
+    "variabel": "Perempuan",
+    "nilai": 1023,
+    "nilai_asli": "1023",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Karies Gigi",
+    "variabel": "Laki-Laki",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Karies Gigi",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Orang yang Mendapatkan Pelayanan Kesehatan untuk Pemeriksaan Khusus dan Investigasi Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Orang yang Mendapatkan Pelayanan Kesehatan untuk Pemeriksaan Khusus dan Investigasi Lainnya",
+    "variabel": "Perempuan",
+    "nilai": 379,
+    "nilai_asli": "379",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fracture pada Gigi",
+    "variabel": "Laki-Laki",
+    "nilai": 50,
+    "nilai_asli": "50",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fracture pada Gigi",
+    "variabel": "Perempuan",
+    "nilai": 85,
+    "nilai_asli": "85",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Jaringan Keras Gigi Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Jaringan Keras Gigi Lainnya",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kista Rongga Mulut dan Penyakit pada Rahang",
+    "variabel": "Laki-Laki",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kista Rongga Mulut dan Penyakit pada Rahang",
+    "variabel": "Perempuan",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kelainan Dentofasial Termasuk Maloklusi",
+    "variabel": "Laki-Laki",
+    "nilai": 80,
+    "nilai_asli": "80",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kelainan Dentofasial Termasuk Maloklusi",
+    "variabel": "Perempuan",
+    "nilai": 162,
+    "nilai_asli": "162",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Kelenjar Liur",
+    "variabel": "Laki-Laki",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Kelenjar Liur",
+    "variabel": "Perempuan",
+    "nilai": 40,
+    "nilai_asli": "40",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gigi dan Mulut Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gigi dan Mulut Lainnya",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Pulpa dan Periapikal",
+    "variabel": "Laki-Laki",
+    "nilai": 2315,
+    "nilai_asli": "2315",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Pulpa dan Periapikal",
+    "variabel": "Perempuan",
+    "nilai": 4058,
+    "nilai_asli": "4058",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gusi, Jaringan Periodontal dan Tulang Alveolar",
+    "variabel": "Laki-Laki",
+    "nilai": 280,
+    "nilai_asli": "280",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gusi, Jaringan Periodontal dan Tulang Alveolar",
+    "variabel": "Perempuan",
+    "nilai": 376,
+    "nilai_asli": "376",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gangguan Perkembangan dab Erupsi Gigi Termasuk Impaksi",
+    "variabel": "Laki-Laki",
+    "nilai": 311,
+    "nilai_asli": "311",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gangguan Perkembangan dab Erupsi Gigi Termasuk Impaksi",
+    "variabel": "Perempuan",
+    "nilai": 596,
+    "nilai_asli": "596",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Karies Gigi",
+    "variabel": "Laki-Laki",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Karies Gigi",
+    "variabel": "Perempuan",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Orang yang Mendapatkan Pelayanan Kesehatan untuk Pemeriksaan Khusus dan Investigasi Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": 126,
+    "nilai_asli": "126",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Orang yang Mendapatkan Pelayanan Kesehatan untuk Pemeriksaan Khusus dan Investigasi Lainnya",
+    "variabel": "Perempuan",
+    "nilai": 220,
+    "nilai_asli": "220",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fracture pada Gigi",
+    "variabel": "Laki-Laki",
+    "nilai": 49,
+    "nilai_asli": "49",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fracture pada Gigi",
+    "variabel": "Perempuan",
+    "nilai": 57,
+    "nilai_asli": "57",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Jaringan Keras Gigi Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Jaringan Keras Gigi Lainnya",
+    "variabel": "Perempuan",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kista Rongga Mulut dan Penyakit pada Rahang",
+    "variabel": "Laki-Laki",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kista Rongga Mulut dan Penyakit pada Rahang",
+    "variabel": "Perempuan",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kelainan Dentofasial Termasuk Maloklusi",
+    "variabel": "Laki-Laki",
+    "nilai": 96,
+    "nilai_asli": "96",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kelainan Dentofasial Termasuk Maloklusi",
+    "variabel": "Perempuan",
+    "nilai": 153,
+    "nilai_asli": "153",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Kelenjar Liur",
+    "variabel": "Laki-Laki",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Kelenjar Liur",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gigi dan Mulut Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gigi dan Mulut Lainnya",
+    "variabel": "Perempuan",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Pulpa dan Periapikal",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Pulpa dan Periapikal",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gusi, Jaringan Periodontal dan Tulang Alveolar",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gusi, Jaringan Periodontal dan Tulang Alveolar",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gangguan Perkembangan dab Erupsi Gigi Termasuk Impaksi",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gangguan Perkembangan dab Erupsi Gigi Termasuk Impaksi",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Karies Gigi",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Karies Gigi",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Orang yang Mendapatkan Pelayanan Kesehatan untuk Pemeriksaan Khusus dan Investigasi Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Orang yang Mendapatkan Pelayanan Kesehatan untuk Pemeriksaan Khusus dan Investigasi Lainnya",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fracture pada Gigi",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fracture pada Gigi",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Jaringan Keras Gigi Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Jaringan Keras Gigi Lainnya",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kista Rongga Mulut dan Penyakit pada Rahang",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kista Rongga Mulut dan Penyakit pada Rahang",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kelainan Dentofasial Termasuk Maloklusi",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kelainan Dentofasial Termasuk Maloklusi",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Kelenjar Liur",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Kelenjar Liur",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gigi dan Mulut Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gigi dan Mulut Lainnya",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Pulpa dan Periapikal",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Pulpa dan Periapikal",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gusi, Jaringan Periodontal dan Tulang Alveolar",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gusi, Jaringan Periodontal dan Tulang Alveolar",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gangguan Perkembangan dab Erupsi Gigi Termasuk Impaksi",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gangguan Perkembangan dab Erupsi Gigi Termasuk Impaksi",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Karies Gigi",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Karies Gigi",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Orang yang Mendapatkan Pelayanan Kesehatan untuk Pemeriksaan Khusus dan Investigasi Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Orang yang Mendapatkan Pelayanan Kesehatan untuk Pemeriksaan Khusus dan Investigasi Lainnya",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fracture pada Gigi",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fracture pada Gigi",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Jaringan Keras Gigi Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Jaringan Keras Gigi Lainnya",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kista Rongga Mulut dan Penyakit pada Rahang",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kista Rongga Mulut dan Penyakit pada Rahang",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kelainan Dentofasial Termasuk Maloklusi",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kelainan Dentofasial Termasuk Maloklusi",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Kelenjar Liur",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Kelenjar Liur",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gigi dan Mulut Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gigi dan Mulut Lainnya",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Pulpa dan Periapikal",
+    "variabel": "Laki-Laki",
+    "nilai": 2990,
+    "nilai_asli": "2990",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Pulpa dan Periapikal",
+    "variabel": "Perempuan",
+    "nilai": 6143,
+    "nilai_asli": "6143",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gusi, Jaringan Periodontal dan Tulang Alveolar",
+    "variabel": "Laki-Laki",
+    "nilai": 464,
+    "nilai_asli": "464",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gusi, Jaringan Periodontal dan Tulang Alveolar",
+    "variabel": "Perempuan",
+    "nilai": 785,
+    "nilai_asli": "785",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gangguan Perkembangan dab Erupsi Gigi Termasuk Impaksi",
+    "variabel": "Laki-Laki",
+    "nilai": 303,
+    "nilai_asli": "303",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gangguan Perkembangan dab Erupsi Gigi Termasuk Impaksi",
+    "variabel": "Perempuan",
+    "nilai": 1023,
+    "nilai_asli": "1023",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Karies Gigi",
+    "variabel": "Laki-Laki",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Karies Gigi",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Orang yang Mendapatkan Pelayanan Kesehatan untuk Pemeriksaan Khusus dan Investigasi Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Orang yang Mendapatkan Pelayanan Kesehatan untuk Pemeriksaan Khusus dan Investigasi Lainnya",
+    "variabel": "Perempuan",
+    "nilai": 379,
+    "nilai_asli": "379",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fracture pada Gigi",
+    "variabel": "Laki-Laki",
+    "nilai": 50,
+    "nilai_asli": "50",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fracture pada Gigi",
+    "variabel": "Perempuan",
+    "nilai": 85,
+    "nilai_asli": "85",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Jaringan Keras Gigi Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Jaringan Keras Gigi Lainnya",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kista Rongga Mulut dan Penyakit pada Rahang",
+    "variabel": "Laki-Laki",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kista Rongga Mulut dan Penyakit pada Rahang",
+    "variabel": "Perempuan",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kelainan Dentofasial Termasuk Maloklusi",
+    "variabel": "Laki-Laki",
+    "nilai": 80,
+    "nilai_asli": "80",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kelainan Dentofasial Termasuk Maloklusi",
+    "variabel": "Perempuan",
+    "nilai": 162,
+    "nilai_asli": "162",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Kelenjar Liur",
+    "variabel": "Laki-Laki",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Kelenjar Liur",
+    "variabel": "Perempuan",
+    "nilai": 40,
+    "nilai_asli": "40",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gigi dan Mulut Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gigi dan Mulut Lainnya",
+    "variabel": "Perempuan",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Pulpa dan Periapikal",
+    "variabel": "Laki-Laki",
+    "nilai": 2315,
+    "nilai_asli": "2315",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Pulpa dan Periapikal",
+    "variabel": "Perempuan",
+    "nilai": 4058,
+    "nilai_asli": "4058",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gusi, Jaringan Periodontal dan Tulang Alveolar",
+    "variabel": "Laki-Laki",
+    "nilai": 280,
+    "nilai_asli": "280",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gusi, Jaringan Periodontal dan Tulang Alveolar",
+    "variabel": "Perempuan",
+    "nilai": 376,
+    "nilai_asli": "376",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gangguan Perkembangan dab Erupsi Gigi Termasuk Impaksi",
+    "variabel": "Laki-Laki",
+    "nilai": 311,
+    "nilai_asli": "311",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gangguan Perkembangan dab Erupsi Gigi Termasuk Impaksi",
+    "variabel": "Perempuan",
+    "nilai": 596,
+    "nilai_asli": "596",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Karies Gigi",
+    "variabel": "Laki-Laki",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Karies Gigi",
+    "variabel": "Perempuan",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Orang yang Mendapatkan Pelayanan Kesehatan untuk Pemeriksaan Khusus dan Investigasi Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": 126,
+    "nilai_asli": "126",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Orang yang Mendapatkan Pelayanan Kesehatan untuk Pemeriksaan Khusus dan Investigasi Lainnya",
+    "variabel": "Perempuan",
+    "nilai": 220,
+    "nilai_asli": "220",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fracture pada Gigi",
+    "variabel": "Laki-Laki",
+    "nilai": 49,
+    "nilai_asli": "49",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fracture pada Gigi",
+    "variabel": "Perempuan",
+    "nilai": 57,
+    "nilai_asli": "57",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Jaringan Keras Gigi Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Jaringan Keras Gigi Lainnya",
+    "variabel": "Perempuan",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kista Rongga Mulut dan Penyakit pada Rahang",
+    "variabel": "Laki-Laki",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kista Rongga Mulut dan Penyakit pada Rahang",
+    "variabel": "Perempuan",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kelainan Dentofasial Termasuk Maloklusi",
+    "variabel": "Laki-Laki",
+    "nilai": 96,
+    "nilai_asli": "96",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kelainan Dentofasial Termasuk Maloklusi",
+    "variabel": "Perempuan",
+    "nilai": 153,
+    "nilai_asli": "153",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Kelenjar Liur",
+    "variabel": "Laki-Laki",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Kelenjar Liur",
+    "variabel": "Perempuan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gigi dan Mulut Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gigi dan Mulut Lainnya",
+    "variabel": "Perempuan",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Pulpa dan Periapikal",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Pulpa dan Periapikal",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gusi, Jaringan Periodontal dan Tulang Alveolar",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gusi, Jaringan Periodontal dan Tulang Alveolar",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gangguan Perkembangan dab Erupsi Gigi Termasuk Impaksi",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gangguan Perkembangan dab Erupsi Gigi Termasuk Impaksi",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Karies Gigi",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Karies Gigi",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Orang yang Mendapatkan Pelayanan Kesehatan untuk Pemeriksaan Khusus dan Investigasi Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Orang yang Mendapatkan Pelayanan Kesehatan untuk Pemeriksaan Khusus dan Investigasi Lainnya",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fracture pada Gigi",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fracture pada Gigi",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Jaringan Keras Gigi Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Jaringan Keras Gigi Lainnya",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kista Rongga Mulut dan Penyakit pada Rahang",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kista Rongga Mulut dan Penyakit pada Rahang",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kelainan Dentofasial Termasuk Maloklusi",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kelainan Dentofasial Termasuk Maloklusi",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Kelenjar Liur",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Kelenjar Liur",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gigi dan Mulut Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gigi dan Mulut Lainnya",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Pulpa dan Periapikal",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Pulpa dan Periapikal",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gusi, Jaringan Periodontal dan Tulang Alveolar",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gusi, Jaringan Periodontal dan Tulang Alveolar",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gangguan Perkembangan dab Erupsi Gigi Termasuk Impaksi",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Gangguan Perkembangan dab Erupsi Gigi Termasuk Impaksi",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Karies Gigi",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Karies Gigi",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Orang yang Mendapatkan Pelayanan Kesehatan untuk Pemeriksaan Khusus dan Investigasi Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Orang yang Mendapatkan Pelayanan Kesehatan untuk Pemeriksaan Khusus dan Investigasi Lainnya",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fracture pada Gigi",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Fracture pada Gigi",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Jaringan Keras Gigi Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Jaringan Keras Gigi Lainnya",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kista Rongga Mulut dan Penyakit pada Rahang",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kista Rongga Mulut dan Penyakit pada Rahang",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kelainan Dentofasial Termasuk Maloklusi",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kelainan Dentofasial Termasuk Maloklusi",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Kelenjar Liur",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Kelenjar Liur",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gigi dan Mulut Lainnya",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Penyakit Gigi dan Mulut Lainnya",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  }
+]

@@ -1,0 +1,1538 @@
+[
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 32701,
+    "nilai_asli": "32.701",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 111000,
+    "nilai_asli": "111.000",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 50125,
+    "nilai_asli": "50.125",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 86426,
+    "nilai_asli": "86.426",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 76139,
+    "nilai_asli": "76.139",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 186530,
+    "nilai_asli": "186.530",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 58662,
+    "nilai_asli": "58.662",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 57.0229,
+    "nilai_asli": "57.0229",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 81228,
+    "nilai_asli": "81.228",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 44.6369,
+    "nilai_asli": "44.6369",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 183761,
+    "nilai_asli": "183.761",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 57983,
+    "nilai_asli": "57.983",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 94578,
+    "nilai_asli": "94.578",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 75.9339,
+    "nilai_asli": "75.9339",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 94783,
+    "nilai_asli": "94.783",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 50201,
+    "nilai_asli": "50.201",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 81102,
+    "nilai_asli": "81.102",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 53679,
+    "nilai_asli": "53.679",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 76339,
+    "nilai_asli": "76.339",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 75382,
+    "nilai_asli": "75.382",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 56915,
+    "nilai_asli": "56.915",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 330025,
+    "nilai_asli": "330.025",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 33799,
+    "nilai_asli": "33.799",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 37781,
+    "nilai_asli": "37.781",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 32701,
+    "nilai_asli": "32.701",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 111000,
+    "nilai_asli": "111.000",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 50125,
+    "nilai_asli": "50.125",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 86426,
+    "nilai_asli": "86.426",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 76139,
+    "nilai_asli": "76.139",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 186530,
+    "nilai_asli": "186.530",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 58662,
+    "nilai_asli": "58.662",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 57.0229,
+    "nilai_asli": "57.0229",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 81228,
+    "nilai_asli": "81.228",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 44.6369,
+    "nilai_asli": "44.6369",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 183761,
+    "nilai_asli": "183.761",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 57983,
+    "nilai_asli": "57.983",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 94578,
+    "nilai_asli": "94.578",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 75.9339,
+    "nilai_asli": "75.9339",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 94783,
+    "nilai_asli": "94.783",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 50201,
+    "nilai_asli": "50.201",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 81102,
+    "nilai_asli": "81.102",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 53679,
+    "nilai_asli": "53.679",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 76339,
+    "nilai_asli": "76.339",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 75382,
+    "nilai_asli": "75.382",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 56915,
+    "nilai_asli": "56.915",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 330025,
+    "nilai_asli": "330.025",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 33799,
+    "nilai_asli": "33.799",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 37781,
+    "nilai_asli": "37.781",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 32701,
+    "nilai_asli": "32.701",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 111000,
+    "nilai_asli": "111.000",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 50125,
+    "nilai_asli": "50.125",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 86426,
+    "nilai_asli": "86.426",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 76139,
+    "nilai_asli": "76.139",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 186530,
+    "nilai_asli": "186.530",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 58662,
+    "nilai_asli": "58.662",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 57.0229,
+    "nilai_asli": "57.0229",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 81228,
+    "nilai_asli": "81.228",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 44.6369,
+    "nilai_asli": "44.6369",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 183761,
+    "nilai_asli": "183.761",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 57983,
+    "nilai_asli": "57.983",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 94578,
+    "nilai_asli": "94.578",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 75.9339,
+    "nilai_asli": "75.9339",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 94783,
+    "nilai_asli": "94.783",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 50201,
+    "nilai_asli": "50.201",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 81102,
+    "nilai_asli": "81.102",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 53679,
+    "nilai_asli": "53.679",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 76339,
+    "nilai_asli": "76.339",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 75382,
+    "nilai_asli": "75.382",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 56915,
+    "nilai_asli": "56.915",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 330025,
+    "nilai_asli": "330.025",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 33799,
+    "nilai_asli": "33.799",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 37781,
+    "nilai_asli": "37.781",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 32701,
+    "nilai_asli": "32.701",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 111000,
+    "nilai_asli": "111.000",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 50125,
+    "nilai_asli": "50.125",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 86426,
+    "nilai_asli": "86.426",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 76139,
+    "nilai_asli": "76.139",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 186530,
+    "nilai_asli": "186.530",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 58662,
+    "nilai_asli": "58.662",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 57.0229,
+    "nilai_asli": "57.0229",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 81228,
+    "nilai_asli": "81.228",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 44.6369,
+    "nilai_asli": "44.6369",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 183761,
+    "nilai_asli": "183.761",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 57983,
+    "nilai_asli": "57.983",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 94578,
+    "nilai_asli": "94.578",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 75.9339,
+    "nilai_asli": "75.9339",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 94783,
+    "nilai_asli": "94.783",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 50201,
+    "nilai_asli": "50.201",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 81102,
+    "nilai_asli": "81.102",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 53679,
+    "nilai_asli": "53.679",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 76339,
+    "nilai_asli": "76.339",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 75382,
+    "nilai_asli": "75.382",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 56915,
+    "nilai_asli": "56.915",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 330025,
+    "nilai_asli": "330.025",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 33799,
+    "nilai_asli": "33.799",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 37781,
+    "nilai_asli": "37.781",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 32701,
+    "nilai_asli": "32.701",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 111000,
+    "nilai_asli": "111.000",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 50125,
+    "nilai_asli": "50.125",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 86426,
+    "nilai_asli": "86.426",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 76139,
+    "nilai_asli": "76.139",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 186530,
+    "nilai_asli": "186.530",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 58662,
+    "nilai_asli": "58.662",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 57.0229,
+    "nilai_asli": "57.0229",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 81228,
+    "nilai_asli": "81.228",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 44.6369,
+    "nilai_asli": "44.6369",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 183761,
+    "nilai_asli": "183.761",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 57983,
+    "nilai_asli": "57.983",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 94578,
+    "nilai_asli": "94.578",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 75.9339,
+    "nilai_asli": "75.9339",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 94783,
+    "nilai_asli": "94.783",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 50201,
+    "nilai_asli": "50.201",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 81102,
+    "nilai_asli": "81.102",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 53679,
+    "nilai_asli": "53.679",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 76339,
+    "nilai_asli": "76.339",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 75382,
+    "nilai_asli": "75.382",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 56915,
+    "nilai_asli": "56.915",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 330025,
+    "nilai_asli": "330.025",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 33799,
+    "nilai_asli": "33.799",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 37781,
+    "nilai_asli": "37.781",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 32701,
+    "nilai_asli": "32.701",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 111000,
+    "nilai_asli": "111.000",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 50125,
+    "nilai_asli": "50.125",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 86426,
+    "nilai_asli": "86.426",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 76139,
+    "nilai_asli": "76.139",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 186530,
+    "nilai_asli": "186.530",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 58662,
+    "nilai_asli": "58.662",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 57.0229,
+    "nilai_asli": "57.0229",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 81228,
+    "nilai_asli": "81.228",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 44.6369,
+    "nilai_asli": "44.6369",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 183761,
+    "nilai_asli": "183.761",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 57983,
+    "nilai_asli": "57.983",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 94578,
+    "nilai_asli": "94.578",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 75.9339,
+    "nilai_asli": "75.9339",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 94783,
+    "nilai_asli": "94.783",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 50201,
+    "nilai_asli": "50.201",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 81102,
+    "nilai_asli": "81.102",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 53679,
+    "nilai_asli": "53.679",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 76339,
+    "nilai_asli": "76.339",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 75382,
+    "nilai_asli": "75.382",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 56915,
+    "nilai_asli": "56.915",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 330025,
+    "nilai_asli": "330.025",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 33799,
+    "nilai_asli": "33.799",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 37781,
+    "nilai_asli": "37.781",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 32701,
+    "nilai_asli": "32.701",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 111000,
+    "nilai_asli": "111.000",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 50125,
+    "nilai_asli": "50.125",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 86426,
+    "nilai_asli": "86.426",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 76139,
+    "nilai_asli": "76.139",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 186530,
+    "nilai_asli": "186.530",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 58662,
+    "nilai_asli": "58.662",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 57.0229,
+    "nilai_asli": "57.0229",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 81228,
+    "nilai_asli": "81.228",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 44.6369,
+    "nilai_asli": "44.6369",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 183761,
+    "nilai_asli": "183.761",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 57983,
+    "nilai_asli": "57.983",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 94578,
+    "nilai_asli": "94.578",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 75.9339,
+    "nilai_asli": "75.9339",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 94783,
+    "nilai_asli": "94.783",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 50201,
+    "nilai_asli": "50.201",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 81102,
+    "nilai_asli": "81.102",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 53679,
+    "nilai_asli": "53.679",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 76339,
+    "nilai_asli": "76.339",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 75382,
+    "nilai_asli": "75.382",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 56915,
+    "nilai_asli": "56.915",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 330025,
+    "nilai_asli": "330.025",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 33799,
+    "nilai_asli": "33.799",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 37781,
+    "nilai_asli": "37.781",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN KEPULAUAN SELAYAR",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 32701,
+    "nilai_asli": "32.701",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BULUKUMBA",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 111000,
+    "nilai_asli": "111.000",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BANTAENG",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 50125,
+    "nilai_asli": "50.125",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN JENEPONTO",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 86426,
+    "nilai_asli": "86.426",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TAKALAR",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 76139,
+    "nilai_asli": "76.139",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN GOWA",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 186530,
+    "nilai_asli": "186.530",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SINJAI",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 58662,
+    "nilai_asli": "58.662",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN MAROS",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 57.0229,
+    "nilai_asli": "57.0229",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 81228,
+    "nilai_asli": "81.228",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BARRU",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 44.6369,
+    "nilai_asli": "44.6369",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN BONE",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 183761,
+    "nilai_asli": "183.761",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SOPPENG",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 57983,
+    "nilai_asli": "57.983",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN WAJO",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 94578,
+    "nilai_asli": "94.578",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN SIDENRENG RAPPANG",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 75.9339,
+    "nilai_asli": "75.9339",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN PINRANG",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 94783,
+    "nilai_asli": "94.783",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN ENREKANG",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 50201,
+    "nilai_asli": "50.201",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 81102,
+    "nilai_asli": "81.102",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TANA TORAJA",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 53679,
+    "nilai_asli": "53.679",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU UTARA",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 76339,
+    "nilai_asli": "76.339",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN LUWU TIMUR",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 75382,
+    "nilai_asli": "75.382",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KABUPATEN TORAJA UTARA",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 56915,
+    "nilai_asli": "56.915",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA MAKASSAR",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 330025,
+    "nilai_asli": "330.025",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PAREPARE",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 33799,
+    "nilai_asli": "33.799",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "KOTA PALOPO",
+    "variabel": "Rumah Layak Huni",
+    "nilai": 37781,
+    "nilai_asli": "37.781",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  }
+]

@@ -1,0 +1,1402 @@
+[
+  {
+    "kategori": "Kabupaten Kepulauan Selayar",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 358523965,
+    "nilai_asli": "358523965",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Bulukumba",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 1915107280,
+    "nilai_asli": "1915107280",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Bantaeng",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 349312324,
+    "nilai_asli": "349312324",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Jeneponto",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 419197560,
+    "nilai_asli": "419197560",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Takalar",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 450798000,
+    "nilai_asli": "450798000",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Gowa",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 428188351,
+    "nilai_asli": "428188351",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Sinjai",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 2088813240,
+    "nilai_asli": "2088813240",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Maros",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 1571552830,
+    "nilai_asli": "1571552830",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Pangkajene dan Kepulauan",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 350578916,
+    "nilai_asli": "350578916",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Barru",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 567711569,
+    "nilai_asli": "567711569",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Bone",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 1825748143,
+    "nilai_asli": "1825748143",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Soppeng",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 3787996847,
+    "nilai_asli": "3787996847",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Wajo",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 365374895,
+    "nilai_asli": "365374895",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Sidenreng Rappang",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 326987000,
+    "nilai_asli": "326987000",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Pinrang",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 340906707,
+    "nilai_asli": "340906707",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Enrekang",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 399898000,
+    "nilai_asli": "399898000",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Luwu",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 434146340,
+    "nilai_asli": "434146340",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Tana Toraja",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 368443000,
+    "nilai_asli": "368443000",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Luwu Utara",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 150821000,
+    "nilai_asli": "150821000",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Luwu Timur",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 345661917,
+    "nilai_asli": "345661917",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Toraja Utara",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 368443000,
+    "nilai_asli": "368443000",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kota Makassar",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 330219000,
+    "nilai_asli": "330219000",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kota Parepare",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 886182999,
+    "nilai_asli": "886182999",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kota Palopo",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 347976920,
+    "nilai_asli": "347976920",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Provinsi Sulawesi Selatan",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 6983031483,
+    "nilai_asli": "6983031483",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Kepulauan Selayar",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 358523965,
+    "nilai_asli": "358523965",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Bulukumba",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 1915107280,
+    "nilai_asli": "1915107280",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Bantaeng",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 349312324,
+    "nilai_asli": "349312324",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Jeneponto",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 419197560,
+    "nilai_asli": "419197560",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Takalar",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 450798000,
+    "nilai_asli": "450798000",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Gowa",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 428188351,
+    "nilai_asli": "428188351",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Sinjai",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 2088813240,
+    "nilai_asli": "2088813240",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Maros",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 1571552830,
+    "nilai_asli": "1571552830",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Pangkajene dan Kepulauan",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 350578916,
+    "nilai_asli": "350578916",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Barru",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 567711569,
+    "nilai_asli": "567711569",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Bone",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 1825748143,
+    "nilai_asli": "1825748143",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Soppeng",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 3787996847,
+    "nilai_asli": "3787996847",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Wajo",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 365374895,
+    "nilai_asli": "365374895",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Sidenreng Rappang",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 326987000,
+    "nilai_asli": "326987000",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Pinrang",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 340906707,
+    "nilai_asli": "340906707",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Enrekang",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 399898000,
+    "nilai_asli": "399898000",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Luwu",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 434146340,
+    "nilai_asli": "434146340",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Tana Toraja",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 368443000,
+    "nilai_asli": "368443000",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Luwu Utara",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 150821000,
+    "nilai_asli": "150821000",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Luwu Timur",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 345661917,
+    "nilai_asli": "345661917",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Toraja Utara",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 368443000,
+    "nilai_asli": "368443000",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kota Makassar",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 330219000,
+    "nilai_asli": "330219000",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kota Parepare",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 886182999,
+    "nilai_asli": "886182999",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kota Palopo",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 347976920,
+    "nilai_asli": "347976920",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Provinsi Sulawesi Selatan",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 6983031483,
+    "nilai_asli": "6983031483",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Kepulauan Selayar",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 358523965,
+    "nilai_asli": "358523965",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Bulukumba",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 1915107280,
+    "nilai_asli": "1915107280",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Bantaeng",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 349312324,
+    "nilai_asli": "349312324",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Jeneponto",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 419197560,
+    "nilai_asli": "419197560",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Takalar",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 450798000,
+    "nilai_asli": "450798000",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Gowa",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 428188351,
+    "nilai_asli": "428188351",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Sinjai",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 2088813240,
+    "nilai_asli": "2088813240",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Maros",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 1571552830,
+    "nilai_asli": "1571552830",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Pangkajene dan Kepulauan",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 350578916,
+    "nilai_asli": "350578916",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Barru",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 567711569,
+    "nilai_asli": "567711569",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Bone",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 1825748143,
+    "nilai_asli": "1825748143",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Soppeng",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 3787996847,
+    "nilai_asli": "3787996847",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Wajo",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 365374895,
+    "nilai_asli": "365374895",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Sidenreng Rappang",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 326987000,
+    "nilai_asli": "326987000",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Pinrang",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 340906707,
+    "nilai_asli": "340906707",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Enrekang",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 399898000,
+    "nilai_asli": "399898000",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Luwu",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 434146340,
+    "nilai_asli": "434146340",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Tana Toraja",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 368443000,
+    "nilai_asli": "368443000",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Luwu Utara",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 150821000,
+    "nilai_asli": "150821000",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Luwu Timur",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 345661917,
+    "nilai_asli": "345661917",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Toraja Utara",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 368443000,
+    "nilai_asli": "368443000",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kota Makassar",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 330219000,
+    "nilai_asli": "330219000",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kota Parepare",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 886182999,
+    "nilai_asli": "886182999",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kota Palopo",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 347976920,
+    "nilai_asli": "347976920",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Provinsi Sulawesi Selatan",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 6983031483,
+    "nilai_asli": "6983031483",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Kepulauan Selayar",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 358523965,
+    "nilai_asli": "358523965",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Bulukumba",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 1915107280,
+    "nilai_asli": "1915107280",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Bantaeng",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 349312324,
+    "nilai_asli": "349312324",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Jeneponto",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 419197560,
+    "nilai_asli": "419197560",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Takalar",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 450798000,
+    "nilai_asli": "450798000",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Gowa",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 428188351,
+    "nilai_asli": "428188351",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Sinjai",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 2088813240,
+    "nilai_asli": "2088813240",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Maros",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 1571552830,
+    "nilai_asli": "1571552830",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Pangkajene dan Kepulauan",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 350578916,
+    "nilai_asli": "350578916",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Barru",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 567711569,
+    "nilai_asli": "567711569",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Bone",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 1825748143,
+    "nilai_asli": "1825748143",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Soppeng",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 3787996847,
+    "nilai_asli": "3787996847",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Wajo",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 365374895,
+    "nilai_asli": "365374895",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Sidenreng Rappang",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 326987000,
+    "nilai_asli": "326987000",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Pinrang",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 340906707,
+    "nilai_asli": "340906707",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Enrekang",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 399898000,
+    "nilai_asli": "399898000",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Luwu",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 434146340,
+    "nilai_asli": "434146340",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Tana Toraja",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 368443000,
+    "nilai_asli": "368443000",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Luwu Utara",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 150821000,
+    "nilai_asli": "150821000",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Luwu Timur",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 345661917,
+    "nilai_asli": "345661917",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Toraja Utara",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 368443000,
+    "nilai_asli": "368443000",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kota Makassar",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 330219000,
+    "nilai_asli": "330219000",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kota Parepare",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 886182999,
+    "nilai_asli": "886182999",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kota Palopo",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 347976920,
+    "nilai_asli": "347976920",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Provinsi Sulawesi Selatan",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 6983031483,
+    "nilai_asli": "6983031483",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Kepulauan Selayar",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 358523965,
+    "nilai_asli": "358523965",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Bulukumba",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 1915107280,
+    "nilai_asli": "1915107280",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Bantaeng",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 349312324,
+    "nilai_asli": "349312324",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Jeneponto",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 419197560,
+    "nilai_asli": "419197560",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Takalar",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 450798000,
+    "nilai_asli": "450798000",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Gowa",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 428188351,
+    "nilai_asli": "428188351",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Sinjai",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 2088813240,
+    "nilai_asli": "2088813240",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Maros",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 1571552830,
+    "nilai_asli": "1571552830",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Pangkajene dan Kepulauan",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 350578916,
+    "nilai_asli": "350578916",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Barru",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 567711569,
+    "nilai_asli": "567711569",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Bone",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 1825748143,
+    "nilai_asli": "1825748143",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Soppeng",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 3787996847,
+    "nilai_asli": "3787996847",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Wajo",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 365374895,
+    "nilai_asli": "365374895",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Sidenreng Rappang",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 326987000,
+    "nilai_asli": "326987000",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Pinrang",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 340906707,
+    "nilai_asli": "340906707",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Enrekang",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 399898000,
+    "nilai_asli": "399898000",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Luwu",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 434146340,
+    "nilai_asli": "434146340",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Tana Toraja",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 368443000,
+    "nilai_asli": "368443000",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Luwu Utara",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 150821000,
+    "nilai_asli": "150821000",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Luwu Timur",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 345661917,
+    "nilai_asli": "345661917",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Toraja Utara",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 368443000,
+    "nilai_asli": "368443000",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kota Makassar",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 330219000,
+    "nilai_asli": "330219000",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kota Parepare",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 886182999,
+    "nilai_asli": "886182999",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kota Palopo",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 347976920,
+    "nilai_asli": "347976920",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Provinsi Sulawesi Selatan",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 6983031483,
+    "nilai_asli": "6983031483",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Kepulauan Selayar",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 358523965,
+    "nilai_asli": "358523965",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Bulukumba",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 1915107280,
+    "nilai_asli": "1915107280",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Bantaeng",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 349312324,
+    "nilai_asli": "349312324",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Jeneponto",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 419197560,
+    "nilai_asli": "419197560",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Takalar",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 450798000,
+    "nilai_asli": "450798000",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Gowa",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 428188351,
+    "nilai_asli": "428188351",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Sinjai",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 2088813240,
+    "nilai_asli": "2088813240",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Maros",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 1571552830,
+    "nilai_asli": "1571552830",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Pangkajene dan Kepulauan",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 350578916,
+    "nilai_asli": "350578916",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Barru",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 567711569,
+    "nilai_asli": "567711569",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Bone",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 1825748143,
+    "nilai_asli": "1825748143",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Soppeng",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 3787996847,
+    "nilai_asli": "3787996847",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Wajo",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 365374895,
+    "nilai_asli": "365374895",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Sidenreng Rappang",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 326987000,
+    "nilai_asli": "326987000",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Pinrang",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 340906707,
+    "nilai_asli": "340906707",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Enrekang",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 399898000,
+    "nilai_asli": "399898000",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Luwu",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 434146340,
+    "nilai_asli": "434146340",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Tana Toraja",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 368443000,
+    "nilai_asli": "368443000",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Luwu Utara",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 150821000,
+    "nilai_asli": "150821000",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Luwu Timur",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 345661917,
+    "nilai_asli": "345661917",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Toraja Utara",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 368443000,
+    "nilai_asli": "368443000",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kota Makassar",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 330219000,
+    "nilai_asli": "330219000",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kota Parepare",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 886182999,
+    "nilai_asli": "886182999",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kota Palopo",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 347976920,
+    "nilai_asli": "347976920",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Provinsi Sulawesi Selatan",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 6983031483,
+    "nilai_asli": "6983031483",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Kepulauan Selayar",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 358523965,
+    "nilai_asli": "358523965",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Bulukumba",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 1915107280,
+    "nilai_asli": "1915107280",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Bantaeng",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 349312324,
+    "nilai_asli": "349312324",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Jeneponto",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 419197560,
+    "nilai_asli": "419197560",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Takalar",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 450798000,
+    "nilai_asli": "450798000",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Gowa",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 428188351,
+    "nilai_asli": "428188351",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Sinjai",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 2088813240,
+    "nilai_asli": "2088813240",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Maros",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 1571552830,
+    "nilai_asli": "1571552830",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Pangkajene dan Kepulauan",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 350578916,
+    "nilai_asli": "350578916",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Barru",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 567711569,
+    "nilai_asli": "567711569",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Bone",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 1825748143,
+    "nilai_asli": "1825748143",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Soppeng",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 3787996847,
+    "nilai_asli": "3787996847",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Wajo",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 365374895,
+    "nilai_asli": "365374895",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Sidenreng Rappang",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 326987000,
+    "nilai_asli": "326987000",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Pinrang",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 340906707,
+    "nilai_asli": "340906707",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Enrekang",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 399898000,
+    "nilai_asli": "399898000",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Luwu",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 434146340,
+    "nilai_asli": "434146340",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Tana Toraja",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 368443000,
+    "nilai_asli": "368443000",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Luwu Utara",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 150821000,
+    "nilai_asli": "150821000",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Luwu Timur",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 345661917,
+    "nilai_asli": "345661917",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kabupaten Toraja Utara",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 368443000,
+    "nilai_asli": "368443000",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kota Makassar",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 330219000,
+    "nilai_asli": "330219000",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kota Parepare",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 886182999,
+    "nilai_asli": "886182999",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Kota Palopo",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 347976920,
+    "nilai_asli": "347976920",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Provinsi Sulawesi Selatan",
+    "variabel": "Pagu DBH CHT",
+    "nilai": 6983031483,
+    "nilai_asli": "6983031483",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  }
+]

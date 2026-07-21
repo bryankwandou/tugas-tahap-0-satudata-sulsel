@@ -1,0 +1,6530 @@
+[
+  {
+    "kategori": "Nanggroe Aceh Darussalam",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Nanggroe Aceh Darussalam",
+    "variabel": "19-55 Tahun",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Nanggroe Aceh Darussalam",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Sumatera Utara",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Sumatera Utara",
+    "variabel": "19-55 Tahun",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Sumatera Utara",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Sumatera Barat",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Sumatera Barat",
+    "variabel": "19-55 Tahun",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Sumatera Barat",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Sumatera Selatan",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Sumatera Selatan",
+    "variabel": "19-55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Sumatera Selatan",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Riau",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Riau",
+    "variabel": "19-55 Tahun",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Riau",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Kepulauan Riau",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Kepulauan Riau",
+    "variabel": "19-55 Tahun",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Kepulauan Riau",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Jambi",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Jambi",
+    "variabel": "19-55 Tahun",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Jambi",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Bengkulu",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Bengkulu",
+    "variabel": "19-55 Tahun",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Bengkulu",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Bangka Belitung",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Bangka Belitung",
+    "variabel": "19-55 Tahun",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Bangka Belitung",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Lampung",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Lampung",
+    "variabel": "19-55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Lampung",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Jawa Barat",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Jawa Barat",
+    "variabel": "19-55 Tahun",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Jawa Barat",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "DKI Jakarta",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "DKI Jakarta",
+    "variabel": "19-55 Tahun",
+    "nilai": 18,
+    "nilai_asli": "18",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "DKI Jakarta",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Jawa Tengah",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Jawa Tengah",
+    "variabel": "19-55 Tahun",
+    "nilai": 24,
+    "nilai_asli": "24",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Jawa Tengah",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Daerah Istimewa Yogyakarta",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Daerah Istimewa Yogyakarta",
+    "variabel": "19-55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Daerah Istimewa Yogyakarta",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Jawa Timur",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Jawa Timur",
+    "variabel": "19-55 Tahun",
+    "nilai": 9,
+    "nilai_asli": "9",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Jawa Timur",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Banten",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Banten",
+    "variabel": "19-55 Tahun",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Banten",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Bali",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Bali",
+    "variabel": "19-55 Tahun",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Bali",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Nusa Tenggara Barat",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Nusa Tenggara Barat",
+    "variabel": "19-55 Tahun",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Nusa Tenggara Barat",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Nusa Tenggara Timur",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Nusa Tenggara Timur",
+    "variabel": "19-55 Tahun",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Nusa Tenggara Timur",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Kalimantan Barat",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Kalimantan Barat",
+    "variabel": "19-55 Tahun",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Kalimantan Barat",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Kalimantan Timur",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Kalimantan Timur",
+    "variabel": "19-55 Tahun",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Kalimantan Timur",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Kalimantan Selatan",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Kalimantan Selatan",
+    "variabel": "19-55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Kalimantan Selatan",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Kalimantan Tengah",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Kalimantan Tengah",
+    "variabel": "19-55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Kalimantan Tengah",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Kalimantan Utara",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Kalimantan Utara",
+    "variabel": "19-55 Tahun",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Kalimantan Utara",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Gorontalo",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Gorontalo",
+    "variabel": "19-55 Tahun",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Gorontalo",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Sulawesi Barat",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Sulawesi Barat",
+    "variabel": "19-55 Tahun",
+    "nilai": 20,
+    "nilai_asli": "20",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Sulawesi Barat",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Sulawesi Tengah",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Sulawesi Tengah",
+    "variabel": "19-55 Tahun",
+    "nilai": 31,
+    "nilai_asli": "31",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Sulawesi Tengah",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Sulawesi Utara",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Sulawesi Utara",
+    "variabel": "19-55 Tahun",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Sulawesi Utara",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Sulawesi Tenggara",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Sulawesi Tenggara",
+    "variabel": "19-55 Tahun",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Sulawesi Tenggara",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Sulawesi Selatan",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Sulawesi Selatan",
+    "variabel": "19-55 Tahun",
+    "nilai": 37,
+    "nilai_asli": "37",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Sulawesi Selatan",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Maluku Utara",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Maluku Utara",
+    "variabel": "19-55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Maluku Utara",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Maluku",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Maluku",
+    "variabel": "19-55 Tahun",
+    "nilai": 9,
+    "nilai_asli": "9",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Maluku",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Papua Barat",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Papua Barat",
+    "variabel": "19-55 Tahun",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Papua Barat",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Papua",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Papua",
+    "variabel": "19-55 Tahun",
+    "nilai": 23,
+    "nilai_asli": "23",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Papua",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2018
+  },
+  {
+    "kategori": "Nanggroe Aceh Darussalam",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Nanggroe Aceh Darussalam",
+    "variabel": "19-55 Tahun",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Nanggroe Aceh Darussalam",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Sumatera Utara",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Sumatera Utara",
+    "variabel": "19-55 Tahun",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Sumatera Utara",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Sumatera Barat",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Sumatera Barat",
+    "variabel": "19-55 Tahun",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Sumatera Barat",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Sumatera Selatan",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Sumatera Selatan",
+    "variabel": "19-55 Tahun",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Sumatera Selatan",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Riau",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Riau",
+    "variabel": "19-55 Tahun",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Riau",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Kepulauan Riau",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Kepulauan Riau",
+    "variabel": "19-55 Tahun",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Kepulauan Riau",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Jambi",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Jambi",
+    "variabel": "19-55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Jambi",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Bengkulu",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Bengkulu",
+    "variabel": "19-55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Bengkulu",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Bangka Belitung",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Bangka Belitung",
+    "variabel": "19-55 Tahun",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Bangka Belitung",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Lampung",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Lampung",
+    "variabel": "19-55 Tahun",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Lampung",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Jawa Barat",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Jawa Barat",
+    "variabel": "19-55 Tahun",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Jawa Barat",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "DKI Jakarta",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "DKI Jakarta",
+    "variabel": "19-55 Tahun",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "DKI Jakarta",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Jawa Tengah",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Jawa Tengah",
+    "variabel": "19-55 Tahun",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Jawa Tengah",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Daerah Istimewa Yogyakarta",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Daerah Istimewa Yogyakarta",
+    "variabel": "19-55 Tahun",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Daerah Istimewa Yogyakarta",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Jawa Timur",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Jawa Timur",
+    "variabel": "19-55 Tahun",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Jawa Timur",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Banten",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Banten",
+    "variabel": "19-55 Tahun",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Banten",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Bali",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Bali",
+    "variabel": "19-55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Bali",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Nusa Tenggara Barat",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Nusa Tenggara Barat",
+    "variabel": "19-55 Tahun",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Nusa Tenggara Barat",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Nusa Tenggara Timur",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Nusa Tenggara Timur",
+    "variabel": "19-55 Tahun",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Nusa Tenggara Timur",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Kalimantan Barat",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Kalimantan Barat",
+    "variabel": "19-55 Tahun",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Kalimantan Barat",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Kalimantan Timur",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Kalimantan Timur",
+    "variabel": "19-55 Tahun",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Kalimantan Timur",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Kalimantan Selatan",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Kalimantan Selatan",
+    "variabel": "19-55 Tahun",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Kalimantan Selatan",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Kalimantan Tengah",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Kalimantan Tengah",
+    "variabel": "19-55 Tahun",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Kalimantan Tengah",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Kalimantan Utara",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Kalimantan Utara",
+    "variabel": "19-55 Tahun",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Kalimantan Utara",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Gorontalo",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Gorontalo",
+    "variabel": "19-55 Tahun",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Gorontalo",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Sulawesi Barat",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Sulawesi Barat",
+    "variabel": "19-55 Tahun",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Sulawesi Barat",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Sulawesi Tengah",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Sulawesi Tengah",
+    "variabel": "19-55 Tahun",
+    "nilai": 30,
+    "nilai_asli": "30",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Sulawesi Tengah",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Sulawesi Utara",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Sulawesi Utara",
+    "variabel": "19-55 Tahun",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Sulawesi Utara",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Sulawesi Tenggara",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Sulawesi Tenggara",
+    "variabel": "19-55 Tahun",
+    "nilai": 19,
+    "nilai_asli": "19",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Sulawesi Tenggara",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Sulawesi Selatan",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Sulawesi Selatan",
+    "variabel": "19-55 Tahun",
+    "nilai": 36,
+    "nilai_asli": "36",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Sulawesi Selatan",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Maluku Utara",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Maluku Utara",
+    "variabel": "19-55 Tahun",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Maluku Utara",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Maluku",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Maluku",
+    "variabel": "19-55 Tahun",
+    "nilai": 31,
+    "nilai_asli": "31",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Maluku",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Papua Barat",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Papua Barat",
+    "variabel": "19-55 Tahun",
+    "nilai": 9,
+    "nilai_asli": "9",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Papua Barat",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Papua",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Papua",
+    "variabel": "19-55 Tahun",
+    "nilai": 24,
+    "nilai_asli": "24",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Papua",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2019
+  },
+  {
+    "kategori": "Nanggroe Aceh Darussalam",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Nanggroe Aceh Darussalam",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Nanggroe Aceh Darussalam",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Sumatera Utara",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Sumatera Utara",
+    "variabel": "19-55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Sumatera Utara",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Sumatera Barat",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Sumatera Barat",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Sumatera Barat",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Sumatera Selatan",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Sumatera Selatan",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Sumatera Selatan",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Riau",
+    "variabel": "0-18 Tahun",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Riau",
+    "variabel": "19-55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Riau",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Kepulauan Riau",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Kepulauan Riau",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Kepulauan Riau",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Jambi",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Jambi",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Jambi",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Bengkulu",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Bengkulu",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Bengkulu",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Bangka Belitung",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Bangka Belitung",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Bangka Belitung",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Lampung",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Lampung",
+    "variabel": "19-55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Lampung",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Jawa Barat",
+    "variabel": "0-18 Tahun",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Jawa Barat",
+    "variabel": "19-55 Tahun",
+    "nilai": 28,
+    "nilai_asli": "28",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Jawa Barat",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "DKI Jakarta",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "DKI Jakarta",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "DKI Jakarta",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Jawa Tengah",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Jawa Tengah",
+    "variabel": "19-55 Tahun",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Jawa Tengah",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Daerah Istimewa Yogyakarta",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Daerah Istimewa Yogyakarta",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Daerah Istimewa Yogyakarta",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Jawa Timur",
+    "variabel": "0-18 Tahun",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Jawa Timur",
+    "variabel": "19-55 Tahun",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Jawa Timur",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Banten",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Banten",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Banten",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Bali",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Bali",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Bali",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Nusa Tenggara Barat",
+    "variabel": "0-18 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Nusa Tenggara Barat",
+    "variabel": "19-55 Tahun",
+    "nilai": 18,
+    "nilai_asli": "18",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Nusa Tenggara Barat",
+    "variabel": ">55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Nusa Tenggara Timur",
+    "variabel": "0-18 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Nusa Tenggara Timur",
+    "variabel": "19-55 Tahun",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Nusa Tenggara Timur",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Kalimantan Barat",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Kalimantan Barat",
+    "variabel": "19-55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Kalimantan Barat",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Kalimantan Timur",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Kalimantan Timur",
+    "variabel": "19-55 Tahun",
+    "nilai": 9,
+    "nilai_asli": "9",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Kalimantan Timur",
+    "variabel": ">55 Tahun",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Kalimantan Selatan",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Kalimantan Selatan",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Kalimantan Selatan",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Kalimantan Tengah",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Kalimantan Tengah",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Kalimantan Tengah",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Kalimantan Utara",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Kalimantan Utara",
+    "variabel": "19-55 Tahun",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Kalimantan Utara",
+    "variabel": ">55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Gorontalo",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Gorontalo",
+    "variabel": "19-55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Gorontalo",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Sulawesi Barat",
+    "variabel": "0-18 Tahun",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Sulawesi Barat",
+    "variabel": "19-55 Tahun",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Sulawesi Barat",
+    "variabel": ">55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Sulawesi Tengah",
+    "variabel": "0-18 Tahun",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Sulawesi Tengah",
+    "variabel": "19-55 Tahun",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Sulawesi Tengah",
+    "variabel": ">55 Tahun",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Sulawesi Utara",
+    "variabel": "0-18 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Sulawesi Utara",
+    "variabel": "19-55 Tahun",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Sulawesi Utara",
+    "variabel": ">55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Sulawesi Tenggara",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Sulawesi Tenggara",
+    "variabel": "19-55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Sulawesi Tenggara",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Sulawesi Selatan",
+    "variabel": "0-18 Tahun",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Sulawesi Selatan",
+    "variabel": "19-55 Tahun",
+    "nilai": 23,
+    "nilai_asli": "23",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Sulawesi Selatan",
+    "variabel": ">55 Tahun",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Maluku Utara",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Maluku Utara",
+    "variabel": "19-55 Tahun",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Maluku Utara",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Maluku",
+    "variabel": "0-18 Tahun",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Maluku",
+    "variabel": "19-55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Maluku",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Papua Barat",
+    "variabel": "0-18 Tahun",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Papua Barat",
+    "variabel": "19-55 Tahun",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Papua Barat",
+    "variabel": ">55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Papua",
+    "variabel": "0-18 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Papua",
+    "variabel": "19-55 Tahun",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Papua",
+    "variabel": ">55 Tahun",
+    "nilai": 9,
+    "nilai_asli": "9",
+    "satuan": "orang",
+    "tahun": 2020
+  },
+  {
+    "kategori": "Nanggroe Aceh Darussalam",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Nanggroe Aceh Darussalam",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Nanggroe Aceh Darussalam",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Sumatera Utara",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Sumatera Utara",
+    "variabel": "19-55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Sumatera Utara",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Sumatera Barat",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Sumatera Barat",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Sumatera Barat",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Sumatera Selatan",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Sumatera Selatan",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Sumatera Selatan",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Riau",
+    "variabel": "0-18 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Riau",
+    "variabel": "19-55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Riau",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Kepulauan Riau",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Kepulauan Riau",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Kepulauan Riau",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Jambi",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Jambi",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Jambi",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Bengkulu",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Bengkulu",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Bengkulu",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Bangka Belitung",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Bangka Belitung",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Bangka Belitung",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Lampung",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Lampung",
+    "variabel": "19-55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Lampung",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Jawa Barat",
+    "variabel": "0-18 Tahun",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Jawa Barat",
+    "variabel": "19-55 Tahun",
+    "nilai": 28,
+    "nilai_asli": "28",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Jawa Barat",
+    "variabel": ">55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "DKI Jakarta",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "DKI Jakarta",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "DKI Jakarta",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Jawa Tengah",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Jawa Tengah",
+    "variabel": "19-55 Tahun",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Jawa Tengah",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Daerah Istimewa Yogyakarta",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Daerah Istimewa Yogyakarta",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Daerah Istimewa Yogyakarta",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Jawa Timur",
+    "variabel": "0-18 Tahun",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Jawa Timur",
+    "variabel": "19-55 Tahun",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Jawa Timur",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Banten",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Banten",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Banten",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Bali",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Bali",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Bali",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Nusa Tenggara Barat",
+    "variabel": "0-18 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Nusa Tenggara Barat",
+    "variabel": "19-55 Tahun",
+    "nilai": 18,
+    "nilai_asli": "18",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Nusa Tenggara Barat",
+    "variabel": ">55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Nusa Tenggara Timur",
+    "variabel": "0-18 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Nusa Tenggara Timur",
+    "variabel": "19-55 Tahun",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Nusa Tenggara Timur",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Kalimantan Barat",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Kalimantan Barat",
+    "variabel": "19-55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Kalimantan Barat",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Kalimantan Timur",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Kalimantan Timur",
+    "variabel": "19-55 Tahun",
+    "nilai": 9,
+    "nilai_asli": "9",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Kalimantan Timur",
+    "variabel": ">55 Tahun",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Kalimantan Selatan",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Kalimantan Selatan",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Kalimantan Selatan",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Kalimantan Tengah",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Kalimantan Tengah",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Kalimantan Tengah",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Kalimantan Utara",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Kalimantan Utara",
+    "variabel": "19-55 Tahun",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Kalimantan Utara",
+    "variabel": ">55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Gorontalo",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Gorontalo",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Gorontalo",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Sulawesi Barat",
+    "variabel": "0-18 Tahun",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Sulawesi Barat",
+    "variabel": "19-55 Tahun",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Sulawesi Barat",
+    "variabel": ">55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Sulawesi Tengah",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Sulawesi Tengah",
+    "variabel": "19-55 Tahun",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Sulawesi Tengah",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Sulawesi Utara",
+    "variabel": "0-18 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Sulawesi Utara",
+    "variabel": "19-55 Tahun",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Sulawesi Utara",
+    "variabel": ">55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Sulawesi Tenggara",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Sulawesi Tenggara",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Sulawesi Tenggara",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Sulawesi Selatan",
+    "variabel": "0-18 Tahun",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Sulawesi Selatan",
+    "variabel": "19-55 Tahun",
+    "nilai": 23,
+    "nilai_asli": "23",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Sulawesi Selatan",
+    "variabel": ">55 Tahun",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Maluku Utara",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Maluku Utara",
+    "variabel": "19-55 Tahun",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Maluku Utara",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Maluku",
+    "variabel": "0-18 Tahun",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Maluku",
+    "variabel": "19-55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Maluku",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Papua Barat",
+    "variabel": "0-18 Tahun",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Papua Barat",
+    "variabel": "19-55 Tahun",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Papua Barat",
+    "variabel": ">55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Papua",
+    "variabel": "0-18 Tahun",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Papua",
+    "variabel": "19-55 Tahun",
+    "nilai": 9,
+    "nilai_asli": "9",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Papua",
+    "variabel": ">55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2021
+  },
+  {
+    "kategori": "Nanggroe Aceh Darussalam",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Nanggroe Aceh Darussalam",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Nanggroe Aceh Darussalam",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Sumatera Utara",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Sumatera Utara",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Sumatera Utara",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Sumatera Barat",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Sumatera Barat",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Sumatera Barat",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Sumatera Selatan",
+    "variabel": "0-18 Tahun",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Sumatera Selatan",
+    "variabel": "19-55 Tahun",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Sumatera Selatan",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Riau",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Riau",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Riau",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Kepulauan Riau",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Kepulauan Riau",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Kepulauan Riau",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Jambi",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Jambi",
+    "variabel": "19-55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Jambi",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Bengkulu",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Bengkulu",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Bengkulu",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Bangka Belitung",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Bangka Belitung",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Bangka Belitung",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Lampung",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Lampung",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Lampung",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Jawa Barat",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Jawa Barat",
+    "variabel": "19-55 Tahun",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Jawa Barat",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "DKI Jakarta",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "DKI Jakarta",
+    "variabel": "19-55 Tahun",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "DKI Jakarta",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Jawa Tengah",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Jawa Tengah",
+    "variabel": "19-55 Tahun",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Jawa Tengah",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Daerah Istimewa Yogyakarta",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Daerah Istimewa Yogyakarta",
+    "variabel": "19-55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Daerah Istimewa Yogyakarta",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Jawa Timur",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Jawa Timur",
+    "variabel": "19-55 Tahun",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Jawa Timur",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Banten",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Banten",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Banten",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Bali",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Bali",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Bali",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Nusa Tenggara Barat",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Nusa Tenggara Barat",
+    "variabel": "19-55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Nusa Tenggara Barat",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Nusa Tenggara Timur",
+    "variabel": "0-18 Tahun",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Nusa Tenggara Timur",
+    "variabel": "19-55 Tahun",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Nusa Tenggara Timur",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Kalimantan Barat",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Kalimantan Barat",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Kalimantan Barat",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Kalimantan Timur",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Kalimantan Timur",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Kalimantan Timur",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Kalimantan Selatan",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Kalimantan Selatan",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Kalimantan Selatan",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Kalimantan Tengah",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Kalimantan Tengah",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Kalimantan Tengah",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Kalimantan Utara",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Kalimantan Utara",
+    "variabel": "19-55 Tahun",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Kalimantan Utara",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Gorontalo",
+    "variabel": "0-18 Tahun",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Gorontalo",
+    "variabel": "19-55 Tahun",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Gorontalo",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Sulawesi Barat",
+    "variabel": "0-18 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Sulawesi Barat",
+    "variabel": "19-55 Tahun",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Sulawesi Barat",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Sulawesi Tengah",
+    "variabel": "0-18 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Sulawesi Tengah",
+    "variabel": "19-55 Tahun",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Sulawesi Tengah",
+    "variabel": ">55 Tahun",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Sulawesi Utara",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Sulawesi Utara",
+    "variabel": "19-55 Tahun",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Sulawesi Utara",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Sulawesi Tenggara",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Sulawesi Tenggara",
+    "variabel": "19-55 Tahun",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Sulawesi Tenggara",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Sulawesi Selatan",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Sulawesi Selatan",
+    "variabel": "19-55 Tahun",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Sulawesi Selatan",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Maluku Utara",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Maluku Utara",
+    "variabel": "19-55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Maluku Utara",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Maluku",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Maluku",
+    "variabel": "19-55 Tahun",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Maluku",
+    "variabel": ">55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Papua Barat",
+    "variabel": "0-18 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Papua Barat",
+    "variabel": "19-55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Papua Barat",
+    "variabel": ">55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Papua",
+    "variabel": "0-18 Tahun",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Papua",
+    "variabel": "19-55 Tahun",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Papua",
+    "variabel": ">55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2022
+  },
+  {
+    "kategori": "Nanggroe Aceh Darussalam",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Nanggroe Aceh Darussalam",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Nanggroe Aceh Darussalam",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Sumatera Utara",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Sumatera Utara",
+    "variabel": "19-55 Tahun",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Sumatera Utara",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Sumatera Barat",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Sumatera Barat",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Sumatera Barat",
+    "variabel": ">55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Sumatera Selatan",
+    "variabel": "0-18 Tahun",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Sumatera Selatan",
+    "variabel": "19-55 Tahun",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Sumatera Selatan",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Riau",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Riau",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Riau",
+    "variabel": ">55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Kepulauan Riau",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Kepulauan Riau",
+    "variabel": "19-55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Kepulauan Riau",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Jambi",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Jambi",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Jambi",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Bengkulu",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Bengkulu",
+    "variabel": "19-55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Bengkulu",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Bangka Belitung",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Bangka Belitung",
+    "variabel": "19-55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Bangka Belitung",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Lampung",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Lampung",
+    "variabel": "19-55 Tahun",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Lampung",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Jawa Barat",
+    "variabel": "0-18 Tahun",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Jawa Barat",
+    "variabel": "19-55 Tahun",
+    "nilai": 26,
+    "nilai_asli": "26",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Jawa Barat",
+    "variabel": ">55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "DKI Jakarta",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "DKI Jakarta",
+    "variabel": "19-55 Tahun",
+    "nilai": 13,
+    "nilai_asli": "13",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "DKI Jakarta",
+    "variabel": ">55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Jawa Tengah",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Jawa Tengah",
+    "variabel": "19-55 Tahun",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Jawa Tengah",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Daerah Istimewa Yogyakarta",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Daerah Istimewa Yogyakarta",
+    "variabel": "19-55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Daerah Istimewa Yogyakarta",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Jawa Timur",
+    "variabel": "0-18 Tahun",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Jawa Timur",
+    "variabel": "19-55 Tahun",
+    "nilai": 9,
+    "nilai_asli": "9",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Jawa Timur",
+    "variabel": ">55 Tahun",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Banten",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Banten",
+    "variabel": "19-55 Tahun",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Banten",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Bali",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Bali",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Bali",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Nusa Tenggara Barat",
+    "variabel": "0-18 Tahun",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Nusa Tenggara Barat",
+    "variabel": "19-55 Tahun",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Nusa Tenggara Barat",
+    "variabel": ">55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Nusa Tenggara Timur",
+    "variabel": "0-18 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Nusa Tenggara Timur",
+    "variabel": "19-55 Tahun",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Nusa Tenggara Timur",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Kalimantan Barat",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Kalimantan Barat",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Kalimantan Barat",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Kalimantan Timur",
+    "variabel": "0-18 Tahun",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Kalimantan Timur",
+    "variabel": "19-55 Tahun",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Kalimantan Timur",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Kalimantan Selatan",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Kalimantan Selatan",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Kalimantan Selatan",
+    "variabel": ">55 Tahun",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Kalimantan Tengah",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Kalimantan Tengah",
+    "variabel": "19-55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Kalimantan Tengah",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Kalimantan Utara",
+    "variabel": "0-18 Tahun",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Kalimantan Utara",
+    "variabel": "19-55 Tahun",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Kalimantan Utara",
+    "variabel": ">55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Gorontalo",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Gorontalo",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Gorontalo",
+    "variabel": ">55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Sulawesi Barat",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Sulawesi Barat",
+    "variabel": "19-55 Tahun",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Sulawesi Barat",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Sulawesi Tengah",
+    "variabel": "0-18 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Sulawesi Tengah",
+    "variabel": "19-55 Tahun",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Sulawesi Tengah",
+    "variabel": ">55 Tahun",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Sulawesi Utara",
+    "variabel": "0-18 Tahun",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Sulawesi Utara",
+    "variabel": "19-55 Tahun",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Sulawesi Utara",
+    "variabel": ">55 Tahun",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Sulawesi Tenggara",
+    "variabel": "0-18 Tahun",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Sulawesi Tenggara",
+    "variabel": "19-55 Tahun",
+    "nilai": 9,
+    "nilai_asli": "9",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Sulawesi Tenggara",
+    "variabel": ">55 Tahun",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Sulawesi Selatan",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Sulawesi Selatan",
+    "variabel": "19-55 Tahun",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Sulawesi Selatan",
+    "variabel": ">55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Maluku Utara",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Maluku Utara",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Maluku Utara",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Maluku",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Maluku",
+    "variabel": "19-55 Tahun",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Maluku",
+    "variabel": ">55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Papua Barat",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Papua Barat",
+    "variabel": "19-55 Tahun",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Papua Barat",
+    "variabel": ">55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Papua",
+    "variabel": "0-18 Tahun",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Papua",
+    "variabel": "19-55 Tahun",
+    "nilai": 29,
+    "nilai_asli": "29",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Papua",
+    "variabel": ">55 Tahun",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "orang",
+    "tahun": 2023
+  },
+  {
+    "kategori": "Nanggroe Aceh Darussalam",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Nanggroe Aceh Darussalam",
+    "variabel": "19-55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Nanggroe Aceh Darussalam",
+    "variabel": ">55 Tahun",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Sumatera Utara",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Sumatera Utara",
+    "variabel": "19-55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Sumatera Utara",
+    "variabel": ">55 Tahun",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Sumatera Barat",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Sumatera Barat",
+    "variabel": "19-55 Tahun",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Sumatera Barat",
+    "variabel": ">55 Tahun",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Sumatera Selatan",
+    "variabel": "0-18 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Sumatera Selatan",
+    "variabel": "19-55 Tahun",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Sumatera Selatan",
+    "variabel": ">55 Tahun",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Riau",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Riau",
+    "variabel": "19-55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Riau",
+    "variabel": ">55 Tahun",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Kepulauan Riau",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Kepulauan Riau",
+    "variabel": "19-55 Tahun",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Kepulauan Riau",
+    "variabel": ">55 Tahun",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Jambi",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Jambi",
+    "variabel": "19-55 Tahun",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Jambi",
+    "variabel": ">55 Tahun",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Bengkulu",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Bengkulu",
+    "variabel": "19-55 Tahun",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Bengkulu",
+    "variabel": ">55 Tahun",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Bangka Belitung",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Bangka Belitung",
+    "variabel": "19-55 Tahun",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Bangka Belitung",
+    "variabel": ">55 Tahun",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Lampung",
+    "variabel": "0-18 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Lampung",
+    "variabel": "19-55 Tahun",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Lampung",
+    "variabel": ">55 Tahun",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Jawa Barat",
+    "variabel": "0-18 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Jawa Barat",
+    "variabel": "19-55 Tahun",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Jawa Barat",
+    "variabel": ">55 Tahun",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "DKI Jakarta",
+    "variabel": "0-18 Tahun",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "DKI Jakarta",
+    "variabel": "19-55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "DKI Jakarta",
+    "variabel": ">55 Tahun",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Jawa Tengah",
+    "variabel": "0-18 Tahun",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Jawa Tengah",
+    "variabel": "19-55 Tahun",
+    "nilai": 23,
+    "nilai_asli": "23",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Jawa Tengah",
+    "variabel": ">55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Daerah Istimewa Yogyakarta",
+    "variabel": "0-18 Tahun",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Daerah Istimewa Yogyakarta",
+    "variabel": "19-55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Daerah Istimewa Yogyakarta",
+    "variabel": ">55 Tahun",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Jawa Timur",
+    "variabel": "0-18 Tahun",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Jawa Timur",
+    "variabel": "19-55 Tahun",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Jawa Timur",
+    "variabel": ">55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Banten",
+    "variabel": "0-18 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Banten",
+    "variabel": "19-55 Tahun",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Banten",
+    "variabel": ">55 Tahun",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Bali",
+    "variabel": "0-18 Tahun",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Bali",
+    "variabel": "19-55 Tahun",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Bali",
+    "variabel": ">55 Tahun",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Nusa Tenggara Barat",
+    "variabel": "0-18 Tahun",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Nusa Tenggara Barat",
+    "variabel": "19-55 Tahun",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Nusa Tenggara Barat",
+    "variabel": ">55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Nusa Tenggara Timur",
+    "variabel": "0-18 Tahun",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Nusa Tenggara Timur",
+    "variabel": "19-55 Tahun",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Nusa Tenggara Timur",
+    "variabel": ">55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Kalimantan Barat",
+    "variabel": "0-18 Tahun",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Kalimantan Barat",
+    "variabel": "19-55 Tahun",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Kalimantan Barat",
+    "variabel": ">55 Tahun",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Kalimantan Timur",
+    "variabel": "0-18 Tahun",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Kalimantan Timur",
+    "variabel": "19-55 Tahun",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Kalimantan Timur",
+    "variabel": ">55 Tahun",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Kalimantan Selatan",
+    "variabel": "0-18 Tahun",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Kalimantan Selatan",
+    "variabel": "19-55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Kalimantan Selatan",
+    "variabel": ">55 Tahun",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Kalimantan Tengah",
+    "variabel": "0-18 Tahun",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Kalimantan Tengah",
+    "variabel": "19-55 Tahun",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Kalimantan Tengah",
+    "variabel": ">55 Tahun",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Kalimantan Utara",
+    "variabel": "0-18 Tahun",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Kalimantan Utara",
+    "variabel": "19-55 Tahun",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Kalimantan Utara",
+    "variabel": ">55 Tahun",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Gorontalo",
+    "variabel": "0-18 Tahun",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Gorontalo",
+    "variabel": "19-55 Tahun",
+    "nilai": 13,
+    "nilai_asli": "13",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Gorontalo",
+    "variabel": ">55 Tahun",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Sulawesi Barat",
+    "variabel": "0-18 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Sulawesi Barat",
+    "variabel": "19-55 Tahun",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Sulawesi Barat",
+    "variabel": ">55 Tahun",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Sulawesi Tengah",
+    "variabel": "0-18 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Sulawesi Tengah",
+    "variabel": "19-55 Tahun",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Sulawesi Tengah",
+    "variabel": ">55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Sulawesi Utara",
+    "variabel": "0-18 Tahun",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Sulawesi Utara",
+    "variabel": "19-55 Tahun",
+    "nilai": 21,
+    "nilai_asli": "21",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Sulawesi Utara",
+    "variabel": ">55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Sulawesi Tenggara",
+    "variabel": "0-18 Tahun",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Sulawesi Tenggara",
+    "variabel": "19-55 Tahun",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Sulawesi Tenggara",
+    "variabel": ">55 Tahun",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Sulawesi Selatan",
+    "variabel": "0-18 Tahun",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Sulawesi Selatan",
+    "variabel": "19-55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Sulawesi Selatan",
+    "variabel": ">55 Tahun",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Maluku Utara",
+    "variabel": "0-18 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Maluku Utara",
+    "variabel": "19-55 Tahun",
+    "nilai": 9,
+    "nilai_asli": "9",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Maluku Utara",
+    "variabel": ">55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Maluku",
+    "variabel": "0-18 Tahun",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Maluku",
+    "variabel": "19-55 Tahun",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Maluku",
+    "variabel": ">55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Papua Barat",
+    "variabel": "0-18 Tahun",
+    "nilai": 4,
+    "nilai_asli": "4",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Papua Barat",
+    "variabel": "19-55 Tahun",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Papua Barat",
+    "variabel": ">55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Papua",
+    "variabel": "0-18 Tahun",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Papua",
+    "variabel": "19-55 Tahun",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Papua",
+    "variabel": ">55 Tahun",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "satuan": "orang",
+    "tahun": 2024
+  },
+  {
+    "kategori": "Nanggroe Aceh Darussalam",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Nanggroe Aceh Darussalam",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Nanggroe Aceh Darussalam",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Sumatera Utara",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Sumatera Utara",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Sumatera Utara",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Sumatera Barat",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Sumatera Barat",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Sumatera Barat",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Sumatera Selatan",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Sumatera Selatan",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Sumatera Selatan",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Riau",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Riau",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Riau",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Kepulauan Riau",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Kepulauan Riau",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Kepulauan Riau",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Jambi",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Jambi",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Jambi",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Bengkulu",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Bengkulu",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Bengkulu",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Bangka Belitung",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Bangka Belitung",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Bangka Belitung",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Lampung",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Lampung",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Lampung",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Jawa Barat",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Jawa Barat",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Jawa Barat",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "DKI Jakarta",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "DKI Jakarta",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "DKI Jakarta",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Jawa Tengah",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Jawa Tengah",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Jawa Tengah",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Daerah Istimewa Yogyakarta",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Daerah Istimewa Yogyakarta",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Daerah Istimewa Yogyakarta",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Jawa Timur",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Jawa Timur",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Jawa Timur",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Banten",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Banten",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Banten",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Bali",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Bali",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Bali",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Nusa Tenggara Barat",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Nusa Tenggara Barat",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Nusa Tenggara Barat",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Nusa Tenggara Timur",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Nusa Tenggara Timur",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Nusa Tenggara Timur",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Kalimantan Barat",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Kalimantan Barat",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Kalimantan Barat",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Kalimantan Timur",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Kalimantan Timur",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Kalimantan Timur",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Kalimantan Selatan",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Kalimantan Selatan",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Kalimantan Selatan",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Kalimantan Tengah",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Kalimantan Tengah",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Kalimantan Tengah",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Kalimantan Utara",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Kalimantan Utara",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Kalimantan Utara",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Gorontalo",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Gorontalo",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Gorontalo",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Sulawesi Barat",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Sulawesi Barat",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Sulawesi Barat",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Sulawesi Tengah",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Sulawesi Tengah",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Sulawesi Tengah",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Sulawesi Utara",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Sulawesi Utara",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Sulawesi Utara",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Sulawesi Tenggara",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Sulawesi Tenggara",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Sulawesi Tenggara",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Sulawesi Selatan",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Sulawesi Selatan",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Sulawesi Selatan",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Maluku Utara",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Maluku Utara",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Maluku Utara",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Maluku",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Maluku",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Maluku",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Papua Barat",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Papua Barat",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Papua Barat",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Papua",
+    "variabel": "0-18 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Papua",
+    "variabel": "19-55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  },
+  {
+    "kategori": "Papua",
+    "variabel": ">55 Tahun",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "orang",
+    "tahun": 2025
+  }
+]

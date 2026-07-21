@@ -1,0 +1,6752 @@
+[
+  {
+    "kode": null,
+    "variabel": "Kab Maros",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pangkep",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Barru",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pinrang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sidrap",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Toraja Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Timur",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Wajo",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Soppeng",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bone",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sinjai",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bulukumba",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Gowa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Maros",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pangkep",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Barru",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pinrang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sidrap",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Toraja Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Timur",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Wajo",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Soppeng",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bone",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sinjai",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bulukumba",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Gowa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Maros",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pangkep",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Barru",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pinrang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sidrap",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Toraja Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Timur",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Wajo",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Soppeng",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bone",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sinjai",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bulukumba",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Gowa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Maros",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pangkep",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Barru",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pinrang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sidrap",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Toraja Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Timur",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Wajo",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Soppeng",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bone",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sinjai",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bulukumba",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Gowa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Maros",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pangkep",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Barru",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pinrang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sidrap",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Toraja Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Timur",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Wajo",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Soppeng",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bone",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sinjai",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bulukumba",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Gowa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Maros",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pangkep",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Barru",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pinrang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sidrap",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Toraja Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Timur",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Wajo",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Soppeng",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bone",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sinjai",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bulukumba",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Gowa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Maros",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pangkep",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Barru",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pinrang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sidrap",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Toraja Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Timur",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Wajo",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Soppeng",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bone",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sinjai",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bulukumba",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Gowa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Maros",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pangkep",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Barru",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pinrang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sidrap",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Toraja Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Timur",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Wajo",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Soppeng",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bone",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sinjai",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bulukumba",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Gowa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Maros",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pangkep",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Barru",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pinrang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sidrap",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Toraja Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Timur",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Wajo",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Soppeng",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bone",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sinjai",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bulukumba",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Gowa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Maros",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pangkep",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Barru",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pinrang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sidrap",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Toraja Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Timur",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Wajo",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Soppeng",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bone",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sinjai",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bulukumba",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Gowa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Maros",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pangkep",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Barru",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pinrang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sidrap",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Toraja Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Timur",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Wajo",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Soppeng",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bone",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sinjai",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bulukumba",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Gowa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Maros",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pangkep",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Barru",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pinrang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sidrap",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Toraja Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Timur",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Wajo",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Soppeng",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bone",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sinjai",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bulukumba",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Gowa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Maros",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pangkep",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Barru",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pinrang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sidrap",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Toraja Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Timur",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Wajo",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Soppeng",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bone",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sinjai",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bulukumba",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Gowa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Maros",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pangkep",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Barru",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pinrang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sidrap",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Toraja Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Timur",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Wajo",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Soppeng",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bone",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sinjai",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bulukumba",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Gowa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Maros",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pangkep",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Barru",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pinrang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sidrap",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Toraja Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Timur",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Wajo",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Soppeng",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bone",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sinjai",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bulukumba",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Gowa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Maros",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pangkep",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Barru",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pinrang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sidrap",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Toraja Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Timur",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Wajo",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Soppeng",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bone",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sinjai",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bulukumba",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Gowa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Maros",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pangkep",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Barru",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pinrang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sidrap",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Toraja Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Timur",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Wajo",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Soppeng",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bone",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sinjai",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bulukumba",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Gowa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Maros",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pangkep",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Barru",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pinrang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sidrap",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Toraja Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Timur",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Wajo",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Soppeng",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bone",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sinjai",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bulukumba",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Gowa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Maros",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pangkep",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Barru",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pinrang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sidrap",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Toraja Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Timur",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Wajo",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Soppeng",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bone",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sinjai",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bulukumba",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Gowa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Maros",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pangkep",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Barru",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pinrang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sidrap",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Toraja Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Timur",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Wajo",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Soppeng",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bone",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sinjai",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bulukumba",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Gowa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Maros",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pangkep",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Barru",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pinrang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sidrap",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Toraja Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Timur",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Wajo",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Soppeng",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bone",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sinjai",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bulukumba",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Gowa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Maros",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pangkep",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Barru",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pinrang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sidrap",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Toraja Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Timur",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Wajo",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Soppeng",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bone",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sinjai",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bulukumba",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Gowa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Maros",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pangkep",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Barru",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pinrang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sidrap",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Toraja Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Timur",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Wajo",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Soppeng",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bone",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sinjai",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bulukumba",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Gowa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Maros",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pangkep",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Barru",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pinrang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sidrap",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Toraja Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Timur",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Wajo",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Soppeng",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bone",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sinjai",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bulukumba",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Gowa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Maros",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pangkep",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Barru",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pinrang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sidrap",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Toraja Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Timur",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Wajo",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Soppeng",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bone",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sinjai",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bulukumba",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Gowa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Maros",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pangkep",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Barru",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pinrang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sidrap",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Toraja Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Timur",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Wajo",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Soppeng",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bone",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sinjai",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bulukumba",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Gowa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Maros",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pangkep",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Barru",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pinrang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sidrap",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Toraja Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Timur",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Wajo",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Soppeng",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bone",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sinjai",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bulukumba",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Gowa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Maros",
+    "nilai": 176,
+    "nilai_asli": "176",
+    "satuan": "meter",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pangkep",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "meter",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Barru",
+    "nilai": 4024,
+    "nilai_asli": "4024",
+    "satuan": "meter",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pinrang",
+    "nilai": 13649,
+    "nilai_asli": "13649",
+    "satuan": "meter",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sidrap",
+    "nilai": 2491,
+    "nilai_asli": "2491",
+    "satuan": "meter",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Toraja Utara",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "meter",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu",
+    "nilai": 7237,
+    "nilai_asli": "7237",
+    "satuan": "meter",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Utara",
+    "nilai": 8100,
+    "nilai_asli": "8100",
+    "satuan": "meter",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Timur",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "meter",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Wajo",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "meter",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Soppeng",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "meter",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bone",
+    "nilai": 13520,
+    "nilai_asli": "13520",
+    "satuan": "meter",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sinjai",
+    "nilai": 2870,
+    "nilai_asli": "2870",
+    "satuan": "meter",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bulukumba",
+    "nilai": 4571,
+    "nilai_asli": "4571",
+    "satuan": "meter",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Gowa",
+    "nilai": 14947,
+    "nilai_asli": "14947",
+    "satuan": "meter",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Maros",
+    "nilai": 212,
+    "nilai_asli": "212",
+    "satuan": "meter",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pangkep",
+    "nilai": 379,
+    "nilai_asli": "379",
+    "satuan": "meter",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Barru",
+    "nilai": 760,
+    "nilai_asli": "760",
+    "satuan": "meter",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pinrang",
+    "nilai": 852,
+    "nilai_asli": "852",
+    "satuan": "meter",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sidrap",
+    "nilai": 589,
+    "nilai_asli": "589",
+    "satuan": "meter",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Toraja Utara",
+    "nilai": 247,
+    "nilai_asli": "247",
+    "satuan": "meter",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu",
+    "nilai": 4061,
+    "nilai_asli": "4061",
+    "satuan": "meter",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Utara",
+    "nilai": 2787,
+    "nilai_asli": "2787",
+    "satuan": "meter",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Timur",
+    "nilai": 3934,
+    "nilai_asli": "3934",
+    "satuan": "meter",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Wajo",
+    "nilai": 571,
+    "nilai_asli": "571",
+    "satuan": "meter",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Soppeng",
+    "nilai": 2690,
+    "nilai_asli": "2690",
+    "satuan": "meter",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bone",
+    "nilai": 9737,
+    "nilai_asli": "9737",
+    "satuan": "meter",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sinjai",
+    "nilai": 1407,
+    "nilai_asli": "1407",
+    "satuan": "meter",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bulukumba",
+    "nilai": 589,
+    "nilai_asli": "589",
+    "satuan": "meter",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Gowa",
+    "nilai": 570,
+    "nilai_asli": "570",
+    "satuan": "meter",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Maros",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pangkep",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Barru",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pinrang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sidrap",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Toraja Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Timur",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Wajo",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Soppeng",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bone",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sinjai",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bulukumba",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Gowa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Maros",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pangkep",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Barru",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pinrang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sidrap",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Toraja Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Timur",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Wajo",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Soppeng",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bone",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sinjai",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bulukumba",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Gowa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Maros",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pangkep",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Barru",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pinrang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sidrap",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Toraja Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Timur",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Wajo",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Soppeng",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bone",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sinjai",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bulukumba",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Gowa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Maros",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pangkep",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Barru",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pinrang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sidrap",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Toraja Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Timur",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Wajo",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Soppeng",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bone",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sinjai",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bulukumba",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Gowa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Maros",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pangkep",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Barru",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pinrang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sidrap",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Toraja Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Timur",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Wajo",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Soppeng",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bone",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sinjai",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bulukumba",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Gowa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Maros",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pangkep",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Barru",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pinrang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sidrap",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Toraja Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Timur",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Wajo",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Soppeng",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bone",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sinjai",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bulukumba",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Gowa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Maros",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pangkep",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Barru",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pinrang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sidrap",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Toraja Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Timur",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Wajo",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Soppeng",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bone",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sinjai",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bulukumba",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Gowa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Maros",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pangkep",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Barru",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pinrang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sidrap",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Toraja Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Timur",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Wajo",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Soppeng",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bone",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sinjai",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bulukumba",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Gowa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Maros",
+    "nilai": 176,
+    "nilai_asli": "176",
+    "satuan": "meter",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pangkep",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "meter",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Barru",
+    "nilai": 4024,
+    "nilai_asli": "4024",
+    "satuan": "meter",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pinrang",
+    "nilai": 13649,
+    "nilai_asli": "13649",
+    "satuan": "meter",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sidrap",
+    "nilai": 2491,
+    "nilai_asli": "2491",
+    "satuan": "meter",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Toraja Utara",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "meter",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu",
+    "nilai": 7237,
+    "nilai_asli": "7237",
+    "satuan": "meter",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Utara",
+    "nilai": 8100,
+    "nilai_asli": "8100",
+    "satuan": "meter",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Timur",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "meter",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Wajo",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "meter",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Soppeng",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "meter",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bone",
+    "nilai": 13520,
+    "nilai_asli": "13520",
+    "satuan": "meter",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sinjai",
+    "nilai": 2870,
+    "nilai_asli": "2870",
+    "satuan": "meter",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bulukumba",
+    "nilai": 4571,
+    "nilai_asli": "4571",
+    "satuan": "meter",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Gowa",
+    "nilai": 14947,
+    "nilai_asli": "14947",
+    "satuan": "meter",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Maros",
+    "nilai": 212,
+    "nilai_asli": "212",
+    "satuan": "meter",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pangkep",
+    "nilai": 379,
+    "nilai_asli": "379",
+    "satuan": "meter",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Barru",
+    "nilai": 760,
+    "nilai_asli": "760",
+    "satuan": "meter",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pinrang",
+    "nilai": 852,
+    "nilai_asli": "852",
+    "satuan": "meter",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sidrap",
+    "nilai": 589,
+    "nilai_asli": "589",
+    "satuan": "meter",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Toraja Utara",
+    "nilai": 247,
+    "nilai_asli": "247",
+    "satuan": "meter",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu",
+    "nilai": 4061,
+    "nilai_asli": "4061",
+    "satuan": "meter",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Utara",
+    "nilai": 2787,
+    "nilai_asli": "2787",
+    "satuan": "meter",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Timur",
+    "nilai": 3934,
+    "nilai_asli": "3934",
+    "satuan": "meter",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Wajo",
+    "nilai": 571,
+    "nilai_asli": "571",
+    "satuan": "meter",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Soppeng",
+    "nilai": 2690,
+    "nilai_asli": "2690",
+    "satuan": "meter",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bone",
+    "nilai": 9737,
+    "nilai_asli": "9737",
+    "satuan": "meter",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sinjai",
+    "nilai": 1407,
+    "nilai_asli": "1407",
+    "satuan": "meter",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bulukumba",
+    "nilai": 589,
+    "nilai_asli": "589",
+    "satuan": "meter",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Gowa",
+    "nilai": 570,
+    "nilai_asli": "570",
+    "satuan": "meter",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Maros",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pangkep",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Barru",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pinrang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sidrap",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Toraja Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Timur",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Wajo",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Soppeng",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bone",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sinjai",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bulukumba",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Gowa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Maros",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pangkep",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Barru",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pinrang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sidrap",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Toraja Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Timur",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Wajo",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Soppeng",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bone",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sinjai",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bulukumba",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Gowa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Maros",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pangkep",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Barru",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pinrang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sidrap",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Toraja Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Timur",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Wajo",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Soppeng",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bone",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sinjai",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bulukumba",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Gowa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Maros",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pangkep",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Barru",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pinrang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sidrap",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Toraja Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Timur",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Wajo",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Soppeng",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bone",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sinjai",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bulukumba",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Gowa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2024,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Maros",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pangkep",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Barru",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pinrang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sidrap",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Toraja Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Timur",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Wajo",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Soppeng",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bone",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sinjai",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bulukumba",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Gowa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Maros",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pangkep",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Barru",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pinrang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sidrap",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Toraja Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Timur",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Wajo",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Soppeng",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bone",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sinjai",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bulukumba",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Gowa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Maros",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pangkep",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Barru",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pinrang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sidrap",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Toraja Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Timur",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Wajo",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Soppeng",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bone",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sinjai",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bulukumba",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Gowa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Maros",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pangkep",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Barru",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pinrang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sidrap",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Toraja Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Timur",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Wajo",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Soppeng",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bone",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sinjai",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bulukumba",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Gowa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2023,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Maros",
+    "nilai": 176,
+    "nilai_asli": "176",
+    "satuan": "meter",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pangkep",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "meter",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Barru",
+    "nilai": 4024,
+    "nilai_asli": "4024",
+    "satuan": "meter",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pinrang",
+    "nilai": 13649,
+    "nilai_asli": "13649",
+    "satuan": "meter",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sidrap",
+    "nilai": 2491,
+    "nilai_asli": "2491",
+    "satuan": "meter",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Toraja Utara",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "meter",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu",
+    "nilai": 7237,
+    "nilai_asli": "7237",
+    "satuan": "meter",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Utara",
+    "nilai": 8100,
+    "nilai_asli": "8100",
+    "satuan": "meter",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Timur",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "meter",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Wajo",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "meter",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Soppeng",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "meter",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bone",
+    "nilai": 13520,
+    "nilai_asli": "13520",
+    "satuan": "meter",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sinjai",
+    "nilai": 2870,
+    "nilai_asli": "2870",
+    "satuan": "meter",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bulukumba",
+    "nilai": 4571,
+    "nilai_asli": "4571",
+    "satuan": "meter",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Gowa",
+    "nilai": 14947,
+    "nilai_asli": "14947",
+    "satuan": "meter",
+    "tahun": 2021,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Maros",
+    "nilai": 212,
+    "nilai_asli": "212",
+    "satuan": "meter",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pangkep",
+    "nilai": 379,
+    "nilai_asli": "379",
+    "satuan": "meter",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Barru",
+    "nilai": 760,
+    "nilai_asli": "760",
+    "satuan": "meter",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pinrang",
+    "nilai": 852,
+    "nilai_asli": "852",
+    "satuan": "meter",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sidrap",
+    "nilai": 589,
+    "nilai_asli": "589",
+    "satuan": "meter",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Toraja Utara",
+    "nilai": 247,
+    "nilai_asli": "247",
+    "satuan": "meter",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu",
+    "nilai": 4061,
+    "nilai_asli": "4061",
+    "satuan": "meter",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Utara",
+    "nilai": 2787,
+    "nilai_asli": "2787",
+    "satuan": "meter",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Timur",
+    "nilai": 3934,
+    "nilai_asli": "3934",
+    "satuan": "meter",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Wajo",
+    "nilai": 571,
+    "nilai_asli": "571",
+    "satuan": "meter",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Soppeng",
+    "nilai": 2690,
+    "nilai_asli": "2690",
+    "satuan": "meter",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bone",
+    "nilai": 9737,
+    "nilai_asli": "9737",
+    "satuan": "meter",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sinjai",
+    "nilai": 1407,
+    "nilai_asli": "1407",
+    "satuan": "meter",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bulukumba",
+    "nilai": 589,
+    "nilai_asli": "589",
+    "satuan": "meter",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Gowa",
+    "nilai": 570,
+    "nilai_asli": "570",
+    "satuan": "meter",
+    "tahun": 2019,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Maros",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pangkep",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Barru",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Pinrang",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sidrap",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Toraja Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Utara",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Luwu Timur",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Wajo",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Soppeng",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bone",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Sinjai",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Bulukumba",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kab Gowa",
+    "nilai": null,
+    "nilai_asli": "N/A",
+    "satuan": "meter",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  }
+]

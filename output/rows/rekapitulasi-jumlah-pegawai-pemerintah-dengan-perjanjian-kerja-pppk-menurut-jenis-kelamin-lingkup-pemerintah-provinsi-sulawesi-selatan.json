@@ -1,0 +1,5154 @@
+[
+  {
+    "kategori": "Biro Pemerintahan dan Otonomi Daerah",
+    "variabel": "Laki-Laki",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Pemerintahan dan Otonomi Daerah",
+    "variabel": "Perempuan",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro kesejahteraan Rakyat",
+    "variabel": "Laki-Laki",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro kesejahteraan Rakyat",
+    "variabel": "Perempuan",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Hukum",
+    "variabel": "Laki-Laki",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Hukum",
+    "variabel": "Perempuan",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Perekonomian dan Administrasi pembangunan",
+    "variabel": "Laki-Laki",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Perekonomian dan Administrasi pembangunan",
+    "variabel": "Perempuan",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Pengadaan Barang/Rasa",
+    "variabel": "Laki-Laki",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Pengadaan Barang/Rasa",
+    "variabel": "Perempuan",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Organisasi",
+    "variabel": "Laki-Laki",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Organisasi",
+    "variabel": "Perempuan",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Umum",
+    "variabel": "Laki-Laki",
+    "nilai": 167,
+    "nilai_asli": "167",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Umum",
+    "variabel": "Perempuan",
+    "nilai": 116,
+    "nilai_asli": "116",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Administrasi Pimpinan",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Administrasi Pimpinan",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Sekretariat Dewan Perwakilan Rakyat Daerah",
+    "variabel": "Laki-Laki",
+    "nilai": 42,
+    "nilai_asli": "42",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Sekretariat Dewan Perwakilan Rakyat Daerah",
+    "variabel": "Perempuan",
+    "nilai": 30,
+    "nilai_asli": "30",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Inspektorat Provinsi Sulawesi selatan",
+    "variabel": "Laki-Laki",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Inspektorat Provinsi Sulawesi selatan",
+    "variabel": "Perempuan",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Pendapatan Daerah",
+    "variabel": "Laki-Laki",
+    "nilai": 66,
+    "nilai_asli": "66",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Pendapatan Daerah",
+    "variabel": "Perempuan",
+    "nilai": 93,
+    "nilai_asli": "93",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Kepegawaian Daerah",
+    "variabel": "Laki-Laki",
+    "nilai": 23,
+    "nilai_asli": "23",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Kepegawaian Daerah",
+    "variabel": "Perempuan",
+    "nilai": 20,
+    "nilai_asli": "20",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Pengembangan Sumber Daya Manusia",
+    "variabel": "Laki-Laki",
+    "nilai": 25,
+    "nilai_asli": "25",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Pengembangan Sumber Daya Manusia",
+    "variabel": "Perempuan",
+    "nilai": 19,
+    "nilai_asli": "19",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan kesatuan Bangsa dan Politik",
+    "variabel": "Laki-Laki",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan kesatuan Bangsa dan Politik",
+    "variabel": "Perempuan",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Penghubung Daerah",
+    "variabel": "Laki-Laki",
+    "nilai": 58,
+    "nilai_asli": "58",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Penghubung Daerah",
+    "variabel": "Perempuan",
+    "nilai": 21,
+    "nilai_asli": "21",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Penanggulangan Bencana daerah",
+    "variabel": "Laki-Laki",
+    "nilai": 22,
+    "nilai_asli": "22",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Penanggulangan Bencana daerah",
+    "variabel": "Perempuan",
+    "nilai": 22,
+    "nilai_asli": "22",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Keuangan dan Aset Daerah",
+    "variabel": "Laki-Laki",
+    "nilai": 46,
+    "nilai_asli": "46",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Keuangan dan Aset Daerah",
+    "variabel": "Perempuan",
+    "nilai": 40,
+    "nilai_asli": "40",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Perencanaan Pembangunan,Penelitian dan Pembangunan Daerah",
+    "variabel": "Laki-Laki",
+    "nilai": 45,
+    "nilai_asli": "45",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Perencanaan Pembangunan,Penelitian dan Pembangunan Daerah",
+    "variabel": "Perempuan",
+    "nilai": 33,
+    "nilai_asli": "33",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pendidikan",
+    "variabel": "Laki-Laki",
+    "nilai": 4451,
+    "nilai_asli": "4451",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pendidikan",
+    "variabel": "Perempuan",
+    "nilai": 9114,
+    "nilai_asli": "9114",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas kesehatan",
+    "variabel": "Laki-Laki",
+    "nilai": 273,
+    "nilai_asli": "273",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas kesehatan",
+    "variabel": "Perempuan",
+    "nilai": 341,
+    "nilai_asli": "341",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perumahan,kawasan Permukiman dan pertanahan",
+    "variabel": "Laki-Laki",
+    "nilai": 47,
+    "nilai_asli": "47",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perumahan,kawasan Permukiman dan pertanahan",
+    "variabel": "Perempuan",
+    "nilai": 32,
+    "nilai_asli": "32",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Satuan polisi pamong Praja",
+    "variabel": "Laki-Laki",
+    "nilai": 412,
+    "nilai_asli": "412",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Satuan polisi pamong Praja",
+    "variabel": "Perempuan",
+    "nilai": 60,
+    "nilai_asli": "60",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas sosial",
+    "variabel": "Laki-Laki",
+    "nilai": 77,
+    "nilai_asli": "77",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas sosial",
+    "variabel": "Perempuan",
+    "nilai": 50,
+    "nilai_asli": "50",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas pengelolaan lingkungan hidup",
+    "variabel": "Laki-Laki",
+    "nilai": 339,
+    "nilai_asli": "339",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas pengelolaan lingkungan hidup",
+    "variabel": "Perempuan",
+    "nilai": 53,
+    "nilai_asli": "53",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas perhubungan",
+    "variabel": "Laki-Laki",
+    "nilai": 132,
+    "nilai_asli": "132",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas perhubungan",
+    "variabel": "Perempuan",
+    "nilai": 59,
+    "nilai_asli": "59",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Penanaman Modal dan Pelayanan Terpadu satu pintu",
+    "variabel": "Laki-Laki",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Penanaman Modal dan Pelayanan Terpadu satu pintu",
+    "variabel": "Perempuan",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kebudayaan dan Kepariwisataan",
+    "variabel": "Laki-Laki",
+    "nilai": 38,
+    "nilai_asli": "38",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kebudayaan dan Kepariwisataan",
+    "variabel": "Perempuan",
+    "nilai": 25,
+    "nilai_asli": "25",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kelautan dan Perikanan",
+    "variabel": "Laki-Laki",
+    "nilai": 84,
+    "nilai_asli": "84",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kelautan dan Perikanan",
+    "variabel": "Perempuan",
+    "nilai": 55,
+    "nilai_asli": "55",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Peternakan Dan Kesehatan Hewan",
+    "variabel": "Laki-Laki",
+    "nilai": 54,
+    "nilai_asli": "54",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Peternakan Dan Kesehatan Hewan",
+    "variabel": "Perempuan",
+    "nilai": 50,
+    "nilai_asli": "50",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kehutanan",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kehutanan",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Energi dan sumber daya mineral",
+    "variabel": "Laki-Laki",
+    "nilai": 25,
+    "nilai_asli": "25",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Energi dan sumber daya mineral",
+    "variabel": "Perempuan",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perindustrian",
+    "variabel": "Laki-Laki",
+    "nilai": 40,
+    "nilai_asli": "40",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perindustrian",
+    "variabel": "Perempuan",
+    "nilai": 29,
+    "nilai_asli": "29",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pekerjaan Umum dan Tata Ruang",
+    "variabel": "Laki-Laki",
+    "nilai": 375,
+    "nilai_asli": "375",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pekerjaan Umum dan Tata Ruang",
+    "variabel": "Perempuan",
+    "nilai": 82,
+    "nilai_asli": "82",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pemberdayaan Perempuan,Perlindungan Anak,Pengendalian Penduduk dan Keluarga Berencana",
+    "variabel": "Laki-Laki",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pemberdayaan Perempuan,Perlindungan Anak,Pengendalian Penduduk dan Keluarga Berencana",
+    "variabel": "Perempuan",
+    "nilai": 18,
+    "nilai_asli": "18",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perpustakaan dan Kearsipan",
+    "variabel": "Laki-Laki",
+    "nilai": 48,
+    "nilai_asli": "48",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perpustakaan dan Kearsipan",
+    "variabel": "Perempuan",
+    "nilai": 40,
+    "nilai_asli": "40",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kepemudaan dan Olahraga",
+    "variabel": "Laki-Laki",
+    "nilai": 41,
+    "nilai_asli": "41",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kepemudaan dan Olahraga",
+    "variabel": "Perempuan",
+    "nilai": 9,
+    "nilai_asli": "9",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas koperasi,Usaha kecil dan menengah",
+    "variabel": "Laki-Laki",
+    "nilai": 36,
+    "nilai_asli": "36",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas koperasi,Usaha kecil dan menengah",
+    "variabel": "Perempuan",
+    "nilai": 21,
+    "nilai_asli": "21",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Tenaga kerja dan Transmigrasi",
+    "variabel": "Laki-Laki",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Tenaga kerja dan Transmigrasi",
+    "variabel": "Perempuan",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perdagangangan",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perdagangangan",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Tanaman Pangan,Hortikultura dan perkebunan",
+    "variabel": "Laki-Laki",
+    "nilai": 340,
+    "nilai_asli": "340",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Tanaman Pangan,Hortikultura dan perkebunan",
+    "variabel": "Perempuan",
+    "nilai": 292,
+    "nilai_asli": "292",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas kependudukan Dan Pencatatan Sipil",
+    "variabel": "Laki-Laki",
+    "nilai": 13,
+    "nilai_asli": "13",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas kependudukan Dan Pencatatan Sipil",
+    "variabel": "Perempuan",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Ketahanan Pangan",
+    "variabel": "Laki-Laki",
+    "nilai": 17,
+    "nilai_asli": "17",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Ketahanan Pangan",
+    "variabel": "Perempuan",
+    "nilai": 37,
+    "nilai_asli": "37",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Komunikasi,Informatika,Statistik,dan Persandian",
+    "variabel": "Laki-Laki",
+    "nilai": 46,
+    "nilai_asli": "46",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Komunikasi,Informatika,Statistik,dan Persandian",
+    "variabel": "Perempuan",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pemberdayaan Masyarakat dan Desa",
+    "variabel": "Laki-Laki",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pemberdayaan Masyarakat dan Desa",
+    "variabel": "Perempuan",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rumah sakit umum Daerah Labuang Baji",
+    "variabel": "Laki-Laki",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rumah sakit umum Daerah Labuang Baji",
+    "variabel": "Perempuan",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rumah sakit Umum Daerah Haji Makassar",
+    "variabel": "Laki-Laki",
+    "nilai": 24,
+    "nilai_asli": "24",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rumah sakit Umum Daerah Haji Makassar",
+    "variabel": "Perempuan",
+    "nilai": 67,
+    "nilai_asli": "67",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Pemerintahan dan Otonomi Daerah",
+    "variabel": "Laki-Laki",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Pemerintahan dan Otonomi Daerah",
+    "variabel": "Perempuan",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro kesejahteraan Rakyat",
+    "variabel": "Laki-Laki",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro kesejahteraan Rakyat",
+    "variabel": "Perempuan",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Hukum",
+    "variabel": "Laki-Laki",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Hukum",
+    "variabel": "Perempuan",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Perekonomian dan Administrasi pembangunan",
+    "variabel": "Laki-Laki",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Perekonomian dan Administrasi pembangunan",
+    "variabel": "Perempuan",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Pengadaan Barang/Rasa",
+    "variabel": "Laki-Laki",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Pengadaan Barang/Rasa",
+    "variabel": "Perempuan",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Organisasi",
+    "variabel": "Laki-Laki",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Organisasi",
+    "variabel": "Perempuan",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Umum",
+    "variabel": "Laki-Laki",
+    "nilai": 167,
+    "nilai_asli": "167",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Umum",
+    "variabel": "Perempuan",
+    "nilai": 116,
+    "nilai_asli": "116",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Administrasi Pimpinan",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Administrasi Pimpinan",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Sekretariat Dewan Perwakilan Rakyat Daerah",
+    "variabel": "Laki-Laki",
+    "nilai": 42,
+    "nilai_asli": "42",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Sekretariat Dewan Perwakilan Rakyat Daerah",
+    "variabel": "Perempuan",
+    "nilai": 30,
+    "nilai_asli": "30",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Inspektorat Provinsi Sulawesi selatan",
+    "variabel": "Laki-Laki",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Inspektorat Provinsi Sulawesi selatan",
+    "variabel": "Perempuan",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Pendapatan Daerah",
+    "variabel": "Laki-Laki",
+    "nilai": 66,
+    "nilai_asli": "66",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Pendapatan Daerah",
+    "variabel": "Perempuan",
+    "nilai": 93,
+    "nilai_asli": "93",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Kepegawaian Daerah",
+    "variabel": "Laki-Laki",
+    "nilai": 23,
+    "nilai_asli": "23",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Kepegawaian Daerah",
+    "variabel": "Perempuan",
+    "nilai": 20,
+    "nilai_asli": "20",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Pengembangan Sumber Daya Manusia",
+    "variabel": "Laki-Laki",
+    "nilai": 25,
+    "nilai_asli": "25",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Pengembangan Sumber Daya Manusia",
+    "variabel": "Perempuan",
+    "nilai": 19,
+    "nilai_asli": "19",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan kesatuan Bangsa dan Politik",
+    "variabel": "Laki-Laki",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan kesatuan Bangsa dan Politik",
+    "variabel": "Perempuan",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Penghubung Daerah",
+    "variabel": "Laki-Laki",
+    "nilai": 58,
+    "nilai_asli": "58",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Penghubung Daerah",
+    "variabel": "Perempuan",
+    "nilai": 21,
+    "nilai_asli": "21",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Penanggulangan Bencana daerah",
+    "variabel": "Laki-Laki",
+    "nilai": 22,
+    "nilai_asli": "22",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Penanggulangan Bencana daerah",
+    "variabel": "Perempuan",
+    "nilai": 22,
+    "nilai_asli": "22",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Keuangan dan Aset Daerah",
+    "variabel": "Laki-Laki",
+    "nilai": 46,
+    "nilai_asli": "46",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Keuangan dan Aset Daerah",
+    "variabel": "Perempuan",
+    "nilai": 40,
+    "nilai_asli": "40",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Perencanaan Pembangunan,Penelitian dan Pembangunan Daerah",
+    "variabel": "Laki-Laki",
+    "nilai": 45,
+    "nilai_asli": "45",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Perencanaan Pembangunan,Penelitian dan Pembangunan Daerah",
+    "variabel": "Perempuan",
+    "nilai": 33,
+    "nilai_asli": "33",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pendidikan",
+    "variabel": "Laki-Laki",
+    "nilai": 4451,
+    "nilai_asli": "4451",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pendidikan",
+    "variabel": "Perempuan",
+    "nilai": 9114,
+    "nilai_asli": "9114",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas kesehatan",
+    "variabel": "Laki-Laki",
+    "nilai": 273,
+    "nilai_asli": "273",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas kesehatan",
+    "variabel": "Perempuan",
+    "nilai": 341,
+    "nilai_asli": "341",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perumahan,kawasan Permukiman dan pertanahan",
+    "variabel": "Laki-Laki",
+    "nilai": 47,
+    "nilai_asli": "47",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perumahan,kawasan Permukiman dan pertanahan",
+    "variabel": "Perempuan",
+    "nilai": 32,
+    "nilai_asli": "32",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Satuan polisi pamong Praja",
+    "variabel": "Laki-Laki",
+    "nilai": 412,
+    "nilai_asli": "412",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Satuan polisi pamong Praja",
+    "variabel": "Perempuan",
+    "nilai": 60,
+    "nilai_asli": "60",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas sosial",
+    "variabel": "Laki-Laki",
+    "nilai": 77,
+    "nilai_asli": "77",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas sosial",
+    "variabel": "Perempuan",
+    "nilai": 50,
+    "nilai_asli": "50",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas pengelolaan lingkungan hidup",
+    "variabel": "Laki-Laki",
+    "nilai": 339,
+    "nilai_asli": "339",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas pengelolaan lingkungan hidup",
+    "variabel": "Perempuan",
+    "nilai": 53,
+    "nilai_asli": "53",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas perhubungan",
+    "variabel": "Laki-Laki",
+    "nilai": 132,
+    "nilai_asli": "132",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas perhubungan",
+    "variabel": "Perempuan",
+    "nilai": 59,
+    "nilai_asli": "59",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Penanaman Modal dan Pelayanan Terpadu satu pintu",
+    "variabel": "Laki-Laki",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Penanaman Modal dan Pelayanan Terpadu satu pintu",
+    "variabel": "Perempuan",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kebudayaan dan Kepariwisataan",
+    "variabel": "Laki-Laki",
+    "nilai": 38,
+    "nilai_asli": "38",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kebudayaan dan Kepariwisataan",
+    "variabel": "Perempuan",
+    "nilai": 25,
+    "nilai_asli": "25",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kelautan dan Perikanan",
+    "variabel": "Laki-Laki",
+    "nilai": 84,
+    "nilai_asli": "84",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kelautan dan Perikanan",
+    "variabel": "Perempuan",
+    "nilai": 55,
+    "nilai_asli": "55",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Peternakan Dan Kesehatan Hewan",
+    "variabel": "Laki-Laki",
+    "nilai": 54,
+    "nilai_asli": "54",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Peternakan Dan Kesehatan Hewan",
+    "variabel": "Perempuan",
+    "nilai": 50,
+    "nilai_asli": "50",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kehutanan",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kehutanan",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Energi dan sumber daya mineral",
+    "variabel": "Laki-Laki",
+    "nilai": 25,
+    "nilai_asli": "25",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Energi dan sumber daya mineral",
+    "variabel": "Perempuan",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perindustrian",
+    "variabel": "Laki-Laki",
+    "nilai": 40,
+    "nilai_asli": "40",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perindustrian",
+    "variabel": "Perempuan",
+    "nilai": 29,
+    "nilai_asli": "29",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pekerjaan Umum dan Tata Ruang",
+    "variabel": "Laki-Laki",
+    "nilai": 375,
+    "nilai_asli": "375",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pekerjaan Umum dan Tata Ruang",
+    "variabel": "Perempuan",
+    "nilai": 82,
+    "nilai_asli": "82",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pemberdayaan Perempuan,Perlindungan Anak,Pengendalian Penduduk dan Keluarga Berencana",
+    "variabel": "Laki-Laki",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pemberdayaan Perempuan,Perlindungan Anak,Pengendalian Penduduk dan Keluarga Berencana",
+    "variabel": "Perempuan",
+    "nilai": 18,
+    "nilai_asli": "18",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perpustakaan dan Kearsipan",
+    "variabel": "Laki-Laki",
+    "nilai": 48,
+    "nilai_asli": "48",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perpustakaan dan Kearsipan",
+    "variabel": "Perempuan",
+    "nilai": 40,
+    "nilai_asli": "40",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kepemudaan dan Olahraga",
+    "variabel": "Laki-Laki",
+    "nilai": 41,
+    "nilai_asli": "41",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kepemudaan dan Olahraga",
+    "variabel": "Perempuan",
+    "nilai": 9,
+    "nilai_asli": "9",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas koperasi,Usaha kecil dan menengah",
+    "variabel": "Laki-Laki",
+    "nilai": 36,
+    "nilai_asli": "36",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas koperasi,Usaha kecil dan menengah",
+    "variabel": "Perempuan",
+    "nilai": 21,
+    "nilai_asli": "21",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Tenaga kerja dan Transmigrasi",
+    "variabel": "Laki-Laki",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Tenaga kerja dan Transmigrasi",
+    "variabel": "Perempuan",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perdagangangan",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perdagangangan",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Tanaman Pangan,Hortikultura dan perkebunan",
+    "variabel": "Laki-Laki",
+    "nilai": 340,
+    "nilai_asli": "340",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Tanaman Pangan,Hortikultura dan perkebunan",
+    "variabel": "Perempuan",
+    "nilai": 292,
+    "nilai_asli": "292",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas kependudukan Dan Pencatatan Sipil",
+    "variabel": "Laki-Laki",
+    "nilai": 13,
+    "nilai_asli": "13",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas kependudukan Dan Pencatatan Sipil",
+    "variabel": "Perempuan",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Ketahanan Pangan",
+    "variabel": "Laki-Laki",
+    "nilai": 17,
+    "nilai_asli": "17",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Ketahanan Pangan",
+    "variabel": "Perempuan",
+    "nilai": 37,
+    "nilai_asli": "37",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Komunikasi,Informatika,Statistik,dan Persandian",
+    "variabel": "Laki-Laki",
+    "nilai": 46,
+    "nilai_asli": "46",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Komunikasi,Informatika,Statistik,dan Persandian",
+    "variabel": "Perempuan",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pemberdayaan Masyarakat dan Desa",
+    "variabel": "Laki-Laki",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pemberdayaan Masyarakat dan Desa",
+    "variabel": "Perempuan",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rumah sakit umum Daerah Labuang Baji",
+    "variabel": "Laki-Laki",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rumah sakit umum Daerah Labuang Baji",
+    "variabel": "Perempuan",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rumah sakit Umum Daerah Haji Makassar",
+    "variabel": "Laki-Laki",
+    "nilai": 24,
+    "nilai_asli": "24",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rumah sakit Umum Daerah Haji Makassar",
+    "variabel": "Perempuan",
+    "nilai": 67,
+    "nilai_asli": "67",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Pemerintahan dan Otonomi Daerah",
+    "variabel": "Laki-Laki",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Pemerintahan dan Otonomi Daerah",
+    "variabel": "Perempuan",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro kesejahteraan Rakyat",
+    "variabel": "Laki-Laki",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro kesejahteraan Rakyat",
+    "variabel": "Perempuan",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Hukum",
+    "variabel": "Laki-Laki",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Hukum",
+    "variabel": "Perempuan",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Perekonomian dan Administrasi pembangunan",
+    "variabel": "Laki-Laki",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Perekonomian dan Administrasi pembangunan",
+    "variabel": "Perempuan",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Pengadaan Barang/Rasa",
+    "variabel": "Laki-Laki",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Pengadaan Barang/Rasa",
+    "variabel": "Perempuan",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Organisasi",
+    "variabel": "Laki-Laki",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Organisasi",
+    "variabel": "Perempuan",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Umum",
+    "variabel": "Laki-Laki",
+    "nilai": 167,
+    "nilai_asli": "167",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Umum",
+    "variabel": "Perempuan",
+    "nilai": 116,
+    "nilai_asli": "116",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Administrasi Pimpinan",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Administrasi Pimpinan",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Sekretariat Dewan Perwakilan Rakyat Daerah",
+    "variabel": "Laki-Laki",
+    "nilai": 42,
+    "nilai_asli": "42",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Sekretariat Dewan Perwakilan Rakyat Daerah",
+    "variabel": "Perempuan",
+    "nilai": 30,
+    "nilai_asli": "30",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Inspektorat Provinsi Sulawesi selatan",
+    "variabel": "Laki-Laki",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Inspektorat Provinsi Sulawesi selatan",
+    "variabel": "Perempuan",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Pendapatan Daerah",
+    "variabel": "Laki-Laki",
+    "nilai": 66,
+    "nilai_asli": "66",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Pendapatan Daerah",
+    "variabel": "Perempuan",
+    "nilai": 93,
+    "nilai_asli": "93",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Kepegawaian Daerah",
+    "variabel": "Laki-Laki",
+    "nilai": 23,
+    "nilai_asli": "23",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Kepegawaian Daerah",
+    "variabel": "Perempuan",
+    "nilai": 20,
+    "nilai_asli": "20",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Pengembangan Sumber Daya Manusia",
+    "variabel": "Laki-Laki",
+    "nilai": 25,
+    "nilai_asli": "25",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Pengembangan Sumber Daya Manusia",
+    "variabel": "Perempuan",
+    "nilai": 19,
+    "nilai_asli": "19",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan kesatuan Bangsa dan Politik",
+    "variabel": "Laki-Laki",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan kesatuan Bangsa dan Politik",
+    "variabel": "Perempuan",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Penghubung Daerah",
+    "variabel": "Laki-Laki",
+    "nilai": 58,
+    "nilai_asli": "58",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Penghubung Daerah",
+    "variabel": "Perempuan",
+    "nilai": 21,
+    "nilai_asli": "21",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Penanggulangan Bencana daerah",
+    "variabel": "Laki-Laki",
+    "nilai": 22,
+    "nilai_asli": "22",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Penanggulangan Bencana daerah",
+    "variabel": "Perempuan",
+    "nilai": 22,
+    "nilai_asli": "22",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Keuangan dan Aset Daerah",
+    "variabel": "Laki-Laki",
+    "nilai": 46,
+    "nilai_asli": "46",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Keuangan dan Aset Daerah",
+    "variabel": "Perempuan",
+    "nilai": 40,
+    "nilai_asli": "40",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Perencanaan Pembangunan,Penelitian dan Pembangunan Daerah",
+    "variabel": "Laki-Laki",
+    "nilai": 45,
+    "nilai_asli": "45",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Perencanaan Pembangunan,Penelitian dan Pembangunan Daerah",
+    "variabel": "Perempuan",
+    "nilai": 33,
+    "nilai_asli": "33",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pendidikan",
+    "variabel": "Laki-Laki",
+    "nilai": 4451,
+    "nilai_asli": "4451",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pendidikan",
+    "variabel": "Perempuan",
+    "nilai": 9114,
+    "nilai_asli": "9114",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas kesehatan",
+    "variabel": "Laki-Laki",
+    "nilai": 273,
+    "nilai_asli": "273",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas kesehatan",
+    "variabel": "Perempuan",
+    "nilai": 341,
+    "nilai_asli": "341",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perumahan,kawasan Permukiman dan pertanahan",
+    "variabel": "Laki-Laki",
+    "nilai": 47,
+    "nilai_asli": "47",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perumahan,kawasan Permukiman dan pertanahan",
+    "variabel": "Perempuan",
+    "nilai": 32,
+    "nilai_asli": "32",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Satuan polisi pamong Praja",
+    "variabel": "Laki-Laki",
+    "nilai": 412,
+    "nilai_asli": "412",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Satuan polisi pamong Praja",
+    "variabel": "Perempuan",
+    "nilai": 60,
+    "nilai_asli": "60",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas sosial",
+    "variabel": "Laki-Laki",
+    "nilai": 77,
+    "nilai_asli": "77",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas sosial",
+    "variabel": "Perempuan",
+    "nilai": 50,
+    "nilai_asli": "50",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas pengelolaan lingkungan hidup",
+    "variabel": "Laki-Laki",
+    "nilai": 339,
+    "nilai_asli": "339",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas pengelolaan lingkungan hidup",
+    "variabel": "Perempuan",
+    "nilai": 53,
+    "nilai_asli": "53",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas perhubungan",
+    "variabel": "Laki-Laki",
+    "nilai": 132,
+    "nilai_asli": "132",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas perhubungan",
+    "variabel": "Perempuan",
+    "nilai": 59,
+    "nilai_asli": "59",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Penanaman Modal dan Pelayanan Terpadu satu pintu",
+    "variabel": "Laki-Laki",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Penanaman Modal dan Pelayanan Terpadu satu pintu",
+    "variabel": "Perempuan",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kebudayaan dan Kepariwisataan",
+    "variabel": "Laki-Laki",
+    "nilai": 38,
+    "nilai_asli": "38",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kebudayaan dan Kepariwisataan",
+    "variabel": "Perempuan",
+    "nilai": 25,
+    "nilai_asli": "25",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kelautan dan Perikanan",
+    "variabel": "Laki-Laki",
+    "nilai": 84,
+    "nilai_asli": "84",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kelautan dan Perikanan",
+    "variabel": "Perempuan",
+    "nilai": 55,
+    "nilai_asli": "55",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Peternakan Dan Kesehatan Hewan",
+    "variabel": "Laki-Laki",
+    "nilai": 54,
+    "nilai_asli": "54",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Peternakan Dan Kesehatan Hewan",
+    "variabel": "Perempuan",
+    "nilai": 50,
+    "nilai_asli": "50",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kehutanan",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kehutanan",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Energi dan sumber daya mineral",
+    "variabel": "Laki-Laki",
+    "nilai": 25,
+    "nilai_asli": "25",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Energi dan sumber daya mineral",
+    "variabel": "Perempuan",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perindustrian",
+    "variabel": "Laki-Laki",
+    "nilai": 40,
+    "nilai_asli": "40",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perindustrian",
+    "variabel": "Perempuan",
+    "nilai": 29,
+    "nilai_asli": "29",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pekerjaan Umum dan Tata Ruang",
+    "variabel": "Laki-Laki",
+    "nilai": 375,
+    "nilai_asli": "375",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pekerjaan Umum dan Tata Ruang",
+    "variabel": "Perempuan",
+    "nilai": 82,
+    "nilai_asli": "82",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pemberdayaan Perempuan,Perlindungan Anak,Pengendalian Penduduk dan Keluarga Berencana",
+    "variabel": "Laki-Laki",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pemberdayaan Perempuan,Perlindungan Anak,Pengendalian Penduduk dan Keluarga Berencana",
+    "variabel": "Perempuan",
+    "nilai": 18,
+    "nilai_asli": "18",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perpustakaan dan Kearsipan",
+    "variabel": "Laki-Laki",
+    "nilai": 48,
+    "nilai_asli": "48",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perpustakaan dan Kearsipan",
+    "variabel": "Perempuan",
+    "nilai": 40,
+    "nilai_asli": "40",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kepemudaan dan Olahraga",
+    "variabel": "Laki-Laki",
+    "nilai": 41,
+    "nilai_asli": "41",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kepemudaan dan Olahraga",
+    "variabel": "Perempuan",
+    "nilai": 9,
+    "nilai_asli": "9",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas koperasi,Usaha kecil dan menengah",
+    "variabel": "Laki-Laki",
+    "nilai": 36,
+    "nilai_asli": "36",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas koperasi,Usaha kecil dan menengah",
+    "variabel": "Perempuan",
+    "nilai": 21,
+    "nilai_asli": "21",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Tenaga kerja dan Transmigrasi",
+    "variabel": "Laki-Laki",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Tenaga kerja dan Transmigrasi",
+    "variabel": "Perempuan",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perdagangangan",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perdagangangan",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Tanaman Pangan,Hortikultura dan perkebunan",
+    "variabel": "Laki-Laki",
+    "nilai": 340,
+    "nilai_asli": "340",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Tanaman Pangan,Hortikultura dan perkebunan",
+    "variabel": "Perempuan",
+    "nilai": 292,
+    "nilai_asli": "292",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas kependudukan Dan Pencatatan Sipil",
+    "variabel": "Laki-Laki",
+    "nilai": 13,
+    "nilai_asli": "13",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas kependudukan Dan Pencatatan Sipil",
+    "variabel": "Perempuan",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Ketahanan Pangan",
+    "variabel": "Laki-Laki",
+    "nilai": 17,
+    "nilai_asli": "17",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Ketahanan Pangan",
+    "variabel": "Perempuan",
+    "nilai": 37,
+    "nilai_asli": "37",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Komunikasi,Informatika,Statistik,dan Persandian",
+    "variabel": "Laki-Laki",
+    "nilai": 46,
+    "nilai_asli": "46",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Komunikasi,Informatika,Statistik,dan Persandian",
+    "variabel": "Perempuan",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pemberdayaan Masyarakat dan Desa",
+    "variabel": "Laki-Laki",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pemberdayaan Masyarakat dan Desa",
+    "variabel": "Perempuan",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rumah sakit umum Daerah Labuang Baji",
+    "variabel": "Laki-Laki",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rumah sakit umum Daerah Labuang Baji",
+    "variabel": "Perempuan",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rumah sakit Umum Daerah Haji Makassar",
+    "variabel": "Laki-Laki",
+    "nilai": 24,
+    "nilai_asli": "24",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rumah sakit Umum Daerah Haji Makassar",
+    "variabel": "Perempuan",
+    "nilai": 67,
+    "nilai_asli": "67",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Pemerintahan dan Otonomi Daerah",
+    "variabel": "Laki-Laki",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Pemerintahan dan Otonomi Daerah",
+    "variabel": "Perempuan",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro kesejahteraan Rakyat",
+    "variabel": "Laki-Laki",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro kesejahteraan Rakyat",
+    "variabel": "Perempuan",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Hukum",
+    "variabel": "Laki-Laki",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Hukum",
+    "variabel": "Perempuan",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Perekonomian dan Administrasi pembangunan",
+    "variabel": "Laki-Laki",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Perekonomian dan Administrasi pembangunan",
+    "variabel": "Perempuan",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Pengadaan Barang/Rasa",
+    "variabel": "Laki-Laki",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Pengadaan Barang/Rasa",
+    "variabel": "Perempuan",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Organisasi",
+    "variabel": "Laki-Laki",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Organisasi",
+    "variabel": "Perempuan",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Umum",
+    "variabel": "Laki-Laki",
+    "nilai": 167,
+    "nilai_asli": "167",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Umum",
+    "variabel": "Perempuan",
+    "nilai": 116,
+    "nilai_asli": "116",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Administrasi Pimpinan",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Administrasi Pimpinan",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Sekretariat Dewan Perwakilan Rakyat Daerah",
+    "variabel": "Laki-Laki",
+    "nilai": 42,
+    "nilai_asli": "42",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Sekretariat Dewan Perwakilan Rakyat Daerah",
+    "variabel": "Perempuan",
+    "nilai": 30,
+    "nilai_asli": "30",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Inspektorat Provinsi Sulawesi selatan",
+    "variabel": "Laki-Laki",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Inspektorat Provinsi Sulawesi selatan",
+    "variabel": "Perempuan",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Pendapatan Daerah",
+    "variabel": "Laki-Laki",
+    "nilai": 66,
+    "nilai_asli": "66",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Pendapatan Daerah",
+    "variabel": "Perempuan",
+    "nilai": 93,
+    "nilai_asli": "93",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Kepegawaian Daerah",
+    "variabel": "Laki-Laki",
+    "nilai": 23,
+    "nilai_asli": "23",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Kepegawaian Daerah",
+    "variabel": "Perempuan",
+    "nilai": 20,
+    "nilai_asli": "20",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Pengembangan Sumber Daya Manusia",
+    "variabel": "Laki-Laki",
+    "nilai": 25,
+    "nilai_asli": "25",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Pengembangan Sumber Daya Manusia",
+    "variabel": "Perempuan",
+    "nilai": 19,
+    "nilai_asli": "19",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan kesatuan Bangsa dan Politik",
+    "variabel": "Laki-Laki",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan kesatuan Bangsa dan Politik",
+    "variabel": "Perempuan",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Penghubung Daerah",
+    "variabel": "Laki-Laki",
+    "nilai": 58,
+    "nilai_asli": "58",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Penghubung Daerah",
+    "variabel": "Perempuan",
+    "nilai": 21,
+    "nilai_asli": "21",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Penanggulangan Bencana daerah",
+    "variabel": "Laki-Laki",
+    "nilai": 22,
+    "nilai_asli": "22",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Penanggulangan Bencana daerah",
+    "variabel": "Perempuan",
+    "nilai": 22,
+    "nilai_asli": "22",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Keuangan dan Aset Daerah",
+    "variabel": "Laki-Laki",
+    "nilai": 46,
+    "nilai_asli": "46",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Keuangan dan Aset Daerah",
+    "variabel": "Perempuan",
+    "nilai": 40,
+    "nilai_asli": "40",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Perencanaan Pembangunan,Penelitian dan Pembangunan Daerah",
+    "variabel": "Laki-Laki",
+    "nilai": 45,
+    "nilai_asli": "45",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Perencanaan Pembangunan,Penelitian dan Pembangunan Daerah",
+    "variabel": "Perempuan",
+    "nilai": 33,
+    "nilai_asli": "33",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pendidikan",
+    "variabel": "Laki-Laki",
+    "nilai": 4451,
+    "nilai_asli": "4451",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pendidikan",
+    "variabel": "Perempuan",
+    "nilai": 9114,
+    "nilai_asli": "9114",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas kesehatan",
+    "variabel": "Laki-Laki",
+    "nilai": 273,
+    "nilai_asli": "273",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas kesehatan",
+    "variabel": "Perempuan",
+    "nilai": 341,
+    "nilai_asli": "341",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perumahan,kawasan Permukiman dan pertanahan",
+    "variabel": "Laki-Laki",
+    "nilai": 47,
+    "nilai_asli": "47",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perumahan,kawasan Permukiman dan pertanahan",
+    "variabel": "Perempuan",
+    "nilai": 32,
+    "nilai_asli": "32",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Satuan polisi pamong Praja",
+    "variabel": "Laki-Laki",
+    "nilai": 412,
+    "nilai_asli": "412",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Satuan polisi pamong Praja",
+    "variabel": "Perempuan",
+    "nilai": 60,
+    "nilai_asli": "60",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas sosial",
+    "variabel": "Laki-Laki",
+    "nilai": 77,
+    "nilai_asli": "77",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas sosial",
+    "variabel": "Perempuan",
+    "nilai": 50,
+    "nilai_asli": "50",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas pengelolaan lingkungan hidup",
+    "variabel": "Laki-Laki",
+    "nilai": 339,
+    "nilai_asli": "339",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas pengelolaan lingkungan hidup",
+    "variabel": "Perempuan",
+    "nilai": 53,
+    "nilai_asli": "53",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas perhubungan",
+    "variabel": "Laki-Laki",
+    "nilai": 132,
+    "nilai_asli": "132",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas perhubungan",
+    "variabel": "Perempuan",
+    "nilai": 59,
+    "nilai_asli": "59",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Penanaman Modal dan Pelayanan Terpadu satu pintu",
+    "variabel": "Laki-Laki",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Penanaman Modal dan Pelayanan Terpadu satu pintu",
+    "variabel": "Perempuan",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kebudayaan dan Kepariwisataan",
+    "variabel": "Laki-Laki",
+    "nilai": 38,
+    "nilai_asli": "38",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kebudayaan dan Kepariwisataan",
+    "variabel": "Perempuan",
+    "nilai": 25,
+    "nilai_asli": "25",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kelautan dan Perikanan",
+    "variabel": "Laki-Laki",
+    "nilai": 84,
+    "nilai_asli": "84",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kelautan dan Perikanan",
+    "variabel": "Perempuan",
+    "nilai": 55,
+    "nilai_asli": "55",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Peternakan Dan Kesehatan Hewan",
+    "variabel": "Laki-Laki",
+    "nilai": 54,
+    "nilai_asli": "54",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Peternakan Dan Kesehatan Hewan",
+    "variabel": "Perempuan",
+    "nilai": 50,
+    "nilai_asli": "50",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kehutanan",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kehutanan",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Energi dan sumber daya mineral",
+    "variabel": "Laki-Laki",
+    "nilai": 25,
+    "nilai_asli": "25",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Energi dan sumber daya mineral",
+    "variabel": "Perempuan",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perindustrian",
+    "variabel": "Laki-Laki",
+    "nilai": 40,
+    "nilai_asli": "40",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perindustrian",
+    "variabel": "Perempuan",
+    "nilai": 29,
+    "nilai_asli": "29",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pekerjaan Umum dan Tata Ruang",
+    "variabel": "Laki-Laki",
+    "nilai": 375,
+    "nilai_asli": "375",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pekerjaan Umum dan Tata Ruang",
+    "variabel": "Perempuan",
+    "nilai": 82,
+    "nilai_asli": "82",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pemberdayaan Perempuan,Perlindungan Anak,Pengendalian Penduduk dan Keluarga Berencana",
+    "variabel": "Laki-Laki",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pemberdayaan Perempuan,Perlindungan Anak,Pengendalian Penduduk dan Keluarga Berencana",
+    "variabel": "Perempuan",
+    "nilai": 18,
+    "nilai_asli": "18",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perpustakaan dan Kearsipan",
+    "variabel": "Laki-Laki",
+    "nilai": 48,
+    "nilai_asli": "48",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perpustakaan dan Kearsipan",
+    "variabel": "Perempuan",
+    "nilai": 40,
+    "nilai_asli": "40",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kepemudaan dan Olahraga",
+    "variabel": "Laki-Laki",
+    "nilai": 41,
+    "nilai_asli": "41",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kepemudaan dan Olahraga",
+    "variabel": "Perempuan",
+    "nilai": 9,
+    "nilai_asli": "9",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas koperasi,Usaha kecil dan menengah",
+    "variabel": "Laki-Laki",
+    "nilai": 36,
+    "nilai_asli": "36",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas koperasi,Usaha kecil dan menengah",
+    "variabel": "Perempuan",
+    "nilai": 21,
+    "nilai_asli": "21",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Tenaga kerja dan Transmigrasi",
+    "variabel": "Laki-Laki",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Tenaga kerja dan Transmigrasi",
+    "variabel": "Perempuan",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perdagangangan",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perdagangangan",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Tanaman Pangan,Hortikultura dan perkebunan",
+    "variabel": "Laki-Laki",
+    "nilai": 340,
+    "nilai_asli": "340",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Tanaman Pangan,Hortikultura dan perkebunan",
+    "variabel": "Perempuan",
+    "nilai": 292,
+    "nilai_asli": "292",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas kependudukan Dan Pencatatan Sipil",
+    "variabel": "Laki-Laki",
+    "nilai": 13,
+    "nilai_asli": "13",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas kependudukan Dan Pencatatan Sipil",
+    "variabel": "Perempuan",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Ketahanan Pangan",
+    "variabel": "Laki-Laki",
+    "nilai": 17,
+    "nilai_asli": "17",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Ketahanan Pangan",
+    "variabel": "Perempuan",
+    "nilai": 37,
+    "nilai_asli": "37",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Komunikasi,Informatika,Statistik,dan Persandian",
+    "variabel": "Laki-Laki",
+    "nilai": 46,
+    "nilai_asli": "46",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Komunikasi,Informatika,Statistik,dan Persandian",
+    "variabel": "Perempuan",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pemberdayaan Masyarakat dan Desa",
+    "variabel": "Laki-Laki",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pemberdayaan Masyarakat dan Desa",
+    "variabel": "Perempuan",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rumah sakit umum Daerah Labuang Baji",
+    "variabel": "Laki-Laki",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rumah sakit umum Daerah Labuang Baji",
+    "variabel": "Perempuan",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rumah sakit Umum Daerah Haji Makassar",
+    "variabel": "Laki-Laki",
+    "nilai": 24,
+    "nilai_asli": "24",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rumah sakit Umum Daerah Haji Makassar",
+    "variabel": "Perempuan",
+    "nilai": 67,
+    "nilai_asli": "67",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Pemerintahan dan Otonomi Daerah",
+    "variabel": "Laki-Laki",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Pemerintahan dan Otonomi Daerah",
+    "variabel": "Perempuan",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro kesejahteraan Rakyat",
+    "variabel": "Laki-Laki",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro kesejahteraan Rakyat",
+    "variabel": "Perempuan",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Hukum",
+    "variabel": "Laki-Laki",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Hukum",
+    "variabel": "Perempuan",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Perekonomian dan Administrasi pembangunan",
+    "variabel": "Laki-Laki",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Perekonomian dan Administrasi pembangunan",
+    "variabel": "Perempuan",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Pengadaan Barang/Rasa",
+    "variabel": "Laki-Laki",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Pengadaan Barang/Rasa",
+    "variabel": "Perempuan",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Organisasi",
+    "variabel": "Laki-Laki",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Organisasi",
+    "variabel": "Perempuan",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Umum",
+    "variabel": "Laki-Laki",
+    "nilai": 167,
+    "nilai_asli": "167",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Umum",
+    "variabel": "Perempuan",
+    "nilai": 116,
+    "nilai_asli": "116",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Administrasi Pimpinan",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Administrasi Pimpinan",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Sekretariat Dewan Perwakilan Rakyat Daerah",
+    "variabel": "Laki-Laki",
+    "nilai": 42,
+    "nilai_asli": "42",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Sekretariat Dewan Perwakilan Rakyat Daerah",
+    "variabel": "Perempuan",
+    "nilai": 30,
+    "nilai_asli": "30",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Inspektorat Provinsi Sulawesi selatan",
+    "variabel": "Laki-Laki",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Inspektorat Provinsi Sulawesi selatan",
+    "variabel": "Perempuan",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Pendapatan Daerah",
+    "variabel": "Laki-Laki",
+    "nilai": 66,
+    "nilai_asli": "66",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Pendapatan Daerah",
+    "variabel": "Perempuan",
+    "nilai": 93,
+    "nilai_asli": "93",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Kepegawaian Daerah",
+    "variabel": "Laki-Laki",
+    "nilai": 23,
+    "nilai_asli": "23",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Kepegawaian Daerah",
+    "variabel": "Perempuan",
+    "nilai": 20,
+    "nilai_asli": "20",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Pengembangan Sumber Daya Manusia",
+    "variabel": "Laki-Laki",
+    "nilai": 25,
+    "nilai_asli": "25",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Pengembangan Sumber Daya Manusia",
+    "variabel": "Perempuan",
+    "nilai": 19,
+    "nilai_asli": "19",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan kesatuan Bangsa dan Politik",
+    "variabel": "Laki-Laki",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan kesatuan Bangsa dan Politik",
+    "variabel": "Perempuan",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Penghubung Daerah",
+    "variabel": "Laki-Laki",
+    "nilai": 58,
+    "nilai_asli": "58",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Penghubung Daerah",
+    "variabel": "Perempuan",
+    "nilai": 21,
+    "nilai_asli": "21",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Penanggulangan Bencana daerah",
+    "variabel": "Laki-Laki",
+    "nilai": 22,
+    "nilai_asli": "22",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Penanggulangan Bencana daerah",
+    "variabel": "Perempuan",
+    "nilai": 22,
+    "nilai_asli": "22",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Keuangan dan Aset Daerah",
+    "variabel": "Laki-Laki",
+    "nilai": 46,
+    "nilai_asli": "46",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Keuangan dan Aset Daerah",
+    "variabel": "Perempuan",
+    "nilai": 40,
+    "nilai_asli": "40",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Perencanaan Pembangunan,Penelitian dan Pembangunan Daerah",
+    "variabel": "Laki-Laki",
+    "nilai": 45,
+    "nilai_asli": "45",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Perencanaan Pembangunan,Penelitian dan Pembangunan Daerah",
+    "variabel": "Perempuan",
+    "nilai": 33,
+    "nilai_asli": "33",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pendidikan",
+    "variabel": "Laki-Laki",
+    "nilai": 4451,
+    "nilai_asli": "4451",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pendidikan",
+    "variabel": "Perempuan",
+    "nilai": 9114,
+    "nilai_asli": "9114",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas kesehatan",
+    "variabel": "Laki-Laki",
+    "nilai": 273,
+    "nilai_asli": "273",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas kesehatan",
+    "variabel": "Perempuan",
+    "nilai": 341,
+    "nilai_asli": "341",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perumahan,kawasan Permukiman dan pertanahan",
+    "variabel": "Laki-Laki",
+    "nilai": 47,
+    "nilai_asli": "47",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perumahan,kawasan Permukiman dan pertanahan",
+    "variabel": "Perempuan",
+    "nilai": 32,
+    "nilai_asli": "32",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Satuan polisi pamong Praja",
+    "variabel": "Laki-Laki",
+    "nilai": 412,
+    "nilai_asli": "412",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Satuan polisi pamong Praja",
+    "variabel": "Perempuan",
+    "nilai": 60,
+    "nilai_asli": "60",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas sosial",
+    "variabel": "Laki-Laki",
+    "nilai": 77,
+    "nilai_asli": "77",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas sosial",
+    "variabel": "Perempuan",
+    "nilai": 50,
+    "nilai_asli": "50",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas pengelolaan lingkungan hidup",
+    "variabel": "Laki-Laki",
+    "nilai": 339,
+    "nilai_asli": "339",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas pengelolaan lingkungan hidup",
+    "variabel": "Perempuan",
+    "nilai": 53,
+    "nilai_asli": "53",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas perhubungan",
+    "variabel": "Laki-Laki",
+    "nilai": 132,
+    "nilai_asli": "132",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas perhubungan",
+    "variabel": "Perempuan",
+    "nilai": 59,
+    "nilai_asli": "59",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Penanaman Modal dan Pelayanan Terpadu satu pintu",
+    "variabel": "Laki-Laki",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Penanaman Modal dan Pelayanan Terpadu satu pintu",
+    "variabel": "Perempuan",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kebudayaan dan Kepariwisataan",
+    "variabel": "Laki-Laki",
+    "nilai": 38,
+    "nilai_asli": "38",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kebudayaan dan Kepariwisataan",
+    "variabel": "Perempuan",
+    "nilai": 25,
+    "nilai_asli": "25",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kelautan dan Perikanan",
+    "variabel": "Laki-Laki",
+    "nilai": 84,
+    "nilai_asli": "84",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kelautan dan Perikanan",
+    "variabel": "Perempuan",
+    "nilai": 55,
+    "nilai_asli": "55",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Peternakan Dan Kesehatan Hewan",
+    "variabel": "Laki-Laki",
+    "nilai": 54,
+    "nilai_asli": "54",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Peternakan Dan Kesehatan Hewan",
+    "variabel": "Perempuan",
+    "nilai": 50,
+    "nilai_asli": "50",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kehutanan",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kehutanan",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Energi dan sumber daya mineral",
+    "variabel": "Laki-Laki",
+    "nilai": 25,
+    "nilai_asli": "25",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Energi dan sumber daya mineral",
+    "variabel": "Perempuan",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perindustrian",
+    "variabel": "Laki-Laki",
+    "nilai": 40,
+    "nilai_asli": "40",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perindustrian",
+    "variabel": "Perempuan",
+    "nilai": 29,
+    "nilai_asli": "29",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pekerjaan Umum dan Tata Ruang",
+    "variabel": "Laki-Laki",
+    "nilai": 375,
+    "nilai_asli": "375",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pekerjaan Umum dan Tata Ruang",
+    "variabel": "Perempuan",
+    "nilai": 82,
+    "nilai_asli": "82",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pemberdayaan Perempuan,Perlindungan Anak,Pengendalian Penduduk dan Keluarga Berencana",
+    "variabel": "Laki-Laki",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pemberdayaan Perempuan,Perlindungan Anak,Pengendalian Penduduk dan Keluarga Berencana",
+    "variabel": "Perempuan",
+    "nilai": 18,
+    "nilai_asli": "18",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perpustakaan dan Kearsipan",
+    "variabel": "Laki-Laki",
+    "nilai": 48,
+    "nilai_asli": "48",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perpustakaan dan Kearsipan",
+    "variabel": "Perempuan",
+    "nilai": 40,
+    "nilai_asli": "40",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kepemudaan dan Olahraga",
+    "variabel": "Laki-Laki",
+    "nilai": 41,
+    "nilai_asli": "41",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kepemudaan dan Olahraga",
+    "variabel": "Perempuan",
+    "nilai": 9,
+    "nilai_asli": "9",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas koperasi,Usaha kecil dan menengah",
+    "variabel": "Laki-Laki",
+    "nilai": 36,
+    "nilai_asli": "36",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas koperasi,Usaha kecil dan menengah",
+    "variabel": "Perempuan",
+    "nilai": 21,
+    "nilai_asli": "21",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Tenaga kerja dan Transmigrasi",
+    "variabel": "Laki-Laki",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Tenaga kerja dan Transmigrasi",
+    "variabel": "Perempuan",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perdagangangan",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perdagangangan",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Tanaman Pangan,Hortikultura dan perkebunan",
+    "variabel": "Laki-Laki",
+    "nilai": 340,
+    "nilai_asli": "340",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Tanaman Pangan,Hortikultura dan perkebunan",
+    "variabel": "Perempuan",
+    "nilai": 292,
+    "nilai_asli": "292",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas kependudukan Dan Pencatatan Sipil",
+    "variabel": "Laki-Laki",
+    "nilai": 13,
+    "nilai_asli": "13",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas kependudukan Dan Pencatatan Sipil",
+    "variabel": "Perempuan",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Ketahanan Pangan",
+    "variabel": "Laki-Laki",
+    "nilai": 17,
+    "nilai_asli": "17",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Ketahanan Pangan",
+    "variabel": "Perempuan",
+    "nilai": 37,
+    "nilai_asli": "37",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Komunikasi,Informatika,Statistik,dan Persandian",
+    "variabel": "Laki-Laki",
+    "nilai": 46,
+    "nilai_asli": "46",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Komunikasi,Informatika,Statistik,dan Persandian",
+    "variabel": "Perempuan",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pemberdayaan Masyarakat dan Desa",
+    "variabel": "Laki-Laki",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pemberdayaan Masyarakat dan Desa",
+    "variabel": "Perempuan",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rumah sakit umum Daerah Labuang Baji",
+    "variabel": "Laki-Laki",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rumah sakit umum Daerah Labuang Baji",
+    "variabel": "Perempuan",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rumah sakit Umum Daerah Haji Makassar",
+    "variabel": "Laki-Laki",
+    "nilai": 24,
+    "nilai_asli": "24",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rumah sakit Umum Daerah Haji Makassar",
+    "variabel": "Perempuan",
+    "nilai": 67,
+    "nilai_asli": "67",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Pemerintahan dan Otonomi Daerah",
+    "variabel": "Laki-Laki",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Pemerintahan dan Otonomi Daerah",
+    "variabel": "Perempuan",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro kesejahteraan Rakyat",
+    "variabel": "Laki-Laki",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro kesejahteraan Rakyat",
+    "variabel": "Perempuan",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Hukum",
+    "variabel": "Laki-Laki",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Hukum",
+    "variabel": "Perempuan",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Perekonomian dan Administrasi pembangunan",
+    "variabel": "Laki-Laki",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Perekonomian dan Administrasi pembangunan",
+    "variabel": "Perempuan",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Pengadaan Barang/Rasa",
+    "variabel": "Laki-Laki",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Pengadaan Barang/Rasa",
+    "variabel": "Perempuan",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Organisasi",
+    "variabel": "Laki-Laki",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Organisasi",
+    "variabel": "Perempuan",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Umum",
+    "variabel": "Laki-Laki",
+    "nilai": 167,
+    "nilai_asli": "167",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Umum",
+    "variabel": "Perempuan",
+    "nilai": 116,
+    "nilai_asli": "116",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Administrasi Pimpinan",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Administrasi Pimpinan",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Sekretariat Dewan Perwakilan Rakyat Daerah",
+    "variabel": "Laki-Laki",
+    "nilai": 42,
+    "nilai_asli": "42",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Sekretariat Dewan Perwakilan Rakyat Daerah",
+    "variabel": "Perempuan",
+    "nilai": 30,
+    "nilai_asli": "30",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Inspektorat Provinsi Sulawesi selatan",
+    "variabel": "Laki-Laki",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Inspektorat Provinsi Sulawesi selatan",
+    "variabel": "Perempuan",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Pendapatan Daerah",
+    "variabel": "Laki-Laki",
+    "nilai": 66,
+    "nilai_asli": "66",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Pendapatan Daerah",
+    "variabel": "Perempuan",
+    "nilai": 93,
+    "nilai_asli": "93",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Kepegawaian Daerah",
+    "variabel": "Laki-Laki",
+    "nilai": 23,
+    "nilai_asli": "23",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Kepegawaian Daerah",
+    "variabel": "Perempuan",
+    "nilai": 20,
+    "nilai_asli": "20",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Pengembangan Sumber Daya Manusia",
+    "variabel": "Laki-Laki",
+    "nilai": 25,
+    "nilai_asli": "25",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Pengembangan Sumber Daya Manusia",
+    "variabel": "Perempuan",
+    "nilai": 19,
+    "nilai_asli": "19",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan kesatuan Bangsa dan Politik",
+    "variabel": "Laki-Laki",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan kesatuan Bangsa dan Politik",
+    "variabel": "Perempuan",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Penghubung Daerah",
+    "variabel": "Laki-Laki",
+    "nilai": 58,
+    "nilai_asli": "58",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Penghubung Daerah",
+    "variabel": "Perempuan",
+    "nilai": 21,
+    "nilai_asli": "21",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Penanggulangan Bencana daerah",
+    "variabel": "Laki-Laki",
+    "nilai": 22,
+    "nilai_asli": "22",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Penanggulangan Bencana daerah",
+    "variabel": "Perempuan",
+    "nilai": 22,
+    "nilai_asli": "22",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Keuangan dan Aset Daerah",
+    "variabel": "Laki-Laki",
+    "nilai": 46,
+    "nilai_asli": "46",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Keuangan dan Aset Daerah",
+    "variabel": "Perempuan",
+    "nilai": 40,
+    "nilai_asli": "40",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Perencanaan Pembangunan,Penelitian dan Pembangunan Daerah",
+    "variabel": "Laki-Laki",
+    "nilai": 45,
+    "nilai_asli": "45",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Perencanaan Pembangunan,Penelitian dan Pembangunan Daerah",
+    "variabel": "Perempuan",
+    "nilai": 33,
+    "nilai_asli": "33",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pendidikan",
+    "variabel": "Laki-Laki",
+    "nilai": 4451,
+    "nilai_asli": "4451",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pendidikan",
+    "variabel": "Perempuan",
+    "nilai": 9114,
+    "nilai_asli": "9114",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas kesehatan",
+    "variabel": "Laki-Laki",
+    "nilai": 273,
+    "nilai_asli": "273",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas kesehatan",
+    "variabel": "Perempuan",
+    "nilai": 341,
+    "nilai_asli": "341",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perumahan,kawasan Permukiman dan pertanahan",
+    "variabel": "Laki-Laki",
+    "nilai": 47,
+    "nilai_asli": "47",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perumahan,kawasan Permukiman dan pertanahan",
+    "variabel": "Perempuan",
+    "nilai": 32,
+    "nilai_asli": "32",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Satuan polisi pamong Praja",
+    "variabel": "Laki-Laki",
+    "nilai": 412,
+    "nilai_asli": "412",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Satuan polisi pamong Praja",
+    "variabel": "Perempuan",
+    "nilai": 60,
+    "nilai_asli": "60",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas sosial",
+    "variabel": "Laki-Laki",
+    "nilai": 77,
+    "nilai_asli": "77",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas sosial",
+    "variabel": "Perempuan",
+    "nilai": 50,
+    "nilai_asli": "50",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas pengelolaan lingkungan hidup",
+    "variabel": "Laki-Laki",
+    "nilai": 339,
+    "nilai_asli": "339",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas pengelolaan lingkungan hidup",
+    "variabel": "Perempuan",
+    "nilai": 53,
+    "nilai_asli": "53",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas perhubungan",
+    "variabel": "Laki-Laki",
+    "nilai": 132,
+    "nilai_asli": "132",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas perhubungan",
+    "variabel": "Perempuan",
+    "nilai": 59,
+    "nilai_asli": "59",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Penanaman Modal dan Pelayanan Terpadu satu pintu",
+    "variabel": "Laki-Laki",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Penanaman Modal dan Pelayanan Terpadu satu pintu",
+    "variabel": "Perempuan",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kebudayaan dan Kepariwisataan",
+    "variabel": "Laki-Laki",
+    "nilai": 38,
+    "nilai_asli": "38",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kebudayaan dan Kepariwisataan",
+    "variabel": "Perempuan",
+    "nilai": 25,
+    "nilai_asli": "25",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kelautan dan Perikanan",
+    "variabel": "Laki-Laki",
+    "nilai": 84,
+    "nilai_asli": "84",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kelautan dan Perikanan",
+    "variabel": "Perempuan",
+    "nilai": 55,
+    "nilai_asli": "55",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Peternakan Dan Kesehatan Hewan",
+    "variabel": "Laki-Laki",
+    "nilai": 54,
+    "nilai_asli": "54",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Peternakan Dan Kesehatan Hewan",
+    "variabel": "Perempuan",
+    "nilai": 50,
+    "nilai_asli": "50",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kehutanan",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kehutanan",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Energi dan sumber daya mineral",
+    "variabel": "Laki-Laki",
+    "nilai": 25,
+    "nilai_asli": "25",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Energi dan sumber daya mineral",
+    "variabel": "Perempuan",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perindustrian",
+    "variabel": "Laki-Laki",
+    "nilai": 40,
+    "nilai_asli": "40",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perindustrian",
+    "variabel": "Perempuan",
+    "nilai": 29,
+    "nilai_asli": "29",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pekerjaan Umum dan Tata Ruang",
+    "variabel": "Laki-Laki",
+    "nilai": 375,
+    "nilai_asli": "375",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pekerjaan Umum dan Tata Ruang",
+    "variabel": "Perempuan",
+    "nilai": 82,
+    "nilai_asli": "82",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pemberdayaan Perempuan,Perlindungan Anak,Pengendalian Penduduk dan Keluarga Berencana",
+    "variabel": "Laki-Laki",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pemberdayaan Perempuan,Perlindungan Anak,Pengendalian Penduduk dan Keluarga Berencana",
+    "variabel": "Perempuan",
+    "nilai": 18,
+    "nilai_asli": "18",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perpustakaan dan Kearsipan",
+    "variabel": "Laki-Laki",
+    "nilai": 48,
+    "nilai_asli": "48",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perpustakaan dan Kearsipan",
+    "variabel": "Perempuan",
+    "nilai": 40,
+    "nilai_asli": "40",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kepemudaan dan Olahraga",
+    "variabel": "Laki-Laki",
+    "nilai": 41,
+    "nilai_asli": "41",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kepemudaan dan Olahraga",
+    "variabel": "Perempuan",
+    "nilai": 9,
+    "nilai_asli": "9",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas koperasi,Usaha kecil dan menengah",
+    "variabel": "Laki-Laki",
+    "nilai": 36,
+    "nilai_asli": "36",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas koperasi,Usaha kecil dan menengah",
+    "variabel": "Perempuan",
+    "nilai": 21,
+    "nilai_asli": "21",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Tenaga kerja dan Transmigrasi",
+    "variabel": "Laki-Laki",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Tenaga kerja dan Transmigrasi",
+    "variabel": "Perempuan",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perdagangangan",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perdagangangan",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Tanaman Pangan,Hortikultura dan perkebunan",
+    "variabel": "Laki-Laki",
+    "nilai": 340,
+    "nilai_asli": "340",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Tanaman Pangan,Hortikultura dan perkebunan",
+    "variabel": "Perempuan",
+    "nilai": 292,
+    "nilai_asli": "292",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas kependudukan Dan Pencatatan Sipil",
+    "variabel": "Laki-Laki",
+    "nilai": 13,
+    "nilai_asli": "13",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas kependudukan Dan Pencatatan Sipil",
+    "variabel": "Perempuan",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Ketahanan Pangan",
+    "variabel": "Laki-Laki",
+    "nilai": 17,
+    "nilai_asli": "17",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Ketahanan Pangan",
+    "variabel": "Perempuan",
+    "nilai": 37,
+    "nilai_asli": "37",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Komunikasi,Informatika,Statistik,dan Persandian",
+    "variabel": "Laki-Laki",
+    "nilai": 46,
+    "nilai_asli": "46",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Komunikasi,Informatika,Statistik,dan Persandian",
+    "variabel": "Perempuan",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pemberdayaan Masyarakat dan Desa",
+    "variabel": "Laki-Laki",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pemberdayaan Masyarakat dan Desa",
+    "variabel": "Perempuan",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rumah sakit umum Daerah Labuang Baji",
+    "variabel": "Laki-Laki",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rumah sakit umum Daerah Labuang Baji",
+    "variabel": "Perempuan",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rumah sakit Umum Daerah Haji Makassar",
+    "variabel": "Laki-Laki",
+    "nilai": 24,
+    "nilai_asli": "24",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rumah sakit Umum Daerah Haji Makassar",
+    "variabel": "Perempuan",
+    "nilai": 67,
+    "nilai_asli": "67",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Pemerintahan dan Otonomi Daerah",
+    "variabel": "Laki-Laki",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Pemerintahan dan Otonomi Daerah",
+    "variabel": "Perempuan",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro kesejahteraan Rakyat",
+    "variabel": "Laki-Laki",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro kesejahteraan Rakyat",
+    "variabel": "Perempuan",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Hukum",
+    "variabel": "Laki-Laki",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Hukum",
+    "variabel": "Perempuan",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Perekonomian dan Administrasi pembangunan",
+    "variabel": "Laki-Laki",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Perekonomian dan Administrasi pembangunan",
+    "variabel": "Perempuan",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Pengadaan Barang/Rasa",
+    "variabel": "Laki-Laki",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Pengadaan Barang/Rasa",
+    "variabel": "Perempuan",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Organisasi",
+    "variabel": "Laki-Laki",
+    "nilai": 10,
+    "nilai_asli": "10",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Organisasi",
+    "variabel": "Perempuan",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Umum",
+    "variabel": "Laki-Laki",
+    "nilai": 167,
+    "nilai_asli": "167",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Umum",
+    "variabel": "Perempuan",
+    "nilai": 116,
+    "nilai_asli": "116",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Administrasi Pimpinan",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Biro Administrasi Pimpinan",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Sekretariat Dewan Perwakilan Rakyat Daerah",
+    "variabel": "Laki-Laki",
+    "nilai": 42,
+    "nilai_asli": "42",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Sekretariat Dewan Perwakilan Rakyat Daerah",
+    "variabel": "Perempuan",
+    "nilai": 30,
+    "nilai_asli": "30",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Inspektorat Provinsi Sulawesi selatan",
+    "variabel": "Laki-Laki",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Inspektorat Provinsi Sulawesi selatan",
+    "variabel": "Perempuan",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Pendapatan Daerah",
+    "variabel": "Laki-Laki",
+    "nilai": 66,
+    "nilai_asli": "66",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Pendapatan Daerah",
+    "variabel": "Perempuan",
+    "nilai": 93,
+    "nilai_asli": "93",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Kepegawaian Daerah",
+    "variabel": "Laki-Laki",
+    "nilai": 23,
+    "nilai_asli": "23",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Kepegawaian Daerah",
+    "variabel": "Perempuan",
+    "nilai": 20,
+    "nilai_asli": "20",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Pengembangan Sumber Daya Manusia",
+    "variabel": "Laki-Laki",
+    "nilai": 25,
+    "nilai_asli": "25",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Pengembangan Sumber Daya Manusia",
+    "variabel": "Perempuan",
+    "nilai": 19,
+    "nilai_asli": "19",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan kesatuan Bangsa dan Politik",
+    "variabel": "Laki-Laki",
+    "nilai": 7,
+    "nilai_asli": "7",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan kesatuan Bangsa dan Politik",
+    "variabel": "Perempuan",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Penghubung Daerah",
+    "variabel": "Laki-Laki",
+    "nilai": 58,
+    "nilai_asli": "58",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Penghubung Daerah",
+    "variabel": "Perempuan",
+    "nilai": 21,
+    "nilai_asli": "21",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Penanggulangan Bencana daerah",
+    "variabel": "Laki-Laki",
+    "nilai": 22,
+    "nilai_asli": "22",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Penanggulangan Bencana daerah",
+    "variabel": "Perempuan",
+    "nilai": 22,
+    "nilai_asli": "22",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Keuangan dan Aset Daerah",
+    "variabel": "Laki-Laki",
+    "nilai": 46,
+    "nilai_asli": "46",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Keuangan dan Aset Daerah",
+    "variabel": "Perempuan",
+    "nilai": 40,
+    "nilai_asli": "40",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Perencanaan Pembangunan,Penelitian dan Pembangunan Daerah",
+    "variabel": "Laki-Laki",
+    "nilai": 45,
+    "nilai_asli": "45",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Badan Perencanaan Pembangunan,Penelitian dan Pembangunan Daerah",
+    "variabel": "Perempuan",
+    "nilai": 33,
+    "nilai_asli": "33",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pendidikan",
+    "variabel": "Laki-Laki",
+    "nilai": 4451,
+    "nilai_asli": "4451",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pendidikan",
+    "variabel": "Perempuan",
+    "nilai": 9114,
+    "nilai_asli": "9114",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas kesehatan",
+    "variabel": "Laki-Laki",
+    "nilai": 273,
+    "nilai_asli": "273",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas kesehatan",
+    "variabel": "Perempuan",
+    "nilai": 341,
+    "nilai_asli": "341",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perumahan,kawasan Permukiman dan pertanahan",
+    "variabel": "Laki-Laki",
+    "nilai": 47,
+    "nilai_asli": "47",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perumahan,kawasan Permukiman dan pertanahan",
+    "variabel": "Perempuan",
+    "nilai": 32,
+    "nilai_asli": "32",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Satuan polisi pamong Praja",
+    "variabel": "Laki-Laki",
+    "nilai": 412,
+    "nilai_asli": "412",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Satuan polisi pamong Praja",
+    "variabel": "Perempuan",
+    "nilai": 60,
+    "nilai_asli": "60",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas sosial",
+    "variabel": "Laki-Laki",
+    "nilai": 77,
+    "nilai_asli": "77",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas sosial",
+    "variabel": "Perempuan",
+    "nilai": 50,
+    "nilai_asli": "50",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas pengelolaan lingkungan hidup",
+    "variabel": "Laki-Laki",
+    "nilai": 339,
+    "nilai_asli": "339",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas pengelolaan lingkungan hidup",
+    "variabel": "Perempuan",
+    "nilai": 53,
+    "nilai_asli": "53",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas perhubungan",
+    "variabel": "Laki-Laki",
+    "nilai": 132,
+    "nilai_asli": "132",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas perhubungan",
+    "variabel": "Perempuan",
+    "nilai": 59,
+    "nilai_asli": "59",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Penanaman Modal dan Pelayanan Terpadu satu pintu",
+    "variabel": "Laki-Laki",
+    "nilai": 14,
+    "nilai_asli": "14",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Penanaman Modal dan Pelayanan Terpadu satu pintu",
+    "variabel": "Perempuan",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kebudayaan dan Kepariwisataan",
+    "variabel": "Laki-Laki",
+    "nilai": 38,
+    "nilai_asli": "38",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kebudayaan dan Kepariwisataan",
+    "variabel": "Perempuan",
+    "nilai": 25,
+    "nilai_asli": "25",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kelautan dan Perikanan",
+    "variabel": "Laki-Laki",
+    "nilai": 84,
+    "nilai_asli": "84",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kelautan dan Perikanan",
+    "variabel": "Perempuan",
+    "nilai": 55,
+    "nilai_asli": "55",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Peternakan Dan Kesehatan Hewan",
+    "variabel": "Laki-Laki",
+    "nilai": 54,
+    "nilai_asli": "54",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Peternakan Dan Kesehatan Hewan",
+    "variabel": "Perempuan",
+    "nilai": 50,
+    "nilai_asli": "50",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kehutanan",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kehutanan",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Energi dan sumber daya mineral",
+    "variabel": "Laki-Laki",
+    "nilai": 25,
+    "nilai_asli": "25",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Energi dan sumber daya mineral",
+    "variabel": "Perempuan",
+    "nilai": 11,
+    "nilai_asli": "11",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perindustrian",
+    "variabel": "Laki-Laki",
+    "nilai": 40,
+    "nilai_asli": "40",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perindustrian",
+    "variabel": "Perempuan",
+    "nilai": 29,
+    "nilai_asli": "29",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pekerjaan Umum dan Tata Ruang",
+    "variabel": "Laki-Laki",
+    "nilai": 375,
+    "nilai_asli": "375",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pekerjaan Umum dan Tata Ruang",
+    "variabel": "Perempuan",
+    "nilai": 82,
+    "nilai_asli": "82",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pemberdayaan Perempuan,Perlindungan Anak,Pengendalian Penduduk dan Keluarga Berencana",
+    "variabel": "Laki-Laki",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pemberdayaan Perempuan,Perlindungan Anak,Pengendalian Penduduk dan Keluarga Berencana",
+    "variabel": "Perempuan",
+    "nilai": 18,
+    "nilai_asli": "18",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perpustakaan dan Kearsipan",
+    "variabel": "Laki-Laki",
+    "nilai": 48,
+    "nilai_asli": "48",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perpustakaan dan Kearsipan",
+    "variabel": "Perempuan",
+    "nilai": 40,
+    "nilai_asli": "40",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kepemudaan dan Olahraga",
+    "variabel": "Laki-Laki",
+    "nilai": 41,
+    "nilai_asli": "41",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Kepemudaan dan Olahraga",
+    "variabel": "Perempuan",
+    "nilai": 9,
+    "nilai_asli": "9",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas koperasi,Usaha kecil dan menengah",
+    "variabel": "Laki-Laki",
+    "nilai": 36,
+    "nilai_asli": "36",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas koperasi,Usaha kecil dan menengah",
+    "variabel": "Perempuan",
+    "nilai": 21,
+    "nilai_asli": "21",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Tenaga kerja dan Transmigrasi",
+    "variabel": "Laki-Laki",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Tenaga kerja dan Transmigrasi",
+    "variabel": "Perempuan",
+    "nilai": 5,
+    "nilai_asli": "5",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perdagangangan",
+    "variabel": "Laki-Laki",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Perdagangangan",
+    "variabel": "Perempuan",
+    "nilai": null,
+    "nilai_asli": "",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Tanaman Pangan,Hortikultura dan perkebunan",
+    "variabel": "Laki-Laki",
+    "nilai": 340,
+    "nilai_asli": "340",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Tanaman Pangan,Hortikultura dan perkebunan",
+    "variabel": "Perempuan",
+    "nilai": 292,
+    "nilai_asli": "292",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas kependudukan Dan Pencatatan Sipil",
+    "variabel": "Laki-Laki",
+    "nilai": 13,
+    "nilai_asli": "13",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas kependudukan Dan Pencatatan Sipil",
+    "variabel": "Perempuan",
+    "nilai": 12,
+    "nilai_asli": "12",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Ketahanan Pangan",
+    "variabel": "Laki-Laki",
+    "nilai": 17,
+    "nilai_asli": "17",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Ketahanan Pangan",
+    "variabel": "Perempuan",
+    "nilai": 37,
+    "nilai_asli": "37",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Komunikasi,Informatika,Statistik,dan Persandian",
+    "variabel": "Laki-Laki",
+    "nilai": 46,
+    "nilai_asli": "46",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Komunikasi,Informatika,Statistik,dan Persandian",
+    "variabel": "Perempuan",
+    "nilai": 16,
+    "nilai_asli": "16",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pemberdayaan Masyarakat dan Desa",
+    "variabel": "Laki-Laki",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Dinas Pemberdayaan Masyarakat dan Desa",
+    "variabel": "Perempuan",
+    "nilai": 15,
+    "nilai_asli": "15",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rumah sakit umum Daerah Labuang Baji",
+    "variabel": "Laki-Laki",
+    "nilai": 1,
+    "nilai_asli": "1",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rumah sakit umum Daerah Labuang Baji",
+    "variabel": "Perempuan",
+    "nilai": 6,
+    "nilai_asli": "6",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rumah sakit Umum Daerah Haji Makassar",
+    "variabel": "Laki-Laki",
+    "nilai": 24,
+    "nilai_asli": "24",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kategori": "Rumah sakit Umum Daerah Haji Makassar",
+    "variabel": "Perempuan",
+    "nilai": 67,
+    "nilai_asli": "67",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  }
+]

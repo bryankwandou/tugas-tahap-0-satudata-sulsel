@@ -1,0 +1,9326 @@
+[
+  {
+    "kode": null,
+    "variabel": "DAS PONRANG",
+    "nilai": 99.39,
+    "nilai_asli": "99.39",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LABEMBE",
+    "nilai": 15.89,
+    "nilai_asli": "15.89",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SALOLO",
+    "nilai": 3.76,
+    "nilai_asli": "3.76",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BASSIANG",
+    "nilai": 60.11,
+    "nilai_asli": "60.11",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TOBBIA",
+    "nilai": 61.77,
+    "nilai_asli": "61.77",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PAREMANG",
+    "nilai": 845.11,
+    "nilai_asli": "845.11",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LONYI LUAKA",
+    "nilai": 53.87,
+    "nilai_asli": "53.87",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LAMUNRE WALENA",
+    "nilai": 13.75,
+    "nilai_asli": "13.75",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BAJO",
+    "nilai": 477.97,
+    "nilai_asli": "477.97",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LEMPOKASI",
+    "nilai": 10.82,
+    "nilai_asli": "10.82",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SULI",
+    "nilai": 187.24,
+    "nilai_asli": "187.24",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MORANTE",
+    "nilai": 22.1,
+    "nilai_asli": "22.10",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LAROMPONG",
+    "nilai": 81.04,
+    "nilai_asli": "81.04",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KEPPE",
+    "nilai": 55.06,
+    "nilai_asli": "55.06",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TARERE",
+    "nilai": 3.23,
+    "nilai_asli": "3.23",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SALUKALUKU",
+    "nilai": 16.58,
+    "nilai_asli": "16.58",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SAMPANO",
+    "nilai": 179.01,
+    "nilai_asli": "179.01",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BONEPUTE",
+    "nilai": 2.1,
+    "nilai_asli": "2.10",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BATULAPPA",
+    "nilai": 10.73,
+    "nilai_asli": "10.73",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BAU BAU",
+    "nilai": 1.22,
+    "nilai_asli": "1.22",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LAPOKO",
+    "nilai": 9.4,
+    "nilai_asli": "9.40",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SIWA",
+    "nilai": 660.75,
+    "nilai_asli": "660.75",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LOKOLOKO",
+    "nilai": 39.41,
+    "nilai_asli": "39.41",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LAUKU",
+    "nilai": 18.58,
+    "nilai_asli": "18.58",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KERA",
+    "nilai": 173.74,
+    "nilai_asli": "173.74",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PASARENGGENG",
+    "nilai": 50.86,
+    "nilai_asli": "50.86",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BOTTOPENEKI",
+    "nilai": 9.69,
+    "nilai_asli": "9.69",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS POTONGE",
+    "nilai": 8.4,
+    "nilai_asli": "8.40",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KULAMPU",
+    "nilai": 42.22,
+    "nilai_asli": "42.22",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS GILIRANG",
+    "nilai": 513.2,
+    "nilai_asli": "513.20",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BARUDOPPING",
+    "nilai": 71.1,
+    "nilai_asli": "71.10",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS DOPING RIOLO",
+    "nilai": 37.65,
+    "nilai_asli": "37.65",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS APALA",
+    "nilai": 179.09,
+    "nilai_asli": "179.09",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TANUNANG",
+    "nilai": 9.08,
+    "nilai_asli": "9.08",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SETANG",
+    "nilai": 9.89,
+    "nilai_asli": "9.89",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MANYANGALE",
+    "nilai": 33.99,
+    "nilai_asli": "33.99",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KAE",
+    "nilai": 40.28,
+    "nilai_asli": "40.28",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BILA WALANAE",
+    "nilai": 7777.9,
+    "nilai_asli": "7777.90",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MATUJU",
+    "nilai": 138.27,
+    "nilai_asli": "138.27",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS CABALU",
+    "nilai": 327,
+    "nilai_asli": "327.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PATTIRO",
+    "nilai": 487.65,
+    "nilai_asli": "487.65",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KAJU",
+    "nilai": 129.69,
+    "nilai_asli": "129.69",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SALANGKETO",
+    "nilai": 362.49,
+    "nilai_asli": "362.49",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LUPPERENG",
+    "nilai": 227.04,
+    "nilai_asli": "227.04",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SALOMEKKO",
+    "nilai": 211.58,
+    "nilai_asli": "211.58",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TANGKA",
+    "nilai": 566.55,
+    "nilai_asli": "566.55",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SINJAI",
+    "nilai": 133.38,
+    "nilai_asli": "133.38",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KALAMISU",
+    "nilai": 158.29,
+    "nilai_asli": "158.29",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BUA",
+    "nilai": 282.27,
+    "nilai_asli": "282.27",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LOLISANG",
+    "nilai": 180.59,
+    "nilai_asli": "180.59",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS APARANG",
+    "nilai": 208.45,
+    "nilai_asli": "208.45",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BAMPANG",
+    "nilai": 318.3,
+    "nilai_asli": "318.30",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BALANTIENG",
+    "nilai": 201.18,
+    "nilai_asli": "201.18",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BIJAWANG",
+    "nilai": 160.48,
+    "nilai_asli": "160.48",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KALOTORO",
+    "nilai": 35.99,
+    "nilai_asli": "35.99",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BIALO",
+    "nilai": 95.51,
+    "nilai_asli": "95.51",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TOGAMBANG",
+    "nilai": 52.73,
+    "nilai_asli": "52.73",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MOTI",
+    "nilai": 101,
+    "nilai_asli": "101.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KALOLENG",
+    "nilai": 48.49,
+    "nilai_asli": "48.49",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS UMBAUNG-BAUNG",
+    "nilai": 49.23,
+    "nilai_asli": "49.23",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BIANGLOE",
+    "nilai": 68.04,
+    "nilai_asli": "68.04",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS ALLU",
+    "nilai": 48.28,
+    "nilai_asli": "48.28",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PANAIKANG",
+    "nilai": 42.39,
+    "nilai_asli": "42.39",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TINO",
+    "nilai": 42.79,
+    "nilai_asli": "42.79",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PALAPALASA",
+    "nilai": 80.41,
+    "nilai_asli": "80.41",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SIPIRINGA",
+    "nilai": 97.91,
+    "nilai_asli": "97.91",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KELARA KARALOE",
+    "nilai": 387.01,
+    "nilai_asli": "387.01",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TAMANROYA",
+    "nilai": 284.15,
+    "nilai_asli": "284.15",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PUNCARA",
+    "nilai": 177.05,
+    "nilai_asli": "177.05",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TOPPA",
+    "nilai": 57.06,
+    "nilai_asli": "57.06",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS CIKOANG",
+    "nilai": 156.94,
+    "nilai_asli": "156.94",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PAPPA",
+    "nilai": 400.59,
+    "nilai_asli": "400.59",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BIRINGKASI",
+    "nilai": 68.14,
+    "nilai_asli": "68.14",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SARO",
+    "nilai": 96.04,
+    "nilai_asli": "96.04",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LIMBUNG",
+    "nilai": 40.05,
+    "nilai_asli": "40.05",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BAROMBONG",
+    "nilai": 22.34,
+    "nilai_asli": "22.34",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS JENEBERANG",
+    "nilai": 782.85,
+    "nilai_asli": "782.85",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TALLO",
+    "nilai": 437.01,
+    "nilai_asli": "437.01",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BONELENGGA",
+    "nilai": 42.26,
+    "nilai_asli": "42.26",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MAROS",
+    "nilai": 676.54,
+    "nilai_asli": "676.54",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TANAKEKE",
+    "nilai": 31.18,
+    "nilai_asli": "31.18",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BATANGLAMPE",
+    "nilai": 8.73,
+    "nilai_asli": "8.73",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LIANGLIANG",
+    "nilai": 21.12,
+    "nilai_asli": "21.12",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BURUNGLOE",
+    "nilai": 1.94,
+    "nilai_asli": "1.94",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LIUKANGLOE",
+    "nilai": 10.6,
+    "nilai_asli": "10.60",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PASITANETE",
+    "nilai": 8.96,
+    "nilai_asli": "8.96",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SELAYAR",
+    "nilai": 649.44,
+    "nilai_asli": "649.44",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PASI",
+    "nilai": 29.47,
+    "nilai_asli": "29.47",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BAHULUANG",
+    "nilai": 8.24,
+    "nilai_asli": "8.24",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TAMBOLONGANG",
+    "nilai": 9.71,
+    "nilai_asli": "9.71",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KAYU ADI",
+    "nilai": 11.75,
+    "nilai_asli": "11.75",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TANAH JAMPEA",
+    "nilai": 117.62,
+    "nilai_asli": "117.62",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KALAO",
+    "nilai": 101,
+    "nilai_asli": "101.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BONERATE",
+    "nilai": 19.23,
+    "nilai_asli": "19.23",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KAROMPA",
+    "nilai": 11.31,
+    "nilai_asli": "11.31",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KALAOTOA",
+    "nilai": 80.94,
+    "nilai_asli": "80.94",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MADU",
+    "nilai": 11.37,
+    "nilai_asli": "11.37",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS GALANGALANG",
+    "nilai": 147.6,
+    "nilai_asli": "147.60",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BUNGI",
+    "nilai": 224.6,
+    "nilai_asli": "224.60",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MASSILA",
+    "nilai": 104.8,
+    "nilai_asli": "104.80",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SADANG",
+    "nilai": 6439,
+    "nilai_asli": "6439.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SIBO",
+    "nilai": 119.8,
+    "nilai_asli": "119.80",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "KARIANGO",
+    "nilai": 418.02,
+    "nilai_asli": "418.02",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS AGALACANGE",
+    "nilai": 20,
+    "nilai_asli": "20.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS JAWI-JAWI",
+    "nilai": 48.1,
+    "nilai_asli": "48.10",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KARAJAE",
+    "nilai": 105.69,
+    "nilai_asli": "105.69",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BOJO",
+    "nilai": 34,
+    "nilai_asli": "34.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PELAPEKAE",
+    "nilai": 15.96,
+    "nilai_asli": "15.96",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KUPA",
+    "nilai": 18,
+    "nilai_asli": "18.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS JAMPUE",
+    "nilai": 137,
+    "nilai_asli": "137.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LAMPOKO",
+    "nilai": 186.5,
+    "nilai_asli": "186.50",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LAKEPO",
+    "nilai": 101.8,
+    "nilai_asli": "101.80",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BINANGAE",
+    "nilai": 106.29,
+    "nilai_asli": "106.29",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LIPUKASI",
+    "nilai": 368,
+    "nilai_asli": "368.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MATAJANG",
+    "nilai": 127,
+    "nilai_asli": "127.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SEGERI",
+    "nilai": 166.59,
+    "nilai_asli": "166.59",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LIMBANGAN",
+    "nilai": 97,
+    "nilai_asli": "97.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LABBAKKANG",
+    "nilai": 78.5,
+    "nilai_asli": "78.50",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PANGKAJENE",
+    "nilai": 440.06,
+    "nilai_asli": "440.06",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SANGKARA",
+    "nilai": 352.29,
+    "nilai_asli": "352.29",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BARONA",
+    "nilai": 53.2,
+    "nilai_asli": "53.20",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SALONGKO",
+    "nilai": 12.73,
+    "nilai_asli": "12.73",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KANANG",
+    "nilai": 8.76,
+    "nilai_asli": "8.76",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MAMMI",
+    "nilai": 7.32,
+    "nilai_asli": "7.32",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KARO",
+    "nilai": 7.88,
+    "nilai_asli": "7.88",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MALENGGANG",
+    "nilai": 60.61,
+    "nilai_asli": "60.61",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BUA",
+    "nilai": 119.12,
+    "nilai_asli": "119.12",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PORANGI",
+    "nilai": 18.05,
+    "nilai_asli": "18.05",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LATTUPA",
+    "nilai": 64.69,
+    "nilai_asli": "64.69",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BOTTING",
+    "nilai": 34.21,
+    "nilai_asli": "34.21",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BATTANG",
+    "nilai": 189.6,
+    "nilai_asli": "189.60",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS POMPENGAN",
+    "nilai": 514.23,
+    "nilai_asli": "514.23",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS RONGKONG",
+    "nilai": 1807.98,
+    "nilai_asli": "1807.98",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS AMASSANGAN",
+    "nilai": 176.27,
+    "nilai_asli": "176.27",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LETTEKAN",
+    "nilai": 42.34,
+    "nilai_asli": "42.34",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MALANGKE",
+    "nilai": 275.52,
+    "nilai_asli": "275.52",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS RAMPOANG",
+    "nilai": 48.87,
+    "nilai_asli": "48.87",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BALEASE",
+    "nilai": 155.02,
+    "nilai_asli": "155.02",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KANJIRO",
+    "nilai": 240.33,
+    "nilai_asli": "240.33",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BONE-BONE",
+    "nilai": 143.25,
+    "nilai_asli": "143.25",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PATILA",
+    "nilai": 65.2,
+    "nilai_asli": "65.20",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BUNGADIDI",
+    "nilai": 111.62,
+    "nilai_asli": "111.62",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LABONGKO",
+    "nilai": 76.55,
+    "nilai_asli": "76.55",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SINGGENI",
+    "nilai": 115.18,
+    "nilai_asli": "115.18",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS WOTU",
+    "nilai": 142.98,
+    "nilai_asli": "142.98",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KALAENA",
+    "nilai": 1544.78,
+    "nilai_asli": "1544.78",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS ANGKONA",
+    "nilai": 420.11,
+    "nilai_asli": "420.11",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LARONA",
+    "nilai": 5664,
+    "nilai_asli": "5664.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PONRANG",
+    "nilai": 99.39,
+    "nilai_asli": "99.39",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LABEMBE",
+    "nilai": 15.89,
+    "nilai_asli": "15.89",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SALOLO",
+    "nilai": 3.76,
+    "nilai_asli": "3.76",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BASSIANG",
+    "nilai": 60.11,
+    "nilai_asli": "60.11",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TOBBIA",
+    "nilai": 61.77,
+    "nilai_asli": "61.77",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PAREMANG",
+    "nilai": 845.11,
+    "nilai_asli": "845.11",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LONYI LUAKA",
+    "nilai": 53.87,
+    "nilai_asli": "53.87",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LAMUNRE WALENA",
+    "nilai": 13.75,
+    "nilai_asli": "13.75",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BAJO",
+    "nilai": 477.97,
+    "nilai_asli": "477.97",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LEMPOKASI",
+    "nilai": 10.82,
+    "nilai_asli": "10.82",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SULI",
+    "nilai": 187.24,
+    "nilai_asli": "187.24",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MORANTE",
+    "nilai": 22.1,
+    "nilai_asli": "22.10",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LAROMPONG",
+    "nilai": 81.04,
+    "nilai_asli": "81.04",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KEPPE",
+    "nilai": 55.06,
+    "nilai_asli": "55.06",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TARERE",
+    "nilai": 3.23,
+    "nilai_asli": "3.23",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SALUKALUKU",
+    "nilai": 16.58,
+    "nilai_asli": "16.58",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SAMPANO",
+    "nilai": 179.01,
+    "nilai_asli": "179.01",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BONEPUTE",
+    "nilai": 2.1,
+    "nilai_asli": "2.10",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BATULAPPA",
+    "nilai": 10.73,
+    "nilai_asli": "10.73",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BAU BAU",
+    "nilai": 1.22,
+    "nilai_asli": "1.22",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LAPOKO",
+    "nilai": 9.4,
+    "nilai_asli": "9.40",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SIWA",
+    "nilai": 660.75,
+    "nilai_asli": "660.75",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LOKOLOKO",
+    "nilai": 39.41,
+    "nilai_asli": "39.41",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LAUKU",
+    "nilai": 18.58,
+    "nilai_asli": "18.58",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KERA",
+    "nilai": 173.74,
+    "nilai_asli": "173.74",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PASARENGGENG",
+    "nilai": 50.86,
+    "nilai_asli": "50.86",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BOTTOPENEKI",
+    "nilai": 9.69,
+    "nilai_asli": "9.69",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS POTONGE",
+    "nilai": 8.4,
+    "nilai_asli": "8.40",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KULAMPU",
+    "nilai": 42.22,
+    "nilai_asli": "42.22",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS GILIRANG",
+    "nilai": 513.2,
+    "nilai_asli": "513.20",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BARUDOPPING",
+    "nilai": 71.1,
+    "nilai_asli": "71.10",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS DOPING RIOLO",
+    "nilai": 37.65,
+    "nilai_asli": "37.65",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS APALA",
+    "nilai": 179.09,
+    "nilai_asli": "179.09",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TANUNANG",
+    "nilai": 9.08,
+    "nilai_asli": "9.08",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SETANG",
+    "nilai": 9.89,
+    "nilai_asli": "9.89",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MANYANGALE",
+    "nilai": 33.99,
+    "nilai_asli": "33.99",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KAE",
+    "nilai": 40.28,
+    "nilai_asli": "40.28",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BILA WALANAE",
+    "nilai": 7777.9,
+    "nilai_asli": "7777.90",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MATUJU",
+    "nilai": 138.27,
+    "nilai_asli": "138.27",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS CABALU",
+    "nilai": 327,
+    "nilai_asli": "327.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PATTIRO",
+    "nilai": 487.65,
+    "nilai_asli": "487.65",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KAJU",
+    "nilai": 129.69,
+    "nilai_asli": "129.69",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SALANGKETO",
+    "nilai": 362.49,
+    "nilai_asli": "362.49",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LUPPERENG",
+    "nilai": 227.04,
+    "nilai_asli": "227.04",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SALOMEKKO",
+    "nilai": 211.58,
+    "nilai_asli": "211.58",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TANGKA",
+    "nilai": 566.55,
+    "nilai_asli": "566.55",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SINJAI",
+    "nilai": 133.38,
+    "nilai_asli": "133.38",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KALAMISU",
+    "nilai": 158.29,
+    "nilai_asli": "158.29",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BUA",
+    "nilai": 282.27,
+    "nilai_asli": "282.27",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LOLISANG",
+    "nilai": 180.59,
+    "nilai_asli": "180.59",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS APARANG",
+    "nilai": 208.45,
+    "nilai_asli": "208.45",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BAMPANG",
+    "nilai": 318.3,
+    "nilai_asli": "318.30",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BALANTIENG",
+    "nilai": 201.18,
+    "nilai_asli": "201.18",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BIJAWANG",
+    "nilai": 160.48,
+    "nilai_asli": "160.48",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KALOTORO",
+    "nilai": 35.99,
+    "nilai_asli": "35.99",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BIALO",
+    "nilai": 95.51,
+    "nilai_asli": "95.51",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TOGAMBANG",
+    "nilai": 52.73,
+    "nilai_asli": "52.73",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MOTI",
+    "nilai": 101,
+    "nilai_asli": "101.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KALOLENG",
+    "nilai": 48.49,
+    "nilai_asli": "48.49",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS UMBAUNG-BAUNG",
+    "nilai": 49.23,
+    "nilai_asli": "49.23",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BIANGLOE",
+    "nilai": 68.04,
+    "nilai_asli": "68.04",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS ALLU",
+    "nilai": 48.28,
+    "nilai_asli": "48.28",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PANAIKANG",
+    "nilai": 42.39,
+    "nilai_asli": "42.39",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TINO",
+    "nilai": 42.79,
+    "nilai_asli": "42.79",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PALAPALASA",
+    "nilai": 80.41,
+    "nilai_asli": "80.41",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SIPIRINGA",
+    "nilai": 97.91,
+    "nilai_asli": "97.91",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KELARA KARALOE",
+    "nilai": 387.01,
+    "nilai_asli": "387.01",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TAMANROYA",
+    "nilai": 284.15,
+    "nilai_asli": "284.15",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PUNCARA",
+    "nilai": 177.05,
+    "nilai_asli": "177.05",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TOPPA",
+    "nilai": 57.06,
+    "nilai_asli": "57.06",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS CIKOANG",
+    "nilai": 156.94,
+    "nilai_asli": "156.94",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PAPPA",
+    "nilai": 400.59,
+    "nilai_asli": "400.59",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BIRINGKASI",
+    "nilai": 68.14,
+    "nilai_asli": "68.14",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SARO",
+    "nilai": 96.04,
+    "nilai_asli": "96.04",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LIMBUNG",
+    "nilai": 40.05,
+    "nilai_asli": "40.05",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BAROMBONG",
+    "nilai": 22.34,
+    "nilai_asli": "22.34",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS JENEBERANG",
+    "nilai": 782.85,
+    "nilai_asli": "782.85",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TALLO",
+    "nilai": 437.01,
+    "nilai_asli": "437.01",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BONELENGGA",
+    "nilai": 42.26,
+    "nilai_asli": "42.26",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MAROS",
+    "nilai": 676.54,
+    "nilai_asli": "676.54",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TANAKEKE",
+    "nilai": 31.18,
+    "nilai_asli": "31.18",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BATANGLAMPE",
+    "nilai": 8.73,
+    "nilai_asli": "8.73",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LIANGLIANG",
+    "nilai": 21.12,
+    "nilai_asli": "21.12",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BURUNGLOE",
+    "nilai": 1.94,
+    "nilai_asli": "1.94",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LIUKANGLOE",
+    "nilai": 10.6,
+    "nilai_asli": "10.60",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PASITANETE",
+    "nilai": 8.96,
+    "nilai_asli": "8.96",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SELAYAR",
+    "nilai": 649.44,
+    "nilai_asli": "649.44",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PASI",
+    "nilai": 29.47,
+    "nilai_asli": "29.47",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BAHULUANG",
+    "nilai": 8.24,
+    "nilai_asli": "8.24",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TAMBOLONGANG",
+    "nilai": 9.71,
+    "nilai_asli": "9.71",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KAYU ADI",
+    "nilai": 11.75,
+    "nilai_asli": "11.75",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TANAH JAMPEA",
+    "nilai": 117.62,
+    "nilai_asli": "117.62",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KALAO",
+    "nilai": 101,
+    "nilai_asli": "101.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BONERATE",
+    "nilai": 19.23,
+    "nilai_asli": "19.23",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KAROMPA",
+    "nilai": 11.31,
+    "nilai_asli": "11.31",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KALAOTOA",
+    "nilai": 80.94,
+    "nilai_asli": "80.94",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MADU",
+    "nilai": 11.37,
+    "nilai_asli": "11.37",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS GALANGALANG",
+    "nilai": 147.6,
+    "nilai_asli": "147.60",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BUNGI",
+    "nilai": 224.6,
+    "nilai_asli": "224.60",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MASSILA",
+    "nilai": 104.8,
+    "nilai_asli": "104.80",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SADANG",
+    "nilai": 6439,
+    "nilai_asli": "6439.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SIBO",
+    "nilai": 119.8,
+    "nilai_asli": "119.80",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "KARIANGO",
+    "nilai": 418.02,
+    "nilai_asli": "418.02",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS AGALACANGE",
+    "nilai": 20,
+    "nilai_asli": "20.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS JAWI-JAWI",
+    "nilai": 48.1,
+    "nilai_asli": "48.10",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KARAJAE",
+    "nilai": 105.69,
+    "nilai_asli": "105.69",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BOJO",
+    "nilai": 34,
+    "nilai_asli": "34.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PELAPEKAE",
+    "nilai": 15.96,
+    "nilai_asli": "15.96",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KUPA",
+    "nilai": 18,
+    "nilai_asli": "18.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS JAMPUE",
+    "nilai": 137,
+    "nilai_asli": "137.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LAMPOKO",
+    "nilai": 186.5,
+    "nilai_asli": "186.50",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LAKEPO",
+    "nilai": 101.8,
+    "nilai_asli": "101.80",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BINANGAE",
+    "nilai": 106.29,
+    "nilai_asli": "106.29",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LIPUKASI",
+    "nilai": 368,
+    "nilai_asli": "368.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MATAJANG",
+    "nilai": 127,
+    "nilai_asli": "127.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SEGERI",
+    "nilai": 166.59,
+    "nilai_asli": "166.59",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LIMBANGAN",
+    "nilai": 97,
+    "nilai_asli": "97.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LABBAKKANG",
+    "nilai": 78.5,
+    "nilai_asli": "78.50",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PANGKAJENE",
+    "nilai": 440.06,
+    "nilai_asli": "440.06",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SANGKARA",
+    "nilai": 352.29,
+    "nilai_asli": "352.29",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BARONA",
+    "nilai": 53.2,
+    "nilai_asli": "53.20",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SALONGKO",
+    "nilai": 12.73,
+    "nilai_asli": "12.73",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KANANG",
+    "nilai": 8.76,
+    "nilai_asli": "8.76",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MAMMI",
+    "nilai": 7.32,
+    "nilai_asli": "7.32",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KARO",
+    "nilai": 7.88,
+    "nilai_asli": "7.88",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MALENGGANG",
+    "nilai": 60.61,
+    "nilai_asli": "60.61",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BUA",
+    "nilai": 119.12,
+    "nilai_asli": "119.12",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PORANGI",
+    "nilai": 18.05,
+    "nilai_asli": "18.05",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LATTUPA",
+    "nilai": 64.69,
+    "nilai_asli": "64.69",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BOTTING",
+    "nilai": 34.21,
+    "nilai_asli": "34.21",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BATTANG",
+    "nilai": 189.6,
+    "nilai_asli": "189.60",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS POMPENGAN",
+    "nilai": 514.23,
+    "nilai_asli": "514.23",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS RONGKONG",
+    "nilai": 1807.98,
+    "nilai_asli": "1807.98",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS AMASSANGAN",
+    "nilai": 176.27,
+    "nilai_asli": "176.27",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LETTEKAN",
+    "nilai": 42.34,
+    "nilai_asli": "42.34",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MALANGKE",
+    "nilai": 275.52,
+    "nilai_asli": "275.52",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS RAMPOANG",
+    "nilai": 48.87,
+    "nilai_asli": "48.87",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BALEASE",
+    "nilai": 155.02,
+    "nilai_asli": "155.02",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KANJIRO",
+    "nilai": 240.33,
+    "nilai_asli": "240.33",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BONE-BONE",
+    "nilai": 143.25,
+    "nilai_asli": "143.25",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PATILA",
+    "nilai": 65.2,
+    "nilai_asli": "65.20",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BUNGADIDI",
+    "nilai": 111.62,
+    "nilai_asli": "111.62",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LABONGKO",
+    "nilai": 76.55,
+    "nilai_asli": "76.55",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SINGGENI",
+    "nilai": 115.18,
+    "nilai_asli": "115.18",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS WOTU",
+    "nilai": 142.98,
+    "nilai_asli": "142.98",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KALAENA",
+    "nilai": 1544.78,
+    "nilai_asli": "1544.78",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS ANGKONA",
+    "nilai": 420.11,
+    "nilai_asli": "420.11",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LARONA",
+    "nilai": 5664,
+    "nilai_asli": "5664.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PONRANG",
+    "nilai": 99.39,
+    "nilai_asli": "99.39",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LABEMBE",
+    "nilai": 15.89,
+    "nilai_asli": "15.89",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SALOLO",
+    "nilai": 3.76,
+    "nilai_asli": "3.76",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BASSIANG",
+    "nilai": 60.11,
+    "nilai_asli": "60.11",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TOBBIA",
+    "nilai": 61.77,
+    "nilai_asli": "61.77",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PAREMANG",
+    "nilai": 845.11,
+    "nilai_asli": "845.11",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LONYI LUAKA",
+    "nilai": 53.87,
+    "nilai_asli": "53.87",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LAMUNRE WALENA",
+    "nilai": 13.75,
+    "nilai_asli": "13.75",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BAJO",
+    "nilai": 477.97,
+    "nilai_asli": "477.97",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LEMPOKASI",
+    "nilai": 10.82,
+    "nilai_asli": "10.82",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SULI",
+    "nilai": 187.24,
+    "nilai_asli": "187.24",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MORANTE",
+    "nilai": 22.1,
+    "nilai_asli": "22.10",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LAROMPONG",
+    "nilai": 81.04,
+    "nilai_asli": "81.04",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KEPPE",
+    "nilai": 55.06,
+    "nilai_asli": "55.06",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TARERE",
+    "nilai": 3.23,
+    "nilai_asli": "3.23",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SALUKALUKU",
+    "nilai": 16.58,
+    "nilai_asli": "16.58",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SAMPANO",
+    "nilai": 179.01,
+    "nilai_asli": "179.01",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BONEPUTE",
+    "nilai": 2.1,
+    "nilai_asli": "2.10",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BATULAPPA",
+    "nilai": 10.73,
+    "nilai_asli": "10.73",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BAU BAU",
+    "nilai": 1.22,
+    "nilai_asli": "1.22",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LAPOKO",
+    "nilai": 9.4,
+    "nilai_asli": "9.40",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SIWA",
+    "nilai": 660.75,
+    "nilai_asli": "660.75",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LOKOLOKO",
+    "nilai": 39.41,
+    "nilai_asli": "39.41",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LAUKU",
+    "nilai": 18.58,
+    "nilai_asli": "18.58",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KERA",
+    "nilai": 173.74,
+    "nilai_asli": "173.74",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PASARENGGENG",
+    "nilai": 50.86,
+    "nilai_asli": "50.86",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BOTTOPENEKI",
+    "nilai": 9.69,
+    "nilai_asli": "9.69",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS POTONGE",
+    "nilai": 8.4,
+    "nilai_asli": "8.40",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KULAMPU",
+    "nilai": 42.22,
+    "nilai_asli": "42.22",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS GILIRANG",
+    "nilai": 513.2,
+    "nilai_asli": "513.20",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BARUDOPPING",
+    "nilai": 71.1,
+    "nilai_asli": "71.10",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS DOPING RIOLO",
+    "nilai": 37.65,
+    "nilai_asli": "37.65",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS APALA",
+    "nilai": 179.09,
+    "nilai_asli": "179.09",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TANUNANG",
+    "nilai": 9.08,
+    "nilai_asli": "9.08",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SETANG",
+    "nilai": 9.89,
+    "nilai_asli": "9.89",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MANYANGALE",
+    "nilai": 33.99,
+    "nilai_asli": "33.99",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KAE",
+    "nilai": 40.28,
+    "nilai_asli": "40.28",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BILA WALANAE",
+    "nilai": 7777.9,
+    "nilai_asli": "7777.90",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MATUJU",
+    "nilai": 138.27,
+    "nilai_asli": "138.27",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS CABALU",
+    "nilai": 327,
+    "nilai_asli": "327.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PATTIRO",
+    "nilai": 487.65,
+    "nilai_asli": "487.65",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KAJU",
+    "nilai": 129.69,
+    "nilai_asli": "129.69",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SALANGKETO",
+    "nilai": 362.49,
+    "nilai_asli": "362.49",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LUPPERENG",
+    "nilai": 227.04,
+    "nilai_asli": "227.04",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SALOMEKKO",
+    "nilai": 211.58,
+    "nilai_asli": "211.58",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TANGKA",
+    "nilai": 566.55,
+    "nilai_asli": "566.55",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SINJAI",
+    "nilai": 133.38,
+    "nilai_asli": "133.38",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KALAMISU",
+    "nilai": 158.29,
+    "nilai_asli": "158.29",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BUA",
+    "nilai": 282.27,
+    "nilai_asli": "282.27",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LOLISANG",
+    "nilai": 180.59,
+    "nilai_asli": "180.59",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS APARANG",
+    "nilai": 208.45,
+    "nilai_asli": "208.45",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BAMPANG",
+    "nilai": 318.3,
+    "nilai_asli": "318.30",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BALANTIENG",
+    "nilai": 201.18,
+    "nilai_asli": "201.18",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BIJAWANG",
+    "nilai": 160.48,
+    "nilai_asli": "160.48",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KALOTORO",
+    "nilai": 35.99,
+    "nilai_asli": "35.99",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BIALO",
+    "nilai": 95.51,
+    "nilai_asli": "95.51",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TOGAMBANG",
+    "nilai": 52.73,
+    "nilai_asli": "52.73",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MOTI",
+    "nilai": 101,
+    "nilai_asli": "101.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KALOLENG",
+    "nilai": 48.49,
+    "nilai_asli": "48.49",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS UMBAUNG-BAUNG",
+    "nilai": 49.23,
+    "nilai_asli": "49.23",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BIANGLOE",
+    "nilai": 68.04,
+    "nilai_asli": "68.04",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS ALLU",
+    "nilai": 48.28,
+    "nilai_asli": "48.28",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PANAIKANG",
+    "nilai": 42.39,
+    "nilai_asli": "42.39",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TINO",
+    "nilai": 42.79,
+    "nilai_asli": "42.79",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PALAPALASA",
+    "nilai": 80.41,
+    "nilai_asli": "80.41",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SIPIRINGA",
+    "nilai": 97.91,
+    "nilai_asli": "97.91",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KELARA KARALOE",
+    "nilai": 387.01,
+    "nilai_asli": "387.01",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TAMANROYA",
+    "nilai": 284.15,
+    "nilai_asli": "284.15",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PUNCARA",
+    "nilai": 177.05,
+    "nilai_asli": "177.05",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TOPPA",
+    "nilai": 57.06,
+    "nilai_asli": "57.06",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS CIKOANG",
+    "nilai": 156.94,
+    "nilai_asli": "156.94",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PAPPA",
+    "nilai": 400.59,
+    "nilai_asli": "400.59",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BIRINGKASI",
+    "nilai": 68.14,
+    "nilai_asli": "68.14",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SARO",
+    "nilai": 96.04,
+    "nilai_asli": "96.04",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LIMBUNG",
+    "nilai": 40.05,
+    "nilai_asli": "40.05",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BAROMBONG",
+    "nilai": 22.34,
+    "nilai_asli": "22.34",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS JENEBERANG",
+    "nilai": 782.85,
+    "nilai_asli": "782.85",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TALLO",
+    "nilai": 437.01,
+    "nilai_asli": "437.01",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BONELENGGA",
+    "nilai": 42.26,
+    "nilai_asli": "42.26",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MAROS",
+    "nilai": 676.54,
+    "nilai_asli": "676.54",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TANAKEKE",
+    "nilai": 31.18,
+    "nilai_asli": "31.18",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BATANGLAMPE",
+    "nilai": 8.73,
+    "nilai_asli": "8.73",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LIANGLIANG",
+    "nilai": 21.12,
+    "nilai_asli": "21.12",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BURUNGLOE",
+    "nilai": 1.94,
+    "nilai_asli": "1.94",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LIUKANGLOE",
+    "nilai": 10.6,
+    "nilai_asli": "10.60",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PASITANETE",
+    "nilai": 8.96,
+    "nilai_asli": "8.96",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SELAYAR",
+    "nilai": 649.44,
+    "nilai_asli": "649.44",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PASI",
+    "nilai": 29.47,
+    "nilai_asli": "29.47",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BAHULUANG",
+    "nilai": 8.24,
+    "nilai_asli": "8.24",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TAMBOLONGANG",
+    "nilai": 9.71,
+    "nilai_asli": "9.71",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KAYU ADI",
+    "nilai": 11.75,
+    "nilai_asli": "11.75",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TANAH JAMPEA",
+    "nilai": 117.62,
+    "nilai_asli": "117.62",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KALAO",
+    "nilai": 101,
+    "nilai_asli": "101.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BONERATE",
+    "nilai": 19.23,
+    "nilai_asli": "19.23",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KAROMPA",
+    "nilai": 11.31,
+    "nilai_asli": "11.31",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KALAOTOA",
+    "nilai": 80.94,
+    "nilai_asli": "80.94",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MADU",
+    "nilai": 11.37,
+    "nilai_asli": "11.37",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS GALANGALANG",
+    "nilai": 147.6,
+    "nilai_asli": "147.60",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BUNGI",
+    "nilai": 224.6,
+    "nilai_asli": "224.60",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MASSILA",
+    "nilai": 104.8,
+    "nilai_asli": "104.80",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SADANG",
+    "nilai": 6439,
+    "nilai_asli": "6439.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SIBO",
+    "nilai": 119.8,
+    "nilai_asli": "119.80",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "KARIANGO",
+    "nilai": 418.02,
+    "nilai_asli": "418.02",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS AGALACANGE",
+    "nilai": 20,
+    "nilai_asli": "20.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS JAWI-JAWI",
+    "nilai": 48.1,
+    "nilai_asli": "48.10",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KARAJAE",
+    "nilai": 105.69,
+    "nilai_asli": "105.69",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BOJO",
+    "nilai": 34,
+    "nilai_asli": "34.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PELAPEKAE",
+    "nilai": 15.96,
+    "nilai_asli": "15.96",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KUPA",
+    "nilai": 18,
+    "nilai_asli": "18.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS JAMPUE",
+    "nilai": 137,
+    "nilai_asli": "137.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LAMPOKO",
+    "nilai": 186.5,
+    "nilai_asli": "186.50",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LAKEPO",
+    "nilai": 101.8,
+    "nilai_asli": "101.80",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BINANGAE",
+    "nilai": 106.29,
+    "nilai_asli": "106.29",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LIPUKASI",
+    "nilai": 368,
+    "nilai_asli": "368.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MATAJANG",
+    "nilai": 127,
+    "nilai_asli": "127.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SEGERI",
+    "nilai": 166.59,
+    "nilai_asli": "166.59",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LIMBANGAN",
+    "nilai": 97,
+    "nilai_asli": "97.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LABBAKKANG",
+    "nilai": 78.5,
+    "nilai_asli": "78.50",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PANGKAJENE",
+    "nilai": 440.06,
+    "nilai_asli": "440.06",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SANGKARA",
+    "nilai": 352.29,
+    "nilai_asli": "352.29",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BARONA",
+    "nilai": 53.2,
+    "nilai_asli": "53.20",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SALONGKO",
+    "nilai": 12.73,
+    "nilai_asli": "12.73",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KANANG",
+    "nilai": 8.76,
+    "nilai_asli": "8.76",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MAMMI",
+    "nilai": 7.32,
+    "nilai_asli": "7.32",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KARO",
+    "nilai": 7.88,
+    "nilai_asli": "7.88",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MALENGGANG",
+    "nilai": 60.61,
+    "nilai_asli": "60.61",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BUA",
+    "nilai": 119.12,
+    "nilai_asli": "119.12",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PORANGI",
+    "nilai": 18.05,
+    "nilai_asli": "18.05",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LATTUPA",
+    "nilai": 64.69,
+    "nilai_asli": "64.69",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BOTTING",
+    "nilai": 34.21,
+    "nilai_asli": "34.21",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BATTANG",
+    "nilai": 189.6,
+    "nilai_asli": "189.60",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS POMPENGAN",
+    "nilai": 514.23,
+    "nilai_asli": "514.23",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS RONGKONG",
+    "nilai": 1807.98,
+    "nilai_asli": "1807.98",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS AMASSANGAN",
+    "nilai": 176.27,
+    "nilai_asli": "176.27",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LETTEKAN",
+    "nilai": 42.34,
+    "nilai_asli": "42.34",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MALANGKE",
+    "nilai": 275.52,
+    "nilai_asli": "275.52",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS RAMPOANG",
+    "nilai": 48.87,
+    "nilai_asli": "48.87",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BALEASE",
+    "nilai": 155.02,
+    "nilai_asli": "155.02",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KANJIRO",
+    "nilai": 240.33,
+    "nilai_asli": "240.33",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BONE-BONE",
+    "nilai": 143.25,
+    "nilai_asli": "143.25",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PATILA",
+    "nilai": 65.2,
+    "nilai_asli": "65.20",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BUNGADIDI",
+    "nilai": 111.62,
+    "nilai_asli": "111.62",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LABONGKO",
+    "nilai": 76.55,
+    "nilai_asli": "76.55",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SINGGENI",
+    "nilai": 115.18,
+    "nilai_asli": "115.18",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS WOTU",
+    "nilai": 142.98,
+    "nilai_asli": "142.98",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KALAENA",
+    "nilai": 1544.78,
+    "nilai_asli": "1544.78",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS ANGKONA",
+    "nilai": 420.11,
+    "nilai_asli": "420.11",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LARONA",
+    "nilai": 5664,
+    "nilai_asli": "5664.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PONRANG",
+    "nilai": 99.39,
+    "nilai_asli": "99.39",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LABEMBE",
+    "nilai": 15.89,
+    "nilai_asli": "15.89",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SALOLO",
+    "nilai": 3.76,
+    "nilai_asli": "3.76",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BASSIANG",
+    "nilai": 60.11,
+    "nilai_asli": "60.11",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TOBBIA",
+    "nilai": 61.77,
+    "nilai_asli": "61.77",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PAREMANG",
+    "nilai": 845.11,
+    "nilai_asli": "845.11",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LONYI LUAKA",
+    "nilai": 53.87,
+    "nilai_asli": "53.87",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LAMUNRE WALENA",
+    "nilai": 13.75,
+    "nilai_asli": "13.75",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BAJO",
+    "nilai": 477.97,
+    "nilai_asli": "477.97",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LEMPOKASI",
+    "nilai": 10.82,
+    "nilai_asli": "10.82",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SULI",
+    "nilai": 187.24,
+    "nilai_asli": "187.24",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MORANTE",
+    "nilai": 22.1,
+    "nilai_asli": "22.10",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LAROMPONG",
+    "nilai": 81.04,
+    "nilai_asli": "81.04",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KEPPE",
+    "nilai": 55.06,
+    "nilai_asli": "55.06",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TARERE",
+    "nilai": 3.23,
+    "nilai_asli": "3.23",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SALUKALUKU",
+    "nilai": 16.58,
+    "nilai_asli": "16.58",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SAMPANO",
+    "nilai": 179.01,
+    "nilai_asli": "179.01",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BONEPUTE",
+    "nilai": 2.1,
+    "nilai_asli": "2.10",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BATULAPPA",
+    "nilai": 10.73,
+    "nilai_asli": "10.73",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BAU BAU",
+    "nilai": 1.22,
+    "nilai_asli": "1.22",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LAPOKO",
+    "nilai": 9.4,
+    "nilai_asli": "9.40",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SIWA",
+    "nilai": 660.75,
+    "nilai_asli": "660.75",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LOKOLOKO",
+    "nilai": 39.41,
+    "nilai_asli": "39.41",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LAUKU",
+    "nilai": 18.58,
+    "nilai_asli": "18.58",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KERA",
+    "nilai": 173.74,
+    "nilai_asli": "173.74",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PASARENGGENG",
+    "nilai": 50.86,
+    "nilai_asli": "50.86",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BOTTOPENEKI",
+    "nilai": 9.69,
+    "nilai_asli": "9.69",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS POTONGE",
+    "nilai": 8.4,
+    "nilai_asli": "8.40",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KULAMPU",
+    "nilai": 42.22,
+    "nilai_asli": "42.22",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS GILIRANG",
+    "nilai": 513.2,
+    "nilai_asli": "513.20",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BARUDOPPING",
+    "nilai": 71.1,
+    "nilai_asli": "71.10",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS DOPING RIOLO",
+    "nilai": 37.65,
+    "nilai_asli": "37.65",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS APALA",
+    "nilai": 179.09,
+    "nilai_asli": "179.09",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TANUNANG",
+    "nilai": 9.08,
+    "nilai_asli": "9.08",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SETANG",
+    "nilai": 9.89,
+    "nilai_asli": "9.89",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MANYANGALE",
+    "nilai": 33.99,
+    "nilai_asli": "33.99",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KAE",
+    "nilai": 40.28,
+    "nilai_asli": "40.28",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BILA WALANAE",
+    "nilai": 7777.9,
+    "nilai_asli": "7777.90",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MATUJU",
+    "nilai": 138.27,
+    "nilai_asli": "138.27",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS CABALU",
+    "nilai": 327,
+    "nilai_asli": "327.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PATTIRO",
+    "nilai": 487.65,
+    "nilai_asli": "487.65",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KAJU",
+    "nilai": 129.69,
+    "nilai_asli": "129.69",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SALANGKETO",
+    "nilai": 362.49,
+    "nilai_asli": "362.49",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LUPPERENG",
+    "nilai": 227.04,
+    "nilai_asli": "227.04",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SALOMEKKO",
+    "nilai": 211.58,
+    "nilai_asli": "211.58",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TANGKA",
+    "nilai": 566.55,
+    "nilai_asli": "566.55",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SINJAI",
+    "nilai": 133.38,
+    "nilai_asli": "133.38",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KALAMISU",
+    "nilai": 158.29,
+    "nilai_asli": "158.29",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BUA",
+    "nilai": 282.27,
+    "nilai_asli": "282.27",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LOLISANG",
+    "nilai": 180.59,
+    "nilai_asli": "180.59",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS APARANG",
+    "nilai": 208.45,
+    "nilai_asli": "208.45",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BAMPANG",
+    "nilai": 318.3,
+    "nilai_asli": "318.30",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BALANTIENG",
+    "nilai": 201.18,
+    "nilai_asli": "201.18",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BIJAWANG",
+    "nilai": 160.48,
+    "nilai_asli": "160.48",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KALOTORO",
+    "nilai": 35.99,
+    "nilai_asli": "35.99",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BIALO",
+    "nilai": 95.51,
+    "nilai_asli": "95.51",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TOGAMBANG",
+    "nilai": 52.73,
+    "nilai_asli": "52.73",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MOTI",
+    "nilai": 101,
+    "nilai_asli": "101.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KALOLENG",
+    "nilai": 48.49,
+    "nilai_asli": "48.49",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS UMBAUNG-BAUNG",
+    "nilai": 49.23,
+    "nilai_asli": "49.23",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BIANGLOE",
+    "nilai": 68.04,
+    "nilai_asli": "68.04",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS ALLU",
+    "nilai": 48.28,
+    "nilai_asli": "48.28",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PANAIKANG",
+    "nilai": 42.39,
+    "nilai_asli": "42.39",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TINO",
+    "nilai": 42.79,
+    "nilai_asli": "42.79",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PALAPALASA",
+    "nilai": 80.41,
+    "nilai_asli": "80.41",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SIPIRINGA",
+    "nilai": 97.91,
+    "nilai_asli": "97.91",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KELARA KARALOE",
+    "nilai": 387.01,
+    "nilai_asli": "387.01",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TAMANROYA",
+    "nilai": 284.15,
+    "nilai_asli": "284.15",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PUNCARA",
+    "nilai": 177.05,
+    "nilai_asli": "177.05",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TOPPA",
+    "nilai": 57.06,
+    "nilai_asli": "57.06",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS CIKOANG",
+    "nilai": 156.94,
+    "nilai_asli": "156.94",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PAPPA",
+    "nilai": 400.59,
+    "nilai_asli": "400.59",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BIRINGKASI",
+    "nilai": 68.14,
+    "nilai_asli": "68.14",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SARO",
+    "nilai": 96.04,
+    "nilai_asli": "96.04",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LIMBUNG",
+    "nilai": 40.05,
+    "nilai_asli": "40.05",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BAROMBONG",
+    "nilai": 22.34,
+    "nilai_asli": "22.34",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS JENEBERANG",
+    "nilai": 782.85,
+    "nilai_asli": "782.85",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TALLO",
+    "nilai": 437.01,
+    "nilai_asli": "437.01",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BONELENGGA",
+    "nilai": 42.26,
+    "nilai_asli": "42.26",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MAROS",
+    "nilai": 676.54,
+    "nilai_asli": "676.54",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TANAKEKE",
+    "nilai": 31.18,
+    "nilai_asli": "31.18",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BATANGLAMPE",
+    "nilai": 8.73,
+    "nilai_asli": "8.73",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LIANGLIANG",
+    "nilai": 21.12,
+    "nilai_asli": "21.12",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BURUNGLOE",
+    "nilai": 1.94,
+    "nilai_asli": "1.94",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LIUKANGLOE",
+    "nilai": 10.6,
+    "nilai_asli": "10.60",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PASITANETE",
+    "nilai": 8.96,
+    "nilai_asli": "8.96",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SELAYAR",
+    "nilai": 649.44,
+    "nilai_asli": "649.44",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PASI",
+    "nilai": 29.47,
+    "nilai_asli": "29.47",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BAHULUANG",
+    "nilai": 8.24,
+    "nilai_asli": "8.24",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TAMBOLONGANG",
+    "nilai": 9.71,
+    "nilai_asli": "9.71",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KAYU ADI",
+    "nilai": 11.75,
+    "nilai_asli": "11.75",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TANAH JAMPEA",
+    "nilai": 117.62,
+    "nilai_asli": "117.62",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KALAO",
+    "nilai": 101,
+    "nilai_asli": "101.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BONERATE",
+    "nilai": 19.23,
+    "nilai_asli": "19.23",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KAROMPA",
+    "nilai": 11.31,
+    "nilai_asli": "11.31",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KALAOTOA",
+    "nilai": 80.94,
+    "nilai_asli": "80.94",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MADU",
+    "nilai": 11.37,
+    "nilai_asli": "11.37",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS GALANGALANG",
+    "nilai": 147.6,
+    "nilai_asli": "147.60",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BUNGI",
+    "nilai": 224.6,
+    "nilai_asli": "224.60",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MASSILA",
+    "nilai": 104.8,
+    "nilai_asli": "104.80",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SADANG",
+    "nilai": 6439,
+    "nilai_asli": "6439.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SIBO",
+    "nilai": 119.8,
+    "nilai_asli": "119.80",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "KARIANGO",
+    "nilai": 418.02,
+    "nilai_asli": "418.02",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS AGALACANGE",
+    "nilai": 20,
+    "nilai_asli": "20.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS JAWI-JAWI",
+    "nilai": 48.1,
+    "nilai_asli": "48.10",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KARAJAE",
+    "nilai": 105.69,
+    "nilai_asli": "105.69",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BOJO",
+    "nilai": 34,
+    "nilai_asli": "34.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PELAPEKAE",
+    "nilai": 15.96,
+    "nilai_asli": "15.96",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KUPA",
+    "nilai": 18,
+    "nilai_asli": "18.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS JAMPUE",
+    "nilai": 137,
+    "nilai_asli": "137.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LAMPOKO",
+    "nilai": 186.5,
+    "nilai_asli": "186.50",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LAKEPO",
+    "nilai": 101.8,
+    "nilai_asli": "101.80",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BINANGAE",
+    "nilai": 106.29,
+    "nilai_asli": "106.29",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LIPUKASI",
+    "nilai": 368,
+    "nilai_asli": "368.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MATAJANG",
+    "nilai": 127,
+    "nilai_asli": "127.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SEGERI",
+    "nilai": 166.59,
+    "nilai_asli": "166.59",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LIMBANGAN",
+    "nilai": 97,
+    "nilai_asli": "97.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LABBAKKANG",
+    "nilai": 78.5,
+    "nilai_asli": "78.50",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PANGKAJENE",
+    "nilai": 440.06,
+    "nilai_asli": "440.06",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SANGKARA",
+    "nilai": 352.29,
+    "nilai_asli": "352.29",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BARONA",
+    "nilai": 53.2,
+    "nilai_asli": "53.20",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SALONGKO",
+    "nilai": 12.73,
+    "nilai_asli": "12.73",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KANANG",
+    "nilai": 8.76,
+    "nilai_asli": "8.76",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MAMMI",
+    "nilai": 7.32,
+    "nilai_asli": "7.32",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KARO",
+    "nilai": 7.88,
+    "nilai_asli": "7.88",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MALENGGANG",
+    "nilai": 60.61,
+    "nilai_asli": "60.61",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BUA",
+    "nilai": 119.12,
+    "nilai_asli": "119.12",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PORANGI",
+    "nilai": 18.05,
+    "nilai_asli": "18.05",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LATTUPA",
+    "nilai": 64.69,
+    "nilai_asli": "64.69",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BOTTING",
+    "nilai": 34.21,
+    "nilai_asli": "34.21",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BATTANG",
+    "nilai": 189.6,
+    "nilai_asli": "189.60",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS POMPENGAN",
+    "nilai": 514.23,
+    "nilai_asli": "514.23",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS RONGKONG",
+    "nilai": 1807.98,
+    "nilai_asli": "1807.98",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS AMASSANGAN",
+    "nilai": 176.27,
+    "nilai_asli": "176.27",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LETTEKAN",
+    "nilai": 42.34,
+    "nilai_asli": "42.34",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MALANGKE",
+    "nilai": 275.52,
+    "nilai_asli": "275.52",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS RAMPOANG",
+    "nilai": 48.87,
+    "nilai_asli": "48.87",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BALEASE",
+    "nilai": 155.02,
+    "nilai_asli": "155.02",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KANJIRO",
+    "nilai": 240.33,
+    "nilai_asli": "240.33",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BONE-BONE",
+    "nilai": 143.25,
+    "nilai_asli": "143.25",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PATILA",
+    "nilai": 65.2,
+    "nilai_asli": "65.20",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BUNGADIDI",
+    "nilai": 111.62,
+    "nilai_asli": "111.62",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LABONGKO",
+    "nilai": 76.55,
+    "nilai_asli": "76.55",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SINGGENI",
+    "nilai": 115.18,
+    "nilai_asli": "115.18",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS WOTU",
+    "nilai": 142.98,
+    "nilai_asli": "142.98",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KALAENA",
+    "nilai": 1544.78,
+    "nilai_asli": "1544.78",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS ANGKONA",
+    "nilai": 420.11,
+    "nilai_asli": "420.11",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LARONA",
+    "nilai": 5664,
+    "nilai_asli": "5664.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PONRANG",
+    "nilai": 99.39,
+    "nilai_asli": "99.39",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LABEMBE",
+    "nilai": 15.89,
+    "nilai_asli": "15.89",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SALOLO",
+    "nilai": 3.76,
+    "nilai_asli": "3.76",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BASSIANG",
+    "nilai": 60.11,
+    "nilai_asli": "60.11",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TOBBIA",
+    "nilai": 61.77,
+    "nilai_asli": "61.77",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PAREMANG",
+    "nilai": 845.11,
+    "nilai_asli": "845.11",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LONYI LUAKA",
+    "nilai": 53.87,
+    "nilai_asli": "53.87",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LAMUNRE WALENA",
+    "nilai": 13.75,
+    "nilai_asli": "13.75",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BAJO",
+    "nilai": 477.97,
+    "nilai_asli": "477.97",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LEMPOKASI",
+    "nilai": 10.82,
+    "nilai_asli": "10.82",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SULI",
+    "nilai": 187.24,
+    "nilai_asli": "187.24",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MORANTE",
+    "nilai": 22.1,
+    "nilai_asli": "22.10",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LAROMPONG",
+    "nilai": 81.04,
+    "nilai_asli": "81.04",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KEPPE",
+    "nilai": 55.06,
+    "nilai_asli": "55.06",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TARERE",
+    "nilai": 3.23,
+    "nilai_asli": "3.23",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SALUKALUKU",
+    "nilai": 16.58,
+    "nilai_asli": "16.58",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SAMPANO",
+    "nilai": 179.01,
+    "nilai_asli": "179.01",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BONEPUTE",
+    "nilai": 2.1,
+    "nilai_asli": "2.10",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BATULAPPA",
+    "nilai": 10.73,
+    "nilai_asli": "10.73",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BAU BAU",
+    "nilai": 1.22,
+    "nilai_asli": "1.22",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LAPOKO",
+    "nilai": 9.4,
+    "nilai_asli": "9.40",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SIWA",
+    "nilai": 660.75,
+    "nilai_asli": "660.75",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LOKOLOKO",
+    "nilai": 39.41,
+    "nilai_asli": "39.41",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LAUKU",
+    "nilai": 18.58,
+    "nilai_asli": "18.58",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KERA",
+    "nilai": 173.74,
+    "nilai_asli": "173.74",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PASARENGGENG",
+    "nilai": 50.86,
+    "nilai_asli": "50.86",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BOTTOPENEKI",
+    "nilai": 9.69,
+    "nilai_asli": "9.69",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS POTONGE",
+    "nilai": 8.4,
+    "nilai_asli": "8.40",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KULAMPU",
+    "nilai": 42.22,
+    "nilai_asli": "42.22",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS GILIRANG",
+    "nilai": 513.2,
+    "nilai_asli": "513.20",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BARUDOPPING",
+    "nilai": 71.1,
+    "nilai_asli": "71.10",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS DOPING RIOLO",
+    "nilai": 37.65,
+    "nilai_asli": "37.65",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS APALA",
+    "nilai": 179.09,
+    "nilai_asli": "179.09",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TANUNANG",
+    "nilai": 9.08,
+    "nilai_asli": "9.08",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SETANG",
+    "nilai": 9.89,
+    "nilai_asli": "9.89",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MANYANGALE",
+    "nilai": 33.99,
+    "nilai_asli": "33.99",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KAE",
+    "nilai": 40.28,
+    "nilai_asli": "40.28",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BILA WALANAE",
+    "nilai": 7777.9,
+    "nilai_asli": "7777.90",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MATUJU",
+    "nilai": 138.27,
+    "nilai_asli": "138.27",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS CABALU",
+    "nilai": 327,
+    "nilai_asli": "327.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PATTIRO",
+    "nilai": 487.65,
+    "nilai_asli": "487.65",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KAJU",
+    "nilai": 129.69,
+    "nilai_asli": "129.69",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SALANGKETO",
+    "nilai": 362.49,
+    "nilai_asli": "362.49",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LUPPERENG",
+    "nilai": 227.04,
+    "nilai_asli": "227.04",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SALOMEKKO",
+    "nilai": 211.58,
+    "nilai_asli": "211.58",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TANGKA",
+    "nilai": 566.55,
+    "nilai_asli": "566.55",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SINJAI",
+    "nilai": 133.38,
+    "nilai_asli": "133.38",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KALAMISU",
+    "nilai": 158.29,
+    "nilai_asli": "158.29",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BUA",
+    "nilai": 282.27,
+    "nilai_asli": "282.27",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LOLISANG",
+    "nilai": 180.59,
+    "nilai_asli": "180.59",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS APARANG",
+    "nilai": 208.45,
+    "nilai_asli": "208.45",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BAMPANG",
+    "nilai": 318.3,
+    "nilai_asli": "318.30",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BALANTIENG",
+    "nilai": 201.18,
+    "nilai_asli": "201.18",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BIJAWANG",
+    "nilai": 160.48,
+    "nilai_asli": "160.48",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KALOTORO",
+    "nilai": 35.99,
+    "nilai_asli": "35.99",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BIALO",
+    "nilai": 95.51,
+    "nilai_asli": "95.51",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TOGAMBANG",
+    "nilai": 52.73,
+    "nilai_asli": "52.73",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MOTI",
+    "nilai": 101,
+    "nilai_asli": "101.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KALOLENG",
+    "nilai": 48.49,
+    "nilai_asli": "48.49",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS UMBAUNG-BAUNG",
+    "nilai": 49.23,
+    "nilai_asli": "49.23",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BIANGLOE",
+    "nilai": 68.04,
+    "nilai_asli": "68.04",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS ALLU",
+    "nilai": 48.28,
+    "nilai_asli": "48.28",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PANAIKANG",
+    "nilai": 42.39,
+    "nilai_asli": "42.39",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TINO",
+    "nilai": 42.79,
+    "nilai_asli": "42.79",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PALAPALASA",
+    "nilai": 80.41,
+    "nilai_asli": "80.41",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SIPIRINGA",
+    "nilai": 97.91,
+    "nilai_asli": "97.91",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KELARA KARALOE",
+    "nilai": 387.01,
+    "nilai_asli": "387.01",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TAMANROYA",
+    "nilai": 284.15,
+    "nilai_asli": "284.15",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PUNCARA",
+    "nilai": 177.05,
+    "nilai_asli": "177.05",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TOPPA",
+    "nilai": 57.06,
+    "nilai_asli": "57.06",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS CIKOANG",
+    "nilai": 156.94,
+    "nilai_asli": "156.94",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PAPPA",
+    "nilai": 400.59,
+    "nilai_asli": "400.59",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BIRINGKASI",
+    "nilai": 68.14,
+    "nilai_asli": "68.14",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SARO",
+    "nilai": 96.04,
+    "nilai_asli": "96.04",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LIMBUNG",
+    "nilai": 40.05,
+    "nilai_asli": "40.05",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BAROMBONG",
+    "nilai": 22.34,
+    "nilai_asli": "22.34",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS JENEBERANG",
+    "nilai": 782.85,
+    "nilai_asli": "782.85",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TALLO",
+    "nilai": 437.01,
+    "nilai_asli": "437.01",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BONELENGGA",
+    "nilai": 42.26,
+    "nilai_asli": "42.26",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MAROS",
+    "nilai": 676.54,
+    "nilai_asli": "676.54",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TANAKEKE",
+    "nilai": 31.18,
+    "nilai_asli": "31.18",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BATANGLAMPE",
+    "nilai": 8.73,
+    "nilai_asli": "8.73",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LIANGLIANG",
+    "nilai": 21.12,
+    "nilai_asli": "21.12",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BURUNGLOE",
+    "nilai": 1.94,
+    "nilai_asli": "1.94",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LIUKANGLOE",
+    "nilai": 10.6,
+    "nilai_asli": "10.60",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PASITANETE",
+    "nilai": 8.96,
+    "nilai_asli": "8.96",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SELAYAR",
+    "nilai": 649.44,
+    "nilai_asli": "649.44",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PASI",
+    "nilai": 29.47,
+    "nilai_asli": "29.47",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BAHULUANG",
+    "nilai": 8.24,
+    "nilai_asli": "8.24",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TAMBOLONGANG",
+    "nilai": 9.71,
+    "nilai_asli": "9.71",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KAYU ADI",
+    "nilai": 11.75,
+    "nilai_asli": "11.75",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TANAH JAMPEA",
+    "nilai": 117.62,
+    "nilai_asli": "117.62",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KALAO",
+    "nilai": 101,
+    "nilai_asli": "101.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BONERATE",
+    "nilai": 19.23,
+    "nilai_asli": "19.23",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KAROMPA",
+    "nilai": 11.31,
+    "nilai_asli": "11.31",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KALAOTOA",
+    "nilai": 80.94,
+    "nilai_asli": "80.94",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MADU",
+    "nilai": 11.37,
+    "nilai_asli": "11.37",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS GALANGALANG",
+    "nilai": 147.6,
+    "nilai_asli": "147.60",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BUNGI",
+    "nilai": 224.6,
+    "nilai_asli": "224.60",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MASSILA",
+    "nilai": 104.8,
+    "nilai_asli": "104.80",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SADANG",
+    "nilai": 6439,
+    "nilai_asli": "6439.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SIBO",
+    "nilai": 119.8,
+    "nilai_asli": "119.80",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "KARIANGO",
+    "nilai": 418.02,
+    "nilai_asli": "418.02",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS AGALACANGE",
+    "nilai": 20,
+    "nilai_asli": "20.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS JAWI-JAWI",
+    "nilai": 48.1,
+    "nilai_asli": "48.10",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KARAJAE",
+    "nilai": 105.69,
+    "nilai_asli": "105.69",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BOJO",
+    "nilai": 34,
+    "nilai_asli": "34.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PELAPEKAE",
+    "nilai": 15.96,
+    "nilai_asli": "15.96",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KUPA",
+    "nilai": 18,
+    "nilai_asli": "18.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS JAMPUE",
+    "nilai": 137,
+    "nilai_asli": "137.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LAMPOKO",
+    "nilai": 186.5,
+    "nilai_asli": "186.50",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LAKEPO",
+    "nilai": 101.8,
+    "nilai_asli": "101.80",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BINANGAE",
+    "nilai": 106.29,
+    "nilai_asli": "106.29",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LIPUKASI",
+    "nilai": 368,
+    "nilai_asli": "368.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MATAJANG",
+    "nilai": 127,
+    "nilai_asli": "127.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SEGERI",
+    "nilai": 166.59,
+    "nilai_asli": "166.59",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LIMBANGAN",
+    "nilai": 97,
+    "nilai_asli": "97.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LABBAKKANG",
+    "nilai": 78.5,
+    "nilai_asli": "78.50",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PANGKAJENE",
+    "nilai": 440.06,
+    "nilai_asli": "440.06",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SANGKARA",
+    "nilai": 352.29,
+    "nilai_asli": "352.29",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BARONA",
+    "nilai": 53.2,
+    "nilai_asli": "53.20",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SALONGKO",
+    "nilai": 12.73,
+    "nilai_asli": "12.73",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KANANG",
+    "nilai": 8.76,
+    "nilai_asli": "8.76",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MAMMI",
+    "nilai": 7.32,
+    "nilai_asli": "7.32",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KARO",
+    "nilai": 7.88,
+    "nilai_asli": "7.88",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MALENGGANG",
+    "nilai": 60.61,
+    "nilai_asli": "60.61",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BUA",
+    "nilai": 119.12,
+    "nilai_asli": "119.12",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PORANGI",
+    "nilai": 18.05,
+    "nilai_asli": "18.05",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LATTUPA",
+    "nilai": 64.69,
+    "nilai_asli": "64.69",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BOTTING",
+    "nilai": 34.21,
+    "nilai_asli": "34.21",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BATTANG",
+    "nilai": 189.6,
+    "nilai_asli": "189.60",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS POMPENGAN",
+    "nilai": 514.23,
+    "nilai_asli": "514.23",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS RONGKONG",
+    "nilai": 1807.98,
+    "nilai_asli": "1807.98",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS AMASSANGAN",
+    "nilai": 176.27,
+    "nilai_asli": "176.27",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LETTEKAN",
+    "nilai": 42.34,
+    "nilai_asli": "42.34",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MALANGKE",
+    "nilai": 275.52,
+    "nilai_asli": "275.52",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS RAMPOANG",
+    "nilai": 48.87,
+    "nilai_asli": "48.87",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BALEASE",
+    "nilai": 155.02,
+    "nilai_asli": "155.02",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KANJIRO",
+    "nilai": 240.33,
+    "nilai_asli": "240.33",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BONE-BONE",
+    "nilai": 143.25,
+    "nilai_asli": "143.25",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PATILA",
+    "nilai": 65.2,
+    "nilai_asli": "65.20",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BUNGADIDI",
+    "nilai": 111.62,
+    "nilai_asli": "111.62",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LABONGKO",
+    "nilai": 76.55,
+    "nilai_asli": "76.55",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SINGGENI",
+    "nilai": 115.18,
+    "nilai_asli": "115.18",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS WOTU",
+    "nilai": 142.98,
+    "nilai_asli": "142.98",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KALAENA",
+    "nilai": 1544.78,
+    "nilai_asli": "1544.78",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS ANGKONA",
+    "nilai": 420.11,
+    "nilai_asli": "420.11",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LARONA",
+    "nilai": 5664,
+    "nilai_asli": "5664.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PONRANG",
+    "nilai": 99.39,
+    "nilai_asli": "99.39",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LABEMBE",
+    "nilai": 15.89,
+    "nilai_asli": "15.89",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SALOLO",
+    "nilai": 3.76,
+    "nilai_asli": "3.76",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BASSIANG",
+    "nilai": 60.11,
+    "nilai_asli": "60.11",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TOBBIA",
+    "nilai": 61.77,
+    "nilai_asli": "61.77",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PAREMANG",
+    "nilai": 845.11,
+    "nilai_asli": "845.11",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LONYI LUAKA",
+    "nilai": 53.87,
+    "nilai_asli": "53.87",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LAMUNRE WALENA",
+    "nilai": 13.75,
+    "nilai_asli": "13.75",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BAJO",
+    "nilai": 477.97,
+    "nilai_asli": "477.97",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LEMPOKASI",
+    "nilai": 10.82,
+    "nilai_asli": "10.82",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SULI",
+    "nilai": 187.24,
+    "nilai_asli": "187.24",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MORANTE",
+    "nilai": 22.1,
+    "nilai_asli": "22.10",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LAROMPONG",
+    "nilai": 81.04,
+    "nilai_asli": "81.04",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KEPPE",
+    "nilai": 55.06,
+    "nilai_asli": "55.06",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TARERE",
+    "nilai": 3.23,
+    "nilai_asli": "3.23",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SALUKALUKU",
+    "nilai": 16.58,
+    "nilai_asli": "16.58",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SAMPANO",
+    "nilai": 179.01,
+    "nilai_asli": "179.01",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BONEPUTE",
+    "nilai": 2.1,
+    "nilai_asli": "2.10",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BATULAPPA",
+    "nilai": 10.73,
+    "nilai_asli": "10.73",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BAU BAU",
+    "nilai": 1.22,
+    "nilai_asli": "1.22",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LAPOKO",
+    "nilai": 9.4,
+    "nilai_asli": "9.40",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SIWA",
+    "nilai": 660.75,
+    "nilai_asli": "660.75",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LOKOLOKO",
+    "nilai": 39.41,
+    "nilai_asli": "39.41",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LAUKU",
+    "nilai": 18.58,
+    "nilai_asli": "18.58",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KERA",
+    "nilai": 173.74,
+    "nilai_asli": "173.74",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PASARENGGENG",
+    "nilai": 50.86,
+    "nilai_asli": "50.86",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BOTTOPENEKI",
+    "nilai": 9.69,
+    "nilai_asli": "9.69",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS POTONGE",
+    "nilai": 8.4,
+    "nilai_asli": "8.40",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KULAMPU",
+    "nilai": 42.22,
+    "nilai_asli": "42.22",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS GILIRANG",
+    "nilai": 513.2,
+    "nilai_asli": "513.20",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BARUDOPPING",
+    "nilai": 71.1,
+    "nilai_asli": "71.10",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS DOPING RIOLO",
+    "nilai": 37.65,
+    "nilai_asli": "37.65",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS APALA",
+    "nilai": 179.09,
+    "nilai_asli": "179.09",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TANUNANG",
+    "nilai": 9.08,
+    "nilai_asli": "9.08",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SETANG",
+    "nilai": 9.89,
+    "nilai_asli": "9.89",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MANYANGALE",
+    "nilai": 33.99,
+    "nilai_asli": "33.99",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KAE",
+    "nilai": 40.28,
+    "nilai_asli": "40.28",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BILA WALANAE",
+    "nilai": 7777.9,
+    "nilai_asli": "7777.90",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MATUJU",
+    "nilai": 138.27,
+    "nilai_asli": "138.27",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS CABALU",
+    "nilai": 327,
+    "nilai_asli": "327.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PATTIRO",
+    "nilai": 487.65,
+    "nilai_asli": "487.65",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KAJU",
+    "nilai": 129.69,
+    "nilai_asli": "129.69",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SALANGKETO",
+    "nilai": 362.49,
+    "nilai_asli": "362.49",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LUPPERENG",
+    "nilai": 227.04,
+    "nilai_asli": "227.04",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SALOMEKKO",
+    "nilai": 211.58,
+    "nilai_asli": "211.58",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TANGKA",
+    "nilai": 566.55,
+    "nilai_asli": "566.55",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SINJAI",
+    "nilai": 133.38,
+    "nilai_asli": "133.38",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KALAMISU",
+    "nilai": 158.29,
+    "nilai_asli": "158.29",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BUA",
+    "nilai": 282.27,
+    "nilai_asli": "282.27",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LOLISANG",
+    "nilai": 180.59,
+    "nilai_asli": "180.59",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS APARANG",
+    "nilai": 208.45,
+    "nilai_asli": "208.45",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BAMPANG",
+    "nilai": 318.3,
+    "nilai_asli": "318.30",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BALANTIENG",
+    "nilai": 201.18,
+    "nilai_asli": "201.18",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BIJAWANG",
+    "nilai": 160.48,
+    "nilai_asli": "160.48",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KALOTORO",
+    "nilai": 35.99,
+    "nilai_asli": "35.99",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BIALO",
+    "nilai": 95.51,
+    "nilai_asli": "95.51",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TOGAMBANG",
+    "nilai": 52.73,
+    "nilai_asli": "52.73",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MOTI",
+    "nilai": 101,
+    "nilai_asli": "101.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KALOLENG",
+    "nilai": 48.49,
+    "nilai_asli": "48.49",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS UMBAUNG-BAUNG",
+    "nilai": 49.23,
+    "nilai_asli": "49.23",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BIANGLOE",
+    "nilai": 68.04,
+    "nilai_asli": "68.04",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS ALLU",
+    "nilai": 48.28,
+    "nilai_asli": "48.28",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PANAIKANG",
+    "nilai": 42.39,
+    "nilai_asli": "42.39",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TINO",
+    "nilai": 42.79,
+    "nilai_asli": "42.79",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PALAPALASA",
+    "nilai": 80.41,
+    "nilai_asli": "80.41",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SIPIRINGA",
+    "nilai": 97.91,
+    "nilai_asli": "97.91",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KELARA KARALOE",
+    "nilai": 387.01,
+    "nilai_asli": "387.01",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TAMANROYA",
+    "nilai": 284.15,
+    "nilai_asli": "284.15",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PUNCARA",
+    "nilai": 177.05,
+    "nilai_asli": "177.05",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TOPPA",
+    "nilai": 57.06,
+    "nilai_asli": "57.06",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS CIKOANG",
+    "nilai": 156.94,
+    "nilai_asli": "156.94",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PAPPA",
+    "nilai": 400.59,
+    "nilai_asli": "400.59",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BIRINGKASI",
+    "nilai": 68.14,
+    "nilai_asli": "68.14",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SARO",
+    "nilai": 96.04,
+    "nilai_asli": "96.04",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LIMBUNG",
+    "nilai": 40.05,
+    "nilai_asli": "40.05",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BAROMBONG",
+    "nilai": 22.34,
+    "nilai_asli": "22.34",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS JENEBERANG",
+    "nilai": 782.85,
+    "nilai_asli": "782.85",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TALLO",
+    "nilai": 437.01,
+    "nilai_asli": "437.01",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BONELENGGA",
+    "nilai": 42.26,
+    "nilai_asli": "42.26",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MAROS",
+    "nilai": 676.54,
+    "nilai_asli": "676.54",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TANAKEKE",
+    "nilai": 31.18,
+    "nilai_asli": "31.18",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BATANGLAMPE",
+    "nilai": 8.73,
+    "nilai_asli": "8.73",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LIANGLIANG",
+    "nilai": 21.12,
+    "nilai_asli": "21.12",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BURUNGLOE",
+    "nilai": 1.94,
+    "nilai_asli": "1.94",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LIUKANGLOE",
+    "nilai": 10.6,
+    "nilai_asli": "10.60",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PASITANETE",
+    "nilai": 8.96,
+    "nilai_asli": "8.96",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SELAYAR",
+    "nilai": 649.44,
+    "nilai_asli": "649.44",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PASI",
+    "nilai": 29.47,
+    "nilai_asli": "29.47",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BAHULUANG",
+    "nilai": 8.24,
+    "nilai_asli": "8.24",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TAMBOLONGANG",
+    "nilai": 9.71,
+    "nilai_asli": "9.71",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KAYU ADI",
+    "nilai": 11.75,
+    "nilai_asli": "11.75",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TANAH JAMPEA",
+    "nilai": 117.62,
+    "nilai_asli": "117.62",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KALAO",
+    "nilai": 101,
+    "nilai_asli": "101.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BONERATE",
+    "nilai": 19.23,
+    "nilai_asli": "19.23",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KAROMPA",
+    "nilai": 11.31,
+    "nilai_asli": "11.31",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KALAOTOA",
+    "nilai": 80.94,
+    "nilai_asli": "80.94",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MADU",
+    "nilai": 11.37,
+    "nilai_asli": "11.37",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS GALANGALANG",
+    "nilai": 147.6,
+    "nilai_asli": "147.60",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BUNGI",
+    "nilai": 224.6,
+    "nilai_asli": "224.60",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MASSILA",
+    "nilai": 104.8,
+    "nilai_asli": "104.80",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SADANG",
+    "nilai": 6439,
+    "nilai_asli": "6439.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SIBO",
+    "nilai": 119.8,
+    "nilai_asli": "119.80",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "KARIANGO",
+    "nilai": 418.02,
+    "nilai_asli": "418.02",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS AGALACANGE",
+    "nilai": 20,
+    "nilai_asli": "20.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS JAWI-JAWI",
+    "nilai": 48.1,
+    "nilai_asli": "48.10",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KARAJAE",
+    "nilai": 105.69,
+    "nilai_asli": "105.69",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BOJO",
+    "nilai": 34,
+    "nilai_asli": "34.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PELAPEKAE",
+    "nilai": 15.96,
+    "nilai_asli": "15.96",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KUPA",
+    "nilai": 18,
+    "nilai_asli": "18.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS JAMPUE",
+    "nilai": 137,
+    "nilai_asli": "137.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LAMPOKO",
+    "nilai": 186.5,
+    "nilai_asli": "186.50",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LAKEPO",
+    "nilai": 101.8,
+    "nilai_asli": "101.80",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BINANGAE",
+    "nilai": 106.29,
+    "nilai_asli": "106.29",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LIPUKASI",
+    "nilai": 368,
+    "nilai_asli": "368.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MATAJANG",
+    "nilai": 127,
+    "nilai_asli": "127.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SEGERI",
+    "nilai": 166.59,
+    "nilai_asli": "166.59",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LIMBANGAN",
+    "nilai": 97,
+    "nilai_asli": "97.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LABBAKKANG",
+    "nilai": 78.5,
+    "nilai_asli": "78.50",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PANGKAJENE",
+    "nilai": 440.06,
+    "nilai_asli": "440.06",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SANGKARA",
+    "nilai": 352.29,
+    "nilai_asli": "352.29",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BARONA",
+    "nilai": 53.2,
+    "nilai_asli": "53.20",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SALONGKO",
+    "nilai": 12.73,
+    "nilai_asli": "12.73",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KANANG",
+    "nilai": 8.76,
+    "nilai_asli": "8.76",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MAMMI",
+    "nilai": 7.32,
+    "nilai_asli": "7.32",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KARO",
+    "nilai": 7.88,
+    "nilai_asli": "7.88",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MALENGGANG",
+    "nilai": 60.61,
+    "nilai_asli": "60.61",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BUA",
+    "nilai": 119.12,
+    "nilai_asli": "119.12",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PORANGI",
+    "nilai": 18.05,
+    "nilai_asli": "18.05",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LATTUPA",
+    "nilai": 64.69,
+    "nilai_asli": "64.69",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BOTTING",
+    "nilai": 34.21,
+    "nilai_asli": "34.21",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BATTANG",
+    "nilai": 189.6,
+    "nilai_asli": "189.60",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS POMPENGAN",
+    "nilai": 514.23,
+    "nilai_asli": "514.23",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS RONGKONG",
+    "nilai": 1807.98,
+    "nilai_asli": "1807.98",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS AMASSANGAN",
+    "nilai": 176.27,
+    "nilai_asli": "176.27",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LETTEKAN",
+    "nilai": 42.34,
+    "nilai_asli": "42.34",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MALANGKE",
+    "nilai": 275.52,
+    "nilai_asli": "275.52",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS RAMPOANG",
+    "nilai": 48.87,
+    "nilai_asli": "48.87",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BALEASE",
+    "nilai": 155.02,
+    "nilai_asli": "155.02",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KANJIRO",
+    "nilai": 240.33,
+    "nilai_asli": "240.33",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BONE-BONE",
+    "nilai": 143.25,
+    "nilai_asli": "143.25",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PATILA",
+    "nilai": 65.2,
+    "nilai_asli": "65.20",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BUNGADIDI",
+    "nilai": 111.62,
+    "nilai_asli": "111.62",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LABONGKO",
+    "nilai": 76.55,
+    "nilai_asli": "76.55",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SINGGENI",
+    "nilai": 115.18,
+    "nilai_asli": "115.18",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS WOTU",
+    "nilai": 142.98,
+    "nilai_asli": "142.98",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KALAENA",
+    "nilai": 1544.78,
+    "nilai_asli": "1544.78",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS ANGKONA",
+    "nilai": 420.11,
+    "nilai_asli": "420.11",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LARONA",
+    "nilai": 5664,
+    "nilai_asli": "5664.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PONRANG",
+    "nilai": 99.39,
+    "nilai_asli": "99.39",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LABEMBE",
+    "nilai": 15.89,
+    "nilai_asli": "15.89",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SALOLO",
+    "nilai": 3.76,
+    "nilai_asli": "3.76",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BASSIANG",
+    "nilai": 60.11,
+    "nilai_asli": "60.11",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TOBBIA",
+    "nilai": 61.77,
+    "nilai_asli": "61.77",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PAREMANG",
+    "nilai": 845.11,
+    "nilai_asli": "845.11",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LONYI LUAKA",
+    "nilai": 53.87,
+    "nilai_asli": "53.87",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LAMUNRE WALENA",
+    "nilai": 13.75,
+    "nilai_asli": "13.75",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BAJO",
+    "nilai": 477.97,
+    "nilai_asli": "477.97",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LEMPOKASI",
+    "nilai": 10.82,
+    "nilai_asli": "10.82",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SULI",
+    "nilai": 187.24,
+    "nilai_asli": "187.24",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MORANTE",
+    "nilai": 22.1,
+    "nilai_asli": "22.10",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LAROMPONG",
+    "nilai": 81.04,
+    "nilai_asli": "81.04",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KEPPE",
+    "nilai": 55.06,
+    "nilai_asli": "55.06",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TARERE",
+    "nilai": 3.23,
+    "nilai_asli": "3.23",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SALUKALUKU",
+    "nilai": 16.58,
+    "nilai_asli": "16.58",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SAMPANO",
+    "nilai": 179.01,
+    "nilai_asli": "179.01",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BONEPUTE",
+    "nilai": 2.1,
+    "nilai_asli": "2.10",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BATULAPPA",
+    "nilai": 10.73,
+    "nilai_asli": "10.73",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BAU BAU",
+    "nilai": 1.22,
+    "nilai_asli": "1.22",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LAPOKO",
+    "nilai": 9.4,
+    "nilai_asli": "9.40",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SIWA",
+    "nilai": 660.75,
+    "nilai_asli": "660.75",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LOKOLOKO",
+    "nilai": 39.41,
+    "nilai_asli": "39.41",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LAUKU",
+    "nilai": 18.58,
+    "nilai_asli": "18.58",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KERA",
+    "nilai": 173.74,
+    "nilai_asli": "173.74",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PASARENGGENG",
+    "nilai": 50.86,
+    "nilai_asli": "50.86",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BOTTOPENEKI",
+    "nilai": 9.69,
+    "nilai_asli": "9.69",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS POTONGE",
+    "nilai": 8.4,
+    "nilai_asli": "8.40",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KULAMPU",
+    "nilai": 42.22,
+    "nilai_asli": "42.22",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS GILIRANG",
+    "nilai": 513.2,
+    "nilai_asli": "513.20",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BARUDOPPING",
+    "nilai": 71.1,
+    "nilai_asli": "71.10",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS DOPING RIOLO",
+    "nilai": 37.65,
+    "nilai_asli": "37.65",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS APALA",
+    "nilai": 179.09,
+    "nilai_asli": "179.09",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TANUNANG",
+    "nilai": 9.08,
+    "nilai_asli": "9.08",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SETANG",
+    "nilai": 9.89,
+    "nilai_asli": "9.89",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MANYANGALE",
+    "nilai": 33.99,
+    "nilai_asli": "33.99",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KAE",
+    "nilai": 40.28,
+    "nilai_asli": "40.28",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BILA WALANAE",
+    "nilai": 7777.9,
+    "nilai_asli": "7777.90",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MATUJU",
+    "nilai": 138.27,
+    "nilai_asli": "138.27",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS CABALU",
+    "nilai": 327,
+    "nilai_asli": "327.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PATTIRO",
+    "nilai": 487.65,
+    "nilai_asli": "487.65",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KAJU",
+    "nilai": 129.69,
+    "nilai_asli": "129.69",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SALANGKETO",
+    "nilai": 362.49,
+    "nilai_asli": "362.49",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LUPPERENG",
+    "nilai": 227.04,
+    "nilai_asli": "227.04",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SALOMEKKO",
+    "nilai": 211.58,
+    "nilai_asli": "211.58",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TANGKA",
+    "nilai": 566.55,
+    "nilai_asli": "566.55",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SINJAI",
+    "nilai": 133.38,
+    "nilai_asli": "133.38",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KALAMISU",
+    "nilai": 158.29,
+    "nilai_asli": "158.29",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BUA",
+    "nilai": 282.27,
+    "nilai_asli": "282.27",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LOLISANG",
+    "nilai": 180.59,
+    "nilai_asli": "180.59",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS APARANG",
+    "nilai": 208.45,
+    "nilai_asli": "208.45",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BAMPANG",
+    "nilai": 318.3,
+    "nilai_asli": "318.30",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BALANTIENG",
+    "nilai": 201.18,
+    "nilai_asli": "201.18",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BIJAWANG",
+    "nilai": 160.48,
+    "nilai_asli": "160.48",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KALOTORO",
+    "nilai": 35.99,
+    "nilai_asli": "35.99",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BIALO",
+    "nilai": 95.51,
+    "nilai_asli": "95.51",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TOGAMBANG",
+    "nilai": 52.73,
+    "nilai_asli": "52.73",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MOTI",
+    "nilai": 101,
+    "nilai_asli": "101.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KALOLENG",
+    "nilai": 48.49,
+    "nilai_asli": "48.49",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS UMBAUNG-BAUNG",
+    "nilai": 49.23,
+    "nilai_asli": "49.23",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BIANGLOE",
+    "nilai": 68.04,
+    "nilai_asli": "68.04",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS ALLU",
+    "nilai": 48.28,
+    "nilai_asli": "48.28",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PANAIKANG",
+    "nilai": 42.39,
+    "nilai_asli": "42.39",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TINO",
+    "nilai": 42.79,
+    "nilai_asli": "42.79",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PALAPALASA",
+    "nilai": 80.41,
+    "nilai_asli": "80.41",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SIPIRINGA",
+    "nilai": 97.91,
+    "nilai_asli": "97.91",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KELARA KARALOE",
+    "nilai": 387.01,
+    "nilai_asli": "387.01",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TAMANROYA",
+    "nilai": 284.15,
+    "nilai_asli": "284.15",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PUNCARA",
+    "nilai": 177.05,
+    "nilai_asli": "177.05",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TOPPA",
+    "nilai": 57.06,
+    "nilai_asli": "57.06",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS CIKOANG",
+    "nilai": 156.94,
+    "nilai_asli": "156.94",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PAPPA",
+    "nilai": 400.59,
+    "nilai_asli": "400.59",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BIRINGKASI",
+    "nilai": 68.14,
+    "nilai_asli": "68.14",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SARO",
+    "nilai": 96.04,
+    "nilai_asli": "96.04",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LIMBUNG",
+    "nilai": 40.05,
+    "nilai_asli": "40.05",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BAROMBONG",
+    "nilai": 22.34,
+    "nilai_asli": "22.34",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS JENEBERANG",
+    "nilai": 782.85,
+    "nilai_asli": "782.85",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TALLO",
+    "nilai": 437.01,
+    "nilai_asli": "437.01",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BONELENGGA",
+    "nilai": 42.26,
+    "nilai_asli": "42.26",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MAROS",
+    "nilai": 676.54,
+    "nilai_asli": "676.54",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TANAKEKE",
+    "nilai": 31.18,
+    "nilai_asli": "31.18",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BATANGLAMPE",
+    "nilai": 8.73,
+    "nilai_asli": "8.73",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LIANGLIANG",
+    "nilai": 21.12,
+    "nilai_asli": "21.12",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BURUNGLOE",
+    "nilai": 1.94,
+    "nilai_asli": "1.94",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LIUKANGLOE",
+    "nilai": 10.6,
+    "nilai_asli": "10.60",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PASITANETE",
+    "nilai": 8.96,
+    "nilai_asli": "8.96",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SELAYAR",
+    "nilai": 649.44,
+    "nilai_asli": "649.44",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PASI",
+    "nilai": 29.47,
+    "nilai_asli": "29.47",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BAHULUANG",
+    "nilai": 8.24,
+    "nilai_asli": "8.24",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TAMBOLONGANG",
+    "nilai": 9.71,
+    "nilai_asli": "9.71",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KAYU ADI",
+    "nilai": 11.75,
+    "nilai_asli": "11.75",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS TANAH JAMPEA",
+    "nilai": 117.62,
+    "nilai_asli": "117.62",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KALAO",
+    "nilai": 101,
+    "nilai_asli": "101.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BONERATE",
+    "nilai": 19.23,
+    "nilai_asli": "19.23",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KAROMPA",
+    "nilai": 11.31,
+    "nilai_asli": "11.31",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KALAOTOA",
+    "nilai": 80.94,
+    "nilai_asli": "80.94",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MADU",
+    "nilai": 11.37,
+    "nilai_asli": "11.37",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS GALANGALANG",
+    "nilai": 147.6,
+    "nilai_asli": "147.60",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BUNGI",
+    "nilai": 224.6,
+    "nilai_asli": "224.60",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MASSILA",
+    "nilai": 104.8,
+    "nilai_asli": "104.80",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SADANG",
+    "nilai": 6439,
+    "nilai_asli": "6439.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SIBO",
+    "nilai": 119.8,
+    "nilai_asli": "119.80",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "KARIANGO",
+    "nilai": 418.02,
+    "nilai_asli": "418.02",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS AGALACANGE",
+    "nilai": 20,
+    "nilai_asli": "20.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS JAWI-JAWI",
+    "nilai": 48.1,
+    "nilai_asli": "48.10",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KARAJAE",
+    "nilai": 105.69,
+    "nilai_asli": "105.69",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BOJO",
+    "nilai": 34,
+    "nilai_asli": "34.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PELAPEKAE",
+    "nilai": 15.96,
+    "nilai_asli": "15.96",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KUPA",
+    "nilai": 18,
+    "nilai_asli": "18.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS JAMPUE",
+    "nilai": 137,
+    "nilai_asli": "137.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LAMPOKO",
+    "nilai": 186.5,
+    "nilai_asli": "186.50",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LAKEPO",
+    "nilai": 101.8,
+    "nilai_asli": "101.80",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BINANGAE",
+    "nilai": 106.29,
+    "nilai_asli": "106.29",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LIPUKASI",
+    "nilai": 368,
+    "nilai_asli": "368.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MATAJANG",
+    "nilai": 127,
+    "nilai_asli": "127.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SEGERI",
+    "nilai": 166.59,
+    "nilai_asli": "166.59",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LIMBANGAN",
+    "nilai": 97,
+    "nilai_asli": "97.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LABBAKKANG",
+    "nilai": 78.5,
+    "nilai_asli": "78.50",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PANGKAJENE",
+    "nilai": 440.06,
+    "nilai_asli": "440.06",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SANGKARA",
+    "nilai": 352.29,
+    "nilai_asli": "352.29",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BARONA",
+    "nilai": 53.2,
+    "nilai_asli": "53.20",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SALONGKO",
+    "nilai": 12.73,
+    "nilai_asli": "12.73",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KANANG",
+    "nilai": 8.76,
+    "nilai_asli": "8.76",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MAMMI",
+    "nilai": 7.32,
+    "nilai_asli": "7.32",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KARO",
+    "nilai": 7.88,
+    "nilai_asli": "7.88",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MALENGGANG",
+    "nilai": 60.61,
+    "nilai_asli": "60.61",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BUA",
+    "nilai": 119.12,
+    "nilai_asli": "119.12",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PORANGI",
+    "nilai": 18.05,
+    "nilai_asli": "18.05",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LATTUPA",
+    "nilai": 64.69,
+    "nilai_asli": "64.69",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BOTTING",
+    "nilai": 34.21,
+    "nilai_asli": "34.21",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BATTANG",
+    "nilai": 189.6,
+    "nilai_asli": "189.60",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS POMPENGAN",
+    "nilai": 514.23,
+    "nilai_asli": "514.23",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS RONGKONG",
+    "nilai": 1807.98,
+    "nilai_asli": "1807.98",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS AMASSANGAN",
+    "nilai": 176.27,
+    "nilai_asli": "176.27",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LETTEKAN",
+    "nilai": 42.34,
+    "nilai_asli": "42.34",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS MALANGKE",
+    "nilai": 275.52,
+    "nilai_asli": "275.52",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS RAMPOANG",
+    "nilai": 48.87,
+    "nilai_asli": "48.87",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BALEASE",
+    "nilai": 155.02,
+    "nilai_asli": "155.02",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KANJIRO",
+    "nilai": 240.33,
+    "nilai_asli": "240.33",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BONE-BONE",
+    "nilai": 143.25,
+    "nilai_asli": "143.25",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS PATILA",
+    "nilai": 65.2,
+    "nilai_asli": "65.20",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS BUNGADIDI",
+    "nilai": 111.62,
+    "nilai_asli": "111.62",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LABONGKO",
+    "nilai": 76.55,
+    "nilai_asli": "76.55",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS SINGGENI",
+    "nilai": 115.18,
+    "nilai_asli": "115.18",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS WOTU",
+    "nilai": 142.98,
+    "nilai_asli": "142.98",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS KALAENA",
+    "nilai": 1544.78,
+    "nilai_asli": "1544.78",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS ANGKONA",
+    "nilai": 420.11,
+    "nilai_asli": "420.11",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "DAS LARONA",
+    "nilai": 5664,
+    "nilai_asli": "5664.00",
+    "satuan": "Km2",
+    "tahun": 2025,
+    "_sumber": "unduhan_manual"
+  }
+]

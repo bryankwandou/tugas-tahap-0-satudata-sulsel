@@ -1,0 +1,587 @@
+[
+  {
+    "kode": null,
+    "variabel": "Banjir",
+    "nilai": 34,
+    "nilai_asli": "34",
+    "satuan": "38",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Banjir Bandang",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "4",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Tanah Longsor",
+    "nilai": 75,
+    "nilai_asli": "75",
+    "satuan": "66",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Angin Kencang",
+    "nilai": 116,
+    "nilai_asli": "116",
+    "satuan": "34",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Puting Beliung",
+    "nilai": 17,
+    "nilai_asli": "17",
+    "satuan": "5",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kebakaran",
+    "nilai": 58,
+    "nilai_asli": "58",
+    "satuan": "45",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Abrasi",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "satuan": "0",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cuaca Ekstrim",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "0",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Gelombang Pasang",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "0",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kekeringan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "0",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Gempa Bumi",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "0",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kebakaran Hutan dan Lahan (Karhutla)",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "1",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Tanah Bergerak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "4",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Banjir",
+    "nilai": 34,
+    "nilai_asli": "34",
+    "satuan": "38",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Banjir Bandang",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "4",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Tanah Longsor",
+    "nilai": 75,
+    "nilai_asli": "75",
+    "satuan": "66",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Angin Kencang",
+    "nilai": 116,
+    "nilai_asli": "116",
+    "satuan": "34",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Puting Beliung",
+    "nilai": 17,
+    "nilai_asli": "17",
+    "satuan": "5",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kebakaran",
+    "nilai": 58,
+    "nilai_asli": "58",
+    "satuan": "45",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Abrasi",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "satuan": "0",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cuaca Ekstrim",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "0",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Gelombang Pasang",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "0",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kekeringan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "0",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Gempa Bumi",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "0",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kebakaran Hutan dan Lahan (Karhutla)",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "1",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Tanah Bergerak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "4",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Banjir",
+    "nilai": 34,
+    "nilai_asli": "34",
+    "satuan": "38",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Banjir Bandang",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "4",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Tanah Longsor",
+    "nilai": 75,
+    "nilai_asli": "75",
+    "satuan": "66",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Angin Kencang",
+    "nilai": 116,
+    "nilai_asli": "116",
+    "satuan": "34",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Puting Beliung",
+    "nilai": 17,
+    "nilai_asli": "17",
+    "satuan": "5",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kebakaran",
+    "nilai": 58,
+    "nilai_asli": "58",
+    "satuan": "45",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Abrasi",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "satuan": "0",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cuaca Ekstrim",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "0",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Gelombang Pasang",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "0",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kekeringan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "0",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Gempa Bumi",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "0",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kebakaran Hutan dan Lahan (Karhutla)",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "1",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Tanah Bergerak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "4",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Banjir",
+    "nilai": 34,
+    "nilai_asli": "34",
+    "satuan": "38",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Banjir Bandang",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "4",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Tanah Longsor",
+    "nilai": 75,
+    "nilai_asli": "75",
+    "satuan": "66",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Angin Kencang",
+    "nilai": 116,
+    "nilai_asli": "116",
+    "satuan": "34",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Puting Beliung",
+    "nilai": 17,
+    "nilai_asli": "17",
+    "satuan": "5",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kebakaran",
+    "nilai": 58,
+    "nilai_asli": "58",
+    "satuan": "45",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Abrasi",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "satuan": "0",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cuaca Ekstrim",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "0",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Gelombang Pasang",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "0",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kekeringan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "0",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Gempa Bumi",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "0",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kebakaran Hutan dan Lahan (Karhutla)",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "1",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Tanah Bergerak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "4",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Banjir",
+    "nilai": 34,
+    "nilai_asli": "34",
+    "satuan": "38",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Banjir Bandang",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "4",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Tanah Longsor",
+    "nilai": 75,
+    "nilai_asli": "75",
+    "satuan": "66",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Angin Kencang",
+    "nilai": 116,
+    "nilai_asli": "116",
+    "satuan": "34",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Puting Beliung",
+    "nilai": 17,
+    "nilai_asli": "17",
+    "satuan": "5",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kebakaran",
+    "nilai": 58,
+    "nilai_asli": "58",
+    "satuan": "45",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Abrasi",
+    "nilai": 8,
+    "nilai_asli": "8",
+    "satuan": "0",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Cuaca Ekstrim",
+    "nilai": 2,
+    "nilai_asli": "2",
+    "satuan": "0",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Gelombang Pasang",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "0",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kekeringan",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "0",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Gempa Bumi",
+    "nilai": 3,
+    "nilai_asli": "3",
+    "satuan": "0",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Kebakaran Hutan dan Lahan (Karhutla)",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "1",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  },
+  {
+    "kode": null,
+    "variabel": "Tanah Bergerak",
+    "nilai": 0,
+    "nilai_asli": "0",
+    "satuan": "4",
+    "tahun": null,
+    "_sumber": "unduhan_manual"
+  }
+]
