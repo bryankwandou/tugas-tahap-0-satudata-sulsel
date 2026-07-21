@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Satu Data Sulsel — Tahap 0</title>
+<style>
+:root{--bg:#0a0a0a;--fg:#fafafa;--mut:#a1a1aa;--line:#27272a;--ac:#22c55e}
+@media(prefers-color-scheme:light){:root{--bg:#fff;--fg:#0a0a0a;--mut:#52525b;--line:#e4e4e7;--ac:#16a34a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}
+.wrap{max-width:1000px;margin:0 auto;padding:48px 20px 80px}
+h1{font-size:clamp(28px,5vw,44px);line-height:1.15;margin:0 0 12px;letter-spacing:-.02em}
+.sub{color:var(--mut);margin:0 0 40px;max-width:60ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin-bottom:48px}
+.card{border:1px solid var(--line);border-radius:12px;padding:20px}
+.num{font-size:32px;font-weight:700;letter-spacing:-.02em}
+.lab{color:var(--mut);font-size:13px;margin-top:4px}
+.ac{color:var(--ac)}
+h2{font-size:20px;margin:0 0 16px;letter-spacing:-.01em}
+.scroll{overflow-x:auto;border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;min-width:680px;font-size:14px}
+th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line)}
+th{color:var(--mut);font-weight:500;font-size:12px;text-transform:uppercase;letter-spacing:.04em}
+tr:last-child td{border-bottom:0}
+td.n{text-align:right;font-variant-numeric:tabular-nums}
+a{color:inherit}
+footer{margin-top:48px;color:var(--mut);font-size:13px;border-top:1px solid var(--line);padding-top:20px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Portal Satu Data Sulawesi Selatan</h1>
+<p class="sub">Hasil pengumpulan data Tahap 0. Seluruh angka di halaman ini dibaca langsung dari berkas hasil pengumpulan — tidak ada nilai contoh atau karangan.</p>
+
+<div class="grid" id="stat"></div>
+
+<h2>30 dataset dengan baris data terbanyak</h2>
+<div class="scroll"><table>
+<thead><tr><th>Dataset</th><th>SKPD</th><th class="n">Baris</th></tr></thead>
+<tbody id="tb"></tbody>
+</table></div>
+
+<footer>
+Sumber: <a href="https://satudata.sulselprov.go.id">satudata.sulselprov.go.id</a> — data publik, diambil baca-saja tanpa login.
+</footer>
+</div>
+<script>
+fetch('data.json').then(r=>r.json()).then(d=>{
+  const f=n=>n.toLocaleString('id-ID');
+  stat.innerHTML=[
+    ['Dataset terindeks',f(d.totalDataset),''],
+    ['Dataset berisi data',f(d.berisi)+' <span style="font-size:16px;color:var(--mut)">/'+d.totalDataset+'</span>','ac'],
+    ['Total baris nilai',f(d.totalBaris),''],
+    ['Organisasi (SKPD)',f(d.organisasi),'']
+  ].map(([l,v,c])=>`<div class="card"><div class="num ${c}">${v}</div><div class="lab">${l}</div></div>`).join('');
+  tb.innerHTML=d.top.map(t=>`<tr><td>${t.url?`<a href="${t.url}">${t.judul}</a>`:t.judul}</td><td style="color:var(--mut)">${t.skpd}</td><td class="n">${f(t.baris)}</td></tr>`).join('');
+});
+</script>
+</body>
+</html>

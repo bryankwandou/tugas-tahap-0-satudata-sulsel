@@ -1,0 +1,218 @@
+{
+ "totalDataset": 416,
+ "berisi": 401,
+ "totalBaris": 454490,
+ "organisasi": 59,
+ "top": [
+  {
+   "slug": "produktivitas-tanaman-perkebunan-di-sulawesi-selatan",
+   "judul": "Produktivitas Tanaman Perkebunan di Sulawesi Selatan",
+   "baris": 23232,
+   "skpd": "-",
+   "url": "https://satudata.sulselprov.go.id/dataset/detail/produktivitas-tanaman-perkebunan-di-sulawesi-selatan"
+  },
+  {
+   "slug": "jumlah-realisasi-dana-bagi-hasil-cukai-hasil-tembakau-dbh-cht-di-provinsi-sulawesi-selatan",
+   "judul": "Rekapitulasi Realisasi Dana Bagi Hasil Cukai Hasil Tembakau ( DBH CHT) di Provinsi Sulawesi Selatan",
+   "baris": 15600,
+   "skpd": "-",
+   "url": "https://satudata.sulselprov.go.id/dataset/detail/jumlah-realisasi-dana-bagi-hasil-cukai-hasil-tembakau-dbh-cht-di-provinsi-sulawesi-selatan"
+  },
+  {
+   "slug": "jumlah-petani-tanaman-perkebunan-di-sulawesi-selatan",
+   "judul": "Jumlah Petani Tanaman Perkebunan di Sulawesi Selatan",
+   "baris": 14784,
+   "skpd": "-",
+   "url": "https://satudata.sulselprov.go.id/dataset/detail/jumlah-petani-tanaman-perkebunan-di-sulawesi-selatan"
+  },
+  {
+   "slug": "luas-areal-tanaman-perkebunan-di-sulawesi-selatan",
+   "judul": "Luas Areal Tanaman Perkebunan di sulawesi Selatan",
+   "baris": 14784,
+   "skpd": "-",
+   "url": "https://satudata.sulselprov.go.id/dataset/detail/luas-areal-tanaman-perkebunan-di-sulawesi-selatan"
+  },
+  {
+   "slug": "produksi-tanaman-perkebunan-di-sulawesi-selatan",
+   "judul": "Produksi Tanaman Perkebunan di Sulawesi Selatan",
+   "baris": 13200,
+   "skpd": "-",
+   "url": "https://satudata.sulselprov.go.id/dataset/detail/produksi-tanaman-perkebunan-di-sulawesi-selatan"
+  },
+  {
+   "slug": "panjang-ruas-jalan-berdasarkan-kondisi-jalan",
+   "judul": "Panjang ruas jalan berdasarkan kondisi jalan",
+   "baris": 10400,
+   "skpd": "-",
+   "url": "https://satudata.sulselprov.go.id/dataset/detail/panjang-ruas-jalan-berdasarkan-kondisi-jalan"
+  },
+  {
+   "slug": "jumlah-kendaraan-bermotor-berdasarkan-unit-pelayanan-uptp-samsat-di-sulawesi-selatan",
+   "judul": "Jumlah Kendaraan bermotor berdasarkan Unit Pelayanan (UPTP) Samsat di Sulawesi Selatan",
+   "baris": 9750,
+   "skpd": "-",
+   "url": "https://satudata.sulselprov.go.id/dataset/detail/jumlah-kendaraan-bermotor-berdasarkan-unit-pelayanan-uptp-samsat-di-sulawesi-selatan"
+  },
+  {
+   "slug": "jumlah-kasus-kejadian-penyakit-hewan-menular-di-sulawesi-selatan",
+   "judul": "Jumlah Kasus / kejadian Penyakit Hewan Menular Di Sulawesi Selatan",
+   "baris": 9504,
+   "skpd": "-",
+   "url": "https://satudata.sulselprov.go.id/dataset/detail/jumlah-kasus-kejadian-penyakit-hewan-menular-di-sulawesi-selatan"
+  },
+  {
+   "slug": "lebar-rata-rata-ruas-jalan-berdasarkan-nama-jalan",
+   "judul": "Lebar Rata-Rata Ruas Jalan berdasarkan Nama Jalan",
+   "baris": 8944,
+   "skpd": "-",
+   "url": "https://satudata.sulselprov.go.id/dataset/detail/lebar-rata-rata-ruas-jalan-berdasarkan-nama-jalan"
+  },
+  {
+   "slug": "jumlah-korban-kekerasan-terhadap-perempuan-dan-anak-yang-dilaporkan-menurut-jenjang-pendidikan",
+   "judul": "JUMLAH KORBAN KEKERASAN TERHADAP PEREMPUAN DAN ANAK YANG DILAPORKAN MENURUT JENJANG PENDIDIKAN",
+   "baris": 7392,
+   "skpd": "-",
+   "url": "https://satudata.sulselprov.go.id/dataset/detail/jumlah-korban-kekerasan-terhadap-perempuan-dan-anak-yang-dilaporkan-menurut-jenjang-pendidikan"
+  },
+  {
+   "slug": "data-nilai-sakip-perangkat-daerah-di-provinsi-sulawesi-selatan",
+   "judul": "Data Nilai SAKIP Perangkat Daerah di Provinsi Sulawesi Selatan",
+   "baris": 6900,
+   "skpd": "-",
+   "url": "https://satudata.sulselprov.go.id/dataset/detail/data-nilai-sakip-perangkat-daerah-di-provinsi-sulawesi-selatan"
+  },
+  {
+   "slug": "panjang-ruas-jalan-berdasarkan-kabupaten-kota",
+   "judul": "Panjang ruas jalan berdasarkan kabupaten / kota",
+   "baris": 6448,
+   "skpd": "-",
+   "url": "https://satudata.sulselprov.go.id/dataset/detail/panjang-ruas-jalan-berdasarkan-kabupaten-kota"
+  },
+  {
+   "slug": "populasi-ternak-unggas",
+   "judul": "Populasi Ternak Unggas",
+   "baris": 6384,
+   "skpd": "-",
+   "url": "https://satudata.sulselprov.go.id/dataset/detail/populasi-ternak-unggas"
+  },
+  {
+   "slug": "rekapitulasi-jumlah-aparat-sipil-negara-asn-menurut-agama-lingkup-pemerintah-provinsi-sulawesi-selatan",
+   "judul": "Rekapitulasi Jumlah Pegawai Negeri Sipil (PNS) Menurut Agama Lingkup Pemerintah Provinsi Sulawesi Selatan",
+   "baris": 5474,
+   "skpd": "-",
+   "url": "https://satudata.sulselprov.go.id/dataset/detail/rekapitulasi-jumlah-aparat-sipil-negara-asn-menurut-agama-lingkup-pemerintah-provinsi-sulawesi-selatan"
+  },
+  {
+   "slug": "rekapitulasi-jumlah-pegawai-pemerintah-dengan-perjanjian-kerja-pppk-menurut-golongan-kelas-lingkup-pemerintah-provinsi-sulawesi-selatan",
+   "judul": "Rekapitulasi Jumlah Pegawai Pemerintah dengan Perjanjian Kerja (PPPK) Menurut Golongan / Kelas Lingkup Pemerintah Provinsi Sulawesi Selatan",
+   "baris": 5474,
+   "skpd": "-",
+   "url": "https://satudata.sulselprov.go.id/dataset/detail/rekapitulasi-jumlah-pegawai-pemerintah-dengan-perjanjian-kerja-pppk-menurut-golongan-kelas-lingkup-pemerintah-provinsi-sulawesi-selatan"
+  },
+  {
+   "slug": "jumlah-pegawai-negeri-sipil-pns-berdasarkan-perangkat-daerah-dan-golongan-di-provinsi-sulawesi-selatan",
+   "judul": "Jumlah Pegawai Negeri sipil (PNS) Berdasarkan Perangkat Daerah Dan golongan di Provinsi Sulawesi Selatan",
+   "baris": 5152,
+   "skpd": "-",
+   "url": "https://satudata.sulselprov.go.id/dataset/detail/jumlah-pegawai-negeri-sipil-pns-berdasarkan-perangkat-daerah-dan-golongan-di-provinsi-sulawesi-selatan"
+  },
+  {
+   "slug": "rekapitulasi-jumlah-pegawai-negeri-sipil-pns-menurut-golongan-ruang-lingkup-pemerintah-provinsi-sulawesi-selatan",
+   "judul": "Rekapitulasi Jumlah Pegawai Negeri Sipil (PNS) Menurut Golongan / Ruang Lingkup Pemerintah Provinsi Sulawesi Selatan",
+   "baris": 5152,
+   "skpd": "-",
+   "url": "https://satudata.sulselprov.go.id/dataset/detail/rekapitulasi-jumlah-pegawai-negeri-sipil-pns-menurut-golongan-ruang-lingkup-pemerintah-provinsi-sulawesi-selatan"
+  },
+  {
+   "slug": "produksi-daging-ternak-ungggas",
+   "judul": "Produksi Daging Ternak Ungggas",
+   "baris": 4704,
+   "skpd": "-",
+   "url": "https://satudata.sulselprov.go.id/dataset/detail/produksi-daging-ternak-ungggas"
+  },
+  {
+   "slug": "hasil-monitoring-evaluasi-keterbukaan-informasi-badan-publik-di-pemerintah-provinsi-sulawesi-selatan",
+   "judul": "Hasil Monitoring Evaluasi Keterbukaan Informasi Badan Publik di Pemerintah Provinsi Sulawesi Selatan",
+   "baris": 4606,
+   "skpd": "-",
+   "url": "https://satudata.sulselprov.go.id/dataset/detail/hasil-monitoring-evaluasi-keterbukaan-informasi-badan-publik-di-pemerintah-provinsi-sulawesi-selatan"
+  },
+  {
+   "slug": "jumlah-pengelola-data-sektoral-opd-menurut-jenis-kelamin-di-pemerintah-provinsi-sulawesi-selatan",
+   "judul": "Jumlah Pengelola Data Sektoral OPD menurut Jenis Kelamin di Pemerintah Provinsi Sulawesi Selatan",
+   "baris": 4606,
+   "skpd": "-",
+   "url": "https://satudata.sulselprov.go.id/dataset/detail/jumlah-pengelola-data-sektoral-opd-menurut-jenis-kelamin-di-pemerintah-provinsi-sulawesi-selatan"
+  },
+  {
+   "slug": "cakupan-imunisasi-tetatus-toksoid-tt-pada-ibu-hamil-menurut-kabupaten-kota-di-provinsi-sulawesi-selatan",
+   "judul": "Cakupan Imunisasi Tetatus Toksoid (TT) pada Ibu Hamil Menurut Kabupaten/Kota di Provinsi Sulawesi Selatan",
+   "baris": 4536,
+   "skpd": "-",
+   "url": "https://satudata.sulselprov.go.id/dataset/detail/cakupan-imunisasi-tetatus-toksoid-tt-pada-ibu-hamil-menurut-kabupaten-kota-di-provinsi-sulawesi-selatan"
+  },
+  {
+   "slug": "jumlah-kunjungan-pasien-rawat-jalan-berdasarkan-poliklinik-6",
+   "judul": "Jumlah Kunjungan Pasien Rawat Jalan berdasarkan Poliklinik",
+   "baris": 4461,
+   "skpd": "-",
+   "url": "https://satudata.sulselprov.go.id/dataset/detail/jumlah-kunjungan-pasien-rawat-jalan-berdasarkan-poliklinik-6"
+  },
+  {
+   "slug": "jumlah-kerusakan-akibat-bencana-menurut-kabupaten-kota-di-sulawesi-selatan",
+   "judul": "Jumlah Kerusakan Akibat Bencana Menurut Kabupaten / Kota di Sulawesi Selatan",
+   "baris": 4368,
+   "skpd": "-",
+   "url": "https://satudata.sulselprov.go.id/dataset/detail/jumlah-kerusakan-akibat-bencana-menurut-kabupaten-kota-di-sulawesi-selatan"
+  },
+  {
+   "slug": "jumlah-kerjasama-media-provinsi-sulawesi-selatan",
+   "judul": "Jumlah Kerjasama Media Provinsi Sulawesi Selatan",
+   "baris": 4300,
+   "skpd": "-",
+   "url": "https://satudata.sulselprov.go.id/dataset/detail/jumlah-kerjasama-media-provinsi-sulawesi-selatan"
+  },
+  {
+   "slug": "jumlah-penduduk-menurut-agama-di-kabupaten-kota-sulawesi-selatan",
+   "judul": "Jumlah Penduduk Menurut Agama di Kabupaten / Kota Sulawesi Selatan",
+   "baris": 4200,
+   "skpd": "-",
+   "url": "https://satudata.sulselprov.go.id/dataset/detail/jumlah-penduduk-menurut-agama-di-kabupaten-kota-sulawesi-selatan"
+  },
+  {
+   "slug": "jumlah-data-sektoral-dan-metadata-perangkat-daerah-di-provinsi-sulawesi-selatan",
+   "judul": "Jumlah Data Sektoral dan Metadata Perangkat Daerah di Provinsi Sulawesi Selatan",
+   "baris": 4042,
+   "skpd": "-",
+   "url": "https://satudata.sulselprov.go.id/dataset/detail/jumlah-data-sektoral-dan-metadata-perangkat-daerah-di-provinsi-sulawesi-selatan"
+  },
+  {
+   "slug": "jumlah-pejabat-pengelola-informasi-dan-dokumentasi-ppid-yang-sudah-di-sk-kan-menurut-jenis-kelamin-di-pemerintah-provinsi-sulawesi-selatan",
+   "judul": "Jumlah Pejabat Pengelola Informasi dan Dokumentasi (PPID) yang sudah di SK kan Menurut Jenis Kelamin di Pemerintah Provinsi Sulawesi Selatan",
+   "baris": 4042,
+   "skpd": "-",
+   "url": "https://satudata.sulselprov.go.id/dataset/detail/jumlah-pejabat-pengelola-informasi-dan-dokumentasi-ppid-yang-sudah-di-sk-kan-menurut-jenis-kelamin-di-pemerintah-provinsi-sulawesi-selatan"
+  },
+  {
+   "slug": "produksi-sayuran-semusim-di-sulawesi-selatan",
+   "judul": "Produksi Sayuran dan Buah Semusim di Sulawesi Selatan",
+   "baris": 3840,
+   "skpd": "-",
+   "url": "https://satudata.sulselprov.go.id/dataset/detail/produksi-sayuran-semusim-di-sulawesi-selatan"
+  },
+  {
+   "slug": "jumlah-sarana-ibadah-yang-mendapat-bantuan-menurut-kabupaten-kota-di-sulawesi-selatan",
+   "judul": "JUMLAH SARANA IBADAH YANG MENDAPAT BANTUAN MENURUT KABUPATEN / KOTA DI SULAWESI SELATAN",
+   "baris": 3744,
+   "skpd": "-",
+   "url": "https://satudata.sulselprov.go.id/dataset/detail/jumlah-sarana-ibadah-yang-mendapat-bantuan-menurut-kabupaten-kota-di-sulawesi-selatan"
+  },
+  {
+   "slug": "jumlah-kepemilikan-kartu-tanda-penduduk-ktp-el-berdasarkan-jenis-kelamin-di-kabupaten-kota-sulawesi-selatan",
+   "judul": "Jumlah Kepemilikan Kartu Tanda Penduduk (KTP-el) Berdasarkan Jenis Kelamin Di Kabupaten / Kota Sulawesi Selatan",
+   "baris": 3648,
+   "skpd": "-",
+   "url": "https://satudata.sulselprov.go.id/dataset/detail/jumlah-kepemilikan-kartu-tanda-penduduk-ktp-el-berdasarkan-jenis-kelamin-di-kabupaten-kota-sulawesi-selatan"
+  }
+ ]
+}
