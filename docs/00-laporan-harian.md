@@ -191,7 +191,7 @@ tahun tiap dataset ternyata tidak seragam).
   sampai 2023, mencoba 2025 selalu `N/A`). Setelah pola ini disadari,
   strategi coba-banyak-tahun (bukan cuma tahun terbaru) berhasil menaikkan
   kelengkapan dari 70,4% ke 95,7% dalam beberapa gelombang.
-- Folder serah terima dirapikan: `REPO TUGAS TAHAP 0/` berisi README,
+- Folder serah terima dirapikan: `REPO TUGAS SATU DATA SULSEL/` berisi README,
   seluruh dokumentasi, indeks, skrip, dan `output/` lengkap.
 
 **Penghambat.**
