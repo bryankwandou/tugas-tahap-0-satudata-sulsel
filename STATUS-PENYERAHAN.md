@@ -6,7 +6,7 @@
 ## Isi folder ini
 
 ```
-REPO TUGAS TAHAP 0/
+REPO TUGAS SATU DATA SULSEL/
 ├── README.md                cara menjalankan dari nol
 ├── STATUS-PENYERAHAN.md      berkas ini
 ├── config.js                 konfigurasi terpusat
