@@ -1,4 +1,4 @@
-# Laporan Revisi — Tahap 0: Pengumpulan Data Portal Satu Data Sulsel
+# Laporan Revisi — Pengumpulan Data Portal Satu Data Sulsel
 
 **Tanggal:** 22 Juli 2026 · **Sumber:** https://satudata.sulselprov.go.id
 
@@ -50,7 +50,7 @@ dan halaman demo sudah siap diserahkan.
 | 8 | Skrip pipeline lengkap | `scripts/` (Tahap 1–6 + audit) | reproducible |
 
 **Link:**
-- GitHub (private): https://github.com/bryankwandou/tugas-tahap-0-satudata-sulsel
+- GitHub: https://github.com/bryankwandou/tugas-tahap-0-satudata-sulsel
 - Landing demo: https://satudata-sulsel-tahap0.vercel.app
 
 ---
