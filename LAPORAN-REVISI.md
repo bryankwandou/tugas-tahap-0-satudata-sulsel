@@ -51,7 +51,7 @@ dan halaman demo sudah siap diserahkan.
 
 **Link:**
 - GitHub: https://github.com/bryankwandou/tugas-tahap-0-satudata-sulsel
-- Landing demo: https://satudata-sulsel-tahap0.vercel.app
+- Landing demo: https://satudata-sulsel.vercel.app
 
 ---
 
